@@ -190,6 +190,15 @@ def tmdb_has_chinese_title(kind: str, tmdb_id: int) -> bool:
     )
 
 
+def tmdb_is_adult(kind: str, tmdb_id: int) -> bool:
+    details = request_json(
+        f"{TMDB_URL}/{kind}/{tmdb_id}?language=en-US",
+        timeout=10,
+        attempts=4,
+    )
+    return details.get("adult") is True
+
+
 def tmdb_key(item: dict) -> tuple[str, int]:
     return item["mediaType"], item["tmdbId"]
 
@@ -213,6 +222,13 @@ def add_tmdb_title_flags(items: list[dict], previous_items: list[dict]) -> None:
         flags = dict(zip(keys, executor.map(fetch, keys)))
     for item in items:
         item["hasChineseTitle"] = flags[tmdb_key(item)]
+
+
+def remove_adult_items(items: list[dict]) -> list[dict]:
+    keys = dict.fromkeys(map(tmdb_key, items))
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        adult_flags = dict(zip(keys, executor.map(lambda key: tmdb_is_adult(*key), keys)))
+    return [item for item in items if not adult_flags[tmdb_key(item)]]
 
 
 def build_upcoming(today: dt.date, mapping: Mapping, previous_items: list[dict] | None = None) -> tuple[list[dict], dict]:
@@ -310,7 +326,13 @@ def main() -> None:
         previous_items = json.loads(path.read_text(encoding="utf-8"))["items"] if path.exists() else []
         items, metadata = build_upcoming(today, mapping, previous_items)
         write_chart(path, items, metadata)
-        print(f"Upcoming {', '.join(metadata['seasons'])}: {len(items)} mapped entries")
+        safe_items = remove_adult_items(items)
+        safe_path = args.output_dir / "anilist-upcoming-safe.json"
+        write_chart(safe_path, safe_items, {**metadata, "adultFiltered": True})
+        print(
+            f"Upcoming {', '.join(metadata['seasons'])}: {len(items)} mapped entries, "
+            f"{len(safe_items)} safe entries"
+        )
 
 
 if __name__ == "__main__":

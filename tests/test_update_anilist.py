@@ -80,6 +80,17 @@ class UpcomingRankingTest(unittest.TestCase):
 
         self.assertEqual([item["hasChineseTitle"] for item in items], [True, False])
 
+    def test_remove_adult_items_keeps_published_order(self):
+        items = [
+            {"mediaType": "tv", "tmdbId": 1, "rank": 1},
+            {"mediaType": "tv", "tmdbId": 2, "rank": 2},
+            {"mediaType": "movie", "tmdbId": 3, "rank": 3},
+        ]
+        with patch.object(update_anilist, "tmdb_is_adult", side_effect=lambda kind, tmdb_id: tmdb_id == 2):
+            safe = update_anilist.remove_adult_items(items)
+
+        self.assertEqual([item["tmdbId"] for item in safe], [1, 3])
+
 
 if __name__ == "__main__":
     unittest.main()
