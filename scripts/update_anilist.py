@@ -133,6 +133,7 @@ def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping)
             format
             status
             title { userPreferred native }
+            description(asHtml: false)
             startDate { year month day }
             popularity
           }
@@ -155,6 +156,7 @@ def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping)
                 items.append({
                     **item,
                     "status": anime["status"],
+                    "description": re.sub(r"<[^>]+>", "", anime.get("description") or "").strip(),
                     "firstAirDate": date_string(anime.get("startDate") or {}),
                     "season": season,
                     "seasonYear": year,
