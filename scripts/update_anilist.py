@@ -12,39 +12,42 @@ import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from itertools import count
 from pathlib import Path
 
 ANILIST_URL = "https://graphql.anilist.co"
 ARCHIVE_URL = "https://github.com/manami-project/anime-offline-database/releases/download/latest/anime-offline-database-minified.json"
 MAPPING_URL = "https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-mini.json"
+TMDB_URL = "https://proxy.942695.xyz/tmdb"
 USER_AGENT = "zhuiju-anilist-rankings/1.0"
 SEASONS = ("winter", "spring", "summer", "fall")
 ANILIST_LINK = re.compile(r"https://anilist\.co/anime/([1-9][0-9]*)/?")
+HAN_CHARACTER = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\U00020000-\U000323af]")
 DATA_LICENSE = "ODbL-1.0"
 MATCHED_BY = "Fribb/anime-lists"
 Mapping = dict[int, set[tuple[str, int]]]
 
 
-def request_json(url: str, payload: dict | None = None):
+def request_json(url: str, payload: dict | None = None, *, timeout: int = 90, attempts: int = 4):
     headers = {"Accept": "application/json", "User-Agent": USER_AGENT}
     body = None
     if payload is not None:
         body = json.dumps(payload).encode("utf-8")
         headers["Content-Type"] = "application/json"
     request = urllib.request.Request(url, data=body, headers=headers)
-    for attempt in range(4):
+    for attempt in range(attempts):
         try:
-            with urllib.request.urlopen(request, timeout=90) as response:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
-            if error.code not in {429, 500, 502, 503, 504} or attempt == 3:
+            if error.code not in {429, 500, 502, 503, 504} or attempt == attempts - 1:
                 raise
             retry_after = error.headers.get("Retry-After", "")
             delay = 60 if error.code == 429 else 3 * 2**attempt
             time.sleep(int(retry_after) if retry_after.isdecimal() else delay)
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
-            if attempt == 3:
+            if attempt == attempts - 1:
                 raise
             time.sleep(3 * 2**attempt)
 
@@ -162,7 +165,55 @@ def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping)
         time.sleep(2.1)
 
 
-def build_upcoming(today: dt.date, mapping: Mapping) -> tuple[list[dict], dict]:
+def tmdb_has_chinese_title(kind: str, tmdb_id: int) -> bool:
+    details = request_json(
+        f"{TMDB_URL}/{kind}/{tmdb_id}?language=zh-CN&append_to_response=translations",
+        timeout=10,
+        attempts=1,
+    )
+    title_field = "title" if kind == "movie" else "name"
+    original_title = details.get(f"original_{title_field}") or ""
+    if not details.get(title_field) and not original_title:
+        raise ValueError(f"TMDB returned no titles for {kind}/{tmdb_id}")
+    if details.get("original_language") == "zh" and HAN_CHARACTER.search(original_title):
+        return True
+
+    translations = (details.get("translations") or {}).get("translations") or []
+    # TMDB can return a Japanese name when zh-CN has no translation. Check the
+    # translation language, since Chinese and Japanese both use Han characters.
+    return any(
+        translation.get("iso_639_1") == "zh"
+        and HAN_CHARACTER.search((translation.get("data") or {}).get(title_field) or "")
+        for translation in translations
+    )
+
+
+def tmdb_key(item: dict) -> tuple[str, int]:
+    return item["mediaType"], item["tmdbId"]
+
+
+def add_tmdb_title_flags(items: list[dict], previous_items: list[dict]) -> None:
+    previous = {
+        tmdb_key(item): item["hasChineseTitle"]
+        for item in previous_items
+        if isinstance(item.get("hasChineseTitle"), bool)
+    }
+
+    def fetch(key: tuple[str, int]) -> bool:
+        try:
+            return tmdb_has_chinese_title(*key)
+        except (OSError, ValueError, KeyError) as error:
+            print(f"TMDB {key[0]}/{key[1]} title lookup failed: {error}", file=sys.stderr)
+            return previous.get(key, False)
+
+    keys = dict.fromkeys(map(tmdb_key, items))
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        flags = dict(zip(keys, executor.map(fetch, keys)))
+    for item in items:
+        item["hasChineseTitle"] = flags[tmdb_key(item)]
+
+
+def build_upcoming(today: dt.date, mapping: Mapping, previous_items: list[dict] | None = None) -> tuple[list[dict], dict]:
     index = (today.month - 1) // 3
     season_windows = []
     for offset in range(5):
@@ -177,11 +228,18 @@ def build_upcoming(today: dt.date, mapping: Mapping) -> tuple[list[dict], dict]:
     for year, season, only_unaired in season_windows:
         items.extend(upcoming_items(year, season, only_unaired=only_unaired, mapping=mapping))
 
-    ordered = sorted(items, key=lambda item: (-item["popularity"], item["anilistId"]))
+    add_tmdb_title_flags(items, previous_items or [])
+    ordered = sorted(items, key=lambda item: (
+        item["seasonYear"],
+        SEASONS.index(item["season"]),
+        not item["hasChineseTitle"],
+        -item["popularity"],
+        item["anilistId"],
+    ))
     unique = {}
     for item in ordered:
         # Fribb may map separate AniList seasons to the same TMDB series.
-        unique.setdefault((item["mediaType"], item["tmdbId"]), item)
+        unique.setdefault(tmdb_key(item), item)
     return list(unique.values()), {
         "source": "AniList",
         "seasons": [f"{year}-{season}" for year, season, _ in season_windows],
@@ -246,8 +304,10 @@ def main() -> None:
                 total += len(rows)
         print(f"Archive {start}–{end}: {(end - start + 1) * 4} seasons, {total} mapped entries")
     if not args.archive_only:
-        items, metadata = build_upcoming(today, mapping)
-        write_chart(args.output_dir / "anilist-upcoming.json", items, metadata)
+        path = args.output_dir / "anilist-upcoming.json"
+        previous_items = json.loads(path.read_text(encoding="utf-8"))["items"] if path.exists() else []
+        items, metadata = build_upcoming(today, mapping, previous_items)
+        write_chart(path, items, metadata)
         print(f"Upcoming {', '.join(metadata['seasons'])}: {len(items)} mapped entries")
 
 

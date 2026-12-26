@@ -14,18 +14,6 @@
   "items": [
     {
       "rank": 1,
-      "anilistId": 209939,
-      "tmdbId": 209867,
-      "mediaType": "tv",
-      "title": "Sousou no Frieren 3rd Season",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "fall",
-      "seasonYear": 2027,
-      "popularity": 53461
-    },
-    {
-      "rank": 2,
       "anilistId": 177704,
       "tmdbId": 204832,
       "mediaType": "tv",
@@ -34,22 +22,11 @@
       "firstAirDate": "2027-01-10",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 52411
+      "popularity": 52411,
+      "hasChineseTitle": true
     },
     {
-      "rank": 3,
-      "anilistId": 178031,
-      "tmdbId": 207784,
-      "mediaType": "tv",
-      "title": "Dungeon Meshi 2nd Season",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "fall",
-      "seasonYear": 2027,
-      "popularity": 50020
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "anilistId": 186822,
       "tmdbId": 284751,
       "mediaType": "tv",
@@ -58,58 +35,11 @@
       "firstAirDate": "2027-01-08",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 47591
+      "popularity": 47591,
+      "hasChineseTitle": true
     },
     {
-      "rank": 5,
-      "anilistId": 211496,
-      "tmdbId": 320905,
-      "mediaType": "tv",
-      "title": "Kagurabachi",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-04-03",
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 40527
-    },
-    {
-      "rank": 6,
-      "anilistId": 209895,
-      "tmdbId": 95479,
-      "mediaType": "tv",
-      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "fall",
-      "seasonYear": 2027,
-      "popularity": 31392
-    },
-    {
-      "rank": 7,
-      "anilistId": 197620,
-      "tmdbId": 298754,
-      "mediaType": "tv",
-      "title": "SEKIRO: NO DEFEAT",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-06",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 27897
-    },
-    {
-      "rank": 8,
-      "anilistId": 200927,
-      "tmdbId": 220542,
-      "mediaType": "tv",
-      "title": "Kusuriya no Hitorigoto 3rd Season Part 2",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-04-02",
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 21236
-    },
-    {
-      "rank": 9,
+      "rank": 3,
       "anilistId": 202564,
       "tmdbId": 306231,
       "mediaType": "tv",
@@ -118,10 +48,11 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 19954
+      "popularity": 19954,
+      "hasChineseTitle": true
     },
     {
-      "rank": 10,
+      "rank": 4,
       "anilistId": 204579,
       "tmdbId": 309176,
       "mediaType": "tv",
@@ -130,10 +61,11 @@
       "firstAirDate": "2027-01-08",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 17657
+      "popularity": 17657,
+      "hasChineseTitle": true
     },
     {
-      "rank": 11,
+      "rank": 5,
       "anilistId": 196333,
       "tmdbId": 296551,
       "mediaType": "tv",
@@ -142,46 +74,11 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 12342
+      "popularity": 12342,
+      "hasChineseTitle": true
     },
     {
-      "rank": 12,
-      "anilistId": 199597,
-      "tmdbId": 308720,
-      "mediaType": "tv",
-      "title": "Youchien WARS",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-04-10",
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 12203
-    },
-    {
-      "rank": 13,
-      "anilistId": 186741,
-      "tmdbId": 284563,
-      "mediaType": "tv",
-      "title": "Himekishi-sama no Himo",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-03",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 12112
-    },
-    {
-      "rank": 14,
-      "anilistId": 213131,
-      "tmdbId": 284391,
-      "mediaType": "tv",
-      "title": "Koiseyo Mayakashi Tenshi-domo",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 10797
-    },
-    {
-      "rank": 15,
+      "rank": 6,
       "anilistId": 213360,
       "tmdbId": 297438,
       "mediaType": "tv",
@@ -190,22 +87,11 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 9463
+      "popularity": 9463,
+      "hasChineseTitle": true
     },
     {
-      "rank": 16,
-      "anilistId": 211304,
-      "tmdbId": 321505,
-      "mediaType": "tv",
-      "title": "Megane, Tokidoki, Yankee-kun",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 9382
-    },
-    {
-      "rank": 17,
+      "rank": 7,
       "anilistId": 197619,
       "tmdbId": 298802,
       "mediaType": "tv",
@@ -214,10 +100,11 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 9182
+      "popularity": 9182,
+      "hasChineseTitle": true
     },
     {
-      "rank": 18,
+      "rank": 8,
       "anilistId": 200578,
       "tmdbId": 314118,
       "mediaType": "tv",
@@ -226,22 +113,11 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 8146
+      "popularity": 8146,
+      "hasChineseTitle": true
     },
     {
-      "rank": 19,
-      "anilistId": 207251,
-      "tmdbId": 313215,
-      "mediaType": "tv",
-      "title": "Mairimashita! Iruma-kun: if Episode of Mafia",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-04",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 7747
-    },
-    {
-      "rank": 20,
+      "rank": 9,
       "anilistId": 202503,
       "tmdbId": 306120,
       "mediaType": "tv",
@@ -250,46 +126,11 @@
       "firstAirDate": "2026-12-31",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 6656
+      "popularity": 6656,
+      "hasChineseTitle": true
     },
     {
-      "rank": 21,
-      "anilistId": 213052,
-      "tmdbId": 325101,
-      "mediaType": "tv",
-      "title": "Dengeki Daisy",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-09",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 5780
-    },
-    {
-      "rank": 22,
-      "anilistId": 210945,
-      "tmdbId": 285994,
-      "mediaType": "tv",
-      "title": "Majo to Youhei",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 5763
-    },
-    {
-      "rank": 23,
-      "anilistId": 207782,
-      "tmdbId": 336994,
-      "mediaType": "tv",
-      "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-01",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 5576
-    },
-    {
-      "rank": 24,
+      "rank": 10,
       "anilistId": 187303,
       "tmdbId": 285623,
       "mediaType": "tv",
@@ -298,34 +139,11 @@
       "firstAirDate": "2027-01-12",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4982
+      "popularity": 4982,
+      "hasChineseTitle": true
     },
     {
-      "rank": 25,
-      "anilistId": 206798,
-      "tmdbId": 312047,
-      "mediaType": "tv",
-      "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-04",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 4888
-    },
-    {
-      "rank": 26,
-      "anilistId": 194030,
-      "tmdbId": 327596,
-      "mediaType": "tv",
-      "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": "2027-01-07",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 4788
-    },
-    {
-      "rank": 27,
+      "rank": 11,
       "anilistId": 198728,
       "tmdbId": 300700,
       "mediaType": "tv",
@@ -334,10 +152,11 @@
       "firstAirDate": "2027-01-10",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4609
+      "popularity": 4609,
+      "hasChineseTitle": true
     },
     {
-      "rank": 28,
+      "rank": 12,
       "anilistId": 199590,
       "tmdbId": 324599,
       "mediaType": "tv",
@@ -346,10 +165,102 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4328
+      "popularity": 4328,
+      "hasChineseTitle": true
     },
     {
-      "rank": 29,
+      "rank": 13,
+      "anilistId": 197620,
+      "tmdbId": 298754,
+      "mediaType": "tv",
+      "title": "SEKIRO: NO DEFEAT",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-06",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 27897,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 14,
+      "anilistId": 186741,
+      "tmdbId": 284563,
+      "mediaType": "tv",
+      "title": "Himekishi-sama no Himo",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-03",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 12112,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 15,
+      "anilistId": 207251,
+      "tmdbId": 313215,
+      "mediaType": "tv",
+      "title": "Mairimashita! Iruma-kun: if Episode of Mafia",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-04",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 7747,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 16,
+      "anilistId": 213052,
+      "tmdbId": 325101,
+      "mediaType": "tv",
+      "title": "Dengeki Daisy",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-09",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 5780,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 17,
+      "anilistId": 207782,
+      "tmdbId": 336994,
+      "mediaType": "tv",
+      "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-01",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 5576,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 18,
+      "anilistId": 206798,
+      "tmdbId": 312047,
+      "mediaType": "tv",
+      "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-04",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 4888,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 19,
+      "anilistId": 194030,
+      "tmdbId": 327596,
+      "mediaType": "tv",
+      "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-01-07",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 4788,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 20,
       "anilistId": 205430,
       "tmdbId": 310112,
       "mediaType": "tv",
@@ -358,10 +269,11 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 3582
+      "popularity": 3582,
+      "hasChineseTitle": false
     },
     {
-      "rank": 30,
+      "rank": 21,
       "anilistId": 211258,
       "tmdbId": 320589,
       "mediaType": "tv",
@@ -370,34 +282,11 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 3339
+      "popularity": 3339,
+      "hasChineseTitle": false
     },
     {
-      "rank": 31,
-      "anilistId": 195787,
-      "tmdbId": 295752,
-      "mediaType": "tv",
-      "title": "Unmei no Makimodoshi",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 3181
-    },
-    {
-      "rank": 32,
-      "anilistId": 207692,
-      "tmdbId": 313966,
-      "mediaType": "tv",
-      "title": "Namida Ame to Serenade",
-      "status": "NOT_YET_RELEASED",
-      "firstAirDate": null,
-      "season": "spring",
-      "seasonYear": 2027,
-      "popularity": 2932
-    },
-    {
-      "rank": 33,
+      "rank": 22,
       "anilistId": 207328,
       "tmdbId": 313394,
       "mediaType": "tv",
@@ -406,22 +295,115 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 2695
+      "popularity": 2695,
+      "hasChineseTitle": false
     },
     {
-      "rank": 34,
-      "anilistId": 186057,
-      "tmdbId": 283703,
+      "rank": 23,
+      "anilistId": 211496,
+      "tmdbId": 320905,
       "mediaType": "tv",
-      "title": "Otome Game no Heroine de Saikyou Survival",
+      "title": "Kagurabachi",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-04-03",
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 40527,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 24,
+      "anilistId": 200927,
+      "tmdbId": 220542,
+      "mediaType": "tv",
+      "title": "Kusuriya no Hitorigoto 3rd Season Part 2",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-04-02",
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 21236,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 25,
+      "anilistId": 199597,
+      "tmdbId": 308720,
+      "mediaType": "tv",
+      "title": "Youchien WARS",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": "2027-04-10",
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 12203,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 26,
+      "anilistId": 195787,
+      "tmdbId": 295752,
+      "mediaType": "tv",
+      "title": "Unmei no Makimodoshi",
       "status": "NOT_YET_RELEASED",
       "firstAirDate": null,
-      "season": "summer",
+      "season": "spring",
       "seasonYear": 2027,
-      "popularity": 2591
+      "popularity": 3181,
+      "hasChineseTitle": true
     },
     {
-      "rank": 35,
+      "rank": 27,
+      "anilistId": 213131,
+      "tmdbId": 284391,
+      "mediaType": "tv",
+      "title": "Koiseyo Mayakashi Tenshi-domo",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 10797,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 28,
+      "anilistId": 211304,
+      "tmdbId": 321505,
+      "mediaType": "tv",
+      "title": "Megane, Tokidoki, Yankee-kun",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 9382,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 29,
+      "anilistId": 210945,
+      "tmdbId": 285994,
+      "mediaType": "tv",
+      "title": "Majo to Youhei",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 5763,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 30,
+      "anilistId": 207692,
+      "tmdbId": 313966,
+      "mediaType": "tv",
+      "title": "Namida Ame to Serenade",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "spring",
+      "seasonYear": 2027,
+      "popularity": 2932,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 31,
       "anilistId": 218439,
       "tmdbId": 338827,
       "mediaType": "tv",
@@ -430,10 +412,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1841
+      "popularity": 1841,
+      "hasChineseTitle": false
     },
     {
-      "rank": 36,
+      "rank": 32,
       "anilistId": 193296,
       "tmdbId": 288794,
       "mediaType": "tv",
@@ -442,10 +425,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1771
+      "popularity": 1771,
+      "hasChineseTitle": false
     },
     {
-      "rank": 37,
+      "rank": 33,
       "anilistId": 188889,
       "tmdbId": 287242,
       "mediaType": "tv",
@@ -454,10 +438,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1433
+      "popularity": 1433,
+      "hasChineseTitle": false
     },
     {
-      "rank": 38,
+      "rank": 34,
       "anilistId": 213020,
       "tmdbId": 324862,
       "mediaType": "tv",
@@ -466,10 +451,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1202
+      "popularity": 1202,
+      "hasChineseTitle": false
     },
     {
-      "rank": 39,
+      "rank": 35,
       "anilistId": 214246,
       "tmdbId": 329161,
       "mediaType": "tv",
@@ -478,10 +464,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 630
+      "popularity": 630,
+      "hasChineseTitle": false
     },
     {
-      "rank": 40,
+      "rank": 36,
       "anilistId": 212456,
       "tmdbId": 323056,
       "mediaType": "tv",
@@ -490,8 +477,61 @@
       "firstAirDate": null,
       "season": "summer",
       "seasonYear": 2027,
-      "popularity": 542
+      "popularity": 542,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 37,
+      "anilistId": 186057,
+      "tmdbId": 283703,
+      "mediaType": "tv",
+      "title": "Otome Game no Heroine de Saikyou Survival",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "summer",
+      "seasonYear": 2027,
+      "popularity": 2591,
+      "hasChineseTitle": false
+    },
+    {
+      "rank": 38,
+      "anilistId": 209939,
+      "tmdbId": 209867,
+      "mediaType": "tv",
+      "title": "Sousou no Frieren 3rd Season",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "fall",
+      "seasonYear": 2027,
+      "popularity": 53461,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 39,
+      "anilistId": 178031,
+      "tmdbId": 207784,
+      "mediaType": "tv",
+      "title": "Dungeon Meshi 2nd Season",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "fall",
+      "seasonYear": 2027,
+      "popularity": 50020,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 40,
+      "anilistId": 209895,
+      "tmdbId": 95479,
+      "mediaType": "tv",
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+      "status": "NOT_YET_RELEASED",
+      "firstAirDate": null,
+      "season": "fall",
+      "seasonYear": 2027,
+      "popularity": 31392,
+      "hasChineseTitle": true
     }
   ],
-  "updatedAt": "2026-12-26T20:18:25+00:00"
+  "updatedAt": "2026-12-26T20:58:45+00:00"
 }
