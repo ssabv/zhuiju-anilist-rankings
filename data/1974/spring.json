@@ -1,0 +1,43 @@
+{
+  "year": 1974,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3388,
+      "tmdbId": 34341,
+      "mediaType": "tv",
+      "title": "Majokko Megu-chan",
+      "rating": 6.57
+    },
+    {
+      "rank": 2,
+      "anilistId": 3579,
+      "tmdbId": 45485,
+      "mediaType": "tv",
+      "title": "Getter Robo",
+      "rating": 6.45
+    },
+    {
+      "rank": 3,
+      "anilistId": 2836,
+      "tmdbId": 35257,
+      "mediaType": "tv",
+      "title": "Chiisana Viking Vickie",
+      "rating": 6.44
+    },
+    {
+      "rank": 4,
+      "anilistId": 3834,
+      "tmdbId": 68299,
+      "mediaType": "tv",
+      "title": "Hoshi no Ko Chobin",
+      "rating": 5.58
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

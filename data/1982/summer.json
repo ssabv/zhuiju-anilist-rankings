@@ -1,0 +1,91 @@
+{
+  "year": 1982,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2761,
+      "tmdbId": 13465,
+      "mediaType": "tv",
+      "title": "Densetsu Kyojin Ideon: Hatsudou-hen",
+      "rating": 7.64
+    },
+    {
+      "rank": 2,
+      "anilistId": 2202,
+      "tmdbId": 37392,
+      "mediaType": "tv",
+      "title": "Waga Seishun no Arcadia",
+      "rating": 7.42
+    },
+    {
+      "rank": 3,
+      "anilistId": 2452,
+      "tmdbId": 8880,
+      "mediaType": "tv",
+      "title": "Space Adventure Cobra",
+      "rating": 7.01
+    },
+    {
+      "rank": 4,
+      "anilistId": 3159,
+      "tmdbId": 34110,
+      "mediaType": "tv",
+      "title": "The Kabocha Wine",
+      "rating": 6.99
+    },
+    {
+      "rank": 5,
+      "anilistId": 8546,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 02: \"Hoyoyo!\" Uchuu Daibouken",
+      "rating": 6.43
+    },
+    {
+      "rank": 6,
+      "anilistId": 17439,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Kyojin no Hoshi (Movie)",
+      "rating": 6.16
+    },
+    {
+      "rank": 7,
+      "anilistId": 2760,
+      "tmdbId": 13465,
+      "mediaType": "tv",
+      "title": "Densetsu Kyojin Ideon: Sesshoku-hen",
+      "rating": 6.09
+    },
+    {
+      "rank": 8,
+      "anilistId": 3675,
+      "tmdbId": 178011,
+      "mediaType": "movie",
+      "title": "Andromeda Stories",
+      "rating": 5.77
+    },
+    {
+      "rank": 9,
+      "anilistId": 4242,
+      "tmdbId": 19414,
+      "mediaType": "tv",
+      "title": "Ginga Reppuu Baxingar",
+      "rating": 5.69
+    },
+    {
+      "rank": 10,
+      "anilistId": 5090,
+      "tmdbId": 76427,
+      "mediaType": "movie",
+      "title": "Techno Police 21C",
+      "rating": 5.44
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

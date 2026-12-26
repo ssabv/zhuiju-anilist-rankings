@@ -1,0 +1,163 @@
+{
+  "year": 1985,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 885,
+      "tmdbId": 15916,
+      "mediaType": "movie",
+      "title": "Tenshi no Tamago",
+      "rating": 7.42
+    },
+    {
+      "rank": 2,
+      "anilistId": 732,
+      "tmdbId": 9463,
+      "mediaType": "movie",
+      "title": "Vampire Hunter D",
+      "rating": 6.97
+    },
+    {
+      "rank": 3,
+      "anilistId": 3079,
+      "tmdbId": 19829,
+      "mediaType": "tv",
+      "title": "Aoki Ryuusei SPT Layzner",
+      "rating": 6.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 714,
+      "tmdbId": 63265,
+      "mediaType": "tv",
+      "title": "High School! Kimengumi",
+      "rating": 6.9
+    },
+    {
+      "rank": 5,
+      "anilistId": 2119,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa: Ayaushi! Zen Nihon Jr.",
+      "rating": 6.63
+    },
+    {
+      "rank": 6,
+      "anilistId": 4943,
+      "tmdbId": 116318,
+      "mediaType": "movie",
+      "title": "Yousei Florence",
+      "rating": 6.58
+    },
+    {
+      "rank": 7,
+      "anilistId": 3394,
+      "tmdbId": 9103,
+      "mediaType": "tv",
+      "title": "Kimagure Orange☆Road: Shounen Jump Special",
+      "rating": 6.53
+    },
+    {
+      "rank": 8,
+      "anilistId": 2973,
+      "tmdbId": 284755,
+      "mediaType": "movie",
+      "title": "Fire Tripper",
+      "rating": 6.52
+    },
+    {
+      "rank": 9,
+      "anilistId": 1794,
+      "tmdbId": 9161,
+      "mediaType": "tv",
+      "title": "Dirty Pair no Ooshoubu: Nolandia no Nazo",
+      "rating": 6.5
+    },
+    {
+      "rank": 10,
+      "anilistId": 3059,
+      "tmdbId": 9168,
+      "mediaType": "tv",
+      "title": "Ninja Senshi Tobikage",
+      "rating": 6.44
+    },
+    {
+      "rank": 11,
+      "anilistId": 7664,
+      "tmdbId": 19521,
+      "mediaType": "tv",
+      "title": "Nils no Fushigi na Tabi (Movie)",
+      "rating": 6.36
+    },
+    {
+      "rank": 12,
+      "anilistId": 7307,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou (1985)",
+      "rating": 6.2
+    },
+    {
+      "rank": 13,
+      "anilistId": 2291,
+      "tmdbId": 97412,
+      "mediaType": "tv",
+      "title": "Tatakae!! Iczer-1",
+      "rating": 6.09
+    },
+    {
+      "rank": 14,
+      "anilistId": 3277,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Haresugata! Seigi Choujin",
+      "rating": 6.05
+    },
+    {
+      "rank": 15,
+      "anilistId": 3546,
+      "tmdbId": 56426,
+      "mediaType": "tv",
+      "title": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo: Jump Festa Special",
+      "rating": 5.97
+    },
+    {
+      "rank": 16,
+      "anilistId": 121057,
+      "tmdbId": 1448277,
+      "mediaType": "movie",
+      "title": "Yukiguni no Oujisama",
+      "rating": 5.45
+    },
+    {
+      "rank": 17,
+      "anilistId": 8152,
+      "tmdbId": 603431,
+      "mediaType": "movie",
+      "title": "Gegege no Kitarou (1985 Movie)",
+      "rating": 5.43
+    },
+    {
+      "rank": 18,
+      "anilistId": 10105,
+      "tmdbId": 333954,
+      "mediaType": "movie",
+      "title": "Bavi Stock",
+      "rating": 5.17
+    },
+    {
+      "rank": 19,
+      "anilistId": 9342,
+      "tmdbId": 424931,
+      "mediaType": "movie",
+      "title": "Twinkle Nora Rock Me!",
+      "rating": 3.37
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "year": 1943,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6857,
+      "tmdbId": 118689,
+      "mediaType": "movie",
+      "title": "Momotarou no Umiwashi",
+      "rating": 5.1
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

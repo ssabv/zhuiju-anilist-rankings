@@ -1,0 +1,539 @@
+{
+  "year": 2022,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 116674,
+      "tmdbId": 30984,
+      "mediaType": "tv",
+      "title": "Bleach: Sennen Kessen-hen",
+      "rating": 8.65
+    },
+    {
+      "rank": 2,
+      "anilistId": 130003,
+      "tmdbId": 119100,
+      "mediaType": "tv",
+      "title": "Bocchi the Rock!",
+      "rating": 8.57
+    },
+    {
+      "rank": 3,
+      "anilistId": 151384,
+      "tmdbId": 997317,
+      "mediaType": "movie",
+      "title": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
+      "rating": 8.54
+    },
+    {
+      "rank": 4,
+      "anilistId": 140439,
+      "tmdbId": 67075,
+      "mediaType": "tv",
+      "title": "Mob Psycho 100 III",
+      "rating": 8.51
+    },
+    {
+      "rank": 5,
+      "anilistId": 127230,
+      "tmdbId": 114410,
+      "mediaType": "tv",
+      "title": "Chainsaw Man",
+      "rating": 8.35
+    },
+    {
+      "rank": 6,
+      "anilistId": 139630,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia 6th Season",
+      "rating": 8.3
+    },
+    {
+      "rank": 7,
+      "anilistId": 142770,
+      "tmdbId": 916224,
+      "mediaType": "movie",
+      "title": "Suzume no Tojimari",
+      "rating": 8.29
+    },
+    {
+      "rank": 8,
+      "anilistId": 142838,
+      "tmdbId": 120089,
+      "mediaType": "tv",
+      "title": "Spy x Family Part 2",
+      "rating": 8.26
+    },
+    {
+      "rank": 9,
+      "anilistId": 130298,
+      "tmdbId": 119495,
+      "mediaType": "tv",
+      "title": "Kage no Jitsuryokusha ni Naritakute!",
+      "rating": 8.21
+    },
+    {
+      "rank": 10,
+      "anilistId": 148970,
+      "tmdbId": 74018,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu: Die Neue These - Sakubou",
+      "rating": 8.21
+    },
+    {
+      "rank": 11,
+      "anilistId": 155348,
+      "tmdbId": 1031396,
+      "mediaType": "movie",
+      "title": "Road of Naruto",
+      "rating": 8.13
+    },
+    {
+      "rank": 12,
+      "anilistId": 142343,
+      "tmdbId": 76757,
+      "mediaType": "tv",
+      "title": "Golden Kamuy 4th Season",
+      "rating": 8.09
+    },
+    {
+      "rank": 13,
+      "anilistId": 137822,
+      "tmdbId": 131041,
+      "mediaType": "tv",
+      "title": "Blue Lock",
+      "rating": 8.01
+    },
+    {
+      "rank": 14,
+      "anilistId": 138565,
+      "tmdbId": 97525,
+      "mediaType": "tv",
+      "title": "Fumetsu no Anata e Season 2",
+      "rating": 7.96
+    },
+    {
+      "rank": 15,
+      "anilistId": 139092,
+      "tmdbId": 91801,
+      "mediaType": "tv",
+      "title": "Mairimashita! Iruma-kun 3rd Season",
+      "rating": 7.94
+    },
+    {
+      "rank": 16,
+      "anilistId": 128890,
+      "tmdbId": 76128,
+      "mediaType": "tv",
+      "title": "IDOLiSH7 Third Beat! Part 2",
+      "rating": 7.93
+    },
+    {
+      "rank": 17,
+      "anilistId": 139498,
+      "tmdbId": 876792,
+      "mediaType": "movie",
+      "title": "Tensei shitara Slime Datta Ken Movie: Guren no Kizuna-hen",
+      "rating": 7.92
+    },
+    {
+      "rank": 18,
+      "anilistId": 153930,
+      "tmdbId": 208730,
+      "mediaType": "tv",
+      "title": "Romantic Killer",
+      "rating": 7.88
+    },
+    {
+      "rank": 19,
+      "anilistId": 140999,
+      "tmdbId": 893712,
+      "mediaType": "movie",
+      "title": "Sword Art Online: Progressive Movie - Kuraki Yuuyami no Scherzo",
+      "rating": 7.8
+    },
+    {
+      "rank": 20,
+      "anilistId": 139274,
+      "tmdbId": 196400,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: Suisei no Majo",
+      "rating": 7.76
+    },
+    {
+      "rank": 21,
+      "anilistId": 141212,
+      "tmdbId": 100049,
+      "mediaType": "tv",
+      "title": "Tonikaku Kawaii: Seifuku",
+      "rating": 7.76
+    },
+    {
+      "rank": 22,
+      "anilistId": 139587,
+      "tmdbId": 134667,
+      "mediaType": "tv",
+      "title": "Tensei shitara Ken deshita",
+      "rating": 7.7
+    },
+    {
+      "rank": 23,
+      "anilistId": 145739,
+      "tmdbId": 942881,
+      "mediaType": "movie",
+      "title": "Kagami no Kojou",
+      "rating": 7.66
+    },
+    {
+      "rank": 24,
+      "anilistId": 147885,
+      "tmdbId": 198170,
+      "mediaType": "tv",
+      "title": "Cool Doji Danshi",
+      "rating": 7.66
+    },
+    {
+      "rank": 25,
+      "anilistId": 126425,
+      "tmdbId": 84666,
+      "mediaType": "tv",
+      "title": "Watashi ni Tenshi ga Maiorita! Precious Friends",
+      "rating": 7.63
+    },
+    {
+      "rank": 26,
+      "anilistId": 142701,
+      "tmdbId": 153482,
+      "mediaType": "tv",
+      "title": "Koukyuu no Karasu",
+      "rating": 7.63
+    },
+    {
+      "rank": 27,
+      "anilistId": 131182,
+      "tmdbId": 53918,
+      "mediaType": "tv",
+      "title": "Yama no Susume: Next Summit",
+      "rating": 7.62
+    },
+    {
+      "rank": 28,
+      "anilistId": 141949,
+      "tmdbId": 139287,
+      "mediaType": "tv",
+      "title": "Fuufu Ijou, Koibito Miman.",
+      "rating": 7.62
+    },
+    {
+      "rank": 29,
+      "anilistId": 151379,
+      "tmdbId": 204716,
+      "mediaType": "tv",
+      "title": "Akiba Meido Sensou",
+      "rating": 7.55
+    },
+    {
+      "rank": 30,
+      "anilistId": 139310,
+      "tmdbId": 874743,
+      "mediaType": "movie",
+      "title": "Boku ga Aishita Subete no Kimi e",
+      "rating": 7.53
+    },
+    {
+      "rank": 31,
+      "anilistId": 143086,
+      "tmdbId": 76139,
+      "mediaType": "tv",
+      "title": "Poputepipikku 2nd Season",
+      "rating": 7.51
+    },
+    {
+      "rank": 32,
+      "anilistId": 131516,
+      "tmdbId": 121702,
+      "mediaType": "tv",
+      "title": "Do It Yourself!!",
+      "rating": 7.5
+    },
+    {
+      "rank": 33,
+      "anilistId": 158539,
+      "tmdbId": 210942,
+      "mediaType": "tv",
+      "title": "Oemojisangjuui",
+      "rating": 7.48
+    },
+    {
+      "rank": 34,
+      "anilistId": 139311,
+      "tmdbId": 874745,
+      "mediaType": "movie",
+      "title": "Kimi wo Aishita Hitori no Boku e",
+      "rating": 7.47
+    },
+    {
+      "rank": 35,
+      "anilistId": 124395,
+      "tmdbId": 98986,
+      "mediaType": "tv",
+      "title": "Uzaki-chan wa Asobitai! Double",
+      "rating": 7.39
+    },
+    {
+      "rank": 36,
+      "anilistId": 142481,
+      "tmdbId": 61441,
+      "mediaType": "tv",
+      "title": "Yowamushi Pedal: Limit Break",
+      "rating": 7.39
+    },
+    {
+      "rank": 37,
+      "anilistId": 155925,
+      "tmdbId": 213044,
+      "mediaType": "tv",
+      "title": "Lupin Zero",
+      "rating": 7.35
+    },
+    {
+      "rank": 38,
+      "anilistId": 139820,
+      "tmdbId": 135334,
+      "mediaType": "tv",
+      "title": "Akuyaku Reijou nanode Last Boss wo Kattemimashita",
+      "rating": 7.21
+    },
+    {
+      "rank": 39,
+      "anilistId": 143277,
+      "tmdbId": 154524,
+      "mediaType": "tv",
+      "title": "Urusei Yatsura (2022)",
+      "rating": 7.21
+    },
+    {
+      "rank": 40,
+      "anilistId": 150695,
+      "tmdbId": 203780,
+      "mediaType": "tv",
+      "title": "Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau",
+      "rating": 7.1
+    },
+    {
+      "rank": 41,
+      "anilistId": 146962,
+      "tmdbId": 196369,
+      "mediaType": "tv",
+      "title": "4-nin wa Sorezore Uso wo Tsuku",
+      "rating": 7.06
+    },
+    {
+      "rank": 42,
+      "anilistId": 150188,
+      "tmdbId": 117166,
+      "mediaType": "tv",
+      "title": "Pui Pui Molcar: Driving School",
+      "rating": 7.04
+    },
+    {
+      "rank": 43,
+      "anilistId": 142298,
+      "tmdbId": 67063,
+      "mediaType": "tv",
+      "title": "Yi Ren Zhi Xia 5",
+      "rating": 7.0
+    },
+    {
+      "rank": 44,
+      "anilistId": 140005,
+      "tmdbId": 195923,
+      "mediaType": "tv",
+      "title": "Meitantei Conan: Hannin no Hanzawa-san",
+      "rating": 6.98
+    },
+    {
+      "rank": 45,
+      "anilistId": 140660,
+      "tmdbId": 137065,
+      "mediaType": "tv",
+      "title": "Arknights: Prelude to Dawn",
+      "rating": 6.91
+    },
+    {
+      "rank": 46,
+      "anilistId": 144533,
+      "tmdbId": 156510,
+      "mediaType": "tv",
+      "title": "Mushikaburi-hime",
+      "rating": 6.9
+    },
+    {
+      "rank": 47,
+      "anilistId": 139369,
+      "tmdbId": 133938,
+      "mediaType": "tv",
+      "title": "Shinmai Renkinjutsushi no Tenpo Keiei",
+      "rating": 6.85
+    },
+    {
+      "rank": 48,
+      "anilistId": 137341,
+      "tmdbId": 130456,
+      "mediaType": "tv",
+      "title": "Uchi no Shishou wa Shippo ga Nai",
+      "rating": 6.77
+    },
+    {
+      "rank": 49,
+      "anilistId": 142541,
+      "tmdbId": 129553,
+      "mediaType": "tv",
+      "title": "Megaton-kyuu Musashi 2nd Season",
+      "rating": 6.76
+    },
+    {
+      "rank": 50,
+      "anilistId": 146676,
+      "tmdbId": 195990,
+      "mediaType": "tv",
+      "title": "Renai Flops",
+      "rating": 6.71
+    },
+    {
+      "rank": 51,
+      "anilistId": 146233,
+      "tmdbId": 194831,
+      "mediaType": "tv",
+      "title": "Futoku no Guild",
+      "rating": 6.7
+    },
+    {
+      "rank": 52,
+      "anilistId": 146438,
+      "tmdbId": 195288,
+      "mediaType": "tv",
+      "title": "Eternal Boys",
+      "rating": 6.61
+    },
+    {
+      "rank": 53,
+      "anilistId": 141352,
+      "tmdbId": 989937,
+      "mediaType": "movie",
+      "title": "Nanatsu no Taizai: Ensa no Edinburgh",
+      "rating": 6.52
+    },
+    {
+      "rank": 54,
+      "anilistId": 142985,
+      "tmdbId": 112010,
+      "mediaType": "tv",
+      "title": "Muv-Luv Alternative 2nd Season",
+      "rating": 6.52
+    },
+    {
+      "rank": 55,
+      "anilistId": 135660,
+      "tmdbId": 127325,
+      "mediaType": "tv",
+      "title": "Exception",
+      "rating": 6.51
+    },
+    {
+      "rank": 56,
+      "anilistId": 154545,
+      "tmdbId": 209217,
+      "mediaType": "tv",
+      "title": "Human Bug Daigaku",
+      "rating": 6.51
+    },
+    {
+      "rank": 57,
+      "anilistId": 21294,
+      "tmdbId": 65711,
+      "mediaType": "tv",
+      "title": "KanColle: Itsuka Ano Umi de",
+      "rating": 6.42
+    },
+    {
+      "rank": 58,
+      "anilistId": 146489,
+      "tmdbId": 950863,
+      "mediaType": "movie",
+      "title": "Bokura no Yoake",
+      "rating": 6.35
+    },
+    {
+      "rank": 59,
+      "anilistId": 145604,
+      "tmdbId": 158293,
+      "mediaType": "tv",
+      "title": "Shinobi no Ittoki",
+      "rating": 6.16
+    },
+    {
+      "rank": 60,
+      "anilistId": 141400,
+      "tmdbId": 99080,
+      "mediaType": "tv",
+      "title": "Peter Grill to Kenja no Jikan: Super Extra",
+      "rating": 6.11
+    },
+    {
+      "rank": 61,
+      "anilistId": 145815,
+      "tmdbId": 158522,
+      "mediaType": "tv",
+      "title": "Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.",
+      "rating": 6.08
+    },
+    {
+      "rank": 62,
+      "anilistId": 146475,
+      "tmdbId": 195382,
+      "mediaType": "tv",
+      "title": "C Danchi",
+      "rating": 5.8
+    },
+    {
+      "rank": 63,
+      "anilistId": 157693,
+      "tmdbId": 215080,
+      "mediaType": "tv",
+      "title": "Pole Princess!!",
+      "rating": 5.54
+    },
+    {
+      "rank": 64,
+      "anilistId": 136150,
+      "tmdbId": 128237,
+      "mediaType": "tv",
+      "title": "Seiken Densetsu: Legend of Mana - The Teardrop Crystal",
+      "rating": 5.52
+    },
+    {
+      "rank": 65,
+      "anilistId": 152207,
+      "tmdbId": 205961,
+      "mediaType": "tv",
+      "title": "Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei",
+      "rating": 5.28
+    },
+    {
+      "rank": 66,
+      "anilistId": 125910,
+      "tmdbId": 112696,
+      "mediaType": "tv",
+      "title": "Vazzrock The Animation",
+      "rating": 4.8
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

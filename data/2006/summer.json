@@ -1,0 +1,435 @@
+{
+  "year": 2006,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1210,
+      "tmdbId": 42821,
+      "mediaType": "tv",
+      "title": "NHK ni Youkoso!",
+      "rating": 8.3
+    },
+    {
+      "rank": 2,
+      "anilistId": 2236,
+      "tmdbId": 14069,
+      "mediaType": "movie",
+      "title": "Toki wo Kakeru Shoujo",
+      "rating": 8.2
+    },
+    {
+      "rank": 3,
+      "anilistId": 1142,
+      "tmdbId": 35415,
+      "mediaType": "tv",
+      "title": "Hachimitsu to Clover II",
+      "rating": 8.19
+    },
+    {
+      "rank": 4,
+      "anilistId": 1566,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: Stand Alone Complex - Solid State Society",
+      "rating": 8.09
+    },
+    {
+      "rank": 5,
+      "anilistId": 1195,
+      "tmdbId": 35753,
+      "mediaType": "tv",
+      "title": "Zero no Tsukaima",
+      "rating": 7.42
+    },
+    {
+      "rank": 6,
+      "anilistId": 1681,
+      "tmdbId": 17566,
+      "mediaType": "movie",
+      "title": "Brave Story",
+      "rating": 7.4
+    },
+    {
+      "rank": 7,
+      "anilistId": 1222,
+      "tmdbId": 22577,
+      "mediaType": "tv",
+      "title": "Bokura ga Ita",
+      "rating": 7.39
+    },
+    {
+      "rank": 8,
+      "anilistId": 1454,
+      "tmdbId": 38806,
+      "mediaType": "tv",
+      "title": "Kemonozume",
+      "rating": 7.25
+    },
+    {
+      "rank": 9,
+      "anilistId": 20461,
+      "tmdbId": 37513,
+      "mediaType": "tv",
+      "title": "Le Chevalier D'Eon",
+      "rating": 7.15
+    },
+    {
+      "rank": 10,
+      "anilistId": 1906,
+      "tmdbId": 27244,
+      "mediaType": "tv",
+      "title": "Harukanaru Toki no Naka de: Maihitoyo",
+      "rating": 7.11
+    },
+    {
+      "rank": 11,
+      "anilistId": 1215,
+      "tmdbId": 20111,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam SEED C.E. 73: Stargazer",
+      "rating": 7.0
+    },
+    {
+      "rank": 12,
+      "anilistId": 1738,
+      "tmdbId": 34843,
+      "mediaType": "tv",
+      "title": "Muteki Kanban Musume",
+      "rating": 6.99
+    },
+    {
+      "rank": 13,
+      "anilistId": 1214,
+      "tmdbId": 36523,
+      "mediaType": "tv",
+      "title": "Binbou Shimai Monogatari",
+      "rating": 6.98
+    },
+    {
+      "rank": 14,
+      "anilistId": 4851,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Seven Days Rhapsody",
+      "rating": 6.96
+    },
+    {
+      "rank": 15,
+      "anilistId": 1556,
+      "tmdbId": 67580,
+      "mediaType": "tv",
+      "title": "Kikoushi Enma",
+      "rating": 6.95
+    },
+    {
+      "rank": 16,
+      "anilistId": 1857,
+      "tmdbId": 45167,
+      "mediaType": "tv",
+      "title": "Taiyou no Mokushiroku: A Spirit of the Sun",
+      "rating": 6.91
+    },
+    {
+      "rank": 17,
+      "anilistId": 1829,
+      "tmdbId": 37933,
+      "mediaType": "movie",
+      "title": "Ged Senki",
+      "rating": 6.9
+    },
+    {
+      "rank": 18,
+      "anilistId": 1584,
+      "tmdbId": 34182,
+      "mediaType": "tv",
+      "title": "Stratos 4 Advance Kanketsu-hen",
+      "rating": 6.83
+    },
+    {
+      "rank": 19,
+      "anilistId": 1219,
+      "tmdbId": 76895,
+      "mediaType": "tv",
+      "title": "Chocotto Sister",
+      "rating": 6.82
+    },
+    {
+      "rank": 20,
+      "anilistId": 1218,
+      "tmdbId": 34664,
+      "mediaType": "tv",
+      "title": "Tonagura!",
+      "rating": 6.8
+    },
+    {
+      "rank": 21,
+      "anilistId": 9786,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan: Conan vs. Kid - Shikkoku no Sniper",
+      "rating": 6.79
+    },
+    {
+      "rank": 22,
+      "anilistId": 607,
+      "tmdbId": 34212,
+      "mediaType": "tv",
+      "title": "Otogi Juushi Akazukin",
+      "rating": 6.76
+    },
+    {
+      "rank": 23,
+      "anilistId": 1230,
+      "tmdbId": 34126,
+      "mediaType": "tv",
+      "title": "Innocent Venus",
+      "rating": 6.74
+    },
+    {
+      "rank": 24,
+      "anilistId": 2518,
+      "tmdbId": 80007,
+      "mediaType": "tv",
+      "title": "Masuda Kousuke Gekijou: Gag Manga Biyori 2",
+      "rating": 6.73
+    },
+    {
+      "rank": 25,
+      "anilistId": 1648,
+      "tmdbId": 34149,
+      "mediaType": "tv",
+      "title": "UFO Princess Valkyrie 4: Toki to Yume to Ginga no Utage",
+      "rating": 6.7
+    },
+    {
+      "rank": 26,
+      "anilistId": 2144,
+      "tmdbId": 46260,
+      "mediaType": "tv",
+      "title": "Naruto Movie 3: Dai Koufun! Mikazuki-jima no Animal Panic Dattebayo!",
+      "rating": 6.69
+    },
+    {
+      "rank": 27,
+      "anilistId": 1194,
+      "tmdbId": 16465,
+      "mediaType": "tv",
+      "title": "Coyote Ragtime Show",
+      "rating": 6.68
+    },
+    {
+      "rank": 28,
+      "anilistId": 2201,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 09: Pokemon Ranger to Umi no Ouji Manaphy",
+      "rating": 6.66
+    },
+    {
+      "rank": 29,
+      "anilistId": 1243,
+      "tmdbId": 16525,
+      "mediaType": "tv",
+      "title": "Night Head Genesis",
+      "rating": 6.65
+    },
+    {
+      "rank": 30,
+      "anilistId": 1578,
+      "tmdbId": 35152,
+      "mediaType": "tv",
+      "title": "Koisuru Tenshi Angelique: Kokoro no Mezameru Toki",
+      "rating": 6.64
+    },
+    {
+      "rank": 31,
+      "anilistId": 5802,
+      "tmdbId": 709071,
+      "mediaType": "movie",
+      "title": "Fantascope: Tylostoma",
+      "rating": 6.58
+    },
+    {
+      "rank": 32,
+      "anilistId": 1247,
+      "tmdbId": 44548,
+      "mediaType": "tv",
+      "title": "Project BLUE Chikyuu SOS",
+      "rating": 6.56
+    },
+    {
+      "rank": 33,
+      "anilistId": 1509,
+      "tmdbId": 37518,
+      "mediaType": "tv",
+      "title": "Mamotte! Lollipop",
+      "rating": 6.5
+    },
+    {
+      "rank": 34,
+      "anilistId": 1198,
+      "tmdbId": 36803,
+      "mediaType": "tv",
+      "title": "Tsuyokiss",
+      "rating": 6.44
+    },
+    {
+      "rank": 35,
+      "anilistId": 1480,
+      "tmdbId": 46092,
+      "mediaType": "tv",
+      "title": "Sky Girls OVA",
+      "rating": 6.43
+    },
+    {
+      "rank": 36,
+      "anilistId": 1221,
+      "tmdbId": 12406,
+      "mediaType": "tv",
+      "title": "Demashita! Powerpuff Girls Z",
+      "rating": 6.3
+    },
+    {
+      "rank": 37,
+      "anilistId": 6182,
+      "tmdbId": 799500,
+      "mediaType": "movie",
+      "title": "Maihime",
+      "rating": 6.12
+    },
+    {
+      "rank": 38,
+      "anilistId": 1501,
+      "tmdbId": 12501,
+      "mediaType": "tv",
+      "title": "Kaleido Star: Good da yo! Goood!!",
+      "rating": 6.05
+    },
+    {
+      "rank": 39,
+      "anilistId": 4910,
+      "tmdbId": 216651,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu no Wanpaku Island",
+      "rating": 6.03
+    },
+    {
+      "rank": 40,
+      "anilistId": 1856,
+      "tmdbId": 42855,
+      "mediaType": "tv",
+      "title": "Kimi ga Nozomu Eien: Ayu Mayu Gekijou",
+      "rating": 6.01
+    },
+    {
+      "rank": 41,
+      "anilistId": 15815,
+      "tmdbId": 737073,
+      "mediaType": "movie",
+      "title": "Yakeato no, Okashi no Ki",
+      "rating": 5.97
+    },
+    {
+      "rank": 42,
+      "anilistId": 8491,
+      "tmdbId": 39980,
+      "mediaType": "tv",
+      "title": "Digimon Savers 3D: Digital World Kiki Ippatsu!",
+      "rating": 5.71
+    },
+    {
+      "rank": 43,
+      "anilistId": 5785,
+      "tmdbId": 73788,
+      "mediaType": "movie",
+      "title": "G-9",
+      "rating": 5.59
+    },
+    {
+      "rank": 44,
+      "anilistId": 18591,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Inochi no Hoshi no Dolly",
+      "rating": 5.59
+    },
+    {
+      "rank": 45,
+      "anilistId": 1220,
+      "tmdbId": 47656,
+      "mediaType": "movie",
+      "title": "Hoshizora Kiseki",
+      "rating": 5.58
+    },
+    {
+      "rank": 46,
+      "anilistId": 4316,
+      "tmdbId": 37514,
+      "mediaType": "tv",
+      "title": "Nanami-chan 3rd Series",
+      "rating": 5.51
+    },
+    {
+      "rank": 47,
+      "anilistId": 1740,
+      "tmdbId": 209206,
+      "mediaType": "tv",
+      "title": "Naikaku Kenryoku Hanzai Kyousei Torishimarikan Zaizen Joutarou",
+      "rating": 5.35
+    },
+    {
+      "rank": 48,
+      "anilistId": 2767,
+      "tmdbId": 54058,
+      "mediaType": "movie",
+      "title": "Taneyamagahara no Yoru",
+      "rating": 5.29
+    },
+    {
+      "rank": 49,
+      "anilistId": 6181,
+      "tmdbId": 87845,
+      "mediaType": "movie",
+      "title": "Highway Jenny",
+      "rating": 5.18
+    },
+    {
+      "rank": 50,
+      "anilistId": 6939,
+      "tmdbId": 324821,
+      "mediaType": "movie",
+      "title": "Eien no Hou",
+      "rating": 4.96
+    },
+    {
+      "rank": 51,
+      "anilistId": 6266,
+      "tmdbId": 799336,
+      "mediaType": "movie",
+      "title": "Joseito",
+      "rating": 4.93
+    },
+    {
+      "rank": 52,
+      "anilistId": 171760,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Kokin-chan to Aoi Namida",
+      "rating": 4.8
+    },
+    {
+      "rank": 53,
+      "anilistId": 1812,
+      "tmdbId": 43983,
+      "mediaType": "tv",
+      "title": "Hanoka",
+      "rating": 3.91
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

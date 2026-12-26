@@ -1,0 +1,43 @@
+{
+  "year": 1968,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6056,
+      "tmdbId": 27944,
+      "mediaType": "tv",
+      "title": "Sasuke",
+      "rating": 6.67
+    },
+    {
+      "rank": 2,
+      "anilistId": 4044,
+      "tmdbId": 35410,
+      "mediaType": "tv",
+      "title": "Youkai Ningen Bem",
+      "rating": 6.01
+    },
+    {
+      "rank": 3,
+      "anilistId": 3473,
+      "tmdbId": 85803,
+      "mediaType": "movie",
+      "title": "Souseiki",
+      "rating": 5.47
+    },
+    {
+      "rank": 4,
+      "anilistId": 17673,
+      "tmdbId": 868537,
+      "mediaType": "movie",
+      "title": "Kyubi no Kitsune to Tobimaru (Sesshoseki)",
+      "rating": 5.02
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

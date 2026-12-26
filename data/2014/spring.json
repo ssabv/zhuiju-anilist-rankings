@@ -1,0 +1,555 @@
+{
+  "year": 2014,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20595,
+      "tmdbId": 26867,
+      "mediaType": "tv",
+      "title": "Mushishi Zoku Shou",
+      "rating": 8.58
+    },
+    {
+      "rank": 2,
+      "anilistId": 20464,
+      "tmdbId": 60863,
+      "mediaType": "tv",
+      "title": "Haikyuu!!",
+      "rating": 8.45
+    },
+    {
+      "rank": 3,
+      "anilistId": 20607,
+      "tmdbId": 60811,
+      "mediaType": "tv",
+      "title": "Ping Pong the Animation",
+      "rating": 8.34
+    },
+    {
+      "rank": 4,
+      "anilistId": 19815,
+      "tmdbId": 60808,
+      "mediaType": "tv",
+      "title": "No Game No Life",
+      "rating": 8.17
+    },
+    {
+      "rank": 5,
+      "anilistId": 20474,
+      "tmdbId": 45790,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken Part 3: Stardust Crusaders",
+      "rating": 8.06
+    },
+    {
+      "rank": 6,
+      "anilistId": 19613,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D Final Stage",
+      "rating": 8.05
+    },
+    {
+      "rank": 7,
+      "anilistId": 20626,
+      "tmdbId": 46261,
+      "mediaType": "tv",
+      "title": "Fairy Tail (2014)",
+      "rating": 7.95
+    },
+    {
+      "rank": 8,
+      "anilistId": 20519,
+      "tmdbId": 48561,
+      "mediaType": "tv",
+      "title": "Tamako Love Story",
+      "rating": 7.9
+    },
+    {
+      "rank": 9,
+      "anilistId": 20546,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 18: Ijigen no Sniper",
+      "rating": 7.9
+    },
+    {
+      "rank": 10,
+      "anilistId": 20609,
+      "tmdbId": 66870,
+      "mediaType": "tv",
+      "title": "Magi: Sinbad no Bouken",
+      "rating": 7.85
+    },
+    {
+      "rank": 11,
+      "anilistId": 20635,
+      "tmdbId": 61709,
+      "mediaType": "tv",
+      "title": "Dragon Ball Kai (2014)",
+      "rating": 7.82
+    },
+    {
+      "rank": 12,
+      "anilistId": 20826,
+      "tmdbId": 36697,
+      "mediaType": "tv",
+      "title": "Seitokai Yakuindomo* OVA",
+      "rating": 7.82
+    },
+    {
+      "rank": 13,
+      "anilistId": 20510,
+      "tmdbId": 60844,
+      "mediaType": "tv",
+      "title": "Baby Steps",
+      "rating": 7.81
+    },
+    {
+      "rank": 14,
+      "anilistId": 20978,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin the IIIrd: Jigen Daisuke no Bohyou",
+      "rating": 7.78
+    },
+    {
+      "rank": 15,
+      "anilistId": 19111,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Love Live! School Idol Project 2nd Season",
+      "rating": 7.75
+    },
+    {
+      "rank": 16,
+      "anilistId": 19775,
+      "tmdbId": 60831,
+      "mediaType": "tv",
+      "title": "Sidonia no Kishi",
+      "rating": 7.67
+    },
+    {
+      "rank": 17,
+      "anilistId": 20529,
+      "tmdbId": 60812,
+      "mediaType": "tv",
+      "title": "Bokura wa Minna Kawai-sou",
+      "rating": 7.64
+    },
+    {
+      "rank": 18,
+      "anilistId": 20599,
+      "tmdbId": 60818,
+      "mediaType": "tv",
+      "title": "Soredemo Sekai wa Utsukushii",
+      "rating": 7.62
+    },
+    {
+      "rank": 19,
+      "anilistId": 20527,
+      "tmdbId": 60827,
+      "mediaType": "tv",
+      "title": "Isshuukan Friends.",
+      "rating": 7.57
+    },
+    {
+      "rank": 20,
+      "anilistId": 20458,
+      "tmdbId": 60833,
+      "mediaType": "tv",
+      "title": "Mahouka Koukou no Rettousei",
+      "rating": 7.42
+    },
+    {
+      "rank": 21,
+      "anilistId": 20517,
+      "tmdbId": 60843,
+      "mediaType": "tv",
+      "title": "Gochuumon wa Usagi desu ka?",
+      "rating": 7.4
+    },
+    {
+      "rank": 22,
+      "anilistId": 20683,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon XY: Mega Evolution",
+      "rating": 7.4
+    },
+    {
+      "rank": 23,
+      "anilistId": 19163,
+      "tmdbId": 46004,
+      "mediaType": "tv",
+      "title": "Date A Live II",
+      "rating": 7.31
+    },
+    {
+      "rank": 24,
+      "anilistId": 20462,
+      "tmdbId": 60825,
+      "mediaType": "tv",
+      "title": "Hitsugi no Chaika",
+      "rating": 7.3
+    },
+    {
+      "rank": 25,
+      "anilistId": 20618,
+      "tmdbId": 44163,
+      "mediaType": "tv",
+      "title": "Break Blade",
+      "rating": 7.3
+    },
+    {
+      "rank": 26,
+      "anilistId": 20642,
+      "tmdbId": 23587,
+      "mediaType": "tv",
+      "title": "Kindaichi Shounen no Jikenbo Returns",
+      "rating": 7.17
+    },
+    {
+      "rank": 27,
+      "anilistId": 20457,
+      "tmdbId": 60834,
+      "mediaType": "tv",
+      "title": "Black Bullet",
+      "rating": 7.15
+    },
+    {
+      "rank": 28,
+      "anilistId": 20556,
+      "tmdbId": 60832,
+      "mediaType": "tv",
+      "title": "Ryuugajou Nanana no Maizoukin",
+      "rating": 7.15
+    },
+    {
+      "rank": 29,
+      "anilistId": 20615,
+      "tmdbId": 60816,
+      "mediaType": "tv",
+      "title": "Selector Infected WIXOSS",
+      "rating": 7.15
+    },
+    {
+      "rank": 30,
+      "anilistId": 20567,
+      "tmdbId": 55016,
+      "mediaType": "tv",
+      "title": "GJ-bu@",
+      "rating": 7.13
+    },
+    {
+      "rank": 31,
+      "anilistId": 20479,
+      "tmdbId": 72798,
+      "mediaType": "tv",
+      "title": "Ore no Nounai Sentakushi ga, Gakuen Love Comedy wo Zenryoku de Jama Shiteiru OVA",
+      "rating": 7.04
+    },
+    {
+      "rank": 32,
+      "anilistId": 20537,
+      "tmdbId": 69217,
+      "mediaType": "tv",
+      "title": "Mangaka-san to Assistant-san to The Animation",
+      "rating": 7.02
+    },
+    {
+      "rank": 33,
+      "anilistId": 20498,
+      "tmdbId": 53138,
+      "mediaType": "tv",
+      "title": "Puchimas!!: Petit Petit iDOLM@STER",
+      "rating": 7.01
+    },
+    {
+      "rank": 34,
+      "anilistId": 20651,
+      "tmdbId": 56355,
+      "mediaType": "tv",
+      "title": "Hayate no Gotoku! OVA",
+      "rating": 7.01
+    },
+    {
+      "rank": 35,
+      "anilistId": 20541,
+      "tmdbId": 60842,
+      "mediaType": "tv",
+      "title": "Mekakucity Actors",
+      "rating": 6.96
+    },
+    {
+      "rank": 36,
+      "anilistId": 20598,
+      "tmdbId": 67143,
+      "mediaType": "tv",
+      "title": "Inari, Konkon, Koi Iroha. Inari, Konkon, Semishigure.",
+      "rating": 6.92
+    },
+    {
+      "rank": 37,
+      "anilistId": 20534,
+      "tmdbId": 60805,
+      "mediaType": "tv",
+      "title": "Gokukoku no Brynhildr",
+      "rating": 6.91
+    },
+    {
+      "rank": 38,
+      "anilistId": 20542,
+      "tmdbId": 60828,
+      "mediaType": "tv",
+      "title": "Kamigami no Asobi",
+      "rating": 6.91
+    },
+    {
+      "rank": 39,
+      "anilistId": 20859,
+      "tmdbId": 966206,
+      "mediaType": "movie",
+      "title": "Meitantei Conan: Toubousha Mouri Kogorou",
+      "rating": 6.91
+    },
+    {
+      "rank": 40,
+      "anilistId": 20552,
+      "tmdbId": 67460,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Arc-V",
+      "rating": 6.82
+    },
+    {
+      "rank": 41,
+      "anilistId": 20564,
+      "tmdbId": 35442,
+      "mediaType": "tv",
+      "title": "Cardfight!! Vanguard: Legion Mate-hen",
+      "rating": 6.76
+    },
+    {
+      "rank": 42,
+      "anilistId": 19429,
+      "tmdbId": 60845,
+      "mediaType": "tv",
+      "title": "Akuma no Riddle",
+      "rating": 6.73
+    },
+    {
+      "rank": 43,
+      "anilistId": 20506,
+      "tmdbId": 60819,
+      "mediaType": "tv",
+      "title": "Escha & Logy no Atelier: Tasogare no Sora no Renkinjutsushi",
+      "rating": 6.68
+    },
+    {
+      "rank": 44,
+      "anilistId": 12783,
+      "tmdbId": 37437,
+      "mediaType": "tv",
+      "title": "Sora no Otoshimono Final: Eternal My Master",
+      "rating": 6.57
+    },
+    {
+      "rank": 45,
+      "anilistId": 20604,
+      "tmdbId": 61530,
+      "mediaType": "tv",
+      "title": "Inugami-san to Nekoyama-san",
+      "rating": 6.57
+    },
+    {
+      "rank": 46,
+      "anilistId": 20905,
+      "tmdbId": 59181,
+      "mediaType": "tv",
+      "title": "Tenkai Knights",
+      "rating": 6.55
+    },
+    {
+      "rank": 47,
+      "anilistId": 20592,
+      "tmdbId": 60810,
+      "mediaType": "tv",
+      "title": "Seikoku no Dragonar",
+      "rating": 6.49
+    },
+    {
+      "rank": 48,
+      "anilistId": 20446,
+      "tmdbId": 60806,
+      "mediaType": "tv",
+      "title": "Captain Earth",
+      "rating": 6.48
+    },
+    {
+      "rank": 49,
+      "anilistId": 19685,
+      "tmdbId": 60835,
+      "mediaType": "tv",
+      "title": "Kanojo ga Flag wo Oraretara",
+      "rating": 6.4
+    },
+    {
+      "rank": 50,
+      "anilistId": 20647,
+      "tmdbId": 60807,
+      "mediaType": "tv",
+      "title": "M3: Sono Kuroki Hagane",
+      "rating": 6.4
+    },
+    {
+      "rank": 51,
+      "anilistId": 20573,
+      "tmdbId": 60672,
+      "mediaType": "tv",
+      "title": "Saikin, Imouto no Yousu ga Chotto Okashiinda ga. OVA",
+      "rating": 6.35
+    },
+    {
+      "rank": 52,
+      "anilistId": 20492,
+      "tmdbId": 42952,
+      "mediaType": "tv",
+      "title": "Kiniro no Corda: Blue♪Sky",
+      "rating": 6.28
+    },
+    {
+      "rank": 53,
+      "anilistId": 10687,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Legend of Sanctuary",
+      "rating": 6.27
+    },
+    {
+      "rank": 54,
+      "anilistId": 20547,
+      "tmdbId": 60871,
+      "mediaType": "tv",
+      "title": "Soul Eater NOT!",
+      "rating": 6.18
+    },
+    {
+      "rank": 55,
+      "anilistId": 20747,
+      "tmdbId": 76219,
+      "mediaType": "tv",
+      "title": "Miss Monochrome The Animation: Soccer-hen",
+      "rating": 6.16
+    },
+    {
+      "rank": 56,
+      "anilistId": 20619,
+      "tmdbId": 60814,
+      "mediaType": "tv",
+      "title": "Blade & Soul",
+      "rating": 6.03
+    },
+    {
+      "rank": 57,
+      "anilistId": 20588,
+      "tmdbId": 60817,
+      "mediaType": "tv",
+      "title": "Kenzen Robo Daimidaler",
+      "rating": 6.01
+    },
+    {
+      "rank": 58,
+      "anilistId": 20621,
+      "tmdbId": 79057,
+      "mediaType": "tv",
+      "title": "Majin Bone",
+      "rating": 5.9
+    },
+    {
+      "rank": 59,
+      "anilistId": 98552,
+      "tmdbId": 77239,
+      "mediaType": "tv",
+      "title": "World Fool News (TV)",
+      "rating": 5.76
+    },
+    {
+      "rank": 60,
+      "anilistId": 20530,
+      "tmdbId": 68612,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Taisen",
+      "rating": 5.67
+    },
+    {
+      "rank": 61,
+      "anilistId": 20587,
+      "tmdbId": 60826,
+      "mediaType": "tv",
+      "title": "Fuuun Ishin Dai☆Shougun",
+      "rating": 5.59
+    },
+    {
+      "rank": 62,
+      "anilistId": 20688,
+      "tmdbId": 89644,
+      "mediaType": "tv",
+      "title": "Kantoku Fuyuki Todoki",
+      "rating": 5.59
+    },
+    {
+      "rank": 63,
+      "anilistId": 20639,
+      "tmdbId": 60829,
+      "mediaType": "tv",
+      "title": "Abarenbou Rikishi!! Matsutarou",
+      "rating": 5.58
+    },
+    {
+      "rank": 64,
+      "anilistId": 110364,
+      "tmdbId": 44593,
+      "mediaType": "tv",
+      "title": "Pac-World",
+      "rating": 5.52
+    },
+    {
+      "rank": 65,
+      "anilistId": 21023,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters VS",
+      "rating": 5.47
+    },
+    {
+      "rank": 66,
+      "anilistId": 21885,
+      "tmdbId": 455224,
+      "mediaType": "movie",
+      "title": "Nemure Omoigo, Sora no Shitone ni",
+      "rating": 5.44
+    },
+    {
+      "rank": 67,
+      "anilistId": 20548,
+      "tmdbId": 70801,
+      "mediaType": "tv",
+      "title": "Marvel Disk Wars: The Avengers",
+      "rating": 5.37
+    },
+    {
+      "rank": 68,
+      "anilistId": 20795,
+      "tmdbId": 42713,
+      "mediaType": "tv",
+      "title": "Meshimase Lodoss-tou Senki: Sorette Oishii no?",
+      "rating": 4.89
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

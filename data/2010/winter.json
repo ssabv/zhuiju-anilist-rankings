@@ -1,0 +1,347 @@
+{
+  "year": 2010,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7311,
+      "tmdbId": 42511,
+      "mediaType": "tv",
+      "title": "Suzumiya Haruhi no Shoushitsu",
+      "rating": 8.59
+    },
+    {
+      "rank": 2,
+      "anilistId": 6594,
+      "tmdbId": 46374,
+      "mediaType": "tv",
+      "title": "Katanagatari",
+      "rating": 8.24
+    },
+    {
+      "rank": 3,
+      "anilistId": 5690,
+      "tmdbId": 45527,
+      "mediaType": "tv",
+      "title": "Nodame Cantabile Finale",
+      "rating": 8.2
+    },
+    {
+      "rank": 4,
+      "anilistId": 6746,
+      "tmdbId": 42410,
+      "mediaType": "tv",
+      "title": "Durarara!!",
+      "rating": 8.08
+    },
+    {
+      "rank": 5,
+      "anilistId": 7465,
+      "tmdbId": 60937,
+      "mediaType": "tv",
+      "title": "Eve no Jikan (Movie)",
+      "rating": 8.07
+    },
+    {
+      "rank": 6,
+      "anilistId": 6336,
+      "tmdbId": 45500,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam Unicorn",
+      "rating": 8.0
+    },
+    {
+      "rank": 7,
+      "anilistId": 7062,
+      "tmdbId": 45893,
+      "mediaType": "tv",
+      "title": "Hidamari Sketch x ☆☆☆",
+      "rating": 7.85
+    },
+    {
+      "rank": 8,
+      "anilistId": 4985,
+      "tmdbId": 50716,
+      "mediaType": "movie",
+      "title": "Mahou Shoujo Lyrical Nanoha: The Movie 1st",
+      "rating": 7.82
+    },
+    {
+      "rank": 9,
+      "anilistId": 7645,
+      "tmdbId": 42981,
+      "mediaType": "tv",
+      "title": "Heartcatch Precure!",
+      "rating": 7.68
+    },
+    {
+      "rank": 10,
+      "anilistId": 6637,
+      "tmdbId": 21750,
+      "mediaType": "tv",
+      "title": "Higashi no Eden Movie II: Paradise Lost",
+      "rating": 7.57
+    },
+    {
+      "rank": 11,
+      "anilistId": 6347,
+      "tmdbId": 56343,
+      "mediaType": "tv",
+      "title": "Baka to Test to Shoukanjuu",
+      "rating": 7.48
+    },
+    {
+      "rank": 12,
+      "anilistId": 6802,
+      "tmdbId": 35461,
+      "mediaType": "tv",
+      "title": "So Ra No Wo To",
+      "rating": 7.47
+    },
+    {
+      "rank": 13,
+      "anilistId": 6922,
+      "tmdbId": 37858,
+      "mediaType": "tv",
+      "title": "Fate/stay night Movie: Unlimited Blade Works",
+      "rating": 7.46
+    },
+    {
+      "rank": 14,
+      "anilistId": 5306,
+      "tmdbId": 68007,
+      "mediaType": "tv",
+      "title": "Tales of Symphonia The Animation: Tethe'alla-hen",
+      "rating": 7.43
+    },
+    {
+      "rank": 15,
+      "anilistId": 7762,
+      "tmdbId": 49294,
+      "mediaType": "tv",
+      "title": "Yondemasu yo, Azazel-san.",
+      "rating": 7.43
+    },
+    {
+      "rank": 16,
+      "anilistId": 8115,
+      "tmdbId": 61591,
+      "mediaType": "movie",
+      "title": "Uchuu Show e Youkoso",
+      "rating": 7.43
+    },
+    {
+      "rank": 17,
+      "anilistId": 8479,
+      "tmdbId": 35138,
+      "mediaType": "tv",
+      "title": "Hetalia World Series",
+      "rating": 7.36
+    },
+    {
+      "rank": 18,
+      "anilistId": 6574,
+      "tmdbId": 42408,
+      "mediaType": "tv",
+      "title": "Hanamaru Youchien",
+      "rating": 7.31
+    },
+    {
+      "rank": 19,
+      "anilistId": 6988,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 30: Nobita no Ningyo Daikaisen",
+      "rating": 7.03
+    },
+    {
+      "rank": 20,
+      "anilistId": 8133,
+      "tmdbId": 42981,
+      "mediaType": "tv",
+      "title": "Precure All Stars Movie DX2: Kibou no Hikari☆Rainbow Jewel wo Mamore!",
+      "rating": 7.01
+    },
+    {
+      "rank": 21,
+      "anilistId": 8097,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Lupin III: The Last Job",
+      "rating": 7.0
+    },
+    {
+      "rank": 22,
+      "anilistId": 6951,
+      "tmdbId": 902,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Movie: Chou Yuugou! Toki wo Koeta Kizuna",
+      "rating": 6.98
+    },
+    {
+      "rank": 23,
+      "anilistId": 6747,
+      "tmdbId": 37183,
+      "mediaType": "tv",
+      "title": "Dance in the Vampire Bund",
+      "rating": 6.96
+    },
+    {
+      "rank": 24,
+      "anilistId": 6324,
+      "tmdbId": 37555,
+      "mediaType": "tv",
+      "title": "Omamori Himari",
+      "rating": 6.92
+    },
+    {
+      "rank": 25,
+      "anilistId": 8134,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Keroro Gunsou Movie 5: Tanjou! Kyuukyoku Keroro, Kiseki no Jikuu-jima, de Arimasu!!",
+      "rating": 6.88
+    },
+    {
+      "rank": 26,
+      "anilistId": 5032,
+      "tmdbId": 35460,
+      "mediaType": "tv",
+      "title": "Cobra The Animation",
+      "rating": 6.84
+    },
+    {
+      "rank": 27,
+      "anilistId": 8017,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Genei-hen",
+      "rating": 6.76
+    },
+    {
+      "rank": 28,
+      "anilistId": 7148,
+      "tmdbId": 37867,
+      "mediaType": "tv",
+      "title": "Ladies versus Butlers!",
+      "rating": 6.7
+    },
+    {
+      "rank": 29,
+      "anilistId": 7254,
+      "tmdbId": 27244,
+      "mediaType": "tv",
+      "title": "Harukanaru Toki no Naka de 3: Owarinaki Unmei",
+      "rating": 6.55
+    },
+    {
+      "rank": 30,
+      "anilistId": 7079,
+      "tmdbId": 46342,
+      "mediaType": "tv",
+      "title": "Ookamikakushi",
+      "rating": 6.28
+    },
+    {
+      "rank": 31,
+      "anilistId": 8635,
+      "tmdbId": 42917,
+      "mediaType": "tv",
+      "title": "Shin Koihime†Musou: Live Revolution",
+      "rating": 6.28
+    },
+    {
+      "rank": 32,
+      "anilistId": 6645,
+      "tmdbId": 42409,
+      "mediaType": "tv",
+      "title": "Chuu Bra!!",
+      "rating": 6.18
+    },
+    {
+      "rank": 33,
+      "anilistId": 6500,
+      "tmdbId": 38112,
+      "mediaType": "tv",
+      "title": "Seikon no Qwaser",
+      "rating": 6.1
+    },
+    {
+      "rank": 34,
+      "anilistId": 7591,
+      "tmdbId": 36729,
+      "mediaType": "tv",
+      "title": "Tono to Issho",
+      "rating": 6.09
+    },
+    {
+      "rank": 35,
+      "anilistId": 7761,
+      "tmdbId": 80007,
+      "mediaType": "tv",
+      "title": "Masuda Kousuke Gekijou: Gag Manga Biyori +",
+      "rating": 6.04
+    },
+    {
+      "rank": 36,
+      "anilistId": 8438,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Ranger: Hikari no Kiseki",
+      "rating": 6.03
+    },
+    {
+      "rank": 37,
+      "anilistId": 7596,
+      "tmdbId": 56106,
+      "mediaType": "tv",
+      "title": "Haiyoru! Nyaruani",
+      "rating": 6.02
+    },
+    {
+      "rank": 38,
+      "anilistId": 8132,
+      "tmdbId": 45403,
+      "mediaType": "tv",
+      "title": "Chou Deneiban SD Gundam Sangokuden Brave Battle Warriors",
+      "rating": 5.49
+    },
+    {
+      "rank": 39,
+      "anilistId": 8064,
+      "tmdbId": 52335,
+      "mediaType": "tv",
+      "title": "Ashiaraiyashiki no Juunin-tachi.",
+      "rating": 4.88
+    },
+    {
+      "rank": 40,
+      "anilistId": 9976,
+      "tmdbId": 178141,
+      "mediaType": "movie",
+      "title": "Wakaranai Buta",
+      "rating": 4.55
+    },
+    {
+      "rank": 41,
+      "anilistId": 9973,
+      "tmdbId": 52028,
+      "mediaType": "movie",
+      "title": "Xi Yangyang Yu Hui Tailang: Hu Hu Sheng Wei",
+      "rating": 4.46
+    },
+    {
+      "rank": 42,
+      "anilistId": 7897,
+      "tmdbId": 837350,
+      "mediaType": "movie",
+      "title": "Issho ni Sleeping: Sleeping with Hinako",
+      "rating": 4.38
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

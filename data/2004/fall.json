@@ -1,0 +1,451 @@
+{
+  "year": 2004,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 431,
+      "tmdbId": 4935,
+      "mediaType": "movie",
+      "title": "Howl no Ugoku Shiro",
+      "rating": 8.49
+    },
+    {
+      "rank": 2,
+      "anilistId": 57,
+      "tmdbId": 43288,
+      "mediaType": "tv",
+      "title": "Beck",
+      "rating": 8.25
+    },
+    {
+      "rank": 3,
+      "anilistId": 627,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major S1",
+      "rating": 8.23
+    },
+    {
+      "rank": 4,
+      "anilistId": 239,
+      "tmdbId": 9543,
+      "mediaType": "tv",
+      "title": "Gankutsuou",
+      "rating": 8.06
+    },
+    {
+      "rank": 5,
+      "anilistId": 269,
+      "tmdbId": 30984,
+      "mediaType": "tv",
+      "title": "Bleach",
+      "rating": 8.01
+    },
+    {
+      "rank": 6,
+      "anilistId": 24,
+      "tmdbId": 31665,
+      "mediaType": "tv",
+      "title": "School Rumble",
+      "rating": 7.95
+    },
+    {
+      "rank": 7,
+      "anilistId": 240,
+      "tmdbId": 34708,
+      "mediaType": "tv",
+      "title": "Genshiken",
+      "rating": 7.71
+    },
+    {
+      "rank": 8,
+      "anilistId": 28,
+      "tmdbId": 46350,
+      "mediaType": "tv",
+      "title": "Yakitate!! Japan",
+      "rating": 7.68
+    },
+    {
+      "rank": 9,
+      "anilistId": 1002,
+      "tmdbId": 66931,
+      "mediaType": "tv",
+      "title": "Top wo Nerae 2! Diebuster",
+      "rating": 7.61
+    },
+    {
+      "rank": 10,
+      "anilistId": 74,
+      "tmdbId": 23375,
+      "mediaType": "tv",
+      "title": "Gakuen Alice",
+      "rating": 7.6
+    },
+    {
+      "rank": 11,
+      "anilistId": 433,
+      "tmdbId": 12924,
+      "mediaType": "movie",
+      "title": "Kumo no Mukou, Yakusoku no Basho",
+      "rating": 7.58
+    },
+    {
+      "rank": 12,
+      "anilistId": 29,
+      "tmdbId": 35554,
+      "mediaType": "tv",
+      "title": "Zipang",
+      "rating": 7.52
+    },
+    {
+      "rank": 13,
+      "anilistId": 98,
+      "tmdbId": 12599,
+      "mediaType": "tv",
+      "title": "Mai-HiME",
+      "rating": 7.5
+    },
+    {
+      "rank": 14,
+      "anilistId": 455,
+      "tmdbId": 34699,
+      "mediaType": "tv",
+      "title": "Fantastic Children",
+      "rating": 7.48
+    },
+    {
+      "rank": 15,
+      "anilistId": 449,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha Movie 4: Guren no Houraijima",
+      "rating": 7.47
+    },
+    {
+      "rank": 16,
+      "anilistId": 76,
+      "tmdbId": 19836,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Lyrical Nanoha",
+      "rating": 7.45
+    },
+    {
+      "rank": 17,
+      "anilistId": 64,
+      "tmdbId": 42828,
+      "mediaType": "tv",
+      "title": "Rozen Maiden",
+      "rating": 7.37
+    },
+    {
+      "rank": 18,
+      "anilistId": 94,
+      "tmdbId": 20111,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam SEED Destiny",
+      "rating": 7.34
+    },
+    {
+      "rank": 19,
+      "anilistId": 2213,
+      "tmdbId": 35868,
+      "mediaType": "tv",
+      "title": "Black Jack (TV)",
+      "rating": 7.3
+    },
+    {
+      "rank": 20,
+      "anilistId": 25,
+      "tmdbId": 29616,
+      "mediaType": "tv",
+      "title": "Sunabouzu",
+      "rating": 7.24
+    },
+    {
+      "rank": 21,
+      "anilistId": 1524,
+      "tmdbId": 35184,
+      "mediaType": "tv",
+      "title": "Fuujin Monogatari",
+      "rating": 7.23
+    },
+    {
+      "rank": 22,
+      "anilistId": 343,
+      "tmdbId": 27813,
+      "mediaType": "tv",
+      "title": "Tsukuyomi: Moon Phase",
+      "rating": 7.17
+    },
+    {
+      "rank": 23,
+      "anilistId": 173,
+      "tmdbId": 34713,
+      "mediaType": "tv",
+      "title": "Tactics",
+      "rating": 7.04
+    },
+    {
+      "rank": 24,
+      "anilistId": 2109,
+      "tmdbId": 5653,
+      "mediaType": "tv",
+      "title": "Rockman.EXE Stream",
+      "rating": 6.92
+    },
+    {
+      "rank": 25,
+      "anilistId": 247,
+      "tmdbId": 27244,
+      "mediaType": "tv",
+      "title": "Harukanaru Toki no Naka de: Hachiyou Shou",
+      "rating": 6.91
+    },
+    {
+      "rank": 26,
+      "anilistId": 884,
+      "tmdbId": 36345,
+      "mediaType": "movie",
+      "title": "Shin Angyo Onshi",
+      "rating": 6.88
+    },
+    {
+      "rank": 27,
+      "anilistId": 8,
+      "tmdbId": 43276,
+      "mediaType": "tv",
+      "title": "Bouken Ou Beet",
+      "rating": 6.83
+    },
+    {
+      "rank": 28,
+      "anilistId": 482,
+      "tmdbId": 12536,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Duel Monsters GX",
+      "rating": 6.8
+    },
+    {
+      "rank": 29,
+      "anilistId": 143,
+      "tmdbId": 46423,
+      "mediaType": "tv",
+      "title": "Kannazuki no Miko",
+      "rating": 6.78
+    },
+    {
+      "rank": 30,
+      "anilistId": 297,
+      "tmdbId": 24722,
+      "mediaType": "tv",
+      "title": "Grenadier: Hohoemi no Senshi",
+      "rating": 6.78
+    },
+    {
+      "rank": 31,
+      "anilistId": 391,
+      "tmdbId": 43778,
+      "mediaType": "tv",
+      "title": "Tales of Phantasia The Animation",
+      "rating": 6.75
+    },
+    {
+      "rank": 32,
+      "anilistId": 688,
+      "tmdbId": 37534,
+      "mediaType": "tv",
+      "title": "Uta∽Kata",
+      "rating": 6.72
+    },
+    {
+      "rank": 33,
+      "anilistId": 613,
+      "tmdbId": 34175,
+      "mediaType": "tv",
+      "title": "Onmyou Taisenki",
+      "rating": 6.62
+    },
+    {
+      "rank": 34,
+      "anilistId": 119,
+      "tmdbId": 25917,
+      "mediaType": "tv",
+      "title": "Final Approach",
+      "rating": 6.61
+    },
+    {
+      "rank": 35,
+      "anilistId": 125,
+      "tmdbId": 34826,
+      "mediaType": "tv",
+      "title": "Futakoi",
+      "rating": 6.58
+    },
+    {
+      "rank": 36,
+      "anilistId": 685,
+      "tmdbId": 27346,
+      "mediaType": "tv",
+      "title": "To Heart: Remember My Memories",
+      "rating": 6.47
+    },
+    {
+      "rank": 37,
+      "anilistId": 336,
+      "tmdbId": 34662,
+      "mediaType": "tv",
+      "title": "Ginyuu Mokushiroku Meine Liebe",
+      "rating": 6.37
+    },
+    {
+      "rank": 38,
+      "anilistId": 562,
+      "tmdbId": 74944,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Le Nouveau Paris",
+      "rating": 6.29
+    },
+    {
+      "rank": 39,
+      "anilistId": 23,
+      "tmdbId": 35876,
+      "mediaType": "tv",
+      "title": "Ring ni Kakero 1",
+      "rating": 6.14
+    },
+    {
+      "rank": 40,
+      "anilistId": 669,
+      "tmdbId": 20736,
+      "mediaType": "tv",
+      "title": "Kujibiki Unbalance",
+      "rating": 6.03
+    },
+    {
+      "rank": 41,
+      "anilistId": 1746,
+      "tmdbId": 34769,
+      "mediaType": "tv",
+      "title": "Zoids Fuzors",
+      "rating": 6.03
+    },
+    {
+      "rank": 42,
+      "anilistId": 8966,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou OVA 4: Hamuchanzu no Mezase! Hamuhamu Kin Medal - Hashire! Hashire! Daisakusen",
+      "rating": 6.0
+    },
+    {
+      "rank": 43,
+      "anilistId": 346,
+      "tmdbId": 30678,
+      "mediaType": "tv",
+      "title": "W: Wish",
+      "rating": 5.98
+    },
+    {
+      "rank": 44,
+      "anilistId": 1955,
+      "tmdbId": 44205,
+      "mediaType": "tv",
+      "title": "Kimagure Robot",
+      "rating": 5.89
+    },
+    {
+      "rank": 45,
+      "anilistId": 8109,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou Movie 4: Hamtarou to Fushigi no Oni no Emon Tou",
+      "rating": 5.89
+    },
+    {
+      "rank": 46,
+      "anilistId": 1883,
+      "tmdbId": 44466,
+      "mediaType": "tv",
+      "title": "Kappa no Kaikata",
+      "rating": 5.81
+    },
+    {
+      "rank": 47,
+      "anilistId": 278,
+      "tmdbId": 16097,
+      "mediaType": "tv",
+      "title": "Viewtiful Joe",
+      "rating": 5.79
+    },
+    {
+      "rank": 48,
+      "anilistId": 749,
+      "tmdbId": 37514,
+      "mediaType": "tv",
+      "title": "Nanami-chan",
+      "rating": 5.79
+    },
+    {
+      "rank": 49,
+      "anilistId": 1167,
+      "tmdbId": 34118,
+      "mediaType": "tv",
+      "title": "Samurai Gun",
+      "rating": 5.71
+    },
+    {
+      "rank": 50,
+      "anilistId": 510,
+      "tmdbId": 25927,
+      "mediaType": "tv",
+      "title": "Kakyuusei 2: Hitomi no Naka no Shoujo-tachi",
+      "rating": 5.68
+    },
+    {
+      "rank": 51,
+      "anilistId": 281,
+      "tmdbId": 42855,
+      "mediaType": "tv",
+      "title": "Akane Maniax",
+      "rating": 5.61
+    },
+    {
+      "rank": 52,
+      "anilistId": 4091,
+      "tmdbId": 220670,
+      "mediaType": "movie",
+      "title": "Kagami no Genon",
+      "rating": 5.51
+    },
+    {
+      "rank": 53,
+      "anilistId": 1075,
+      "tmdbId": 679068,
+      "mediaType": "movie",
+      "title": "Netrun-mon the Movie",
+      "rating": 5.06
+    },
+    {
+      "rank": 54,
+      "anilistId": 600,
+      "tmdbId": 95135,
+      "mediaType": "tv",
+      "title": "Legend of Duo",
+      "rating": 4.54
+    },
+    {
+      "rank": 55,
+      "anilistId": 3287,
+      "tmdbId": 351512,
+      "mediaType": "movie",
+      "title": "Tenkuu Danzai Skelter+Heaven",
+      "rating": 2.54
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

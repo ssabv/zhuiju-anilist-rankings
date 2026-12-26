@@ -1,0 +1,163 @@
+{
+  "year": 1993,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 569,
+      "tmdbId": 34189,
+      "mediaType": "tv",
+      "title": "Musekinin Kanchou Tylor",
+      "rating": 7.8
+    },
+    {
+      "rank": 2,
+      "anilistId": 4921,
+      "tmdbId": 84092,
+      "mediaType": "movie",
+      "title": "Ramayana: The Legend of Prince Rama",
+      "rating": 7.66
+    },
+    {
+      "rank": 3,
+      "anilistId": 985,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Special 2: Zetsubou e no Hankou!! Nokosareta Chousenshi - Gohan to Trunks",
+      "rating": 7.5
+    },
+    {
+      "rank": 4,
+      "anilistId": 49,
+      "tmdbId": 912,
+      "mediaType": "tv",
+      "title": "Aa! Megami-sama!",
+      "rating": 7.34
+    },
+    {
+      "rank": 5,
+      "anilistId": 2558,
+      "tmdbId": 21618,
+      "mediaType": "tv",
+      "title": "Wakakusa Monogatari: Nan to Jo-sensei",
+      "rating": 7.27
+    },
+    {
+      "rank": 6,
+      "anilistId": 901,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 08: Moetsukiro!! Nessen, Ressen, Chougekisen",
+      "rating": 7.19
+    },
+    {
+      "rank": 7,
+      "anilistId": 2659,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 14: Nobita to Buriki no Labyrinth",
+      "rating": 7.1
+    },
+    {
+      "rank": 8,
+      "anilistId": 870,
+      "tmdbId": 34780,
+      "mediaType": "tv",
+      "title": "Dragon Half",
+      "rating": 6.93
+    },
+    {
+      "rank": 9,
+      "anilistId": 3486,
+      "tmdbId": 101717,
+      "mediaType": "tv",
+      "title": "Yuusha Tokkyuu Might Gaine",
+      "rating": 6.76
+    },
+    {
+      "rank": 10,
+      "anilistId": 2834,
+      "tmdbId": 34119,
+      "mediaType": "tv",
+      "title": "Miracle☆Girls",
+      "rating": 6.61
+    },
+    {
+      "rank": 11,
+      "anilistId": 7697,
+      "tmdbId": 473200,
+      "mediaType": "movie",
+      "title": "Sangokushi: Dai Ni Bu - Choukou Moyu!",
+      "rating": 6.54
+    },
+    {
+      "rank": 12,
+      "anilistId": 3061,
+      "tmdbId": 26121,
+      "mediaType": "tv",
+      "title": "Kishin Heidan",
+      "rating": 6.33
+    },
+    {
+      "rank": 13,
+      "anilistId": 2049,
+      "tmdbId": 116344,
+      "mediaType": "tv",
+      "title": "Kouryuu Densetsu Villgust",
+      "rating": 6.02
+    },
+    {
+      "rank": 14,
+      "anilistId": 9584,
+      "tmdbId": 522504,
+      "mediaType": "movie",
+      "title": "Kappa no Sanpei",
+      "rating": 5.95
+    },
+    {
+      "rank": 15,
+      "anilistId": 571,
+      "tmdbId": 92992,
+      "mediaType": "tv",
+      "title": "Moldiver",
+      "rating": 5.91
+    },
+    {
+      "rank": 16,
+      "anilistId": 3100,
+      "tmdbId": 434559,
+      "mediaType": "movie",
+      "title": "Kamen Rider SD Kaiki?! Kumo Otoko",
+      "rating": 5.74
+    },
+    {
+      "rank": 17,
+      "anilistId": 9098,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Kidou Senshi SD Gundam Matsuri",
+      "rating": 5.68
+    },
+    {
+      "rank": 18,
+      "anilistId": 1176,
+      "tmdbId": 116331,
+      "mediaType": "tv",
+      "title": "Unkai no Meikyuu Zeguy",
+      "rating": 5.65
+    },
+    {
+      "rank": 19,
+      "anilistId": 3235,
+      "tmdbId": 60286,
+      "mediaType": "tv",
+      "title": "Magma Taishi",
+      "rating": 5.61
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

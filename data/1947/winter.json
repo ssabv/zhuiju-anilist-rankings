@@ -1,0 +1,19 @@
+{
+  "year": 1947,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 104424,
+      "tmdbId": 493273,
+      "mediaType": "movie",
+      "title": "Yuki no Yoru no Yume",
+      "rating": 5.12
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

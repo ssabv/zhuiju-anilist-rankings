@@ -1,0 +1,67 @@
+{
+  "year": 1936,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6827,
+      "tmdbId": 319200,
+      "mediaType": "movie",
+      "title": "Suzume no Oyado",
+      "rating": 5.21
+    },
+    {
+      "rank": 2,
+      "anilistId": 12803,
+      "tmdbId": 381171,
+      "mediaType": "movie",
+      "title": "Chinkoroheibei Tamatebako",
+      "rating": 4.92
+    },
+    {
+      "rank": 3,
+      "anilistId": 5838,
+      "tmdbId": 252797,
+      "mediaType": "movie",
+      "title": "Furudera no Obake-soudou",
+      "rating": 4.86
+    },
+    {
+      "rank": 4,
+      "anilistId": 6840,
+      "tmdbId": 380621,
+      "mediaType": "movie",
+      "title": "Mabo no Daikyousou",
+      "rating": 4.56
+    },
+    {
+      "rank": 5,
+      "anilistId": 6839,
+      "tmdbId": 358530,
+      "mediaType": "movie",
+      "title": "Hinomaru Tarou: Musha Shugyou no Maki",
+      "rating": 4.55
+    },
+    {
+      "rank": 6,
+      "anilistId": 4396,
+      "tmdbId": 319197,
+      "mediaType": "movie",
+      "title": "Osaru no Kantai",
+      "rating": 4.52
+    },
+    {
+      "rank": 7,
+      "anilistId": 6828,
+      "tmdbId": 319196,
+      "mediaType": "movie",
+      "title": "Ohi-sama to Kaeru",
+      "rating": 4.12
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

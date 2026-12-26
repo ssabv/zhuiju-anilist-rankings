@@ -1,0 +1,187 @@
+{
+  "year": 1996,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 45,
+      "tmdbId": 28136,
+      "mediaType": "tv",
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
+      "rating": 8.13
+    },
+    {
+      "rank": 2,
+      "anilistId": 235,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan",
+      "rating": 8.12
+    },
+    {
+      "rank": 3,
+      "anilistId": 81,
+      "tmdbId": 43887,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: Dai 08 MS Shoutai",
+      "rating": 7.88
+    },
+    {
+      "rank": 4,
+      "anilistId": 1477,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter: The Secret Service",
+      "rating": 7.47
+    },
+    {
+      "rank": 5,
+      "anilistId": 2675,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 17: Nobita to Ginga Express",
+      "rating": 7.2
+    },
+    {
+      "rank": 6,
+      "anilistId": 893,
+      "tmdbId": 12609,
+      "mediaType": "tv",
+      "title": "Dragon Ball Movie 4: Saikyou e no Michi",
+      "rating": 7.04
+    },
+    {
+      "rank": 7,
+      "anilistId": 3425,
+      "tmdbId": 44199,
+      "mediaType": "tv",
+      "title": "Meiken Lassie",
+      "rating": 6.99
+    },
+    {
+      "rank": 8,
+      "anilistId": 4201,
+      "tmdbId": 608382,
+      "mediaType": "movie",
+      "title": "Chocchan Monogatari",
+      "rating": 6.88
+    },
+    {
+      "rank": 9,
+      "anilistId": 3505,
+      "tmdbId": 98561,
+      "mediaType": "tv",
+      "title": "Yuusha Shirei Dagwon",
+      "rating": 6.6
+    },
+    {
+      "rank": 10,
+      "anilistId": 2705,
+      "tmdbId": 81157,
+      "mediaType": "tv",
+      "title": "Bakusou Kyoudai Let's & Go",
+      "rating": 6.58
+    },
+    {
+      "rank": 11,
+      "anilistId": 2646,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Dorami & Doraemons: Robot Gakkou Nanafushigi!?",
+      "rating": 6.55
+    },
+    {
+      "rank": 12,
+      "anilistId": 2097,
+      "tmdbId": 79937,
+      "mediaType": "tv",
+      "title": "Tokumu Sentai Shinesman",
+      "rating": 6.52
+    },
+    {
+      "rank": 13,
+      "anilistId": 1701,
+      "tmdbId": 105650,
+      "mediaType": "tv",
+      "title": "Boku no Marie",
+      "rating": 6.51
+    },
+    {
+      "rank": 14,
+      "anilistId": 7619,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou (1996)",
+      "rating": 6.39
+    },
+    {
+      "rank": 15,
+      "anilistId": 225,
+      "tmdbId": 12697,
+      "mediaType": "tv",
+      "title": "Dragon Ball GT",
+      "rating": 6.32
+    },
+    {
+      "rank": 16,
+      "anilistId": 1100,
+      "tmdbId": 121320,
+      "mediaType": "tv",
+      "title": "Soreyuke! Uchuu Senkan Yamamoto Youko",
+      "rating": 6.16
+    },
+    {
+      "rank": 17,
+      "anilistId": 7578,
+      "tmdbId": 23573,
+      "mediaType": "tv",
+      "title": "Gokinjo Monogatari the Movie",
+      "rating": 6.16
+    },
+    {
+      "rank": 18,
+      "anilistId": 1440,
+      "tmdbId": 115413,
+      "mediaType": "tv",
+      "title": "Ninja Mono",
+      "rating": 5.75
+    },
+    {
+      "rank": 19,
+      "anilistId": 2782,
+      "tmdbId": 85775,
+      "mediaType": "tv",
+      "title": "Fire Emblem",
+      "rating": 5.63
+    },
+    {
+      "rank": 20,
+      "anilistId": 1820,
+      "tmdbId": 77390,
+      "mediaType": "tv",
+      "title": "Power Dolls",
+      "rating": 5.42
+    },
+    {
+      "rank": 21,
+      "anilistId": 1286,
+      "tmdbId": 71449,
+      "mediaType": "movie",
+      "title": "Soukihei MD Geist 2: Death Force",
+      "rating": 4.74
+    },
+    {
+      "rank": 22,
+      "anilistId": 4567,
+      "tmdbId": 207278,
+      "mediaType": "movie",
+      "title": "Armageddon",
+      "rating": 3.97
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

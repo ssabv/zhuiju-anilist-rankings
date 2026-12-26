@@ -1,0 +1,694 @@
+{
+  "year": 2026,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 182255,
+      "tmdbId": 209867,
+      "mediaType": "tv",
+      "title": "Sousou no Frieren 2nd Season",
+      "rating": 8.89
+    },
+    {
+      "rank": 2,
+      "anilistId": 143103,
+      "tmdbId": 920167,
+      "mediaType": "movie",
+      "title": "Mahoutsukai no Yoru",
+      "rating": 8.8
+    },
+    {
+      "rank": 3,
+      "anilistId": 190327,
+      "tmdbId": 45790,
+      "mediaType": "tv",
+      "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "rating": 8.69
+    },
+    {
+      "rank": 4,
+      "anilistId": 182587,
+      "tmdbId": 203737,
+      "mediaType": "tv",
+      "title": "[Oshi no Ko] 3rd Season",
+      "rating": 8.64
+    },
+    {
+      "rank": 5,
+      "anilistId": 197474,
+      "tmdbId": 1530941,
+      "mediaType": "movie",
+      "title": "Gintama Movie 3: Yoshiwara Daienjou",
+      "rating": 8.63
+    },
+    {
+      "rank": 6,
+      "anilistId": 177385,
+      "tmdbId": 253476,
+      "mediaType": "tv",
+      "title": "Ikoku Nikki",
+      "rating": 8.53
+    },
+    {
+      "rank": 7,
+      "anilistId": 172463,
+      "tmdbId": 95479,
+      "mediaType": "tv",
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+      "rating": 8.37
+    },
+    {
+      "rank": 8,
+      "anilistId": 189275,
+      "tmdbId": 237529,
+      "mediaType": "tv",
+      "title": "Medalist 2nd Season",
+      "rating": 8.28
+    },
+    {
+      "rank": 9,
+      "anilistId": 201903,
+      "tmdbId": 1575337,
+      "mediaType": "movie",
+      "title": "Chou Kaguya-hime!",
+      "rating": 8.27
+    },
+    {
+      "rank": 10,
+      "anilistId": 202955,
+      "tmdbId": 306762,
+      "mediaType": "tv",
+      "title": "Prism Rondo",
+      "rating": 8.21
+    },
+    {
+      "rank": 11,
+      "anilistId": 184951,
+      "tmdbId": 278043,
+      "mediaType": "tv",
+      "title": "Seihantai na Kimi to Boku",
+      "rating": 8.2
+    },
+    {
+      "rank": 12,
+      "anilistId": 166521,
+      "tmdbId": 76757,
+      "mediaType": "tv",
+      "title": "Golden Kamuy: Saishuushou",
+      "rating": 8.18
+    },
+    {
+      "rank": 13,
+      "anilistId": 166613,
+      "tmdbId": 117465,
+      "mediaType": "tv",
+      "title": "Jigokuraku 2nd Season",
+      "rating": 8.18
+    },
+    {
+      "rank": 14,
+      "anilistId": 190054,
+      "tmdbId": 196944,
+      "mediaType": "tv",
+      "title": "Watashi no Shiawase na Kekkon Special",
+      "rating": 8.16
+    },
+    {
+      "rank": 15,
+      "anilistId": 199112,
+      "tmdbId": 1551201,
+      "mediaType": "movie",
+      "title": "Watashi ga Koibito ni Nareru Wake Naijan, Murimuri! (※Muri ja Nakatta!?): Next Shine!",
+      "rating": 8.15
+    },
+    {
+      "rank": 16,
+      "anilistId": 166617,
+      "tmdbId": 229858,
+      "mediaType": "tv",
+      "title": "Fate/strange Fake",
+      "rating": 8.09
+    },
+    {
+      "rank": 17,
+      "anilistId": 182317,
+      "tmdbId": 1363979,
+      "mediaType": "movie",
+      "title": "Boku no Kokoro no Yabai Yatsu Movie",
+      "rating": 8.03
+    },
+    {
+      "rank": 18,
+      "anilistId": 167152,
+      "tmdbId": 249907,
+      "mediaType": "tv",
+      "title": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+      "rating": 7.99
+    },
+    {
+      "rank": 19,
+      "anilistId": 179062,
+      "tmdbId": 88046,
+      "mediaType": "tv",
+      "title": "Enen no Shouboutai: San no Shou Part 2",
+      "rating": 7.98
+    },
+    {
+      "rank": 20,
+      "anilistId": 204949,
+      "tmdbId": 1598785,
+      "mediaType": "movie",
+      "title": "Ginga Tokkyuu Milky☆Subway Movie: Kakueki Teisha Gekijou Yuki",
+      "rating": 7.87
+    },
+    {
+      "rank": 21,
+      "anilistId": 185753,
+      "tmdbId": 154526,
+      "mediaType": "tv",
+      "title": "MF Ghost 3rd Season",
+      "rating": 7.81
+    },
+    {
+      "rank": 22,
+      "anilistId": 178005,
+      "tmdbId": 276393,
+      "mediaType": "tv",
+      "title": "Tamon-kun Ima Docchi!?",
+      "rating": 7.68
+    },
+    {
+      "rank": 23,
+      "anilistId": 202957,
+      "tmdbId": 306721,
+      "mediaType": "tv",
+      "title": "Meitantei Precure!",
+      "rating": 7.63
+    },
+    {
+      "rank": 24,
+      "anilistId": 198373,
+      "tmdbId": 1542877,
+      "mediaType": "movie",
+      "title": "Ansatsu Kyoushitsu Movie: Minna no Jikan",
+      "rating": 7.6
+    },
+    {
+      "rank": 25,
+      "anilistId": 182206,
+      "tmdbId": 1363974,
+      "mediaType": "movie",
+      "title": "Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen",
+      "rating": 7.59
+    },
+    {
+      "rank": 26,
+      "anilistId": 176370,
+      "tmdbId": 229443,
+      "mediaType": "tv",
+      "title": "Himesama \"Goumon\" no Jikan desu 2nd Season",
+      "rating": 7.53
+    },
+    {
+      "rank": 27,
+      "anilistId": 176509,
+      "tmdbId": 300054,
+      "mediaType": "tv",
+      "title": "Baki-dou",
+      "rating": 7.51
+    },
+    {
+      "rank": 28,
+      "anilistId": 195322,
+      "tmdbId": 280110,
+      "mediaType": "tv",
+      "title": "Vigilante: Boku no Hero Academia Illegals 2nd Season",
+      "rating": 7.46
+    },
+    {
+      "rank": 29,
+      "anilistId": 187267,
+      "tmdbId": 90937,
+      "mediaType": "tv",
+      "title": "Beastars Final Season Part 2",
+      "rating": 7.44
+    },
+    {
+      "rank": 30,
+      "anilistId": 185039,
+      "tmdbId": 278271,
+      "mediaType": "tv",
+      "title": "Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
+      "rating": 7.4
+    },
+    {
+      "rank": 31,
+      "anilistId": 185262,
+      "tmdbId": 280049,
+      "mediaType": "tv",
+      "title": "Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru",
+      "rating": 7.39
+    },
+    {
+      "rank": 32,
+      "anilistId": 176276,
+      "tmdbId": 139060,
+      "mediaType": "tv",
+      "title": "Mato Seihei no Slave 2",
+      "rating": 7.38
+    },
+    {
+      "rank": 33,
+      "anilistId": 207084,
+      "tmdbId": 312822,
+      "mediaType": "tv",
+      "title": "Oneechan Gokko",
+      "rating": 7.38
+    },
+    {
+      "rank": 34,
+      "anilistId": 183660,
+      "tmdbId": 275902,
+      "mediaType": "tv",
+      "title": "Kaya-chan wa Kowakunai",
+      "rating": 7.36
+    },
+    {
+      "rank": 35,
+      "anilistId": 192507,
+      "tmdbId": 287591,
+      "mediaType": "tv",
+      "title": "Uruwashi no Yoi no Tsuki",
+      "rating": 7.35
+    },
+    {
+      "rank": 36,
+      "anilistId": 187942,
+      "tmdbId": 285933,
+      "mediaType": "tv",
+      "title": "Mayonaka Heart Tune",
+      "rating": 7.33
+    },
+    {
+      "rank": 37,
+      "anilistId": 189258,
+      "tmdbId": 234776,
+      "mediaType": "tv",
+      "title": "Ao no Miburo: Serizawa Ansatsu-hen",
+      "rating": 7.24
+    },
+    {
+      "rank": 38,
+      "anilistId": 194742,
+      "tmdbId": 294280,
+      "mediaType": "tv",
+      "title": "Maou no Musume wa Yasashisugiru!!",
+      "rating": 7.2
+    },
+    {
+      "rank": 39,
+      "anilistId": 198749,
+      "tmdbId": 67063,
+      "mediaType": "tv",
+      "title": "Yi Ren Zhi Xia 6",
+      "rating": 7.16
+    },
+    {
+      "rank": 40,
+      "anilistId": 170110,
+      "tmdbId": 208493,
+      "mediaType": "tv",
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+      "rating": 7.06
+    },
+    {
+      "rank": 41,
+      "anilistId": 183270,
+      "tmdbId": 283891,
+      "mediaType": "tv",
+      "title": "Eris no Seihai",
+      "rating": 7.05
+    },
+    {
+      "rank": 42,
+      "anilistId": 191967,
+      "tmdbId": 259544,
+      "mediaType": "tv",
+      "title": "Jigoku Sensei Nube (2025) Part 2",
+      "rating": 7.05
+    },
+    {
+      "rank": 43,
+      "anilistId": 177679,
+      "tmdbId": 255064,
+      "mediaType": "tv",
+      "title": "Darwin Jihen",
+      "rating": 6.97
+    },
+    {
+      "rank": 44,
+      "anilistId": 191205,
+      "tmdbId": 288589,
+      "mediaType": "tv",
+      "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
+      "rating": 6.97
+    },
+    {
+      "rank": 45,
+      "anilistId": 184280,
+      "tmdbId": 255492,
+      "mediaType": "tv",
+      "title": "Tensui no Sakuna-hime: Kokorowa Inasaku Nisshi",
+      "rating": 6.96
+    },
+    {
+      "rank": 46,
+      "anilistId": 180746,
+      "tmdbId": 263330,
+      "mediaType": "tv",
+      "title": "Shibou Yuugi de Meshi wo Kuu.",
+      "rating": 6.95
+    },
+    {
+      "rank": 47,
+      "anilistId": 203100,
+      "tmdbId": 1589925,
+      "mediaType": "movie",
+      "title": "Himitsu no AiPri Movie: Mankai Buzzlume Live!",
+      "rating": 6.91
+    },
+    {
+      "rank": 48,
+      "anilistId": 189956,
+      "tmdbId": 1461201,
+      "mediaType": "movie",
+      "title": "Kusunoki no Bannin",
+      "rating": 6.89
+    },
+    {
+      "rank": 49,
+      "anilistId": 194028,
+      "tmdbId": 293144,
+      "mediaType": "tv",
+      "title": "Kirei ni Shitemoraemasu ka.",
+      "rating": 6.89
+    },
+    {
+      "rank": 50,
+      "anilistId": 185514,
+      "tmdbId": 284444,
+      "mediaType": "tv",
+      "title": "Champignon no Majo",
+      "rating": 6.88
+    },
+    {
+      "rank": 51,
+      "anilistId": 177132,
+      "tmdbId": 1279865,
+      "mediaType": "movie",
+      "title": "Hanarokushou ga Akeru Hi ni",
+      "rating": 6.87
+    },
+    {
+      "rank": 52,
+      "anilistId": 203148,
+      "tmdbId": 310330,
+      "mediaType": "tv",
+      "title": "Hoppe-chan: Sun Oukoku to Kuro Hoppe-dan no Himitsu",
+      "rating": 6.87
+    },
+    {
+      "rank": 53,
+      "anilistId": 187892,
+      "tmdbId": 1432547,
+      "mediaType": "movie",
+      "title": "All You Need Is Kill",
+      "rating": 6.85
+    },
+    {
+      "rank": 54,
+      "anilistId": 183661,
+      "tmdbId": 284495,
+      "mediaType": "tv",
+      "title": "Isekai no Sata wa Shachiku Shidai",
+      "rating": 6.83
+    },
+    {
+      "rank": 55,
+      "anilistId": 187264,
+      "tmdbId": 285166,
+      "mediaType": "tv",
+      "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
+      "rating": 6.83
+    },
+    {
+      "rank": 56,
+      "anilistId": 185993,
+      "tmdbId": 281161,
+      "mediaType": "tv",
+      "title": "Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru",
+      "rating": 6.81
+    },
+    {
+      "rank": 57,
+      "anilistId": 187989,
+      "tmdbId": 284432,
+      "mediaType": "tv",
+      "title": "Yuusha no Kuzu",
+      "rating": 6.8
+    },
+    {
+      "rank": 58,
+      "anilistId": 177580,
+      "tmdbId": 254492,
+      "mediaType": "tv",
+      "title": "Hanazakari no Kimitachi e",
+      "rating": 6.79
+    },
+    {
+      "rank": 59,
+      "anilistId": 163144,
+      "tmdbId": 204266,
+      "mediaType": "tv",
+      "title": "Trigun Stargaze",
+      "rating": 6.75
+    },
+    {
+      "rank": 60,
+      "anilistId": 182771,
+      "tmdbId": 274141,
+      "mediaType": "tv",
+      "title": "Odayaka Kizoku no Kyuuka no Susume.",
+      "rating": 6.75
+    },
+    {
+      "rank": 61,
+      "anilistId": 187941,
+      "tmdbId": 285291,
+      "mediaType": "tv",
+      "title": "Tensei shitara Dragon no Tamago datta",
+      "rating": 6.67
+    },
+    {
+      "rank": 62,
+      "anilistId": 186333,
+      "tmdbId": 282946,
+      "mediaType": "tv",
+      "title": "Majutsushi Kunon wa Mieteiru",
+      "rating": 6.65
+    },
+    {
+      "rank": 63,
+      "anilistId": 192261,
+      "tmdbId": 290667,
+      "mediaType": "tv",
+      "title": "29-sai Dokushin Chuuken Boukensha no Nichijou",
+      "rating": 6.61
+    },
+    {
+      "rank": 64,
+      "anilistId": 189565,
+      "tmdbId": 285743,
+      "mediaType": "tv",
+      "title": "Osananajimi to wa Love Comedy ni Naranai",
+      "rating": 6.52
+    },
+    {
+      "rank": 65,
+      "anilistId": 198374,
+      "tmdbId": 303434,
+      "mediaType": "tv",
+      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi",
+      "rating": 6.5
+    },
+    {
+      "rank": 66,
+      "anilistId": 187901,
+      "tmdbId": 286291,
+      "mediaType": "tv",
+      "title": "Dead Account",
+      "rating": 6.47
+    },
+    {
+      "rank": 67,
+      "anilistId": 189137,
+      "tmdbId": 258680,
+      "mediaType": "tv",
+      "title": "Douse, Koishite Shimaunda. 2nd Season",
+      "rating": 6.42
+    },
+    {
+      "rank": 68,
+      "anilistId": 191718,
+      "tmdbId": 285357,
+      "mediaType": "tv",
+      "title": "\"Omae Gotoki ga Maou ni Kateru to Omouna\" to Yuusha Party wo Tsuihou sareta node, Outo de Kimama ni Kurashitai",
+      "rating": 6.35
+    },
+    {
+      "rank": 69,
+      "anilistId": 195515,
+      "tmdbId": 295366,
+      "mediaType": "tv",
+      "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
+      "rating": 6.33
+    },
+    {
+      "rank": 70,
+      "anilistId": 195384,
+      "tmdbId": 1507724,
+      "mediaType": "movie",
+      "title": "Meikyuu no Shiori",
+      "rating": 6.26
+    },
+    {
+      "rank": 71,
+      "anilistId": 195518,
+      "tmdbId": 295483,
+      "mediaType": "tv",
+      "title": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru",
+      "rating": 6.15
+    },
+    {
+      "rank": 72,
+      "anilistId": 181443,
+      "tmdbId": 271609,
+      "mediaType": "tv",
+      "title": "Dark Moon: Tsuki no Saidan",
+      "rating": 6.14
+    },
+    {
+      "rank": 73,
+      "anilistId": 183984,
+      "tmdbId": 276110,
+      "mediaType": "tv",
+      "title": "Arne no Jikenbo",
+      "rating": 6.14
+    },
+    {
+      "rank": 74,
+      "anilistId": 194318,
+      "tmdbId": 293629,
+      "mediaType": "tv",
+      "title": "Yoroi Shin Den Samurai Troopers",
+      "rating": 6.1
+    },
+    {
+      "rank": 75,
+      "anilistId": 197731,
+      "tmdbId": 305163,
+      "mediaType": "tv",
+      "title": "Goumon Baito-kun no Nichijou",
+      "rating": 6.1
+    },
+    {
+      "rank": 76,
+      "anilistId": 203939,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 16",
+      "rating": 5.83
+    },
+    {
+      "rank": 77,
+      "anilistId": 199446,
+      "tmdbId": 304023,
+      "mediaType": "tv",
+      "title": "Saioshi no Gikei Mederu Tame, Nagaikishimasu!",
+      "rating": 5.55
+    },
+    {
+      "rank": 78,
+      "anilistId": 200556,
+      "tmdbId": 308142,
+      "mediaType": "tv",
+      "title": "High School! Kimengumi (2026)",
+      "rating": 5.37
+    },
+    {
+      "rank": 79,
+      "anilistId": 187062,
+      "tmdbId": 284969,
+      "mediaType": "tv",
+      "title": "Hikuidori: Ushuu Boro Tobi-gumi",
+      "rating": 5.25
+    },
+    {
+      "rank": 80,
+      "anilistId": 202419,
+      "tmdbId": 304126,
+      "mediaType": "tv",
+      "title": "Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
+      "rating": 5.25
+    },
+    {
+      "rank": 81,
+      "anilistId": 199005,
+      "tmdbId": 302233,
+      "mediaType": "tv",
+      "title": "#Kanagawa ni Sunderu Elf",
+      "rating": 4.7
+    },
+    {
+      "rank": 82,
+      "anilistId": 180894,
+      "tmdbId": 305313,
+      "mediaType": "tv",
+      "title": "Romelia Senki"
+    },
+    {
+      "rank": 83,
+      "anilistId": 206401,
+      "tmdbId": 311842,
+      "mediaType": "tv",
+      "title": "FX Senshi Kurumi-chan"
+    },
+    {
+      "rank": 84,
+      "anilistId": 211258,
+      "tmdbId": 320589,
+      "mediaType": "tv",
+      "title": "Arafou Kenja no Isekai Seikatsu Nikki"
+    },
+    {
+      "rank": 85,
+      "anilistId": 211304,
+      "tmdbId": 321505,
+      "mediaType": "tv",
+      "title": "Megane, Tokidoki, Yankee-kun"
+    },
+    {
+      "rank": 86,
+      "anilistId": 213457,
+      "tmdbId": 326247,
+      "mediaType": "tv",
+      "title": "Fool Night"
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

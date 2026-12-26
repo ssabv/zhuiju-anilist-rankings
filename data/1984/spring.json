@@ -1,0 +1,91 @@
+{
+  "year": 1984,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1426,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Part III",
+      "rating": 7.13
+    },
+    {
+      "rank": 2,
+      "anilistId": 506,
+      "tmdbId": 76472,
+      "mediaType": "tv",
+      "title": "Glass no Kamen",
+      "rating": 7.12
+    },
+    {
+      "rank": 3,
+      "anilistId": 3754,
+      "tmdbId": 43715,
+      "mediaType": "tv",
+      "title": "Tongari Boushi no Memole",
+      "rating": 6.75
+    },
+    {
+      "rank": 4,
+      "anilistId": 3081,
+      "tmdbId": 9477,
+      "mediaType": "tv",
+      "title": "Attacker You!",
+      "rating": 6.52
+    },
+    {
+      "rank": 5,
+      "anilistId": 2211,
+      "tmdbId": 47217,
+      "mediaType": "movie",
+      "title": "Jumping",
+      "rating": 6.47
+    },
+    {
+      "rank": 6,
+      "anilistId": 3020,
+      "tmdbId": 106457,
+      "mediaType": "tv",
+      "title": "Gu-Gu Ganmo",
+      "rating": 6.4
+    },
+    {
+      "rank": 7,
+      "anilistId": 4503,
+      "tmdbId": 35584,
+      "mediaType": "tv",
+      "title": "Choujikuu Kidan Southern Cross",
+      "rating": 6.19
+    },
+    {
+      "rank": 8,
+      "anilistId": 3280,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Kessen! Shichinin no Choujin tai Uchuu Nobushi",
+      "rating": 6.16
+    },
+    {
+      "rank": 9,
+      "anilistId": 5250,
+      "tmdbId": 44281,
+      "mediaType": "tv",
+      "title": "God Mazinger",
+      "rating": 6.0
+    },
+    {
+      "rank": 10,
+      "anilistId": 3723,
+      "tmdbId": 9770,
+      "mediaType": "tv",
+      "title": "Koala Boy Kokki",
+      "rating": 5.27
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "year": 1975,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1985,
+      "tmdbId": 46252,
+      "mediaType": "tv",
+      "title": "UFO Robo Grendizer",
+      "rating": 7.13
+    },
+    {
+      "rank": 2,
+      "anilistId": 2825,
+      "tmdbId": 21174,
+      "mediaType": "tv",
+      "title": "Arabian Nights: Sindbad no Bouken (TV)",
+      "rating": 6.69
+    },
+    {
+      "rank": 3,
+      "anilistId": 4198,
+      "tmdbId": 9152,
+      "mediaType": "tv",
+      "title": "Koutetsu Jeeg",
+      "rating": 6.54
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "year": 1967,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3356,
+      "tmdbId": 36450,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Sally",
+      "rating": 6.4
+    },
+    {
+      "rank": 2,
+      "anilistId": 7290,
+      "tmdbId": 56427,
+      "mediaType": "tv",
+      "title": "Cyborg 009: Kaijuu Sensou",
+      "rating": 5.79
+    },
+    {
+      "rank": 3,
+      "anilistId": 2687,
+      "tmdbId": 78071,
+      "mediaType": "tv",
+      "title": "Gokuu no Daibouken",
+      "rating": 5.58
+    },
+    {
+      "rank": 4,
+      "anilistId": 9392,
+      "tmdbId": 123365,
+      "mediaType": "movie",
+      "title": "Shounen Jack to Mahoutsukai",
+      "rating": 5.44
+    },
+    {
+      "rank": 5,
+      "anilistId": 107929,
+      "tmdbId": 388636,
+      "mediaType": "movie",
+      "title": "Kage",
+      "rating": 5.01
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,547 @@
+{
+  "year": 2006,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1535,
+      "tmdbId": 13916,
+      "mediaType": "tv",
+      "title": "Death Note",
+      "rating": 8.68
+    },
+    {
+      "rank": 2,
+      "anilistId": 1575,
+      "tmdbId": 31724,
+      "mediaType": "tv",
+      "title": "Code Geass: Hangyaku no Lelouch",
+      "rating": 8.67
+    },
+    {
+      "rank": 3,
+      "anilistId": 1519,
+      "tmdbId": 12598,
+      "mediaType": "tv",
+      "title": "Black Lagoon: The Second Barrage",
+      "rating": 8.27
+    },
+    {
+      "rank": 4,
+      "anilistId": 1559,
+      "tmdbId": 37585,
+      "mediaType": "tv",
+      "title": "Shijou Saikyou no Deshi Kenichi",
+      "rating": 8.1
+    },
+    {
+      "rank": 5,
+      "anilistId": 1530,
+      "tmdbId": 34124,
+      "mediaType": "tv",
+      "title": "Kanon (2006)",
+      "rating": 8.09
+    },
+    {
+      "rank": 6,
+      "anilistId": 1943,
+      "tmdbId": 4977,
+      "mediaType": "movie",
+      "title": "Paprika",
+      "rating": 8.0
+    },
+    {
+      "rank": 7,
+      "anilistId": 1604,
+      "tmdbId": 45857,
+      "mediaType": "tv",
+      "title": "Katekyou Hitman Reborn!",
+      "rating": 7.93
+    },
+    {
+      "rank": 8,
+      "anilistId": 1729,
+      "tmdbId": 42468,
+      "mediaType": "tv",
+      "title": "Maria-sama ga Miteru 3rd",
+      "rating": 7.91
+    },
+    {
+      "rank": 9,
+      "anilistId": 1482,
+      "tmdbId": 34141,
+      "mediaType": "tv",
+      "title": "D.Gray-man",
+      "rating": 7.9
+    },
+    {
+      "rank": 10,
+      "anilistId": 1594,
+      "tmdbId": 8974,
+      "mediaType": "tv",
+      "title": "Jigoku Shoujo Futakomori",
+      "rating": 7.84
+    },
+    {
+      "rank": 11,
+      "anilistId": 2154,
+      "tmdbId": 13754,
+      "mediaType": "movie",
+      "title": "Tekkon Kinkreet",
+      "rating": 7.75
+    },
+    {
+      "rank": 12,
+      "anilistId": 1571,
+      "tmdbId": 34809,
+      "mediaType": "tv",
+      "title": "Ghost Hunt",
+      "rating": 7.73
+    },
+    {
+      "rank": 13,
+      "anilistId": 1813,
+      "tmdbId": 34708,
+      "mediaType": "tv",
+      "title": "Genshiken OVA",
+      "rating": 7.66
+    },
+    {
+      "rank": 14,
+      "anilistId": 1719,
+      "tmdbId": 42828,
+      "mediaType": "tv",
+      "title": "Rozen Maiden: Ouvertüre",
+      "rating": 7.65
+    },
+    {
+      "rank": 15,
+      "anilistId": 1606,
+      "tmdbId": 31678,
+      "mediaType": "tv",
+      "title": "Kekkaishi",
+      "rating": 7.64
+    },
+    {
+      "rank": 16,
+      "anilistId": 1557,
+      "tmdbId": 80672,
+      "mediaType": "tv",
+      "title": "Shounen Onmyouji",
+      "rating": 7.6
+    },
+    {
+      "rank": 17,
+      "anilistId": 1562,
+      "tmdbId": 899,
+      "mediaType": "tv",
+      "title": "Yamato Nadeshiko Shichihenge♥",
+      "rating": 7.56
+    },
+    {
+      "rank": 18,
+      "anilistId": 1579,
+      "tmdbId": 42952,
+      "mediaType": "tv",
+      "title": "Kiniro no Corda: Primo Passo",
+      "rating": 7.47
+    },
+    {
+      "rank": 19,
+      "anilistId": 1686,
+      "tmdbId": 15575,
+      "mediaType": "movie",
+      "title": "Bleach Movie 1: Memories of Nobody",
+      "rating": 7.45
+    },
+    {
+      "rank": 20,
+      "anilistId": 1609,
+      "tmdbId": 42716,
+      "mediaType": "tv",
+      "title": "Mai-Otome Zwei",
+      "rating": 7.42
+    },
+    {
+      "rank": 21,
+      "anilistId": 1747,
+      "tmdbId": 60424,
+      "mediaType": "tv",
+      "title": "Freedom",
+      "rating": 7.35
+    },
+    {
+      "rank": 22,
+      "anilistId": 1536,
+      "tmdbId": 31575,
+      "mediaType": "tv",
+      "title": "Busou Renkin",
+      "rating": 7.34
+    },
+    {
+      "rank": 23,
+      "anilistId": 1212,
+      "tmdbId": 4335,
+      "mediaType": "tv",
+      "title": "Oban Star-Racers",
+      "rating": 7.31
+    },
+    {
+      "rank": 24,
+      "anilistId": 1538,
+      "tmdbId": 31712,
+      "mediaType": "tv",
+      "title": "Pumpkin Scissors",
+      "rating": 7.27
+    },
+    {
+      "rank": 25,
+      "anilistId": 1589,
+      "tmdbId": 42860,
+      "mediaType": "tv",
+      "title": "Bartender",
+      "rating": 7.23
+    },
+    {
+      "rank": 26,
+      "anilistId": 1554,
+      "tmdbId": 15060,
+      "mediaType": "tv",
+      "title": "Asatte no Houkou.",
+      "rating": 7.22
+    },
+    {
+      "rank": 27,
+      "anilistId": 1498,
+      "tmdbId": 31741,
+      "mediaType": "tv",
+      "title": "Black Blood Brothers",
+      "rating": 7.18
+    },
+    {
+      "rank": 28,
+      "anilistId": 1602,
+      "tmdbId": 31715,
+      "mediaType": "tv",
+      "title": "Soukou no Strain",
+      "rating": 7.15
+    },
+    {
+      "rank": 29,
+      "anilistId": 1546,
+      "tmdbId": 16950,
+      "mediaType": "tv",
+      "title": "Negima!?",
+      "rating": 7.13
+    },
+    {
+      "rank": 30,
+      "anilistId": 1555,
+      "tmdbId": 42872,
+      "mediaType": "tv",
+      "title": "Tokimeki Memorial: Only Love",
+      "rating": 7.13
+    },
+    {
+      "rank": 31,
+      "anilistId": 1732,
+      "tmdbId": 16950,
+      "mediaType": "tv",
+      "title": "Negima!? Natsu Special!?",
+      "rating": 7.13
+    },
+    {
+      "rank": 32,
+      "anilistId": 1588,
+      "tmdbId": 45280,
+      "mediaType": "tv",
+      "title": "Mamoru-kun ni Megami no Shukufuku wo!",
+      "rating": 7.12
+    },
+    {
+      "rank": 33,
+      "anilistId": 1619,
+      "tmdbId": 16950,
+      "mediaType": "tv",
+      "title": "Negima!? Haru Special!?",
+      "rating": 7.12
+    },
+    {
+      "rank": 34,
+      "anilistId": 1543,
+      "tmdbId": 77343,
+      "mediaType": "tv",
+      "title": "Yoake Mae yori Ruriiro na: Crescent Love",
+      "rating": 7.11
+    },
+    {
+      "rank": 35,
+      "anilistId": 1569,
+      "tmdbId": 81426,
+      "mediaType": "tv",
+      "title": "Otome wa Boku ni Koishiteru",
+      "rating": 7.08
+    },
+    {
+      "rank": 36,
+      "anilistId": 1911,
+      "tmdbId": 66931,
+      "mediaType": "tv",
+      "title": "Top wo Nerae! & Top wo Nerae 2! Gattai Movie!!",
+      "rating": 7.04
+    },
+    {
+      "rank": 37,
+      "anilistId": 1592,
+      "tmdbId": 115109,
+      "mediaType": "tv",
+      "title": "Hataraki Man",
+      "rating": 7.01
+    },
+    {
+      "rank": 38,
+      "anilistId": 1576,
+      "tmdbId": 42833,
+      "mediaType": "tv",
+      "title": "Bakumatsu Kikansetsu Irohanihoheto",
+      "rating": 6.98
+    },
+    {
+      "rank": 39,
+      "anilistId": 1568,
+      "tmdbId": 82509,
+      "mediaType": "tv",
+      "title": "Sumomomo Momomo: Chijou Saikyou no Yome",
+      "rating": 6.93
+    },
+    {
+      "rank": 40,
+      "anilistId": 1601,
+      "tmdbId": 38790,
+      "mediaType": "tv",
+      "title": "Red Garden",
+      "rating": 6.89
+    },
+    {
+      "rank": 41,
+      "anilistId": 2950,
+      "tmdbId": 20523,
+      "mediaType": "movie",
+      "title": "Doubutsu no Mori",
+      "rating": 6.85
+    },
+    {
+      "rank": 42,
+      "anilistId": 1565,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Diamond & Pearl",
+      "rating": 6.82
+    },
+    {
+      "rank": 43,
+      "anilistId": 1587,
+      "tmdbId": 44940,
+      "mediaType": "tv",
+      "title": "Tenpou Ibun: Ayakashi Ayashi",
+      "rating": 6.82
+    },
+    {
+      "rank": 44,
+      "anilistId": 1835,
+      "tmdbId": 38597,
+      "mediaType": "tv",
+      "title": "Ryuusei no Rockman",
+      "rating": 6.77
+    },
+    {
+      "rank": 45,
+      "anilistId": 3854,
+      "tmdbId": 8915,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou Monogatari: Wasurerareta Toki no Wakusei",
+      "rating": 6.77
+    },
+    {
+      "rank": 46,
+      "anilistId": 7547,
+      "tmdbId": 62072,
+      "mediaType": "movie",
+      "title": "Komadori Movie: Komaneko",
+      "rating": 6.71
+    },
+    {
+      "rank": 47,
+      "anilistId": 2717,
+      "tmdbId": 8915,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou Monogatari: Eien e no Bunkiten",
+      "rating": 6.68
+    },
+    {
+      "rank": 48,
+      "anilistId": 1581,
+      "tmdbId": 36582,
+      "mediaType": "tv",
+      "title": "Gift: Eternal Rainbow",
+      "rating": 6.67
+    },
+    {
+      "rank": 49,
+      "anilistId": 6609,
+      "tmdbId": 6782,
+      "mediaType": "tv",
+      "title": "Pucca (TV)",
+      "rating": 6.67
+    },
+    {
+      "rank": 50,
+      "anilistId": 1603,
+      "tmdbId": 77745,
+      "mediaType": "tv",
+      "title": "Super Robot Taisen OG: Divine Wars",
+      "rating": 6.6
+    },
+    {
+      "rank": 51,
+      "anilistId": 4124,
+      "tmdbId": 150434,
+      "mediaType": "movie",
+      "title": "Futari wa Precure: Splash☆Star Movie - Tick Tack Kiki Ippatsu!",
+      "rating": 6.56
+    },
+    {
+      "rank": 52,
+      "anilistId": 1882,
+      "tmdbId": 68638,
+      "mediaType": "tv",
+      "title": "Sasami: Mahou Shoujo Club 2",
+      "rating": 6.53
+    },
+    {
+      "rank": 53,
+      "anilistId": 1718,
+      "tmdbId": 42825,
+      "mediaType": "tv",
+      "title": "Winter Garden",
+      "rating": 6.52
+    },
+    {
+      "rank": 54,
+      "anilistId": 1541,
+      "tmdbId": 68203,
+      "mediaType": "tv",
+      "title": "Souten no Ken",
+      "rating": 6.5
+    },
+    {
+      "rank": 55,
+      "anilistId": 1570,
+      "tmdbId": 44519,
+      "mediaType": "tv",
+      "title": "Happiness!",
+      "rating": 6.44
+    },
+    {
+      "rank": 56,
+      "anilistId": 2606,
+      "tmdbId": 36197,
+      "mediaType": "movie",
+      "title": "Digimon Savers the Movie: Kyuukyoku Power! Burst Mode Hatsudou!!",
+      "rating": 6.4
+    },
+    {
+      "rank": 57,
+      "anilistId": 1682,
+      "tmdbId": 116737,
+      "mediaType": "tv",
+      "title": "Baldr Force Exe Resolution",
+      "rating": 6.39
+    },
+    {
+      "rank": 58,
+      "anilistId": 1703,
+      "tmdbId": 117450,
+      "mediaType": "tv",
+      "title": "Tokyo Tribe 2",
+      "rating": 6.37
+    },
+    {
+      "rank": 59,
+      "anilistId": 1583,
+      "tmdbId": 34835,
+      "mediaType": "tv",
+      "title": "009-1",
+      "rating": 6.3
+    },
+    {
+      "rank": 60,
+      "anilistId": 1600,
+      "tmdbId": 95572,
+      "mediaType": "tv",
+      "title": "Galaxy Angel Rune",
+      "rating": 6.07
+    },
+    {
+      "rank": 61,
+      "anilistId": 1591,
+      "tmdbId": 20736,
+      "mediaType": "tv",
+      "title": "Kujibiki♥Unbalance",
+      "rating": 6.06
+    },
+    {
+      "rank": 62,
+      "anilistId": 1868,
+      "tmdbId": 44897,
+      "mediaType": "tv",
+      "title": "Giniro no Olynsis: Tokito",
+      "rating": 6.04
+    },
+    {
+      "rank": 63,
+      "anilistId": 5503,
+      "tmdbId": 266610,
+      "mediaType": "movie",
+      "title": "Atagoal wa Neko no Mori",
+      "rating": 5.98
+    },
+    {
+      "rank": 64,
+      "anilistId": 3535,
+      "tmdbId": 119304,
+      "mediaType": "tv",
+      "title": "Neko Ramen",
+      "rating": 5.97
+    },
+    {
+      "rank": 65,
+      "anilistId": 1561,
+      "tmdbId": 132994,
+      "mediaType": "tv",
+      "title": "Lovedol: Lovely Idol",
+      "rating": 5.72
+    },
+    {
+      "rank": 66,
+      "anilistId": 1692,
+      "tmdbId": 78430,
+      "mediaType": "tv",
+      "title": "_Summer",
+      "rating": 5.69
+    },
+    {
+      "rank": 67,
+      "anilistId": 6721,
+      "tmdbId": 44320,
+      "mediaType": "tv",
+      "title": "Ankoku Cat",
+      "rating": 5.32
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

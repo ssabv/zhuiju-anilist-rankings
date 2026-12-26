@@ -1,0 +1,83 @@
+{
+  "year": 1982,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1279,
+      "tmdbId": 11285,
+      "mediaType": "tv",
+      "title": "Taiyou no Ko Esteban",
+      "rating": 7.53
+    },
+    {
+      "rank": 2,
+      "anilistId": 2835,
+      "tmdbId": 45289,
+      "mediaType": "tv",
+      "title": "Patalliro!",
+      "rating": 7.04
+    },
+    {
+      "rank": 3,
+      "anilistId": 3136,
+      "tmdbId": 25833,
+      "mediaType": "tv",
+      "title": "Ochamegami Monogatari: Korokoro Pollon",
+      "rating": 6.97
+    },
+    {
+      "rank": 4,
+      "anilistId": 518,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Mahou no Princess Minky Momo",
+      "rating": 6.75
+    },
+    {
+      "rank": 5,
+      "anilistId": 3609,
+      "tmdbId": 95477,
+      "mediaType": "tv",
+      "title": "Kikou Kantai Dairugger XV",
+      "rating": 6.06
+    },
+    {
+      "rank": 6,
+      "anilistId": 4853,
+      "tmdbId": 16576,
+      "mediaType": "tv",
+      "title": "Tezuka Osamu no Don Dracula",
+      "rating": 5.78
+    },
+    {
+      "rank": 7,
+      "anilistId": 10820,
+      "tmdbId": 9474,
+      "mediaType": "tv",
+      "title": "Sengoku Majin Goushougun (Movie)",
+      "rating": 5.73
+    },
+    {
+      "rank": 8,
+      "anilistId": 3969,
+      "tmdbId": 8989,
+      "mediaType": "tv",
+      "title": "Kagaku Kyuujo-tai TechnoVoyager",
+      "rating": 5.51
+    },
+    {
+      "rank": 9,
+      "anilistId": 3075,
+      "tmdbId": 21266,
+      "mediaType": "tv",
+      "title": "Tondera House no Daibouken",
+      "rating": 5.46
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

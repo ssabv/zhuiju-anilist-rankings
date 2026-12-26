@@ -1,0 +1,371 @@
+{
+  "year": 2001,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 135,
+      "tmdbId": 30982,
+      "mediaType": "tv",
+      "title": "Hikaru no Go",
+      "rating": 8.09
+    },
+    {
+      "rank": 2,
+      "anilistId": 401,
+      "tmdbId": 28136,
+      "mediaType": "tv",
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Seisou-hen",
+      "rating": 7.93
+    },
+    {
+      "rank": 3,
+      "anilistId": 22,
+      "tmdbId": 27845,
+      "mediaType": "tv",
+      "title": "Tennis no Oujisama",
+      "rating": 7.7
+    },
+    {
+      "rank": 4,
+      "anilistId": 270,
+      "tmdbId": 16830,
+      "mediaType": "tv",
+      "title": "Hellsing",
+      "rating": 7.58
+    },
+    {
+      "rank": 5,
+      "anilistId": 181,
+      "tmdbId": 8863,
+      "mediaType": "tv",
+      "title": "Vandread: The Second Stage",
+      "rating": 7.51
+    },
+    {
+      "rank": 6,
+      "anilistId": 452,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha Movie 1: Toki wo Koeru Omoi",
+      "rating": 7.45
+    },
+    {
+      "rank": 7,
+      "anilistId": 156,
+      "tmdbId": 3251,
+      "mediaType": "tv",
+      "title": "X",
+      "rating": 7.39
+    },
+    {
+      "rank": 8,
+      "anilistId": 276,
+      "tmdbId": 42722,
+      "mediaType": "tv",
+      "title": "Mahoromatic: Automatic Maiden",
+      "rating": 7.23
+    },
+    {
+      "rank": 9,
+      "anilistId": 866,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Premium",
+      "rating": 7.21
+    },
+    {
+      "rank": 10,
+      "anilistId": 1614,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa: Road to 2002",
+      "rating": 7.12
+    },
+    {
+      "rank": 11,
+      "anilistId": 831,
+      "tmdbId": 22758,
+      "mediaType": "tv",
+      "title": "Chicchana Yukitsukai Sugar",
+      "rating": 7.07
+    },
+    {
+      "rank": 12,
+      "anilistId": 1145,
+      "tmdbId": 34724,
+      "mediaType": "tv",
+      "title": "Kaze no Youjinbou",
+      "rating": 7.01
+    },
+    {
+      "rank": 13,
+      "anilistId": 246,
+      "tmdbId": 37473,
+      "mediaType": "tv",
+      "title": "Groove Adventure Rave",
+      "rating": 6.99
+    },
+    {
+      "rank": 14,
+      "anilistId": 659,
+      "tmdbId": 87785,
+      "mediaType": "movie",
+      "title": "Azumanga Daiou: Gekijou Tanpen",
+      "rating": 6.96
+    },
+    {
+      "rank": 15,
+      "anilistId": 1678,
+      "tmdbId": 69113,
+      "mediaType": "tv",
+      "title": "Cyborg 009: The Cyborg Soldier",
+      "rating": 6.95
+    },
+    {
+      "rank": 16,
+      "anilistId": 1493,
+      "tmdbId": 34857,
+      "mediaType": "tv",
+      "title": "Project ARMS: The 2nd Chapter",
+      "rating": 6.78
+    },
+    {
+      "rank": 17,
+      "anilistId": 1525,
+      "tmdbId": 295613,
+      "mediaType": "movie",
+      "title": "Pokemon Crystal: Raikou Ikazuchi no Densetsu",
+      "rating": 6.74
+    },
+    {
+      "rank": 18,
+      "anilistId": 580,
+      "tmdbId": 94965,
+      "mediaType": "tv",
+      "title": "Kogepan",
+      "rating": 6.57
+    },
+    {
+      "rank": 19,
+      "anilistId": 6975,
+      "tmdbId": 222475,
+      "mediaType": "movie",
+      "title": "Koro no Dai Sanpo",
+      "rating": 6.56
+    },
+    {
+      "rank": 20,
+      "anilistId": 124,
+      "tmdbId": 23374,
+      "mediaType": "tv",
+      "title": "Fushigi Yuugi: Eikouden",
+      "rating": 6.51
+    },
+    {
+      "rank": 21,
+      "anilistId": 1768,
+      "tmdbId": 20101,
+      "mediaType": "tv",
+      "title": "Kikaider 01 The Animation",
+      "rating": 6.47
+    },
+    {
+      "rank": 22,
+      "anilistId": 608,
+      "tmdbId": 27885,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Katsudou Shashin",
+      "rating": 6.45
+    },
+    {
+      "rank": 23,
+      "anilistId": 1752,
+      "tmdbId": 178335,
+      "mediaType": "movie",
+      "title": "Di Gi Charat: Hoshi no Tabi",
+      "rating": 6.36
+    },
+    {
+      "rank": 24,
+      "anilistId": 799,
+      "tmdbId": 34715,
+      "mediaType": "tv",
+      "title": "Kokoro Toshokan",
+      "rating": 6.33
+    },
+    {
+      "rank": 25,
+      "anilistId": 2390,
+      "tmdbId": 14891,
+      "mediaType": "tv",
+      "title": "Hoshi no Kirby",
+      "rating": 6.33
+    },
+    {
+      "rank": 26,
+      "anilistId": 2934,
+      "tmdbId": 22719,
+      "mediaType": "tv",
+      "title": "Shiawase Sou no Okojo-san",
+      "rating": 6.32
+    },
+    {
+      "rank": 27,
+      "anilistId": 2277,
+      "tmdbId": 44659,
+      "mediaType": "tv",
+      "title": "Mahou Yuugi 2D",
+      "rating": 6.24
+    },
+    {
+      "rank": 28,
+      "anilistId": 682,
+      "tmdbId": 34859,
+      "mediaType": "tv",
+      "title": "Otogi Story Tenshi no Shippo",
+      "rating": 6.21
+    },
+    {
+      "rank": 29,
+      "anilistId": 3012,
+      "tmdbId": 45004,
+      "mediaType": "tv",
+      "title": "Gekitou! Crush Gear Turbo",
+      "rating": 6.19
+    },
+    {
+      "rank": 30,
+      "anilistId": 20858,
+      "tmdbId": 28855,
+      "mediaType": "tv",
+      "title": "Kasumin",
+      "rating": 6.13
+    },
+    {
+      "rank": 31,
+      "anilistId": 7329,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou Movie 1: Ham-Ham Land Daibouken",
+      "rating": 6.11
+    },
+    {
+      "rank": 32,
+      "anilistId": 9817,
+      "tmdbId": 73884,
+      "mediaType": "movie",
+      "title": "McDull: Gushi",
+      "rating": 6.07
+    },
+    {
+      "rank": 33,
+      "anilistId": 321,
+      "tmdbId": 34768,
+      "mediaType": "tv",
+      "title": "Najica Dengeki Sakusen",
+      "rating": 5.93
+    },
+    {
+      "rank": 34,
+      "anilistId": 1157,
+      "tmdbId": 11316,
+      "mediaType": "tv",
+      "title": "Final Fantasy: Unlimited",
+      "rating": 5.93
+    },
+    {
+      "rank": 35,
+      "anilistId": 1664,
+      "tmdbId": 101848,
+      "mediaType": "tv",
+      "title": "Babel Nisei (2001)",
+      "rating": 5.81
+    },
+    {
+      "rank": 36,
+      "anilistId": 1156,
+      "tmdbId": 37561,
+      "mediaType": "tv",
+      "title": "I: Wish You Were Here",
+      "rating": 5.77
+    },
+    {
+      "rank": 37,
+      "anilistId": 15399,
+      "tmdbId": 1083837,
+      "mediaType": "movie",
+      "title": "The Siamese: First Mission",
+      "rating": 5.65
+    },
+    {
+      "rank": 38,
+      "anilistId": 361,
+      "tmdbId": 45271,
+      "mediaType": "tv",
+      "title": "Memories Off",
+      "rating": 5.59
+    },
+    {
+      "rank": 39,
+      "anilistId": 991,
+      "tmdbId": 43947,
+      "mediaType": "tv",
+      "title": "Usagi-chan de Cue!!",
+      "rating": 5.49
+    },
+    {
+      "rank": 40,
+      "anilistId": 3290,
+      "tmdbId": 34194,
+      "mediaType": "tv",
+      "title": "Vampiyan Kids",
+      "rating": 5.42
+    },
+    {
+      "rank": 41,
+      "anilistId": 1622,
+      "tmdbId": 44604,
+      "mediaType": "movie",
+      "title": "Kai Doh Maru",
+      "rating": 5.4
+    },
+    {
+      "rank": 42,
+      "anilistId": 2278,
+      "tmdbId": 44659,
+      "mediaType": "tv",
+      "title": "Mahou Yuugi 3D",
+      "rating": 5.3
+    },
+    {
+      "rank": 43,
+      "anilistId": 4098,
+      "tmdbId": 247089,
+      "mediaType": "movie",
+      "title": "Urarochi Diamond",
+      "rating": 4.86
+    },
+    {
+      "rank": 44,
+      "anilistId": 3104,
+      "tmdbId": 26664,
+      "mediaType": "tv",
+      "title": "Geisters: Fractions of the Earth",
+      "rating": 4.72
+    },
+    {
+      "rank": 45,
+      "anilistId": 2475,
+      "tmdbId": 116901,
+      "mediaType": "tv",
+      "title": "6 Angels",
+      "rating": 4.26
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

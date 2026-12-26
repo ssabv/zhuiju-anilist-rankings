@@ -1,0 +1,59 @@
+{
+  "year": 1980,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 930,
+      "tmdbId": 13465,
+      "mediaType": "tv",
+      "title": "Densetsu Kyojin Ideon",
+      "rating": 6.92
+    },
+    {
+      "rank": 2,
+      "anilistId": 6734,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999: Eien no Tabibito Emeraldas",
+      "rating": 6.9
+    },
+    {
+      "rank": 3,
+      "anilistId": 4614,
+      "tmdbId": 22002,
+      "mediaType": "tv",
+      "title": "Moero Arthur: Hakuba no Ouji",
+      "rating": 6.38
+    },
+    {
+      "rank": 4,
+      "anilistId": 2560,
+      "tmdbId": 30237,
+      "mediaType": "tv",
+      "title": "Terra e...",
+      "rating": 6.36
+    },
+    {
+      "rank": 5,
+      "anilistId": 4933,
+      "tmdbId": 24252,
+      "mediaType": "tv",
+      "title": "Muu no Hakugei",
+      "rating": 6.22
+    },
+    {
+      "rank": 6,
+      "anilistId": 4183,
+      "tmdbId": 8879,
+      "mediaType": "tv",
+      "title": "Uchuu Taitei God Sigma",
+      "rating": 5.74
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

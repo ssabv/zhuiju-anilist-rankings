@@ -1,0 +1,59 @@
+{
+  "year": 1973,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2253,
+      "tmdbId": 19253,
+      "mediaType": "tv",
+      "title": "Mazinger Z",
+      "rating": 6.88
+    },
+    {
+      "rank": 2,
+      "anilistId": 3758,
+      "tmdbId": 105224,
+      "mediaType": "movie",
+      "title": "Panda no Daibouken",
+      "rating": 6.0
+    },
+    {
+      "rank": 3,
+      "anilistId": 1666,
+      "tmdbId": 56024,
+      "mediaType": "tv",
+      "title": "Babel Nisei",
+      "rating": 5.93
+    },
+    {
+      "rank": 4,
+      "anilistId": 4615,
+      "tmdbId": 37597,
+      "mediaType": "tv",
+      "title": "Yama Nezumi Rocky Chuck",
+      "rating": 5.77
+    },
+    {
+      "rank": 5,
+      "anilistId": 307,
+      "tmdbId": 13213,
+      "mediaType": "tv",
+      "title": "Kerokko Demetan",
+      "rating": 5.61
+    },
+    {
+      "rank": 6,
+      "anilistId": 7258,
+      "tmdbId": 238143,
+      "mediaType": "movie",
+      "title": "Tabi",
+      "rating": 5.14
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

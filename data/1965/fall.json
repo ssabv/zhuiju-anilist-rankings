@@ -1,0 +1,27 @@
+{
+  "year": 1965,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1572,
+      "tmdbId": 8853,
+      "mediaType": "tv",
+      "title": "Jungle Taitei",
+      "rating": 6.27
+    },
+    {
+      "rank": 2,
+      "anilistId": 1989,
+      "tmdbId": 85792,
+      "mediaType": "movie",
+      "title": "Shizuku",
+      "rating": 5.5
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

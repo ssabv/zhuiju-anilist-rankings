@@ -1,0 +1,203 @@
+{
+  "year": 1997,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 164,
+      "tmdbId": 128,
+      "mediaType": "movie",
+      "title": "Mononoke Hime",
+      "rating": 8.61
+    },
+    {
+      "rank": 2,
+      "anilistId": 32,
+      "tmdbId": 890,
+      "mediaType": "tv",
+      "title": "Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni",
+      "rating": 8.33
+    },
+    {
+      "rank": 3,
+      "anilistId": 1439,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Walther P38",
+      "rating": 7.36
+    },
+    {
+      "rank": 4,
+      "anilistId": 868,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Great",
+      "rating": 7.3
+    },
+    {
+      "rank": 5,
+      "anilistId": 238,
+      "tmdbId": 42692,
+      "mediaType": "tv",
+      "title": "Rekka no Honoo",
+      "rating": 7.13
+    },
+    {
+      "rank": 6,
+      "anilistId": 1101,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! Manatsu no Eve",
+      "rating": 7.13
+    },
+    {
+      "rank": 7,
+      "anilistId": 2264,
+      "tmdbId": 8853,
+      "mediaType": "tv",
+      "title": "Jungle Taitei Movie (1997)",
+      "rating": 6.91
+    },
+    {
+      "rank": 8,
+      "anilistId": 1736,
+      "tmdbId": 30386,
+      "mediaType": "tv",
+      "title": "B'T X Neo",
+      "rating": 6.86
+    },
+    {
+      "rank": 9,
+      "anilistId": 1954,
+      "tmdbId": 34158,
+      "mediaType": "tv",
+      "title": "Rayearth",
+      "rating": 6.83
+    },
+    {
+      "rank": 10,
+      "anilistId": 8092,
+      "tmdbId": 491356,
+      "mediaType": "movie",
+      "title": "Bakumatsu no Spasibo",
+      "rating": 6.52
+    },
+    {
+      "rank": 11,
+      "anilistId": 2915,
+      "tmdbId": 155607,
+      "mediaType": "movie",
+      "title": "Chikyuu ga Ugoita Hi",
+      "rating": 6.46
+    },
+    {
+      "rank": 12,
+      "anilistId": 1671,
+      "tmdbId": 121320,
+      "mediaType": "tv",
+      "title": "Soreyuke! Uchuu Senkan Yamamoto Youko II",
+      "rating": 6.38
+    },
+    {
+      "rank": 13,
+      "anilistId": 315,
+      "tmdbId": 44424,
+      "mediaType": "movie",
+      "title": "Xiao Qian",
+      "rating": 6.24
+    },
+    {
+      "rank": 14,
+      "anilistId": 8157,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou: Youkai Tokkyuu! Maboroshi no Kisha",
+      "rating": 6.11
+    },
+    {
+      "rank": 15,
+      "anilistId": 6496,
+      "tmdbId": 36001,
+      "mediaType": "tv",
+      "title": "Cutie Honey F Movie",
+      "rating": 6.07
+    },
+    {
+      "rank": 16,
+      "anilistId": 2280,
+      "tmdbId": 9644,
+      "mediaType": "tv",
+      "title": "Hare Tokidoki Buta (TV)",
+      "rating": 5.94
+    },
+    {
+      "rank": 17,
+      "anilistId": 9878,
+      "tmdbId": 741453,
+      "mediaType": "movie",
+      "title": "Licca-chan to Yamaneko Hoshi no Tabi",
+      "rating": 5.92
+    },
+    {
+      "rank": 18,
+      "anilistId": 3968,
+      "tmdbId": 45153,
+      "mediaType": "tv",
+      "title": "Ryuuki Denshou",
+      "rating": 5.91
+    },
+    {
+      "rank": 19,
+      "anilistId": 1644,
+      "tmdbId": 129509,
+      "mediaType": "tv",
+      "title": "Princess Rouge",
+      "rating": 5.66
+    },
+    {
+      "rank": 20,
+      "anilistId": 6593,
+      "tmdbId": 92113,
+      "mediaType": "movie",
+      "title": "Elmer no Bouken: My Father's Dragon",
+      "rating": 5.59
+    },
+    {
+      "rank": 21,
+      "anilistId": 1992,
+      "tmdbId": 44059,
+      "mediaType": "tv",
+      "title": "Chou Kousoku Gran Doll",
+      "rating": 5.57
+    },
+    {
+      "rank": 22,
+      "anilistId": 101178,
+      "tmdbId": 44605,
+      "mediaType": "tv",
+      "title": "Dennou Sentai Voogie's★Angel",
+      "rating": 5.48
+    },
+    {
+      "rank": 23,
+      "anilistId": 9446,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Niji no Pyramid",
+      "rating": 5.46
+    },
+    {
+      "rank": 24,
+      "anilistId": 121822,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Bokura wa Hero",
+      "rating": 5.45
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

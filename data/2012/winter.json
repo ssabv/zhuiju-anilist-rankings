@@ -1,0 +1,443 @@
+{
+  "year": 2012,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 11665,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Natsume Yuujinchou Shi",
+      "rating": 8.49
+    },
+    {
+      "rank": 2,
+      "anilistId": 11597,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Nisemonogatari",
+      "rating": 8.12
+    },
+    {
+      "rank": 3,
+      "anilistId": 11843,
+      "tmdbId": 45859,
+      "mediaType": "tv",
+      "title": "Danshi Koukousei no Nichijou",
+      "rating": 8.08
+    },
+    {
+      "rank": 4,
+      "anilistId": 11813,
+      "tmdbId": 37585,
+      "mediaType": "tv",
+      "title": "Shijou Saikyou no Deshi Kenichi OVA",
+      "rating": 7.8
+    },
+    {
+      "rank": 5,
+      "anilistId": 11111,
+      "tmdbId": 42589,
+      "mediaType": "tv",
+      "title": "Another",
+      "rating": 7.59
+    },
+    {
+      "rank": 6,
+      "anilistId": 9751,
+      "tmdbId": 35464,
+      "mediaType": "tv",
+      "title": "Strike Witches Movie",
+      "rating": 7.58
+    },
+    {
+      "rank": 7,
+      "anilistId": 11319,
+      "tmdbId": 35753,
+      "mediaType": "tv",
+      "title": "Zero no Tsukaima F",
+      "rating": 7.48
+    },
+    {
+      "rank": 8,
+      "anilistId": 11371,
+      "tmdbId": 67249,
+      "mediaType": "tv",
+      "title": "Shin Tennis no Oujisama",
+      "rating": 7.45
+    },
+    {
+      "rank": 9,
+      "anilistId": 11433,
+      "tmdbId": 42499,
+      "mediaType": "tv",
+      "title": "Ano Natsu de Matteru",
+      "rating": 7.45
+    },
+    {
+      "rank": 10,
+      "anilistId": 11617,
+      "tmdbId": 45950,
+      "mediaType": "tv",
+      "title": "High School DxD",
+      "rating": 7.41
+    },
+    {
+      "rank": 11,
+      "anilistId": 11013,
+      "tmdbId": 45282,
+      "mediaType": "tv",
+      "title": "Inu x Boku SS",
+      "rating": 7.39
+    },
+    {
+      "rank": 12,
+      "anilistId": 11235,
+      "tmdbId": 52083,
+      "mediaType": "tv",
+      "title": "Amagami SS+ Plus",
+      "rating": 7.39
+    },
+    {
+      "rank": 13,
+      "anilistId": 12021,
+      "tmdbId": 45255,
+      "mediaType": "tv",
+      "title": "Poyopoyo Kansatsu Nikki",
+      "rating": 7.35
+    },
+    {
+      "rank": 14,
+      "anilistId": 11179,
+      "tmdbId": 46183,
+      "mediaType": "tv",
+      "title": "Papa no Iukoto wo Kikinasai!",
+      "rating": 7.3
+    },
+    {
+      "rank": 15,
+      "anilistId": 8917,
+      "tmdbId": 42501,
+      "mediaType": "tv",
+      "title": "Mouretsu Pirates",
+      "rating": 7.19
+    },
+    {
+      "rank": 16,
+      "anilistId": 11053,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 32: Nobita to Kiseki no Shima - Animal Adventure",
+      "rating": 7.17
+    },
+    {
+      "rank": 17,
+      "anilistId": 11313,
+      "tmdbId": 70228,
+      "mediaType": "tv",
+      "title": "Kimi no Iru Machi: Tasogare Kousaten",
+      "rating": 7.16
+    },
+    {
+      "rank": 18,
+      "anilistId": 11339,
+      "tmdbId": 69189,
+      "mediaType": "tv",
+      "title": "A-Channel+smile",
+      "rating": 7.14
+    },
+    {
+      "rank": 19,
+      "anilistId": 11341,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Tantei Opera Milky Holmes Dai 2 Maku",
+      "rating": 7.14
+    },
+    {
+      "rank": 20,
+      "anilistId": 10447,
+      "tmdbId": 8872,
+      "mediaType": "tv",
+      "title": "Aquarion Evol",
+      "rating": 7.09
+    },
+    {
+      "rank": 21,
+      "anilistId": 12221,
+      "tmdbId": 45801,
+      "mediaType": "tv",
+      "title": "Precure All Stars Movie New Stage: Mirai no Tomodachi",
+      "rating": 7.09
+    },
+    {
+      "rank": 22,
+      "anilistId": 11375,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//The Movie: Sekai no Mukou ni",
+      "rating": 7.07
+    },
+    {
+      "rank": 23,
+      "anilistId": 11697,
+      "tmdbId": 45186,
+      "mediaType": "tv",
+      "title": "Area no Kishi",
+      "rating": 7.02
+    },
+    {
+      "rank": 24,
+      "anilistId": 12191,
+      "tmdbId": 45801,
+      "mediaType": "tv",
+      "title": "Smile Precure!",
+      "rating": 6.99
+    },
+    {
+      "rank": 25,
+      "anilistId": 11227,
+      "tmdbId": 42972,
+      "mediaType": "tv",
+      "title": "Rinne no Lagrange",
+      "rating": 6.98
+    },
+    {
+      "rank": 26,
+      "anilistId": 11751,
+      "tmdbId": 63322,
+      "mediaType": "tv",
+      "title": "Senki Zesshou Symphogear",
+      "rating": 6.94
+    },
+    {
+      "rank": 27,
+      "anilistId": 10690,
+      "tmdbId": 126710,
+      "mediaType": "movie",
+      "title": "Magic Tree House",
+      "rating": 6.93
+    },
+    {
+      "rank": 28,
+      "anilistId": 12321,
+      "tmdbId": 74956,
+      "mediaType": "tv",
+      "title": "Thermae Romae",
+      "rating": 6.93
+    },
+    {
+      "rank": 29,
+      "anilistId": 12637,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Mogyutto \"Love\" de Sekkinchuu!",
+      "rating": 6.82
+    },
+    {
+      "rank": 30,
+      "anilistId": 12651,
+      "tmdbId": 38812,
+      "mediaType": "tv",
+      "title": "Danball Senki W",
+      "rating": 6.8
+    },
+    {
+      "rank": 31,
+      "anilistId": 11285,
+      "tmdbId": 43079,
+      "mediaType": "tv",
+      "title": "Black★Rock Shooter (TV)",
+      "rating": 6.77
+    },
+    {
+      "rank": 32,
+      "anilistId": 13247,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Lupin Ikka Seizoroi",
+      "rating": 6.73
+    },
+    {
+      "rank": 33,
+      "anilistId": 11241,
+      "tmdbId": 42502,
+      "mediaType": "tv",
+      "title": "Brave 10",
+      "rating": 6.69
+    },
+    {
+      "rank": 34,
+      "anilistId": 5784,
+      "tmdbId": 43927,
+      "mediaType": "tv",
+      "title": "Ai no Kusabi (2012)",
+      "rating": 6.66
+    },
+    {
+      "rank": 35,
+      "anilistId": 11079,
+      "tmdbId": 73598,
+      "mediaType": "tv",
+      "title": "Kill Me Baby",
+      "rating": 6.66
+    },
+    {
+      "rank": 36,
+      "anilistId": 11209,
+      "tmdbId": 60732,
+      "mediaType": "tv",
+      "title": "Maken-Ki! OVA",
+      "rating": 6.58
+    },
+    {
+      "rank": 37,
+      "anilistId": 13253,
+      "tmdbId": 178618,
+      "mediaType": "movie",
+      "title": "Blossom",
+      "rating": 6.54
+    },
+    {
+      "rank": 38,
+      "anilistId": 11491,
+      "tmdbId": 52873,
+      "mediaType": "tv",
+      "title": "Recorder to Randoseru Do♪",
+      "rating": 6.52
+    },
+    {
+      "rank": 39,
+      "anilistId": 10936,
+      "tmdbId": 56352,
+      "mediaType": "tv",
+      "title": "Nekogami Yaoyorozu: Ohanami Ghostbusters",
+      "rating": 6.51
+    },
+    {
+      "rank": 40,
+      "anilistId": 11635,
+      "tmdbId": 411712,
+      "mediaType": "movie",
+      "title": "Sacred Seven: Shirogane no Tsubasa",
+      "rating": 6.43
+    },
+    {
+      "rank": 41,
+      "anilistId": 12437,
+      "tmdbId": 358682,
+      "mediaType": "movie",
+      "title": "Yuri Seijin Naoko-san (2012)",
+      "rating": 6.3
+    },
+    {
+      "rank": 42,
+      "anilistId": 13563,
+      "tmdbId": 132756,
+      "mediaType": "tv",
+      "title": "The Four Seasons",
+      "rating": 6.3
+    },
+    {
+      "rank": 43,
+      "anilistId": 11773,
+      "tmdbId": 27438,
+      "mediaType": "tv",
+      "title": "To Heart 2: Dungeon Travelers",
+      "rating": 6.26
+    },
+    {
+      "rank": 44,
+      "anilistId": 13175,
+      "tmdbId": 161688,
+      "mediaType": "movie",
+      "title": "Shiranpuri (Special)",
+      "rating": 6.26
+    },
+    {
+      "rank": 45,
+      "anilistId": 15453,
+      "tmdbId": 35447,
+      "mediaType": "tv",
+      "title": "Shinryaku! Ika Musume: Kore ga Umi e no Ai Jana-ika!",
+      "rating": 6.23
+    },
+    {
+      "rank": 46,
+      "anilistId": 9523,
+      "tmdbId": 409382,
+      "mediaType": "movie",
+      "title": "Minori Scramble!",
+      "rating": 6.16
+    },
+    {
+      "rank": 47,
+      "anilistId": 12699,
+      "tmdbId": 201394,
+      "mediaType": "tv",
+      "title": "Tales of Gekijou",
+      "rating": 6.11
+    },
+    {
+      "rank": 48,
+      "anilistId": 11769,
+      "tmdbId": 73395,
+      "mediaType": "tv",
+      "title": "Gokujo.: Gokurakuin Joshikou Ryou Monogatari",
+      "rating": 6.08
+    },
+    {
+      "rank": 49,
+      "anilistId": 11705,
+      "tmdbId": 103173,
+      "mediaType": "movie",
+      "title": "Dragon Age: Blood Mage no Seisen",
+      "rating": 5.97
+    },
+    {
+      "rank": 50,
+      "anilistId": 11005,
+      "tmdbId": 44883,
+      "mediaType": "tv",
+      "title": "Holy Knight",
+      "rating": 5.84
+    },
+    {
+      "rank": 51,
+      "anilistId": 12237,
+      "tmdbId": 51874,
+      "mediaType": "tv",
+      "title": "Koi-ken!: Watashitachi Anime ni Nacchatta!",
+      "rating": 5.63
+    },
+    {
+      "rank": 52,
+      "anilistId": 12907,
+      "tmdbId": 35678,
+      "mediaType": "tv",
+      "title": "Sekiei Ayakashi Mangatan",
+      "rating": 5.61
+    },
+    {
+      "rank": 53,
+      "anilistId": 20561,
+      "tmdbId": 45209,
+      "mediaType": "tv",
+      "title": "Uchuu Kyoudai: Apo's Dream",
+      "rating": 5.37
+    },
+    {
+      "rank": 54,
+      "anilistId": 18491,
+      "tmdbId": 197511,
+      "mediaType": "movie",
+      "title": "Xi Yangyang Yu Hui Tailang: Kaixin Chuang Long Nian",
+      "rating": 4.88
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

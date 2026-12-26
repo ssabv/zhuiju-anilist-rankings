@@ -1,0 +1,195 @@
+{
+  "year": 1987,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2227,
+      "tmdbId": 44666,
+      "mediaType": "tv",
+      "title": "Lady Lady!!",
+      "rating": 7.28
+    },
+    {
+      "rank": 2,
+      "anilistId": 1432,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Fuuma Ichizoku no Inbou",
+      "rating": 7.27
+    },
+    {
+      "rank": 3,
+      "anilistId": 4200,
+      "tmdbId": 9161,
+      "mediaType": "tv",
+      "title": "Dirty Pair OVA",
+      "rating": 7.1
+    },
+    {
+      "rank": 4,
+      "anilistId": 2354,
+      "tmdbId": 68586,
+      "mediaType": "tv",
+      "title": "Devilman: Tanjou-hen",
+      "rating": 7.04
+    },
+    {
+      "rank": 5,
+      "anilistId": 4060,
+      "tmdbId": 9892,
+      "mediaType": "tv",
+      "title": "Grimm Meisaku Gekijou",
+      "rating": 7.0
+    },
+    {
+      "rank": 6,
+      "anilistId": 2998,
+      "tmdbId": 23674,
+      "mediaType": "tv",
+      "title": "Hi no Tori: Uchuu-hen",
+      "rating": 6.97
+    },
+    {
+      "rank": 7,
+      "anilistId": 3437,
+      "tmdbId": 34131,
+      "mediaType": "tv",
+      "title": "Mister Ajikko",
+      "rating": 6.91
+    },
+    {
+      "rank": 8,
+      "anilistId": 2333,
+      "tmdbId": 20784,
+      "mediaType": "tv",
+      "title": "Anime Sanjuushi",
+      "rating": 6.66
+    },
+    {
+      "rank": 9,
+      "anilistId": 1637,
+      "tmdbId": 44454,
+      "mediaType": "movie",
+      "title": "Kaze to Ki no Uta Sanctus: Sei Naru Kana",
+      "rating": 6.4
+    },
+    {
+      "rank": 10,
+      "anilistId": 3488,
+      "tmdbId": 34116,
+      "mediaType": "tv",
+      "title": "Genji Monogatari",
+      "rating": 6.26
+    },
+    {
+      "rank": 11,
+      "anilistId": 3909,
+      "tmdbId": 19343,
+      "mediaType": "tv",
+      "title": "Bikkuriman",
+      "rating": 6.21
+    },
+    {
+      "rank": 12,
+      "anilistId": 2456,
+      "tmdbId": 85793,
+      "mediaType": "movie",
+      "title": "Mori no Densetsu",
+      "rating": 6.17
+    },
+    {
+      "rank": 13,
+      "anilistId": 1452,
+      "tmdbId": 335084,
+      "mediaType": "movie",
+      "title": "The Samurai",
+      "rating": 6.09
+    },
+    {
+      "rank": 14,
+      "anilistId": 2461,
+      "tmdbId": 62961,
+      "mediaType": "movie",
+      "title": "Metal Skin Panic MADOX-01",
+      "rating": 6.01
+    },
+    {
+      "rank": 15,
+      "anilistId": 2103,
+      "tmdbId": 335173,
+      "mediaType": "movie",
+      "title": "TO-Y",
+      "rating": 5.98
+    },
+    {
+      "rank": 16,
+      "anilistId": 3889,
+      "tmdbId": 60933,
+      "mediaType": "movie",
+      "title": "Junk Boy",
+      "rating": 5.89
+    },
+    {
+      "rank": 17,
+      "anilistId": 4210,
+      "tmdbId": 76740,
+      "mediaType": "movie",
+      "title": "Gokiburi-tachi no Tasogare",
+      "rating": 5.86
+    },
+    {
+      "rank": 18,
+      "anilistId": 1973,
+      "tmdbId": 171942,
+      "mediaType": "movie",
+      "title": "X Densha de Ikou",
+      "rating": 5.81
+    },
+    {
+      "rank": 19,
+      "anilistId": 4058,
+      "tmdbId": 167947,
+      "mediaType": "movie",
+      "title": "Makyou Gaiden Le Deus",
+      "rating": 5.64
+    },
+    {
+      "rank": 20,
+      "anilistId": 3625,
+      "tmdbId": 56609,
+      "mediaType": "movie",
+      "title": "Battle Royal High School",
+      "rating": 5.6
+    },
+    {
+      "rank": 21,
+      "anilistId": 2482,
+      "tmdbId": 166696,
+      "mediaType": "movie",
+      "title": "Good Morning Althea",
+      "rating": 5.59
+    },
+    {
+      "rank": 22,
+      "anilistId": 3205,
+      "tmdbId": 68928,
+      "mediaType": "tv",
+      "title": "Cream Lemon: Lemon Angel",
+      "rating": 5.43
+    },
+    {
+      "rank": 23,
+      "anilistId": 9239,
+      "tmdbId": 394410,
+      "mediaType": "movie",
+      "title": "Scoopers",
+      "rating": 5.4
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

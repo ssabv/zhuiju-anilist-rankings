@@ -1,0 +1,595 @@
+{
+  "year": 2014,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20751,
+      "tmdbId": 26867,
+      "mediaType": "tv",
+      "title": "Mushishi Zoku Shou 2nd Season",
+      "rating": 8.6
+    },
+    {
+      "rank": 2,
+      "anilistId": 20665,
+      "tmdbId": 61663,
+      "mediaType": "tv",
+      "title": "Shigatsu wa Kimi no Uso",
+      "rating": 8.53
+    },
+    {
+      "rank": 3,
+      "anilistId": 20623,
+      "tmdbId": 61459,
+      "mediaType": "tv",
+      "title": "Kiseijuu: Sei no Kakuritsu",
+      "rating": 8.34
+    },
+    {
+      "rank": 4,
+      "anilistId": 19603,
+      "tmdbId": 61415,
+      "mediaType": "tv",
+      "title": "Fate/stay night: Unlimited Blade Works",
+      "rating": 8.22
+    },
+    {
+      "rank": 5,
+      "anilistId": 20812,
+      "tmdbId": 64492,
+      "mediaType": "tv",
+      "title": "Shirobako",
+      "rating": 8.15
+    },
+    {
+      "rank": 6,
+      "anilistId": 20900,
+      "tmdbId": 62602,
+      "mediaType": "tv",
+      "title": "Blue Spring Ride: Page.13",
+      "rating": 8.08
+    },
+    {
+      "rank": 7,
+      "anilistId": 20770,
+      "tmdbId": 61461,
+      "mediaType": "tv",
+      "title": "Akatsuki no Yona",
+      "rating": 8.03
+    },
+    {
+      "rank": 8,
+      "anilistId": 20918,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Tsukimonogatari",
+      "rating": 8.03
+    },
+    {
+      "rank": 9,
+      "anilistId": 20723,
+      "tmdbId": 61441,
+      "mediaType": "tv",
+      "title": "Yowamushi Pedal: Grande Road",
+      "rating": 7.92
+    },
+    {
+      "rank": 10,
+      "anilistId": 20789,
+      "tmdbId": 62104,
+      "mediaType": "tv",
+      "title": "Nanatsu no Taizai",
+      "rating": 7.88
+    },
+    {
+      "rank": 11,
+      "anilistId": 16870,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "The Last: Naruto the Movie",
+      "rating": 7.83
+    },
+    {
+      "rank": 12,
+      "anilistId": 20767,
+      "tmdbId": 378096,
+      "mediaType": "movie",
+      "title": "Date A Live II: Kurumi Star Festival",
+      "rating": 7.79
+    },
+    {
+      "rank": 13,
+      "anilistId": 20878,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Edogawa Conan Shissou Jiken: Shijou Saiaku no Futsukakan",
+      "rating": 7.79
+    },
+    {
+      "rank": 14,
+      "anilistId": 20640,
+      "tmdbId": 65503,
+      "mediaType": "tv",
+      "title": "Aikatsu! Movie",
+      "rating": 7.67
+    },
+    {
+      "rank": 15,
+      "anilistId": 20671,
+      "tmdbId": 60846,
+      "mediaType": "tv",
+      "title": "Log Horizon 2nd Season",
+      "rating": 7.67
+    },
+    {
+      "rank": 16,
+      "anilistId": 20690,
+      "tmdbId": 45844,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato 2199: Hoshimeguru Hakobune",
+      "rating": 7.67
+    },
+    {
+      "rank": 17,
+      "anilistId": 20790,
+      "tmdbId": 68573,
+      "mediaType": "tv",
+      "title": "Magic Kaito 1412",
+      "rating": 7.67
+    },
+    {
+      "rank": 18,
+      "anilistId": 20590,
+      "tmdbId": 61445,
+      "mediaType": "tv",
+      "title": "Shingeki no Bahamut: Genesis",
+      "rating": 7.61
+    },
+    {
+      "rank": 19,
+      "anilistId": 11135,
+      "tmdbId": 83018,
+      "mediaType": "tv",
+      "title": "Hybrid Child",
+      "rating": 7.52
+    },
+    {
+      "rank": 20,
+      "anilistId": 20602,
+      "tmdbId": 65332,
+      "mediaType": "tv",
+      "title": "Amagi Brilliant Park",
+      "rating": 7.51
+    },
+    {
+      "rank": 21,
+      "anilistId": 20513,
+      "tmdbId": 43865,
+      "mediaType": "tv",
+      "title": "Psycho-Pass 2",
+      "rating": 7.49
+    },
+    {
+      "rank": 22,
+      "anilistId": 17729,
+      "tmdbId": 61422,
+      "mediaType": "tv",
+      "title": "Grisaia no Kajitsu",
+      "rating": 7.44
+    },
+    {
+      "rank": 23,
+      "anilistId": 20861,
+      "tmdbId": 60761,
+      "mediaType": "tv",
+      "title": "Diamond no Ace OVA",
+      "rating": 7.44
+    },
+    {
+      "rank": 24,
+      "anilistId": 20947,
+      "tmdbId": 103927,
+      "mediaType": "tv",
+      "title": "Nihon Animator Mihonichi",
+      "rating": 7.44
+    },
+    {
+      "rank": 25,
+      "anilistId": 20729,
+      "tmdbId": 61628,
+      "mediaType": "tv",
+      "title": "World Trigger",
+      "rating": 7.43
+    },
+    {
+      "rank": 26,
+      "anilistId": 20941,
+      "tmdbId": 67249,
+      "mediaType": "tv",
+      "title": "Shin Tennis no Oujisama vs. Genius 10",
+      "rating": 7.41
+    },
+    {
+      "rank": 27,
+      "anilistId": 13391,
+      "tmdbId": 304023,
+      "mediaType": "movie",
+      "title": "Rakuen Tsuihou",
+      "rating": 7.39
+    },
+    {
+      "rank": 28,
+      "anilistId": 20730,
+      "tmdbId": 66991,
+      "mediaType": "tv",
+      "title": "Tales of Zestiria: Doushi no Yoake",
+      "rating": 7.36
+    },
+    {
+      "rank": 29,
+      "anilistId": 20656,
+      "tmdbId": 61432,
+      "mediaType": "tv",
+      "title": "Gugure! Kokkuri-san",
+      "rating": 7.35
+    },
+    {
+      "rank": 30,
+      "anilistId": 20728,
+      "tmdbId": 62640,
+      "mediaType": "tv",
+      "title": "Nisekoi OVA",
+      "rating": 7.35
+    },
+    {
+      "rank": 31,
+      "anilistId": 20960,
+      "tmdbId": 61534,
+      "mediaType": "tv",
+      "title": "Love Stage!!: Chotto ja Nakutte",
+      "rating": 7.35
+    },
+    {
+      "rank": 32,
+      "anilistId": 20740,
+      "tmdbId": 62568,
+      "mediaType": "tv",
+      "title": "Yamada-kun to 7-nin no Majo: Mou Hitotsu no Suzaku-sai",
+      "rating": 7.31
+    },
+    {
+      "rank": 33,
+      "anilistId": 20714,
+      "tmdbId": 60816,
+      "mediaType": "tv",
+      "title": "Selector Spread WIXOSS",
+      "rating": 7.3
+    },
+    {
+      "rank": 34,
+      "anilistId": 20800,
+      "tmdbId": 71493,
+      "mediaType": "tv",
+      "title": "Yuuki Yuuna wa Yuusha de Aru",
+      "rating": 7.3
+    },
+    {
+      "rank": 35,
+      "anilistId": 110732,
+      "tmdbId": 45844,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato 2199: Tsuioku no Koukai",
+      "rating": 7.3
+    },
+    {
+      "rank": 36,
+      "anilistId": 20806,
+      "tmdbId": 61425,
+      "mediaType": "tv",
+      "title": "Cross Ange: Tenshi to Ryuu no Rondo",
+      "rating": 7.28
+    },
+    {
+      "rank": 37,
+      "anilistId": 20650,
+      "tmdbId": 35464,
+      "mediaType": "tv",
+      "title": "Strike Witches: Operation Victory Arrow",
+      "rating": 7.27
+    },
+    {
+      "rank": 38,
+      "anilistId": 20735,
+      "tmdbId": 61433,
+      "mediaType": "tv",
+      "title": "Danna ga Nani wo Itteiru ka Wakaranai Ken",
+      "rating": 7.25
+    },
+    {
+      "rank": 39,
+      "anilistId": 20739,
+      "tmdbId": 60667,
+      "mediaType": "tv",
+      "title": "Gundam Build Fighters Try",
+      "rating": 7.25
+    },
+    {
+      "rank": 40,
+      "anilistId": 20907,
+      "tmdbId": 42509,
+      "mediaType": "tv",
+      "title": "Steins;Gate: Soumei Eichi no Cognitive Computing",
+      "rating": 7.25
+    },
+    {
+      "rank": 41,
+      "anilistId": 20719,
+      "tmdbId": 60825,
+      "mediaType": "tv",
+      "title": "Hitsugi no Chaika: Avenging Battle",
+      "rating": 7.23
+    },
+    {
+      "rank": 42,
+      "anilistId": 20952,
+      "tmdbId": 71907,
+      "mediaType": "tv",
+      "title": "Imawa no Kuni no Alice",
+      "rating": 7.2
+    },
+    {
+      "rank": 43,
+      "anilistId": 20753,
+      "tmdbId": 63453,
+      "mediaType": "tv",
+      "title": "Garo: Honoo no Kokuin",
+      "rating": 7.17
+    },
+    {
+      "rank": 44,
+      "anilistId": 20701,
+      "tmdbId": 68960,
+      "mediaType": "tv",
+      "title": "Ookami Shoujo to Kuro Ouji",
+      "rating": 7.16
+    },
+    {
+      "rank": 45,
+      "anilistId": 20809,
+      "tmdbId": 72699,
+      "mediaType": "tv",
+      "title": "Madan no Ou to Vanadis",
+      "rating": 7.15
+    },
+    {
+      "rank": 46,
+      "anilistId": 20631,
+      "tmdbId": 61460,
+      "mediaType": "tv",
+      "title": "Trinity Seven",
+      "rating": 7.12
+    },
+    {
+      "rank": 47,
+      "anilistId": 20817,
+      "tmdbId": 61742,
+      "mediaType": "tv",
+      "title": "Donten ni Warau",
+      "rating": 7.11
+    },
+    {
+      "rank": 48,
+      "anilistId": 20710,
+      "tmdbId": 61407,
+      "mediaType": "tv",
+      "title": "Denki-gai no Honya-san",
+      "rating": 7.08
+    },
+    {
+      "rank": 49,
+      "anilistId": 20646,
+      "tmdbId": 61423,
+      "mediaType": "tv",
+      "title": "Inou-Battle wa Nichijou-kei no Naka de",
+      "rating": 7.07
+    },
+    {
+      "rank": 50,
+      "anilistId": 20453,
+      "tmdbId": 61755,
+      "mediaType": "tv",
+      "title": "Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui!: Motenaishi, Nazomeite Miru",
+      "rating": 7.0
+    },
+    {
+      "rank": 51,
+      "anilistId": 20571,
+      "tmdbId": 46025,
+      "mediaType": "tv",
+      "title": "IS: Infinite Stratos 2 - World Purge-hen",
+      "rating": 6.94
+    },
+    {
+      "rank": 52,
+      "anilistId": 21587,
+      "tmdbId": 65336,
+      "mediaType": "tv",
+      "title": "3-gatsu no Lion meets Bump of Chicken",
+      "rating": 6.93
+    },
+    {
+      "rank": 53,
+      "anilistId": 21121,
+      "tmdbId": 267962,
+      "mediaType": "movie",
+      "title": "Happiness Charge Precure! Movie: Ningyou no Kuni no Ballerina",
+      "rating": 6.9
+    },
+    {
+      "rank": 54,
+      "anilistId": 20617,
+      "tmdbId": 62495,
+      "mediaType": "tv",
+      "title": "Sanzoku no Musume Ronja",
+      "rating": 6.89
+    },
+    {
+      "rank": 55,
+      "anilistId": 17827,
+      "tmdbId": 65851,
+      "mediaType": "tv",
+      "title": "Daitoshokan no Hitsujikai",
+      "rating": 6.83
+    },
+    {
+      "rank": 56,
+      "anilistId": 20720,
+      "tmdbId": 61435,
+      "mediaType": "tv",
+      "title": "Orenchi no Furo Jijou",
+      "rating": 6.8
+    },
+    {
+      "rank": 57,
+      "anilistId": 20629,
+      "tmdbId": 61398,
+      "mediaType": "tv",
+      "title": "Terra Formars",
+      "rating": 6.78
+    },
+    {
+      "rank": 58,
+      "anilistId": 20818,
+      "tmdbId": 61434,
+      "mediaType": "tv",
+      "title": "Kaitou Joker",
+      "rating": 6.71
+    },
+    {
+      "rank": 59,
+      "anilistId": 20672,
+      "tmdbId": 66716,
+      "mediaType": "tv",
+      "title": "Sora no Method",
+      "rating": 6.69
+    },
+    {
+      "rank": 60,
+      "anilistId": 20936,
+      "tmdbId": 66562,
+      "mediaType": "tv",
+      "title": "Youkai Watch Movie 1: Tanjou no Himitsu da Nyan!",
+      "rating": 6.68
+    },
+    {
+      "rank": 61,
+      "anilistId": 20591,
+      "tmdbId": 77294,
+      "mediaType": "tv",
+      "title": "Ushinawareta Mirai wo Motomete",
+      "rating": 6.64
+    },
+    {
+      "rank": 62,
+      "anilistId": 87475,
+      "tmdbId": 37584,
+      "mediaType": "tv",
+      "title": "Ikkitousen: Extravaganza Epoch",
+      "rating": 6.64
+    },
+    {
+      "rank": 63,
+      "anilistId": 20731,
+      "tmdbId": 60835,
+      "mediaType": "tv",
+      "title": "Kanojo ga Flag wo Oraretara: Christmas? Sonna Mono ga Boku ni Tsuuyou Suru to Omou no ka?",
+      "rating": 6.6
+    },
+    {
+      "rank": 64,
+      "anilistId": 20565,
+      "tmdbId": 61474,
+      "mediaType": "tv",
+      "title": "Ore, Twintail ni Narimasu.",
+      "rating": 6.49
+    },
+    {
+      "rank": 65,
+      "anilistId": 20830,
+      "tmdbId": 109227,
+      "mediaType": "tv",
+      "title": "Hi☆sCoool! SeHa Girls",
+      "rating": 6.43
+    },
+    {
+      "rank": 66,
+      "anilistId": 20813,
+      "tmdbId": 84158,
+      "mediaType": "tv",
+      "title": "Bonjour♪Koiaji Pâtisserie",
+      "rating": 6.25
+    },
+    {
+      "rank": 67,
+      "anilistId": 20816,
+      "tmdbId": 79654,
+      "mediaType": "tv",
+      "title": "Wake Up, Girl Zoo!",
+      "rating": 6.18
+    },
+    {
+      "rank": 68,
+      "anilistId": 20838,
+      "tmdbId": 100266,
+      "mediaType": "tv",
+      "title": "Tribe Cool Crew",
+      "rating": 6.18
+    },
+    {
+      "rank": 69,
+      "anilistId": 20726,
+      "tmdbId": 76645,
+      "mediaType": "tv",
+      "title": "Ai Tenchi Muyou!",
+      "rating": 6.12
+    },
+    {
+      "rank": 70,
+      "anilistId": 21834,
+      "tmdbId": 45305,
+      "mediaType": "tv",
+      "title": "Kaitou Tenshi Twin Angel: Kyunkyun☆Tokimeki Paradise!! OVA",
+      "rating": 6.04
+    },
+    {
+      "rank": 71,
+      "anilistId": 20658,
+      "tmdbId": 61414,
+      "mediaType": "tv",
+      "title": "Gundam: G no Reconguista",
+      "rating": 5.89
+    },
+    {
+      "rank": 72,
+      "anilistId": 20757,
+      "tmdbId": 61485,
+      "mediaType": "tv",
+      "title": "Girlfriend (Kari)",
+      "rating": 5.78
+    },
+    {
+      "rank": 73,
+      "anilistId": 16381,
+      "tmdbId": 321211,
+      "mediaType": "movie",
+      "title": "Santa Company",
+      "rating": 5.74
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

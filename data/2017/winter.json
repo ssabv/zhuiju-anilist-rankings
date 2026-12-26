@@ -1,0 +1,539 @@
+{
+  "year": 2017,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 97889,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama.",
+      "rating": 8.67
+    },
+    {
+      "rank": 2,
+      "anilistId": 21733,
+      "tmdbId": 66862,
+      "mediaType": "tv",
+      "title": "Shouwa Genroku Rakugo Shinjuu: Sukeroku Futatabi-hen",
+      "rating": 8.44
+    },
+    {
+      "rank": 3,
+      "anilistId": 21699,
+      "tmdbId": 65844,
+      "mediaType": "tv",
+      "title": "Kono Subarashii Sekai ni Shukufuku wo! 2",
+      "rating": 8.19
+    },
+    {
+      "rank": 4,
+      "anilistId": 21425,
+      "tmdbId": 50712,
+      "mediaType": "tv",
+      "title": "Kuroshitsuji Movie: Book of the Atlantic",
+      "rating": 8.1
+    },
+    {
+      "rank": 5,
+      "anilistId": 21613,
+      "tmdbId": 69346,
+      "mediaType": "tv",
+      "title": "Youjo Senki",
+      "rating": 8.06
+    },
+    {
+      "rank": 6,
+      "anilistId": 21776,
+      "tmdbId": 69291,
+      "mediaType": "tv",
+      "title": "Kobayashi-san Chi no Maid Dragon",
+      "rating": 8.01
+    },
+    {
+      "rank": 7,
+      "anilistId": 21377,
+      "tmdbId": 428707,
+      "mediaType": "movie",
+      "title": "Kuroko no Basket Movie 4: Last Game",
+      "rating": 7.92
+    },
+    {
+      "rank": 8,
+      "anilistId": 21858,
+      "tmdbId": 69293,
+      "mediaType": "tv",
+      "title": "Little Witch Academia (TV)",
+      "rating": 7.88
+    },
+    {
+      "rank": 9,
+      "anilistId": 97619,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin the IIIrd: Chikemuri no Ishikawa Goemon",
+      "rating": 7.81
+    },
+    {
+      "rank": 10,
+      "anilistId": 21403,
+      "tmdbId": 413594,
+      "mediaType": "movie",
+      "title": "Sword Art Online Movie: Ordinal Scale",
+      "rating": 7.78
+    },
+    {
+      "rank": 11,
+      "anilistId": 98873,
+      "tmdbId": 64196,
+      "mediaType": "tv",
+      "title": "Overlord Movie 1: Fushisha no Ou",
+      "rating": 7.68
+    },
+    {
+      "rank": 12,
+      "anilistId": 21730,
+      "tmdbId": 45844,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato 2202: Ai no Senshi-tachi",
+      "rating": 7.67
+    },
+    {
+      "rank": 13,
+      "anilistId": 97592,
+      "tmdbId": 69282,
+      "mediaType": "tv",
+      "title": "Demi-chan wa Kataritai",
+      "rating": 7.67
+    },
+    {
+      "rank": 14,
+      "anilistId": 21407,
+      "tmdbId": 61441,
+      "mediaType": "tv",
+      "title": "Yowamushi Pedal: New Generation",
+      "rating": 7.63
+    },
+    {
+      "rank": 15,
+      "anilistId": 100484,
+      "tmdbId": 67345,
+      "mediaType": "tv",
+      "title": "Thunderbolt Fantasy Movie: The Sword of Life and Death",
+      "rating": 7.63
+    },
+    {
+      "rank": 16,
+      "anilistId": 21823,
+      "tmdbId": 69225,
+      "mediaType": "tv",
+      "title": "ACCA: 13-ku Kansatsu-ka",
+      "rating": 7.53
+    },
+    {
+      "rank": 17,
+      "anilistId": 21861,
+      "tmdbId": 38464,
+      "mediaType": "tv",
+      "title": "Ao no Exorcist: Kyoto Fujouou-hen",
+      "rating": 7.51
+    },
+    {
+      "rank": 18,
+      "anilistId": 21878,
+      "tmdbId": 69285,
+      "mediaType": "tv",
+      "title": "Gabriel DropOut",
+      "rating": 7.5
+    },
+    {
+      "rank": 19,
+      "anilistId": 97875,
+      "tmdbId": 68115,
+      "mediaType": "tv",
+      "title": "Nanbaka 2",
+      "rating": 7.44
+    },
+    {
+      "rank": 20,
+      "anilistId": 87539,
+      "tmdbId": 70468,
+      "mediaType": "tv",
+      "title": "Ryuu no Haisha",
+      "rating": 7.43
+    },
+    {
+      "rank": 21,
+      "anilistId": 97645,
+      "tmdbId": 66991,
+      "mediaType": "tv",
+      "title": "Tales of Zestiria the Cross 2nd Season",
+      "rating": 7.4
+    },
+    {
+      "rank": 22,
+      "anilistId": 98344,
+      "tmdbId": 52890,
+      "mediaType": "tv",
+      "title": "Yuyushiki: Komarasetari, Komarasaretari",
+      "rating": 7.3
+    },
+    {
+      "rank": 23,
+      "anilistId": 98642,
+      "tmdbId": 66104,
+      "mediaType": "tv",
+      "title": "Super Lovers OVA",
+      "rating": 7.25
+    },
+    {
+      "rank": 24,
+      "anilistId": 101843,
+      "tmdbId": 105075,
+      "mediaType": "tv",
+      "title": "Feng Ling Yu Xiu",
+      "rating": 7.25
+    },
+    {
+      "rank": 25,
+      "anilistId": 21836,
+      "tmdbId": 66104,
+      "mediaType": "tv",
+      "title": "Super Lovers 2",
+      "rating": 7.23
+    },
+    {
+      "rank": 26,
+      "anilistId": 98059,
+      "tmdbId": 69289,
+      "mediaType": "tv",
+      "title": "Kirakira☆Precure A La Mode",
+      "rating": 7.22
+    },
+    {
+      "rank": 27,
+      "anilistId": 97590,
+      "tmdbId": 70943,
+      "mediaType": "tv",
+      "title": "Onihei",
+      "rating": 7.21
+    },
+    {
+      "rank": 28,
+      "anilistId": 21701,
+      "tmdbId": 69292,
+      "mediaType": "tv",
+      "title": "Kuzu no Honkai",
+      "rating": 7.19
+    },
+    {
+      "rank": 29,
+      "anilistId": 87496,
+      "tmdbId": 69288,
+      "mediaType": "tv",
+      "title": "Kemono Friends",
+      "rating": 7.19
+    },
+    {
+      "rank": 30,
+      "anilistId": 21874,
+      "tmdbId": 428292,
+      "mediaType": "movie",
+      "title": "Trinity Seven Movie 1: Eternity Library to Alchemic Girl",
+      "rating": 7.18
+    },
+    {
+      "rank": 31,
+      "anilistId": 97853,
+      "tmdbId": 64809,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam Thunderbolt 2nd Season",
+      "rating": 7.18
+    },
+    {
+      "rank": 32,
+      "anilistId": 97667,
+      "tmdbId": 66105,
+      "mediaType": "tv",
+      "title": "High School Fleet OVA",
+      "rating": 7.15
+    },
+    {
+      "rank": 33,
+      "anilistId": 20919,
+      "tmdbId": 357407,
+      "mediaType": "movie",
+      "title": "Gyakusatsu Kikan",
+      "rating": 7.13
+    },
+    {
+      "rank": 34,
+      "anilistId": 87526,
+      "tmdbId": 66504,
+      "mediaType": "tv",
+      "title": "Oshiete! Galko-chan: Natsuyasumi tte Hontou desu ka?",
+      "rating": 7.09
+    },
+    {
+      "rank": 35,
+      "anilistId": 21696,
+      "tmdbId": 69345,
+      "mediaType": "tv",
+      "title": "Urara Meirochou",
+      "rating": 7.06
+    },
+    {
+      "rank": 36,
+      "anilistId": 97665,
+      "tmdbId": 66101,
+      "mediaType": "tv",
+      "title": "Rewrite 2nd Season",
+      "rating": 7.05
+    },
+    {
+      "rank": 37,
+      "anilistId": 98153,
+      "tmdbId": 49471,
+      "mediaType": "tv",
+      "title": "Super Danganronpa 2.5: Komaeda Nagito to Sekai no Hakaisha",
+      "rating": 7.03
+    },
+    {
+      "rank": 38,
+      "anilistId": 21788,
+      "tmdbId": 428288,
+      "mediaType": "movie",
+      "title": "Hirune Hime: Shiranai Watashi no Monogatari",
+      "rating": 7.02
+    },
+    {
+      "rank": 39,
+      "anilistId": 87435,
+      "tmdbId": 69236,
+      "mediaType": "tv",
+      "title": "BanG Dream!",
+      "rating": 7.01
+    },
+    {
+      "rank": 40,
+      "anilistId": 21744,
+      "tmdbId": 65206,
+      "mediaType": "tv",
+      "title": "Reikenzan: Eichi e no Shikaku",
+      "rating": 6.96
+    },
+    {
+      "rank": 41,
+      "anilistId": 97607,
+      "tmdbId": 66979,
+      "mediaType": "tv",
+      "title": "Days OVA",
+      "rating": 6.92
+    },
+    {
+      "rank": 42,
+      "anilistId": 99642,
+      "tmdbId": 432128,
+      "mediaType": "movie",
+      "title": "Precure Dream Stars! Movie",
+      "rating": 6.92
+    },
+    {
+      "rank": 43,
+      "anilistId": 21857,
+      "tmdbId": 69295,
+      "mediaType": "tv",
+      "title": "Masamune-kun no Revenge",
+      "rating": 6.91
+    },
+    {
+      "rank": 44,
+      "anilistId": 21887,
+      "tmdbId": 69284,
+      "mediaType": "tv",
+      "title": "Fuuka",
+      "rating": 6.68
+    },
+    {
+      "rank": 45,
+      "anilistId": 20986,
+      "tmdbId": 69237,
+      "mediaType": "tv",
+      "title": "Chain Chronicle: Haecceitas no Hikari",
+      "rating": 6.66
+    },
+    {
+      "rank": 46,
+      "anilistId": 97673,
+      "tmdbId": 69297,
+      "mediaType": "tv",
+      "title": "Nyanko Days",
+      "rating": 6.6
+    },
+    {
+      "rank": 47,
+      "anilistId": 97636,
+      "tmdbId": 69230,
+      "mediaType": "tv",
+      "title": "Akiba's Trip The Animation",
+      "rating": 6.56
+    },
+    {
+      "rank": 48,
+      "anilistId": 98085,
+      "tmdbId": 70943,
+      "mediaType": "tv",
+      "title": "Onihei: Sono Otoko, Heizou Hasegawa",
+      "rating": 6.53
+    },
+    {
+      "rank": 49,
+      "anilistId": 97856,
+      "tmdbId": 71493,
+      "mediaType": "tv",
+      "title": "Yuuki Yuuna wa Yuushabu Shozoku",
+      "rating": 6.41
+    },
+    {
+      "rank": 50,
+      "anilistId": 97730,
+      "tmdbId": 69342,
+      "mediaType": "tv",
+      "title": "Seiren",
+      "rating": 6.39
+    },
+    {
+      "rank": 51,
+      "anilistId": 21126,
+      "tmdbId": 69239,
+      "mediaType": "tv",
+      "title": "ChäoS;Child",
+      "rating": 6.33
+    },
+    {
+      "rank": 52,
+      "anilistId": 21645,
+      "tmdbId": 69294,
+      "mediaType": "tv",
+      "title": "Marginal#4: Kiss kara Tsukuru Big Bang",
+      "rating": 6.31
+    },
+    {
+      "rank": 53,
+      "anilistId": 21298,
+      "tmdbId": 69296,
+      "mediaType": "tv",
+      "title": "Minami Kamakura Koukou Joshi Jitensha-bu",
+      "rating": 6.29
+    },
+    {
+      "rank": 54,
+      "anilistId": 21677,
+      "tmdbId": 69283,
+      "mediaType": "tv",
+      "title": "ēlDLIVE",
+      "rating": 6.08
+    },
+    {
+      "rank": 55,
+      "anilistId": 21842,
+      "tmdbId": 69300,
+      "mediaType": "tv",
+      "title": "Piace: Watashi no Italian",
+      "rating": 5.97
+    },
+    {
+      "rank": 56,
+      "anilistId": 98224,
+      "tmdbId": 128843,
+      "mediaType": "tv",
+      "title": "Pikaia!!",
+      "rating": 5.92
+    },
+    {
+      "rank": 57,
+      "anilistId": 97890,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 4",
+      "rating": 5.91
+    },
+    {
+      "rank": 58,
+      "anilistId": 21844,
+      "tmdbId": 440672,
+      "mediaType": "movie",
+      "title": "Charanpo Land no Bouken",
+      "rating": 5.86
+    },
+    {
+      "rank": 59,
+      "anilistId": 97618,
+      "tmdbId": 69287,
+      "mediaType": "tv",
+      "title": "Idol Jihen",
+      "rating": 5.84
+    },
+    {
+      "rank": 60,
+      "anilistId": 116053,
+      "tmdbId": 69140,
+      "mediaType": "tv",
+      "title": "Sengoku Choujuu Giga: Otsu",
+      "rating": 5.71
+    },
+    {
+      "rank": 61,
+      "anilistId": 97776,
+      "tmdbId": 69341,
+      "mediaType": "tv",
+      "title": "Schoolgirl Strikers: Animation Channel",
+      "rating": 5.7
+    },
+    {
+      "rank": 62,
+      "anilistId": 97857,
+      "tmdbId": 69298,
+      "mediaType": "tv",
+      "title": "One Room",
+      "rating": 5.6
+    },
+    {
+      "rank": 63,
+      "anilistId": 97745,
+      "tmdbId": 69240,
+      "mediaType": "tv",
+      "title": "Chiruran: Nibun no Ichi",
+      "rating": 5.52
+    },
+    {
+      "rank": 64,
+      "anilistId": 21731,
+      "tmdbId": 69286,
+      "mediaType": "tv",
+      "title": "Hand Shakers",
+      "rating": 5.07
+    },
+    {
+      "rank": 65,
+      "anilistId": 98045,
+      "tmdbId": 69281,
+      "mediaType": "tv",
+      "title": "Chou Shounen Tanteidan Neo",
+      "rating": 4.9
+    },
+    {
+      "rank": 66,
+      "anilistId": 21898,
+      "tmdbId": 68137,
+      "mediaType": "tv",
+      "title": "Ao Oni The Animation (Movie)",
+      "rating": 4.62
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

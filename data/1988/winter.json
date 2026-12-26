@@ -1,0 +1,163 @@
+{
+  "year": 1988,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 820,
+      "tmdbId": 27660,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu",
+      "rating": 8.6
+    },
+    {
+      "rank": 2,
+      "anilistId": 3014,
+      "tmdbId": 27660,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu: Waga Yuku wa Hoshi no Taikai",
+      "rating": 7.86
+    },
+    {
+      "rank": 3,
+      "anilistId": 1924,
+      "tmdbId": 150027,
+      "mediaType": "movie",
+      "title": "Urusei Yatsura Movie 5: Kanketsu-hen",
+      "rating": 7.55
+    },
+    {
+      "rank": 4,
+      "anilistId": 87,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: Gyakushuu no Char",
+      "rating": 7.54
+    },
+    {
+      "rank": 5,
+      "anilistId": 2903,
+      "tmdbId": 88796,
+      "mediaType": "tv",
+      "title": "Sakigake!! Otokojuku",
+      "rating": 7.21
+    },
+    {
+      "rank": 6,
+      "anilistId": 2658,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 09: Nobita no Parallel Saiyuuki",
+      "rating": 7.12
+    },
+    {
+      "rank": 7,
+      "anilistId": 2460,
+      "tmdbId": 43018,
+      "mediaType": "tv",
+      "title": "Maison Ikkoku: Kanketsu-hen",
+      "rating": 7.11
+    },
+    {
+      "rank": 8,
+      "anilistId": 2555,
+      "tmdbId": 19761,
+      "mediaType": "tv",
+      "title": "Shoukoushi Cedie",
+      "rating": 7.08
+    },
+    {
+      "rank": 9,
+      "anilistId": 2585,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Red Shoulder Document - Yabou no Roots",
+      "rating": 7.08
+    },
+    {
+      "rank": 10,
+      "anilistId": 1258,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Kamigami no Atsuki Tatakai",
+      "rating": 6.91
+    },
+    {
+      "rank": 11,
+      "anilistId": 9883,
+      "tmdbId": 121372,
+      "mediaType": "tv",
+      "title": "Osomatsu-kun (1988)",
+      "rating": 6.54
+    },
+    {
+      "rank": 12,
+      "anilistId": 9773,
+      "tmdbId": 44666,
+      "mediaType": "tv",
+      "title": "Lady Lady!! (1988)",
+      "rating": 6.26
+    },
+    {
+      "rank": 13,
+      "anilistId": 3135,
+      "tmdbId": 166795,
+      "mediaType": "movie",
+      "title": "Dragon's Heaven",
+      "rating": 6.25
+    },
+    {
+      "rank": 14,
+      "anilistId": 9880,
+      "tmdbId": 44997,
+      "mediaType": "tv",
+      "title": "Esper Mami: Hoshizora no Dancing Doll",
+      "rating": 6.2
+    },
+    {
+      "rank": 15,
+      "anilistId": 2302,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Kidou Senshi SD Gundam Mk-I",
+      "rating": 5.85
+    },
+    {
+      "rank": 16,
+      "anilistId": 2780,
+      "tmdbId": 60777,
+      "mediaType": "movie",
+      "title": "Kyoufu no Bio Ningen Saishuu Kyoushi",
+      "rating": 5.54
+    },
+    {
+      "rank": 17,
+      "anilistId": 5372,
+      "tmdbId": 34190,
+      "mediaType": "tv",
+      "title": "Seisenshi Dunbine OVA",
+      "rating": 5.51
+    },
+    {
+      "rank": 18,
+      "anilistId": 10203,
+      "tmdbId": 19343,
+      "mediaType": "tv",
+      "title": "Bikkuriman: Daiichiji Seima Taisen",
+      "rating": 5.05
+    },
+    {
+      "rank": 19,
+      "anilistId": 8647,
+      "tmdbId": 326729,
+      "mediaType": "movie",
+      "title": "Animated Self Portraits: A Portrait of Kawamoto",
+      "rating": 4.81
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

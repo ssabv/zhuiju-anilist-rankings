@@ -1,0 +1,635 @@
+{
+  "year": 2018,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 102883,
+      "tmdbId": 45790,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken Part 5: Ougon no Kaze",
+      "rating": 8.37
+    },
+    {
+      "rank": 2,
+      "anilistId": 101280,
+      "tmdbId": 82684,
+      "mediaType": "tv",
+      "title": "Tensei shitara Slime Datta Ken",
+      "rating": 8.27
+    },
+    {
+      "rank": 3,
+      "anilistId": 101291,
+      "tmdbId": 82739,
+      "mediaType": "tv",
+      "title": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+      "rating": 8.23
+    },
+    {
+      "rank": 4,
+      "anilistId": 104580,
+      "tmdbId": 67676,
+      "mediaType": "tv",
+      "title": "Saiki Kusuo no Ψ-nan: Kanketsu-hen",
+      "rating": 8.23
+    },
+    {
+      "rank": 5,
+      "anilistId": 99557,
+      "tmdbId": 67345,
+      "mediaType": "tv",
+      "title": "Thunderbolt Fantasy: Sword Seekers 2",
+      "rating": 8.22
+    },
+    {
+      "rank": 6,
+      "anilistId": 101903,
+      "tmdbId": 82766,
+      "mediaType": "tv",
+      "title": "Kaze ga Tsuyoku Fuiteiru",
+      "rating": 8.19
+    },
+    {
+      "rank": 7,
+      "anilistId": 102977,
+      "tmdbId": 76757,
+      "mediaType": "tv",
+      "title": "Golden Kamuy 2nd Season",
+      "rating": 8.15
+    },
+    {
+      "rank": 8,
+      "anilistId": 101302,
+      "tmdbId": 503314,
+      "mediaType": "movie",
+      "title": "Dragon Ball Super: Broly",
+      "rating": 8.11
+    },
+    {
+      "rank": 9,
+      "anilistId": 101573,
+      "tmdbId": 82861,
+      "mediaType": "tv",
+      "title": "Yagate Kimi ni Naru",
+      "rating": 7.96
+    },
+    {
+      "rank": 10,
+      "anilistId": 99749,
+      "tmdbId": 46261,
+      "mediaType": "tv",
+      "title": "Fairy Tail: Final Series",
+      "rating": 7.94
+    },
+    {
+      "rank": 11,
+      "anilistId": 100182,
+      "tmdbId": 45782,
+      "mediaType": "tv",
+      "title": "Sword Art Online: Alicization",
+      "rating": 7.77
+    },
+    {
+      "rank": 12,
+      "anilistId": 101908,
+      "tmdbId": 76866,
+      "mediaType": "tv",
+      "title": "Hug tto! Precure♡Futari wa Precure Movie: All Stars Memories",
+      "rating": 7.72
+    },
+    {
+      "rank": 13,
+      "anilistId": 100402,
+      "tmdbId": 83314,
+      "mediaType": "tv",
+      "title": "Tsurune: Kazemai Koukou Kyuudou-bu",
+      "rating": 7.67
+    },
+    {
+      "rank": 14,
+      "anilistId": 101165,
+      "tmdbId": 82591,
+      "mediaType": "tv",
+      "title": "Goblin Slayer",
+      "rating": 7.65
+    },
+    {
+      "rank": 15,
+      "anilistId": 99614,
+      "tmdbId": 547912,
+      "mediaType": "movie",
+      "title": "Mahou Shoujo Lyrical Nanoha: Detonation",
+      "rating": 7.63
+    },
+    {
+      "rank": 16,
+      "anilistId": 101316,
+      "tmdbId": 82738,
+      "mediaType": "tv",
+      "title": "Irozuku Sekai no Ashita kara",
+      "rating": 7.62
+    },
+    {
+      "rank": 17,
+      "anilistId": 100049,
+      "tmdbId": 65942,
+      "mediaType": "tv",
+      "title": "Re:Zero kara Hajimeru Isekai Seikatsu OVAs",
+      "rating": 7.53
+    },
+    {
+      "rank": 18,
+      "anilistId": 100990,
+      "tmdbId": 82859,
+      "mediaType": "tv",
+      "title": "Hinomaruzumou",
+      "rating": 7.52
+    },
+    {
+      "rank": 19,
+      "anilistId": 101310,
+      "tmdbId": 82823,
+      "mediaType": "tv",
+      "title": "Kishuku Gakkou no Juliet",
+      "rating": 7.52
+    },
+    {
+      "rank": 20,
+      "anilistId": 103871,
+      "tmdbId": 82822,
+      "mediaType": "tv",
+      "title": "Zombieland Saga",
+      "rating": 7.52
+    },
+    {
+      "rank": 21,
+      "anilistId": 104170,
+      "tmdbId": 80539,
+      "mediaType": "tv",
+      "title": "Asobi Asobase: Cosplay Taikai/Otona no Watashi e",
+      "rating": 7.5
+    },
+    {
+      "rank": 22,
+      "anilistId": 104745,
+      "tmdbId": 70311,
+      "mediaType": "tv",
+      "title": "Quanzhi Fashi III",
+      "rating": 7.44
+    },
+    {
+      "rank": 23,
+      "anilistId": 101973,
+      "tmdbId": 87978,
+      "mediaType": "tv",
+      "title": "Meng Qi Shi Shen",
+      "rating": 7.42
+    },
+    {
+      "rank": 24,
+      "anilistId": 102631,
+      "tmdbId": 30669,
+      "mediaType": "tv",
+      "title": "Yuu☆Yuu☆Hakusho: Two Shots/Noru ka Soru ka",
+      "rating": 7.41
+    },
+    {
+      "rank": 25,
+      "anilistId": 101381,
+      "tmdbId": 82867,
+      "mediaType": "tv",
+      "title": "Dakaretai Otoko 1-i ni Odosarete Imasu.",
+      "rating": 7.33
+    },
+    {
+      "rank": 26,
+      "anilistId": 104175,
+      "tmdbId": 62104,
+      "mediaType": "tv",
+      "title": "Nanatsu no Taizai: Eiyuu-tachi wa Hashagu",
+      "rating": 7.33
+    },
+    {
+      "rank": 27,
+      "anilistId": 106494,
+      "tmdbId": 78941,
+      "mediaType": "tv",
+      "title": "Aggressive Retsuko: We Wish You a Metal Christmas",
+      "rating": 7.32
+    },
+    {
+      "rank": 28,
+      "anilistId": 101313,
+      "tmdbId": 66103,
+      "mediaType": "tv",
+      "title": "Gyakuten Saiban: Sono \"Shinjitsu\", Igi Ari! Season 2",
+      "rating": 7.3
+    },
+    {
+      "rank": 29,
+      "anilistId": 102436,
+      "tmdbId": 61440,
+      "mediaType": "tv",
+      "title": "Strike the Blood III",
+      "rating": 7.24
+    },
+    {
+      "rank": 30,
+      "anilistId": 101371,
+      "tmdbId": 82736,
+      "mediaType": "tv",
+      "title": "Tonari no Kyuuketsuki-san",
+      "rating": 7.19
+    },
+    {
+      "rank": 31,
+      "anilistId": 106862,
+      "tmdbId": 85368,
+      "mediaType": "tv",
+      "title": "Lord El-Melloi II-sei no Jikenbo: Rail Zeppelin Grace Note - Hakamori to Neko to Majutsushi",
+      "rating": 7.17
+    },
+    {
+      "rank": 32,
+      "anilistId": 104077,
+      "tmdbId": 78484,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven: Orion no Kokuin",
+      "rating": 7.15
+    },
+    {
+      "rank": 33,
+      "anilistId": 100093,
+      "tmdbId": 82937,
+      "mediaType": "tv",
+      "title": "Gaikotsu Shotenin Honda-san",
+      "rating": 7.13
+    },
+    {
+      "rank": 34,
+      "anilistId": 101505,
+      "tmdbId": 83022,
+      "mediaType": "tv",
+      "title": "Beelzebub-jou no Okinimesu mama.",
+      "rating": 7.12
+    },
+    {
+      "rank": 35,
+      "anilistId": 99424,
+      "tmdbId": 82895,
+      "mediaType": "tv",
+      "title": "SSSS.Gridman",
+      "rating": 7.1
+    },
+    {
+      "rank": 36,
+      "anilistId": 106915,
+      "tmdbId": 90677,
+      "mediaType": "tv",
+      "title": "Manga de Wakaru! Fate/Grand Order",
+      "rating": 7.05
+    },
+    {
+      "rank": 37,
+      "anilistId": 101013,
+      "tmdbId": 82929,
+      "mediaType": "tv",
+      "title": "Anima Yell!",
+      "rating": 6.95
+    },
+    {
+      "rank": 38,
+      "anilistId": 101506,
+      "tmdbId": 82864,
+      "mediaType": "tv",
+      "title": "Uchi no Maid ga Uzasugiru!",
+      "rating": 6.93
+    },
+    {
+      "rank": 39,
+      "anilistId": 100185,
+      "tmdbId": 30980,
+      "mediaType": "tv",
+      "title": "Toaru Majutsu no Index III",
+      "rating": 6.91
+    },
+    {
+      "rank": 40,
+      "anilistId": 99995,
+      "tmdbId": 74381,
+      "mediaType": "tv",
+      "title": "Pingu in the City (2018)",
+      "rating": 6.88
+    },
+    {
+      "rank": 41,
+      "anilistId": 101336,
+      "tmdbId": 83054,
+      "mediaType": "tv",
+      "title": "Karakuri Circus",
+      "rating": 6.88
+    },
+    {
+      "rank": 42,
+      "anilistId": 102974,
+      "tmdbId": 78470,
+      "mediaType": "tv",
+      "title": "Gurazeni Season 2",
+      "rating": 6.87
+    },
+    {
+      "rank": 43,
+      "anilistId": 103050,
+      "tmdbId": 550104,
+      "mediaType": "movie",
+      "title": "Youkai Watch Movie 5: Forever Friends",
+      "rating": 6.86
+    },
+    {
+      "rank": 44,
+      "anilistId": 103847,
+      "tmdbId": 71003,
+      "mediaType": "tv",
+      "title": "Starmyu in Halloween",
+      "rating": 6.85
+    },
+    {
+      "rank": 45,
+      "anilistId": 101014,
+      "tmdbId": 82905,
+      "mediaType": "tv",
+      "title": "Release the Spyce",
+      "rating": 6.83
+    },
+    {
+      "rank": 46,
+      "anilistId": 101024,
+      "tmdbId": 82879,
+      "mediaType": "tv",
+      "title": "Radiant",
+      "rating": 6.81
+    },
+    {
+      "rank": 47,
+      "anilistId": 105663,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Tantei Opera Milky Holmes: Psycho no Aisatsu",
+      "rating": 6.8
+    },
+    {
+      "rank": 48,
+      "anilistId": 101318,
+      "tmdbId": 82046,
+      "mediaType": "tv",
+      "title": "Double Decker! Doug & Kirill",
+      "rating": 6.76
+    },
+    {
+      "rank": 49,
+      "anilistId": 102351,
+      "tmdbId": 61374,
+      "mediaType": "tv",
+      "title": "Tokyo Ghoul:re 2nd Season",
+      "rating": 6.67
+    },
+    {
+      "rank": 50,
+      "anilistId": 101554,
+      "tmdbId": 67524,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam NT",
+      "rating": 6.63
+    },
+    {
+      "rank": 51,
+      "anilistId": 107264,
+      "tmdbId": 64196,
+      "mediaType": "tv",
+      "title": "Overlord: Ple Ple Pleiades - Clementine Toubou-hen",
+      "rating": 6.63
+    },
+    {
+      "rank": 52,
+      "anilistId": 102385,
+      "tmdbId": 83150,
+      "mediaType": "tv",
+      "title": "Kitsune no Koe",
+      "rating": 6.5
+    },
+    {
+      "rank": 53,
+      "anilistId": 104078,
+      "tmdbId": 82974,
+      "mediaType": "tv",
+      "title": "Hashiri Tsuzukete Yokatta tte.",
+      "rating": 6.5
+    },
+    {
+      "rank": 54,
+      "anilistId": 102978,
+      "tmdbId": 78461,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Tiramisù II",
+      "rating": 6.49
+    },
+    {
+      "rank": 55,
+      "anilistId": 101360,
+      "tmdbId": 82682,
+      "mediaType": "tv",
+      "title": "Akanesasu Shoujo",
+      "rating": 6.45
+    },
+    {
+      "rank": 56,
+      "anilistId": 101500,
+      "tmdbId": 83238,
+      "mediaType": "tv",
+      "title": "Ingress the Animation",
+      "rating": 6.43
+    },
+    {
+      "rank": 57,
+      "anilistId": 102822,
+      "tmdbId": 46065,
+      "mediaType": "tv",
+      "title": "Senran Kagura Shinovi Master: Tokyo Youma-hen",
+      "rating": 6.4
+    },
+    {
+      "rank": 58,
+      "anilistId": 105096,
+      "tmdbId": 84646,
+      "mediaType": "tv",
+      "title": "Hero Mask",
+      "rating": 6.4
+    },
+    {
+      "rank": 59,
+      "anilistId": 101926,
+      "tmdbId": 550085,
+      "mediaType": "movie",
+      "title": "Monster Strike the Movie: Sora no Kanata",
+      "rating": 6.34
+    },
+    {
+      "rank": 60,
+      "anilistId": 101125,
+      "tmdbId": 83042,
+      "mediaType": "tv",
+      "title": "Merc Storia: Mukiryoku no Shounen to Bin no Naka no Shoujo",
+      "rating": 6.32
+    },
+    {
+      "rank": 61,
+      "anilistId": 101359,
+      "tmdbId": 83451,
+      "mediaType": "tv",
+      "title": "Hangyakusei Million Arthur",
+      "rating": 6.22
+    },
+    {
+      "rank": 62,
+      "anilistId": 104104,
+      "tmdbId": 110960,
+      "mediaType": "tv",
+      "title": "Seizei Ganbare! Mahou Shoujo Kurumi 2nd Season",
+      "rating": 6.12
+    },
+    {
+      "rank": 63,
+      "anilistId": 103872,
+      "tmdbId": 84638,
+      "mediaType": "tv",
+      "title": "Okoshiyasu, Chitose-chan",
+      "rating": 6.05
+    },
+    {
+      "rank": 64,
+      "anilistId": 104103,
+      "tmdbId": 82692,
+      "mediaType": "tv",
+      "title": "Ken En Ken: Aoki Kagayaki",
+      "rating": 6.04
+    },
+    {
+      "rank": 65,
+      "anilistId": 102860,
+      "tmdbId": 68203,
+      "mediaType": "tv",
+      "title": "Souten no Ken: Regenesis 2nd Season",
+      "rating": 6.03
+    },
+    {
+      "rank": 66,
+      "anilistId": 99413,
+      "tmdbId": 82522,
+      "mediaType": "tv",
+      "title": "RErideD: Tokigoe no Derrida",
+      "rating": 5.88
+    },
+    {
+      "rank": 67,
+      "anilistId": 101470,
+      "tmdbId": 82865,
+      "mediaType": "tv",
+      "title": "Gakuen Basara",
+      "rating": 5.83
+    },
+    {
+      "rank": 68,
+      "anilistId": 97919,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Saintia Shou",
+      "rating": 5.79
+    },
+    {
+      "rank": 69,
+      "anilistId": 101373,
+      "tmdbId": 82846,
+      "mediaType": "tv",
+      "title": "Bakumatsu",
+      "rating": 5.75
+    },
+    {
+      "rank": 70,
+      "anilistId": 103000,
+      "tmdbId": 82770,
+      "mediaType": "tv",
+      "title": "Jingai-san no Yome",
+      "rating": 5.71
+    },
+    {
+      "rank": 71,
+      "anilistId": 104308,
+      "tmdbId": 82958,
+      "mediaType": "tv",
+      "title": "Otona no Bouguya-san",
+      "rating": 5.7
+    },
+    {
+      "rank": 72,
+      "anilistId": 99639,
+      "tmdbId": 82795,
+      "mediaType": "tv",
+      "title": "Sora to Umi no Aida",
+      "rating": 5.61
+    },
+    {
+      "rank": 73,
+      "anilistId": 104073,
+      "tmdbId": 82944,
+      "mediaType": "tv",
+      "title": "Sono Toki, Kanojo wa.",
+      "rating": 5.55
+    },
+    {
+      "rank": 74,
+      "anilistId": 100432,
+      "tmdbId": 82737,
+      "mediaType": "tv",
+      "title": "Ulysses: Jehanne Darc to Renkin no Kishi",
+      "rating": 5.5
+    },
+    {
+      "rank": 75,
+      "anilistId": 104214,
+      "tmdbId": 82825,
+      "mediaType": "tv",
+      "title": "Devidol!",
+      "rating": 5.39
+    },
+    {
+      "rank": 76,
+      "anilistId": 102875,
+      "tmdbId": 82828,
+      "mediaType": "tv",
+      "title": "Himote House",
+      "rating": 5.38
+    },
+    {
+      "rank": 77,
+      "anilistId": 100382,
+      "tmdbId": 83019,
+      "mediaType": "tv",
+      "title": "Ore ga Suki nano wa Imouto dakedo Imouto ja Nai",
+      "rating": 5.22
+    },
+    {
+      "rank": 78,
+      "anilistId": 101609,
+      "tmdbId": 82988,
+      "mediaType": "tv",
+      "title": "Conception",
+      "rating": 4.75
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

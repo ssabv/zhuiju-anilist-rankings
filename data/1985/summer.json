@@ -1,0 +1,131 @@
+{
+  "year": 1985,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1919,
+      "tmdbId": 34163,
+      "mediaType": "tv",
+      "title": "Urusei Yatsura OVA",
+      "rating": 7.36
+    },
+    {
+      "rank": 2,
+      "anilistId": 424,
+      "tmdbId": 9161,
+      "mediaType": "tv",
+      "title": "Dirty Pair",
+      "rating": 7.21
+    },
+    {
+      "rank": 3,
+      "anilistId": 1441,
+      "tmdbId": 37585,
+      "mediaType": "movie",
+      "title": "Ginga Tetsudou no Yoru",
+      "rating": 7.15
+    },
+    {
+      "rank": 4,
+      "anilistId": 2583,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: The Last Red Shoulder",
+      "rating": 7.0
+    },
+    {
+      "rank": 5,
+      "anilistId": 98129,
+      "tmdbId": 34823,
+      "mediaType": "tv",
+      "title": "Area 88 Movie",
+      "rating": 6.87
+    },
+    {
+      "rank": 6,
+      "anilistId": 2118,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa: Europe Daikessen",
+      "rating": 6.81
+    },
+    {
+      "rank": 7,
+      "anilistId": 2038,
+      "tmdbId": 83479,
+      "mediaType": "tv",
+      "title": "Mahou no Star Magical Emi",
+      "rating": 6.76
+    },
+    {
+      "rank": 8,
+      "anilistId": 2272,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Mahou no Princess Minky Momo: Yume no Naka no Rondo",
+      "rating": 6.72
+    },
+    {
+      "rank": 9,
+      "anilistId": 1433,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Babylon no Ougon Densetsu",
+      "rating": 6.4
+    },
+    {
+      "rank": 10,
+      "anilistId": 3276,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Gyakushuu! Uchuu Kakure Choujin",
+      "rating": 6.39
+    },
+    {
+      "rank": 11,
+      "anilistId": 2550,
+      "tmdbId": 85791,
+      "mediaType": "movie",
+      "title": "Onboro Film",
+      "rating": 6.33
+    },
+    {
+      "rank": 12,
+      "anilistId": 8547,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 05: Arale-chan Hoyoyo! Yume no Miyako Mechapolis",
+      "rating": 6.03
+    },
+    {
+      "rank": 13,
+      "anilistId": 8972,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Mahou no Princess Minky Momo vs. Mahou no Tenshi Creamy Mami",
+      "rating": 5.95
+    },
+    {
+      "rank": 14,
+      "anilistId": 12441,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms Vol.II: Highlights from the \"A.T.Votoms\"",
+      "rating": 5.81
+    },
+    {
+      "rank": 15,
+      "anilistId": 1287,
+      "tmdbId": 76731,
+      "mediaType": "movie",
+      "title": "Odin: Koushi Hansen Starlight",
+      "rating": 5.08
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

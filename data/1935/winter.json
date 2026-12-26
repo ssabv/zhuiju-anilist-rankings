@@ -1,0 +1,59 @@
+{
+  "year": 1935,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6832,
+      "tmdbId": 252792,
+      "mediaType": "movie",
+      "title": "Shoujouji no Tanuki-bayashi Ban Danemon",
+      "rating": 4.86
+    },
+    {
+      "rank": 2,
+      "anilistId": 17076,
+      "tmdbId": 380975,
+      "mediaType": "movie",
+      "title": "Chagama Ondo",
+      "rating": 4.85
+    },
+    {
+      "rank": 3,
+      "anilistId": 6831,
+      "tmdbId": 319178,
+      "mediaType": "movie",
+      "title": "Hinomaru Hatanosuke: Bakemonoyashiki no Maki",
+      "rating": 4.56
+    },
+    {
+      "rank": 4,
+      "anilistId": 6830,
+      "tmdbId": 319177,
+      "mediaType": "movie",
+      "title": "Hinomaru Hatanosuke: Inazuma-gumi Tobatsu no Maki",
+      "rating": 4.53
+    },
+    {
+      "rank": 5,
+      "anilistId": 6851,
+      "tmdbId": 380412,
+      "mediaType": "movie",
+      "title": "Kaitei no Boukun",
+      "rating": 4.34
+    },
+    {
+      "rank": 6,
+      "anilistId": 6834,
+      "tmdbId": 319189,
+      "mediaType": "movie",
+      "title": "Taa-chan no Kaitei Ryokou",
+      "rating": 4.09
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

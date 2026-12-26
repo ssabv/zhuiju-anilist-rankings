@@ -1,0 +1,19 @@
+{
+  "year": 1932,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 4392,
+      "tmdbId": 319138,
+      "mediaType": "movie",
+      "title": "Ooatari Sora no Entaku",
+      "rating": 4.88
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

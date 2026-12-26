@@ -1,0 +1,467 @@
+{
+  "year": 2007,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2685,
+      "tmdbId": 37565,
+      "mediaType": "tv",
+      "title": "Tsubasa: Tokyo Revelations",
+      "rating": 8.22
+    },
+    {
+      "rank": 2,
+      "anilistId": 2167,
+      "tmdbId": 24835,
+      "mediaType": "tv",
+      "title": "Clannad",
+      "rating": 8.13
+    },
+    {
+      "rank": 3,
+      "anilistId": 3002,
+      "tmdbId": 42951,
+      "mediaType": "tv",
+      "title": "Gyakkyou Burai Kaiji: Ultimate Survivor",
+      "rating": 8.12
+    },
+    {
+      "rank": 4,
+      "anilistId": 2581,
+      "tmdbId": 21732,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam 00",
+      "rating": 8.09
+    },
+    {
+      "rank": 5,
+      "anilistId": 2924,
+      "tmdbId": 27866,
+      "mediaType": "tv",
+      "title": "ef: A Tale of Memories.",
+      "rating": 7.93
+    },
+    {
+      "rank": 6,
+      "anilistId": 2508,
+      "tmdbId": 34708,
+      "mediaType": "tv",
+      "title": "Genshiken 2",
+      "rating": 7.82
+    },
+    {
+      "rank": 7,
+      "anilistId": 2963,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke",
+      "rating": 7.69
+    },
+    {
+      "rank": 8,
+      "anilistId": 2787,
+      "tmdbId": 22634,
+      "mediaType": "tv",
+      "title": "Shakugan no Shana II (Second)",
+      "rating": 7.67
+    },
+    {
+      "rank": 9,
+      "anilistId": 3090,
+      "tmdbId": 912,
+      "mediaType": "tv",
+      "title": "Aa! Megami-sama! Tatakau Tsubasa",
+      "rating": 7.62
+    },
+    {
+      "rank": 10,
+      "anilistId": 3001,
+      "tmdbId": 27977,
+      "mediaType": "tv",
+      "title": "Moyashimon",
+      "rating": 7.61
+    },
+    {
+      "rank": 11,
+      "anilistId": 2562,
+      "tmdbId": 36202,
+      "mediaType": "tv",
+      "title": "Shion no Ou",
+      "rating": 7.56
+    },
+    {
+      "rank": 12,
+      "anilistId": 2986,
+      "tmdbId": 24458,
+      "mediaType": "tv",
+      "title": "Bamboo Blade",
+      "rating": 7.53
+    },
+    {
+      "rank": 13,
+      "anilistId": 2985,
+      "tmdbId": 82602,
+      "mediaType": "tv",
+      "title": "Majin Tantei Nougami Neuro",
+      "rating": 7.44
+    },
+    {
+      "rank": 14,
+      "anilistId": 2596,
+      "tmdbId": 36024,
+      "mediaType": "tv",
+      "title": "Shinreigari",
+      "rating": 7.43
+    },
+    {
+      "rank": 15,
+      "anilistId": 2923,
+      "tmdbId": 14451,
+      "mediaType": "tv",
+      "title": "Shugo Chara!",
+      "rating": 7.43
+    },
+    {
+      "rank": 16,
+      "anilistId": 2927,
+      "tmdbId": 25365,
+      "mediaType": "tv",
+      "title": "KimiKiss Pure Rouge",
+      "rating": 7.42
+    },
+    {
+      "rank": 17,
+      "anilistId": 2889,
+      "tmdbId": 17101,
+      "mediaType": "movie",
+      "title": "Bleach Movie 2: The DiamondDust Rebellion - Mou Hitotsu no Hyourinmaru",
+      "rating": 7.4
+    },
+    {
+      "rank": 18,
+      "anilistId": 2942,
+      "tmdbId": 72249,
+      "mediaType": "tv",
+      "title": "Sketchbook: Full Color's",
+      "rating": 7.38
+    },
+    {
+      "rank": 19,
+      "anilistId": 2929,
+      "tmdbId": 26792,
+      "mediaType": "tv",
+      "title": "Moonlight Mile 2nd Season: Touch Down",
+      "rating": 7.34
+    },
+    {
+      "rank": 20,
+      "anilistId": 2971,
+      "tmdbId": 43232,
+      "mediaType": "tv",
+      "title": "Kyou kara Maou! R",
+      "rating": 7.33
+    },
+    {
+      "rank": 21,
+      "anilistId": 2969,
+      "tmdbId": 45348,
+      "mediaType": "tv",
+      "title": "Appleseed Saga Ex Machina",
+      "rating": 7.29
+    },
+    {
+      "rank": 22,
+      "anilistId": 2926,
+      "tmdbId": 42885,
+      "mediaType": "tv",
+      "title": "Myself; Yourself",
+      "rating": 7.22
+    },
+    {
+      "rank": 23,
+      "anilistId": 3000,
+      "tmdbId": 43032,
+      "mediaType": "tv",
+      "title": "Taiho Shichau zo: Full Throttle",
+      "rating": 7.22
+    },
+    {
+      "rank": 24,
+      "anilistId": 3245,
+      "tmdbId": 23587,
+      "mediaType": "tv",
+      "title": "Kindaichi Shounen no Jikenbo Specials",
+      "rating": 7.22
+    },
+    {
+      "rank": 25,
+      "anilistId": 3051,
+      "tmdbId": 153577,
+      "mediaType": "movie",
+      "title": "Yes! Precure 5 Movie: Kagami no Kuni no Miracle Daibouken!",
+      "rating": 7.16
+    },
+    {
+      "rank": 26,
+      "anilistId": 3088,
+      "tmdbId": 88590,
+      "mediaType": "tv",
+      "title": "Tokyo Marble Chocolate",
+      "rating": 7.14
+    },
+    {
+      "rank": 27,
+      "anilistId": 3256,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Pailsen Files",
+      "rating": 7.11
+    },
+    {
+      "rank": 28,
+      "anilistId": 3269,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//G.U. Trilogy",
+      "rating": 7.1
+    },
+    {
+      "rank": 29,
+      "anilistId": 3111,
+      "tmdbId": 62450,
+      "mediaType": "movie",
+      "title": "Nasu: Suitcase no Wataridori",
+      "rating": 7.02
+    },
+    {
+      "rank": 30,
+      "anilistId": 2931,
+      "tmdbId": 34671,
+      "mediaType": "tv",
+      "title": "Mokke",
+      "rating": 6.95
+    },
+    {
+      "rank": 31,
+      "anilistId": 3318,
+      "tmdbId": 42855,
+      "mediaType": "tv",
+      "title": "Kimi ga Nozomu Eien: Next Season",
+      "rating": 6.95
+    },
+    {
+      "rank": 32,
+      "anilistId": 2369,
+      "tmdbId": 34727,
+      "mediaType": "tv",
+      "title": "Rental Magica",
+      "rating": 6.92
+    },
+    {
+      "rank": 33,
+      "anilistId": 2595,
+      "tmdbId": 26444,
+      "mediaType": "tv",
+      "title": "D.C.II: Da Capo II",
+      "rating": 6.9
+    },
+    {
+      "rank": 34,
+      "anilistId": 2403,
+      "tmdbId": 46179,
+      "mediaType": "tv",
+      "title": "Kodomo no Jikan (TV)",
+      "rating": 6.89
+    },
+    {
+      "rank": 35,
+      "anilistId": 3086,
+      "tmdbId": 132560,
+      "mediaType": "tv",
+      "title": "Strait Jacket",
+      "rating": 6.83
+    },
+    {
+      "rank": 36,
+      "anilistId": 2772,
+      "tmdbId": 29565,
+      "mediaType": "tv",
+      "title": "Juushin Enbu: Hero Tales",
+      "rating": 6.82
+    },
+    {
+      "rank": 37,
+      "anilistId": 3991,
+      "tmdbId": 37803,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo-tai Arusu the Adventure",
+      "rating": 6.82
+    },
+    {
+      "rank": 38,
+      "anilistId": 2964,
+      "tmdbId": 26045,
+      "mediaType": "tv",
+      "title": "Blue Drop: Tenshi-tachi no Gikyoku",
+      "rating": 6.81
+    },
+    {
+      "rank": 39,
+      "anilistId": 10622,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann: Ore no Gurren wa Pikka-Pika!!",
+      "rating": 6.76
+    },
+    {
+      "rank": 40,
+      "anilistId": 3493,
+      "tmdbId": 38597,
+      "mediaType": "tv",
+      "title": "Ryuusei no Rockman Tribe",
+      "rating": 6.71
+    },
+    {
+      "rank": 41,
+      "anilistId": 2494,
+      "tmdbId": 35472,
+      "mediaType": "tv",
+      "title": "Goshuushou-sama Ninomiya-kun",
+      "rating": 6.68
+    },
+    {
+      "rank": 42,
+      "anilistId": 2970,
+      "tmdbId": 96261,
+      "mediaType": "tv",
+      "title": "Night Wizard",
+      "rating": 6.65
+    },
+    {
+      "rank": 43,
+      "anilistId": 2795,
+      "tmdbId": 31687,
+      "mediaType": "tv",
+      "title": "Dragonaut: The Resonance",
+      "rating": 6.63
+    },
+    {
+      "rank": 44,
+      "anilistId": 3326,
+      "tmdbId": 73714,
+      "mediaType": "movie",
+      "title": "Inaka Isha",
+      "rating": 6.62
+    },
+    {
+      "rank": 45,
+      "anilistId": 3227,
+      "tmdbId": 27244,
+      "mediaType": "tv",
+      "title": "Harukanaru Toki no Naka de 3: Kurenai no Tsuki",
+      "rating": 6.59
+    },
+    {
+      "rank": 46,
+      "anilistId": 3085,
+      "tmdbId": 77504,
+      "mediaType": "tv",
+      "title": "Koharu Biyori",
+      "rating": 6.53
+    },
+    {
+      "rank": 47,
+      "anilistId": 9789,
+      "tmdbId": 71004,
+      "mediaType": "movie",
+      "title": "Nezumi Monogatari: George to Gerald no Bouken",
+      "rating": 6.48
+    },
+    {
+      "rank": 48,
+      "anilistId": 5848,
+      "tmdbId": 726192,
+      "mediaType": "movie",
+      "title": "Cinnamon the Movie",
+      "rating": 6.46
+    },
+    {
+      "rank": 49,
+      "anilistId": 3003,
+      "tmdbId": 73804,
+      "mediaType": "movie",
+      "title": "Yumedamaya Kidan",
+      "rating": 6.27
+    },
+    {
+      "rank": 50,
+      "anilistId": 1807,
+      "tmdbId": 22131,
+      "mediaType": "tv",
+      "title": "Prism Ark",
+      "rating": 6.23
+    },
+    {
+      "rank": 51,
+      "anilistId": 2965,
+      "tmdbId": 130665,
+      "mediaType": "tv",
+      "title": "Suteki Tantei Labyrinth",
+      "rating": 6.22
+    },
+    {
+      "rank": 52,
+      "anilistId": 3417,
+      "tmdbId": 45161,
+      "mediaType": "tv",
+      "title": "Yawaraka Sangokushi Tsukisase!! Ryofuko-chan",
+      "rating": 6.19
+    },
+    {
+      "rank": 53,
+      "anilistId": 6518,
+      "tmdbId": 35883,
+      "mediaType": "movie",
+      "title": "Eiga de Toujou! Tamagotchi Dokidoki! Uchuu no Maigotchi!?",
+      "rating": 5.88
+    },
+    {
+      "rank": 54,
+      "anilistId": 12185,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Mameushi-kun (TV)",
+      "rating": 5.78
+    },
+    {
+      "rank": 55,
+      "anilistId": 6150,
+      "tmdbId": 329745,
+      "mediaType": "movie",
+      "title": "Shanshan de Hongxing: Hongxing Xiao Yongshi",
+      "rating": 5.76
+    },
+    {
+      "rank": 56,
+      "anilistId": 10526,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters Zero",
+      "rating": 5.4
+    },
+    {
+      "rank": 57,
+      "anilistId": 9365,
+      "tmdbId": 37538,
+      "mediaType": "tv",
+      "title": "Wellber no Monogatari: Kanashimi no Senshi Galahad no Banka",
+      "rating": 5.25
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

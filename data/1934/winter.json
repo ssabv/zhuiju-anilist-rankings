@@ -1,0 +1,43 @@
+{
+  "year": 1934,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 4394,
+      "tmdbId": 319162,
+      "mediaType": "movie",
+      "title": "Norakuro Gochou",
+      "rating": 5.03
+    },
+    {
+      "rank": 2,
+      "anilistId": 4397,
+      "tmdbId": 319169,
+      "mediaType": "movie",
+      "title": "Osaru no Sankichi: Totsugeki-tai",
+      "rating": 4.61
+    },
+    {
+      "rank": 3,
+      "anilistId": 6849,
+      "tmdbId": 380376,
+      "mediaType": "movie",
+      "title": "Bouken Dankichi: Hyouryuu no Maki",
+      "rating": 4.31
+    },
+    {
+      "rank": 4,
+      "anilistId": 6838,
+      "tmdbId": 380380,
+      "mediaType": "movie",
+      "title": "Dekobou no Jidousha Ryokou",
+      "rating": 3.94
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

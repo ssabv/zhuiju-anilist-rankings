@@ -1,0 +1,275 @@
+{
+  "year": 1999,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 245,
+      "tmdbId": 43017,
+      "mediaType": "tv",
+      "title": "Great Teacher Onizuka",
+      "rating": 8.6
+    },
+    {
+      "rank": 2,
+      "anilistId": 371,
+      "tmdbId": 35790,
+      "mediaType": "tv",
+      "title": "Cardcaptor Sakura Movie 1",
+      "rating": 7.56
+    },
+    {
+      "rank": 3,
+      "anilistId": 441,
+      "tmdbId": 1042,
+      "mediaType": "tv",
+      "title": "Shoujo Kakumei Utena: Adolescence Mokushiroku",
+      "rating": 7.39
+    },
+    {
+      "rank": 4,
+      "anilistId": 415,
+      "tmdbId": 16198,
+      "mediaType": "movie",
+      "title": "Tonari no Yamada-kun",
+      "rating": 7.13
+    },
+    {
+      "rank": 5,
+      "anilistId": 9931,
+      "tmdbId": 379152,
+      "mediaType": "movie",
+      "title": "Happy Birthday: Inochi Kagayaku Toki",
+      "rating": 7.04
+    },
+    {
+      "rank": 6,
+      "anilistId": 1117,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 02: Maboroshi no Pokemon Lugia Bakutan",
+      "rating": 7.02
+    },
+    {
+      "rank": 7,
+      "anilistId": 1025,
+      "tmdbId": 9071,
+      "mediaType": "tv",
+      "title": "Kachou Ouji",
+      "rating": 6.99
+    },
+    {
+      "rank": 8,
+      "anilistId": 507,
+      "tmdbId": 30979,
+      "mediaType": "tv",
+      "title": "Gravitation: Lyrics of Love",
+      "rating": 6.86
+    },
+    {
+      "rank": 9,
+      "anilistId": 20914,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Ai no Da Capo - Fujiko's Unlucky Days",
+      "rating": 6.84
+    },
+    {
+      "rank": 10,
+      "anilistId": 9154,
+      "tmdbId": 23587,
+      "mediaType": "tv",
+      "title": "Kindaichi Shounen no Jikenbo Movie 2: Satsuriku no Deep Blue",
+      "rating": 6.83
+    },
+    {
+      "rank": 11,
+      "anilistId": 1108,
+      "tmdbId": 27067,
+      "mediaType": "tv",
+      "title": "Senkaiden Houshin Engi",
+      "rating": 6.7
+    },
+    {
+      "rank": 12,
+      "anilistId": 630,
+      "tmdbId": 9598,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Tai! (TV)",
+      "rating": 6.64
+    },
+    {
+      "rank": 13,
+      "anilistId": 1138,
+      "tmdbId": 11235,
+      "mediaType": "tv",
+      "title": "Medarot",
+      "rating": 6.62
+    },
+    {
+      "rank": 14,
+      "anilistId": 2289,
+      "tmdbId": 19697,
+      "mediaType": "tv",
+      "title": "Akihabara Dennou-gumi: 2011-nen no Natsuyasumi",
+      "rating": 6.46
+    },
+    {
+      "rank": 15,
+      "anilistId": 1890,
+      "tmdbId": 404508,
+      "mediaType": "movie",
+      "title": "Clover",
+      "rating": 6.4
+    },
+    {
+      "rank": 16,
+      "anilistId": 4792,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu Tankentai",
+      "rating": 6.38
+    },
+    {
+      "rank": 17,
+      "anilistId": 1444,
+      "tmdbId": 43846,
+      "mediaType": "tv",
+      "title": "Sol Bianca: Taiyou no Fune",
+      "rating": 6.25
+    },
+    {
+      "rank": 18,
+      "anilistId": 3147,
+      "tmdbId": 412037,
+      "mediaType": "movie",
+      "title": "Megumi no Daigo: Kajiba no Baka Yarou",
+      "rating": 6.18
+    },
+    {
+      "rank": 19,
+      "anilistId": 2609,
+      "tmdbId": 115598,
+      "mediaType": "tv",
+      "title": "Kakyuusei (TV)",
+      "rating": 6.13
+    },
+    {
+      "rank": 20,
+      "anilistId": 6447,
+      "tmdbId": 447768,
+      "mediaType": "movie",
+      "title": "Break-Age",
+      "rating": 6.04
+    },
+    {
+      "rank": 21,
+      "anilistId": 1228,
+      "tmdbId": 34210,
+      "mediaType": "tv",
+      "title": "Chivas 1-2-3",
+      "rating": 5.99
+    },
+    {
+      "rank": 22,
+      "anilistId": 7752,
+      "tmdbId": 331253,
+      "mediaType": "movie",
+      "title": "Bao Lian Deng",
+      "rating": 5.99
+    },
+    {
+      "rank": 23,
+      "anilistId": 2700,
+      "tmdbId": 44455,
+      "mediaType": "tv",
+      "title": "Uchuu Kaizoku Mito no Daibouken: Futari no Joou-sama",
+      "rating": 5.98
+    },
+    {
+      "rank": 24,
+      "anilistId": 9274,
+      "tmdbId": 11828,
+      "mediaType": "tv",
+      "title": "Chou Seimeitai Transformers Beast Wars Metals: Convoy Daihenshin!",
+      "rating": 5.98
+    },
+    {
+      "rank": 25,
+      "anilistId": 1062,
+      "tmdbId": 26769,
+      "mediaType": "tv",
+      "title": "Nekojiru Gekijou Jirujiru Original",
+      "rating": 5.89
+    },
+    {
+      "rank": 26,
+      "anilistId": 10199,
+      "tmdbId": 21268,
+      "mediaType": "tv",
+      "title": "Super Doll Licca-chan: Licca-chan Zettai Zetsumei! Doll Knights no Kiseki",
+      "rating": 5.74
+    },
+    {
+      "rank": 27,
+      "anilistId": 1442,
+      "tmdbId": 35508,
+      "mediaType": "tv",
+      "title": "Alexander Senki",
+      "rating": 5.63
+    },
+    {
+      "rank": 28,
+      "anilistId": 2824,
+      "tmdbId": 54552,
+      "mediaType": "tv",
+      "title": "Barbapapa Sekai wo Mawaru",
+      "rating": 5.63
+    },
+    {
+      "rank": 29,
+      "anilistId": 816,
+      "tmdbId": 18960,
+      "mediaType": "tv",
+      "title": "Nanako Kaitai Shinsho",
+      "rating": 5.57
+    },
+    {
+      "rank": 30,
+      "anilistId": 121830,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Anpanman to Tanoshii Nakama-tachi",
+      "rating": 5.42
+    },
+    {
+      "rank": 31,
+      "anilistId": 188941,
+      "tmdbId": 1106568,
+      "mediaType": "movie",
+      "title": "Shinsengumi",
+      "rating": 5.16
+    },
+    {
+      "rank": 32,
+      "anilistId": 145481,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Yuuki no Hana ga Hiraku Toki",
+      "rating": 4.92
+    },
+    {
+      "rank": 33,
+      "anilistId": 1052,
+      "tmdbId": 43214,
+      "mediaType": "tv",
+      "title": "Tokyo Juushouden",
+      "rating": 4.9
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

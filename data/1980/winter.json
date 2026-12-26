@@ -1,0 +1,131 @@
+{
+  "year": 1980,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2920,
+      "tmdbId": 25117,
+      "mediaType": "tv",
+      "title": "Ashita no Joe (Movie)",
+      "rating": 6.99
+    },
+    {
+      "rank": 2,
+      "anilistId": 3727,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 01: Nobita no Kyouryuu",
+      "rating": 6.98
+    },
+    {
+      "rank": 3,
+      "anilistId": 2151,
+      "tmdbId": 19521,
+      "mediaType": "tv",
+      "title": "Nils no Fushigi na Tabi",
+      "rating": 6.72
+    },
+    {
+      "rank": 4,
+      "anilistId": 2831,
+      "tmdbId": 44725,
+      "mediaType": "tv",
+      "title": "Ie Naki Ko (Movie)",
+      "rating": 6.72
+    },
+    {
+      "rank": 5,
+      "anilistId": 2577,
+      "tmdbId": 43513,
+      "mediaType": "tv",
+      "title": "Tom Sawyer no Bouken",
+      "rating": 6.64
+    },
+    {
+      "rank": 6,
+      "anilistId": 2793,
+      "tmdbId": 57635,
+      "mediaType": "movie",
+      "title": "Hi no Tori 2772: Ai no CosmoZone",
+      "rating": 6.59
+    },
+    {
+      "rank": 7,
+      "anilistId": 3751,
+      "tmdbId": 80536,
+      "mediaType": "movie",
+      "title": "Sekai Meisaku Douwa: Mori wa Ikiteiru",
+      "rating": 6.53
+    },
+    {
+      "rank": 8,
+      "anilistId": 6653,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999: Glass no Clair",
+      "rating": 6.44
+    },
+    {
+      "rank": 9,
+      "anilistId": 3810,
+      "tmdbId": 10491,
+      "mediaType": "tv",
+      "title": "Mori no Youki na Kobito-tachi: Belfy to Lillibit",
+      "rating": 6.19
+    },
+    {
+      "rank": 10,
+      "anilistId": 4536,
+      "tmdbId": 20213,
+      "mediaType": "tv",
+      "title": "Muteki Robo Trider G7",
+      "rating": 5.78
+    },
+    {
+      "rank": 11,
+      "anilistId": 9264,
+      "tmdbId": 60704,
+      "mediaType": "movie",
+      "title": "Hana no Ko Lunlun: Konnichiwa Sakura no Kuni",
+      "rating": 5.7
+    },
+    {
+      "rank": 12,
+      "anilistId": 10701,
+      "tmdbId": 4025,
+      "mediaType": "tv",
+      "title": "Ulysses 31 Pilot",
+      "rating": 5.64
+    },
+    {
+      "rank": 13,
+      "anilistId": 9575,
+      "tmdbId": 701657,
+      "mediaType": "movie",
+      "title": "Nodoka Mori no Doubutsu Daisakusen",
+      "rating": 5.37
+    },
+    {
+      "rank": 14,
+      "anilistId": 3799,
+      "tmdbId": 73802,
+      "mediaType": "movie",
+      "title": "Speed",
+      "rating": 5.11
+    },
+    {
+      "rank": 15,
+      "anilistId": 13365,
+      "tmdbId": 365019,
+      "mediaType": "movie",
+      "title": "Samchongsa: Time Machine 001",
+      "rating": 5.03
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

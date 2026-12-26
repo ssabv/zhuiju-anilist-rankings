@@ -1,0 +1,35 @@
+{
+  "year": 1973,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 501,
+      "tmdbId": 57912,
+      "mediaType": "tv",
+      "title": "Doraemon",
+      "rating": 7.1
+    },
+    {
+      "rank": 2,
+      "anilistId": 111954,
+      "tmdbId": 123867,
+      "mediaType": "movie",
+      "title": "Panda! Go Panda! Rainy Day Circus",
+      "rating": 6.6
+    },
+    {
+      "rank": 3,
+      "anilistId": 4597,
+      "tmdbId": 71151,
+      "mediaType": "tv",
+      "title": "Kouya no Shounen Isamu",
+      "rating": 6.27
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

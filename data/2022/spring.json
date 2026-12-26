@@ -1,0 +1,579 @@
+{
+  "year": 2022,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 125367,
+      "tmdbId": 83121,
+      "mediaType": "tv",
+      "title": "Kaguya-sama wa Kokurasetai: Ultra Romantic",
+      "rating": 8.73
+    },
+    {
+      "rank": 2,
+      "anilistId": 140350,
+      "tmdbId": 46437,
+      "mediaType": "tv",
+      "title": "Kingdom 4th Season",
+      "rating": 8.5
+    },
+    {
+      "rank": 3,
+      "anilistId": 140960,
+      "tmdbId": 120089,
+      "mediaType": "tv",
+      "title": "Spy x Family",
+      "rating": 8.48
+    },
+    {
+      "rank": 4,
+      "anilistId": 138425,
+      "tmdbId": 938567,
+      "mediaType": "movie",
+      "title": "Karakai Jouzu no Takagi-san Movie",
+      "rating": 8.3
+    },
+    {
+      "rank": 5,
+      "anilistId": 129201,
+      "tmdbId": 117933,
+      "mediaType": "tv",
+      "title": "Summertime Render",
+      "rating": 8.26
+    },
+    {
+      "rank": 6,
+      "anilistId": 121176,
+      "tmdbId": 91768,
+      "mediaType": "tv",
+      "title": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 3rd Season",
+      "rating": 8.18
+    },
+    {
+      "rank": 7,
+      "anilistId": 142984,
+      "tmdbId": 123876,
+      "mediaType": "tv",
+      "title": "Komi-san wa, Comyushou desu. 2nd Season",
+      "rating": 8.09
+    },
+    {
+      "rank": 8,
+      "anilistId": 141774,
+      "tmdbId": 138441,
+      "mediaType": "tv",
+      "title": "Paripi Koumei",
+      "rating": 8.08
+    },
+    {
+      "rank": 9,
+      "anilistId": 134732,
+      "tmdbId": 126437,
+      "mediaType": "tv",
+      "title": "Ao Ashi",
+      "rating": 8.04
+    },
+    {
+      "rank": 10,
+      "anilistId": 131520,
+      "tmdbId": 820067,
+      "mediaType": "movie",
+      "title": "5-toubun no Hanayome Movie",
+      "rating": 8.0
+    },
+    {
+      "rank": 11,
+      "anilistId": 142219,
+      "tmdbId": 903939,
+      "mediaType": "movie",
+      "title": "Meitantei Conan Movie 25: Halloween no Hanayome",
+      "rating": 7.94
+    },
+    {
+      "rank": 12,
+      "anilistId": 123330,
+      "tmdbId": 88806,
+      "mediaType": "tv",
+      "title": "Machikado Mazoku: 2-choume",
+      "rating": 7.78
+    },
+    {
+      "rank": 13,
+      "anilistId": 138700,
+      "tmdbId": 100281,
+      "mediaType": "tv",
+      "title": "Yuukoku no Moriarty OVA",
+      "rating": 7.75
+    },
+    {
+      "rank": 14,
+      "anilistId": 116605,
+      "tmdbId": 46004,
+      "mediaType": "tv",
+      "title": "Date A Live IV",
+      "rating": 7.73
+    },
+    {
+      "rank": 15,
+      "anilistId": 109928,
+      "tmdbId": 642538,
+      "mediaType": "movie",
+      "title": "Inu-Ou",
+      "rating": 7.71
+    },
+    {
+      "rank": 16,
+      "anilistId": 132171,
+      "tmdbId": 122826,
+      "mediaType": "tv",
+      "title": "Dance Dance Danseur",
+      "rating": 7.71
+    },
+    {
+      "rank": 17,
+      "anilistId": 133891,
+      "tmdbId": 103511,
+      "mediaType": "tv",
+      "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai 2nd Season",
+      "rating": 7.6
+    },
+    {
+      "rank": 18,
+      "anilistId": 132532,
+      "tmdbId": 123818,
+      "mediaType": "tv",
+      "title": "Deaimon",
+      "rating": 7.58
+    },
+    {
+      "rank": 19,
+      "anilistId": 141014,
+      "tmdbId": 137718,
+      "mediaType": "tv",
+      "title": "Tomodachi Game",
+      "rating": 7.56
+    },
+    {
+      "rank": 20,
+      "anilistId": 133898,
+      "tmdbId": 610150,
+      "mediaType": "movie",
+      "title": "Dragon Ball Super: Super Hero",
+      "rating": 7.54
+    },
+    {
+      "rank": 21,
+      "anilistId": 117074,
+      "tmdbId": 913612,
+      "mediaType": "movie",
+      "title": "Isekai Quartet Movie: Another World",
+      "rating": 7.52
+    },
+    {
+      "rank": 22,
+      "anilistId": 140830,
+      "tmdbId": 137390,
+      "mediaType": "tv",
+      "title": "Birdie Wing: Golf Girls' Story",
+      "rating": 7.52
+    },
+    {
+      "rank": 23,
+      "anilistId": 142074,
+      "tmdbId": 139512,
+      "mediaType": "tv",
+      "title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+      "rating": 7.44
+    },
+    {
+      "rank": 24,
+      "anilistId": 117197,
+      "tmdbId": 39659,
+      "mediaType": "tv",
+      "title": "Tiger & Bunny 2",
+      "rating": 7.43
+    },
+    {
+      "rank": 25,
+      "anilistId": 145813,
+      "tmdbId": 199966,
+      "mediaType": "tv",
+      "title": "Pokemon Legends Arceus: Yuki Hodo Kishi Futaai",
+      "rating": 7.43
+    },
+    {
+      "rank": 26,
+      "anilistId": 132010,
+      "tmdbId": 122287,
+      "mediaType": "tv",
+      "title": "Koi wa Sekai Seifuku no Ato de",
+      "rating": 7.41
+    },
+    {
+      "rank": 27,
+      "anilistId": 139273,
+      "tmdbId": 883768,
+      "mediaType": "movie",
+      "title": "Kidou Senshi Gundam: Cucuruz Doan no Shima",
+      "rating": 7.41
+    },
+    {
+      "rank": 28,
+      "anilistId": 132474,
+      "tmdbId": 123528,
+      "mediaType": "tv",
+      "title": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu",
+      "rating": 7.37
+    },
+    {
+      "rank": 29,
+      "anilistId": 137281,
+      "tmdbId": 130237,
+      "mediaType": "tv",
+      "title": "Aharen-san wa Hakarenai",
+      "rating": 7.35
+    },
+    {
+      "rank": 30,
+      "anilistId": 125124,
+      "tmdbId": 90999,
+      "mediaType": "tv",
+      "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita. Heart",
+      "rating": 7.27
+    },
+    {
+      "rank": 31,
+      "anilistId": 133412,
+      "tmdbId": 124572,
+      "mediaType": "tv",
+      "title": "Healer Girl",
+      "rating": 7.27
+    },
+    {
+      "rank": 32,
+      "anilistId": 142455,
+      "tmdbId": 912598,
+      "mediaType": "movie",
+      "title": "Bubble",
+      "rating": 7.26
+    },
+    {
+      "rank": 33,
+      "anilistId": 138459,
+      "tmdbId": 132213,
+      "mediaType": "tv",
+      "title": "Heroine Tarumono! Kiraware Heroine to Naisho no Oshigoto",
+      "rating": 7.24
+    },
+    {
+      "rank": 34,
+      "anilistId": 108357,
+      "tmdbId": 99772,
+      "mediaType": "tv",
+      "title": "Vampire in the Garden",
+      "rating": 7.19
+    },
+    {
+      "rank": 35,
+      "anilistId": 140842,
+      "tmdbId": 194916,
+      "mediaType": "tv",
+      "title": "Chiikawa",
+      "rating": 7.19
+    },
+    {
+      "rank": 36,
+      "anilistId": 143150,
+      "tmdbId": 123684,
+      "mediaType": "tv",
+      "title": "Kaginado Season 2",
+      "rating": 7.18
+    },
+    {
+      "rank": 37,
+      "anilistId": 117756,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: SAC_2045 Season 2",
+      "rating": 7.17
+    },
+    {
+      "rank": 38,
+      "anilistId": 127911,
+      "tmdbId": 115694,
+      "mediaType": "tv",
+      "title": "Kawaii dake ja Nai Shikimori-san",
+      "rating": 7.14
+    },
+    {
+      "rank": 39,
+      "anilistId": 129193,
+      "tmdbId": 117886,
+      "mediaType": "tv",
+      "title": "Shokei Shoujo no Virgin Road",
+      "rating": 7.12
+    },
+    {
+      "rank": 40,
+      "anilistId": 141350,
+      "tmdbId": 138180,
+      "mediaType": "tv",
+      "title": "Kunoichi Tsubaki no Mune no Uchi",
+      "rating": 7.12
+    },
+    {
+      "rank": 41,
+      "anilistId": 140457,
+      "tmdbId": 136763,
+      "mediaType": "tv",
+      "title": "Yuusha, Yamemasu",
+      "rating": 7.11
+    },
+    {
+      "rank": 42,
+      "anilistId": 135384,
+      "tmdbId": 127327,
+      "mediaType": "tv",
+      "title": "Shachiku-san wa Youjo Yuurei ni Iyasaretai.",
+      "rating": 7.05
+    },
+    {
+      "rank": 43,
+      "anilistId": 136080,
+      "tmdbId": 94523,
+      "mediaType": "tv",
+      "title": "Magia Record: Mahou Shoujo Madoka☆Magica Gaiden Final Season - Asaki Yume no Akatsuki",
+      "rating": 7.02
+    },
+    {
+      "rank": 44,
+      "anilistId": 108353,
+      "tmdbId": 94925,
+      "mediaType": "tv",
+      "title": "Spriggan (ONA)",
+      "rating": 7.01
+    },
+    {
+      "rank": 45,
+      "anilistId": 132052,
+      "tmdbId": 122587,
+      "mediaType": "tv",
+      "title": "Kakkou no Iinazuke",
+      "rating": 6.98
+    },
+    {
+      "rank": 46,
+      "anilistId": 149073,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia (ONA)",
+      "rating": 6.96
+    },
+    {
+      "rank": 47,
+      "anilistId": 140002,
+      "tmdbId": 195053,
+      "mediaType": "tv",
+      "title": "Meitantei Conan: Zero no Tea Time",
+      "rating": 6.92
+    },
+    {
+      "rank": 48,
+      "anilistId": 111321,
+      "tmdbId": 83095,
+      "mediaType": "tv",
+      "title": "Tate no Yuusha no Nariagari Season 2",
+      "rating": 6.91
+    },
+    {
+      "rank": 49,
+      "anilistId": 132526,
+      "tmdbId": 123670,
+      "mediaType": "tv",
+      "title": "Build Divide: Code White",
+      "rating": 6.83
+    },
+    {
+      "rank": 50,
+      "anilistId": 143080,
+      "tmdbId": 919609,
+      "mediaType": "movie",
+      "title": "Odd Taxi Movie: In the Woods",
+      "rating": 6.78
+    },
+    {
+      "rank": 51,
+      "anilistId": 109911,
+      "tmdbId": 80795,
+      "mediaType": "tv",
+      "title": "Ultraman Season 2",
+      "rating": 6.74
+    },
+    {
+      "rank": 52,
+      "anilistId": 142549,
+      "tmdbId": 955666,
+      "mediaType": "movie",
+      "title": "Crayon Shin-chan Movie 30: Mononoke Ninja Chinpuuden",
+      "rating": 6.72
+    },
+    {
+      "rank": 53,
+      "anilistId": 130319,
+      "tmdbId": 119631,
+      "mediaType": "tv",
+      "title": "RPG Fudousan",
+      "rating": 6.67
+    },
+    {
+      "rank": 54,
+      "anilistId": 114108,
+      "tmdbId": 102927,
+      "mediaType": "tv",
+      "title": "Zuihou de Zhaohuan Shi",
+      "rating": 6.62
+    },
+    {
+      "rank": 55,
+      "anilistId": 143203,
+      "tmdbId": 120966,
+      "mediaType": "tv",
+      "title": "Kyoukai Senki Part 2",
+      "rating": 6.6
+    },
+    {
+      "rank": 56,
+      "anilistId": 144676,
+      "tmdbId": 156911,
+      "mediaType": "tv",
+      "title": "Onipan!",
+      "rating": 6.56
+    },
+    {
+      "rank": 57,
+      "anilistId": 133175,
+      "tmdbId": 124363,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Reimeiki",
+      "rating": 6.52
+    },
+    {
+      "rank": 58,
+      "anilistId": 137633,
+      "tmdbId": 130765,
+      "mediaType": "tv",
+      "title": "Love All Play",
+      "rating": 6.47
+    },
+    {
+      "rank": 59,
+      "anilistId": 142016,
+      "tmdbId": 87473,
+      "mediaType": "tv",
+      "title": "Yatogame-chan Kansatsu Nikki Yonsatsume",
+      "rating": 6.47
+    },
+    {
+      "rank": 60,
+      "anilistId": 130586,
+      "tmdbId": 120155,
+      "mediaType": "tv",
+      "title": "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru",
+      "rating": 6.45
+    },
+    {
+      "rank": 61,
+      "anilistId": 141882,
+      "tmdbId": 139171,
+      "mediaType": "tv",
+      "title": "Zanting! Rang Wo Cha Gonglue",
+      "rating": 6.35
+    },
+    {
+      "rank": 62,
+      "anilistId": 143289,
+      "tmdbId": 134580,
+      "mediaType": "tv",
+      "title": "Estab-Life: Great Escape",
+      "rating": 6.31
+    },
+    {
+      "rank": 63,
+      "anilistId": 132351,
+      "tmdbId": 123250,
+      "mediaType": "tv",
+      "title": "Kono Healer, Mendokusai",
+      "rating": 6.24
+    },
+    {
+      "rank": 64,
+      "anilistId": 136303,
+      "tmdbId": 128510,
+      "mediaType": "tv",
+      "title": "Shin Ikkitousen",
+      "rating": 6.2
+    },
+    {
+      "rank": 65,
+      "anilistId": 140085,
+      "tmdbId": 98823,
+      "mediaType": "tv",
+      "title": "Shadowverse Flame",
+      "rating": 6.19
+    },
+    {
+      "rank": 66,
+      "anilistId": 140765,
+      "tmdbId": 849907,
+      "mediaType": "movie",
+      "title": "Kaitou Queen wa Circus ga Osuki",
+      "rating": 6.18
+    },
+    {
+      "rank": 67,
+      "anilistId": 143455,
+      "tmdbId": 155241,
+      "mediaType": "tv",
+      "title": "Jantama Pong☆",
+      "rating": 6.15
+    },
+    {
+      "rank": 68,
+      "anilistId": 139303,
+      "tmdbId": 133733,
+      "mediaType": "tv",
+      "title": "Black★★Rock Shooter: Dawn Fall",
+      "rating": 6.01
+    },
+    {
+      "rank": 69,
+      "anilistId": 138452,
+      "tmdbId": 131681,
+      "mediaType": "tv",
+      "title": "Gunjou no Fanfare",
+      "rating": 5.96
+    },
+    {
+      "rank": 70,
+      "anilistId": 142842,
+      "tmdbId": 196257,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Go Rush!!",
+      "rating": 5.57
+    },
+    {
+      "rank": 71,
+      "anilistId": 151660,
+      "tmdbId": 201495,
+      "mediaType": "tv",
+      "title": "Kenda Master Ken (TV)",
+      "rating": 5.09
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

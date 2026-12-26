@@ -1,0 +1,163 @@
+{
+  "year": 1991,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2229,
+      "tmdbId": 38324,
+      "mediaType": "tv",
+      "title": "Dragon Quest: Dai no Daibouken (TV)",
+      "rating": 7.46
+    },
+    {
+      "rank": 2,
+      "anilistId": 418,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½: Chuugoku Nekonron Daikessen! Okite Yaburi no Gekitou-hen!!",
+      "rating": 7.14
+    },
+    {
+      "rank": 3,
+      "anilistId": 2228,
+      "tmdbId": 37450,
+      "mediaType": "tv",
+      "title": "Honoo no Toukyuuji: Dodge Danpei",
+      "rating": 6.97
+    },
+    {
+      "rank": 4,
+      "anilistId": 5712,
+      "tmdbId": 67575,
+      "mediaType": "tv",
+      "title": "Tanoshii Muumin Ikka Bouken Nikki",
+      "rating": 6.91
+    },
+    {
+      "rank": 5,
+      "anilistId": 1336,
+      "tmdbId": 45264,
+      "mediaType": "tv",
+      "title": "Kyoushoku Soukou Guyver II",
+      "rating": 6.86
+    },
+    {
+      "rank": 6,
+      "anilistId": 5953,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Mahou no Princess Minky Momo: Yume wo Dakishimete",
+      "rating": 6.86
+    },
+    {
+      "rank": 7,
+      "anilistId": 1804,
+      "tmdbId": 43340,
+      "mediaType": "tv",
+      "title": "Koko wa Green Wood",
+      "rating": 6.8
+    },
+    {
+      "rank": 8,
+      "anilistId": 970,
+      "tmdbId": 43853,
+      "mediaType": "tv",
+      "title": "Yokoyama Mitsuteru Sangokushi",
+      "rating": 6.76
+    },
+    {
+      "rank": 9,
+      "anilistId": 3691,
+      "tmdbId": 28566,
+      "mediaType": "tv",
+      "title": "Watashi to Watashi: Futari no Lotte",
+      "rating": 6.74
+    },
+    {
+      "rank": 10,
+      "anilistId": 3438,
+      "tmdbId": 51557,
+      "mediaType": "tv",
+      "title": "Moero! Top Striker",
+      "rating": 6.69
+    },
+    {
+      "rank": 11,
+      "anilistId": 3281,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Kinnikusei Oui Soudatsu-hen",
+      "rating": 6.62
+    },
+    {
+      "rank": 12,
+      "anilistId": 6674,
+      "tmdbId": 45003,
+      "mediaType": "tv",
+      "title": "Reporter Blues",
+      "rating": 6.57
+    },
+    {
+      "rank": 13,
+      "anilistId": 8855,
+      "tmdbId": 113162,
+      "mediaType": "tv",
+      "title": "Eiyuu Gaiden Mozaicka",
+      "rating": 6.19
+    },
+    {
+      "rank": 14,
+      "anilistId": 8181,
+      "tmdbId": 364564,
+      "mediaType": "movie",
+      "title": "Adachi-ga Hara",
+      "rating": 6.07
+    },
+    {
+      "rank": 15,
+      "anilistId": 6060,
+      "tmdbId": 575211,
+      "mediaType": "movie",
+      "title": "1-gatsu ni wa Christmas",
+      "rating": 5.75
+    },
+    {
+      "rank": 16,
+      "anilistId": 9338,
+      "tmdbId": 280953,
+      "mediaType": "tv",
+      "title": "Ore no Sora: Keiji-hen",
+      "rating": 5.35
+    },
+    {
+      "rank": 17,
+      "anilistId": 3640,
+      "tmdbId": 219031,
+      "mediaType": "movie",
+      "title": "Monkey Punch no Sekai: Alice",
+      "rating": 5.3
+    },
+    {
+      "rank": 18,
+      "anilistId": 16259,
+      "tmdbId": 115367,
+      "mediaType": "tv",
+      "title": "Inferious Wakusei Senshi Gaiden Condition Green",
+      "rating": 5.11
+    },
+    {
+      "rank": 19,
+      "anilistId": 4531,
+      "tmdbId": 73461,
+      "mediaType": "movie",
+      "title": "Dark Cat",
+      "rating": 3.81
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

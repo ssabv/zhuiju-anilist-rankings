@@ -1,0 +1,211 @@
+{
+  "year": 1993,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 170,
+      "tmdbId": 42573,
+      "mediaType": "tv",
+      "title": "Slam Dunk",
+      "rating": 8.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 3016,
+      "tmdbId": 27660,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu: Arata naru Tatakai no Overture",
+      "rating": 7.99
+    },
+    {
+      "rank": 3,
+      "anilistId": 1007,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½ OVA",
+      "rating": 7.67
+    },
+    {
+      "rank": 4,
+      "anilistId": 1520,
+      "tmdbId": 30083,
+      "mediaType": "tv",
+      "title": "Black Jack OVA",
+      "rating": 7.62
+    },
+    {
+      "rank": 5,
+      "anilistId": 531,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon R: The Movie",
+      "rating": 7.48
+    },
+    {
+      "rank": 6,
+      "anilistId": 666,
+      "tmdbId": 60862,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken",
+      "rating": 7.41
+    },
+    {
+      "rank": 7,
+      "anilistId": 1327,
+      "tmdbId": 34173,
+      "mediaType": "tv",
+      "title": "Aoki Densetsu Shoot!",
+      "rating": 7.39
+    },
+    {
+      "rank": 8,
+      "anilistId": 2500,
+      "tmdbId": 65983,
+      "mediaType": "tv",
+      "title": "The Cockpit",
+      "rating": 7.12
+    },
+    {
+      "rank": 9,
+      "anilistId": 526,
+      "tmdbId": 65967,
+      "mediaType": "tv",
+      "title": "Boku no Chikyuu wo Mamotte",
+      "rating": 6.93
+    },
+    {
+      "rank": 10,
+      "anilistId": 2090,
+      "tmdbId": 43209,
+      "mediaType": "tv",
+      "title": "Choujikuu Seiki Orguss 02",
+      "rating": 6.79
+    },
+    {
+      "rank": 11,
+      "anilistId": 1152,
+      "tmdbId": 45137,
+      "mediaType": "tv",
+      "title": "Tokusou Senshatai Dominion",
+      "rating": 6.75
+    },
+    {
+      "rank": 12,
+      "anilistId": 2055,
+      "tmdbId": 174712,
+      "mediaType": "movie",
+      "title": "Coo: Tooi Umi kara Kita Coo",
+      "rating": 6.63
+    },
+    {
+      "rank": 13,
+      "anilistId": 10943,
+      "tmdbId": 1462005,
+      "mediaType": "movie",
+      "title": "Tsuyoshi Shikkari Shinasai: Tsuyoshi no Time Machine de Shikkari Shinasai",
+      "rating": 6.48
+    },
+    {
+      "rank": 14,
+      "anilistId": 12715,
+      "tmdbId": 28954,
+      "mediaType": "tv",
+      "title": "The Hakkenden: Shin Shou",
+      "rating": 6.35
+    },
+    {
+      "rank": 15,
+      "anilistId": 2729,
+      "tmdbId": 3251,
+      "mediaType": "tv",
+      "title": "X²: Double X",
+      "rating": 6.34
+    },
+    {
+      "rank": 16,
+      "anilistId": 3418,
+      "tmdbId": 70850,
+      "mediaType": "tv",
+      "title": "Jungle no Ouja Tar-chan",
+      "rating": 6.17
+    },
+    {
+      "rank": 17,
+      "anilistId": 17117,
+      "tmdbId": 1448917,
+      "mediaType": "movie",
+      "title": "Aoi Kioku: Manmou Kaitaku to Shounen-tachi",
+      "rating": 6.14
+    },
+    {
+      "rank": 18,
+      "anilistId": 8416,
+      "tmdbId": 66569,
+      "mediaType": "tv",
+      "title": "Bonobono",
+      "rating": 6.11
+    },
+    {
+      "rank": 19,
+      "anilistId": 6557,
+      "tmdbId": 29156,
+      "mediaType": "tv",
+      "title": "Fortune Quest: Yonimo Shiawase na Boukensha-tachi",
+      "rating": 6.09
+    },
+    {
+      "rank": 20,
+      "anilistId": 4578,
+      "tmdbId": 17706,
+      "mediaType": "tv",
+      "title": "Time Bokan Oudou Fukko",
+      "rating": 5.85
+    },
+    {
+      "rank": 21,
+      "anilistId": 3095,
+      "tmdbId": 138683,
+      "mediaType": "tv",
+      "title": "Sono Ki ni Sasete yo: My My Mai",
+      "rating": 5.66
+    },
+    {
+      "rank": 22,
+      "anilistId": 1154,
+      "tmdbId": 42071,
+      "mediaType": "movie",
+      "title": "Mother: Saigo no Shoujo Eve",
+      "rating": 5.61
+    },
+    {
+      "rank": 23,
+      "anilistId": 3597,
+      "tmdbId": 73715,
+      "mediaType": "movie",
+      "title": "Fantasia",
+      "rating": 5.53
+    },
+    {
+      "rank": 24,
+      "anilistId": 7601,
+      "tmdbId": 19612,
+      "mediaType": "tv",
+      "title": "Mashin Eiyuuden Wataru: Owarinaki Toki no Monogatari",
+      "rating": 5.18
+    },
+    {
+      "rank": 25,
+      "anilistId": 1009,
+      "tmdbId": 96926,
+      "mediaType": "movie",
+      "title": "Battle Spirits: Ryuuko no Ken",
+      "rating": 4.94
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

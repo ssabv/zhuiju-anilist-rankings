@@ -1,0 +1,131 @@
+{
+  "year": 1987,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1470,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter",
+      "rating": 7.7
+    },
+    {
+      "rank": 2,
+      "anilistId": 1087,
+      "tmdbId": 9103,
+      "mediaType": "tv",
+      "title": "Kimagure Orange☆Road",
+      "rating": 7.51
+    },
+    {
+      "rank": 3,
+      "anilistId": 1356,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken 2",
+      "rating": 7.38
+    },
+    {
+      "rank": 4,
+      "anilistId": 729,
+      "tmdbId": 99162,
+      "mediaType": "tv",
+      "title": "Hiatari Ryoukou!",
+      "rating": 7.07
+    },
+    {
+      "rank": 5,
+      "anilistId": 1504,
+      "tmdbId": 21734,
+      "mediaType": "tv",
+      "title": "Macross Flash Back 2012",
+      "rating": 6.8
+    },
+    {
+      "rank": 6,
+      "anilistId": 2815,
+      "tmdbId": 11749,
+      "mediaType": "tv",
+      "title": "Geragera Boes Monogatari",
+      "rating": 6.7
+    },
+    {
+      "rank": 7,
+      "anilistId": 3023,
+      "tmdbId": 44997,
+      "mediaType": "tv",
+      "title": "Esper Mami",
+      "rating": 6.65
+    },
+    {
+      "rank": 8,
+      "anilistId": 1270,
+      "tmdbId": 66045,
+      "mediaType": "movie",
+      "title": "Black Magic M-66",
+      "rating": 6.58
+    },
+    {
+      "rank": 9,
+      "anilistId": 2493,
+      "tmdbId": 334900,
+      "mediaType": "movie",
+      "title": "Touch 3: Kimi ga Toorisugita Ato ni - Don't Pass Me By",
+      "rating": 6.52
+    },
+    {
+      "rank": 10,
+      "anilistId": 2688,
+      "tmdbId": 34100,
+      "mediaType": "tv",
+      "title": "Akai Koudan Zillion",
+      "rating": 6.51
+    },
+    {
+      "rank": 11,
+      "anilistId": 1296,
+      "tmdbId": 87054,
+      "mediaType": "tv",
+      "title": "Project A-Ko 2: Daitokuji Zaibatsu no Inbou",
+      "rating": 6.5
+    },
+    {
+      "rank": 12,
+      "anilistId": 5266,
+      "tmdbId": 9478,
+      "mediaType": "tv",
+      "title": "Choujuu Kishin Dancougar: God Bless Dancougar",
+      "rating": 6.48
+    },
+    {
+      "rank": 13,
+      "anilistId": 1107,
+      "tmdbId": 21453,
+      "mediaType": "movie",
+      "title": "Youjuu Toshi",
+      "rating": 6.46
+    },
+    {
+      "rank": 14,
+      "anilistId": 1662,
+      "tmdbId": 62454,
+      "mediaType": "movie",
+      "title": "Space Fantasia 2001 Nights",
+      "rating": 6.38
+    },
+    {
+      "rank": 15,
+      "anilistId": 3600,
+      "tmdbId": 136039,
+      "mediaType": "tv",
+      "title": "Sengoku Kitan Youtouden",
+      "rating": 6.19
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

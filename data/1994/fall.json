@@ -1,0 +1,179 @@
+{
+  "year": 1994,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1008,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½: Yomigaeru Kioku",
+      "rating": 7.48
+    },
+    {
+      "rank": 2,
+      "anilistId": 997,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon S: Kaguya-hime no Koibito",
+      "rating": 7.41
+    },
+    {
+      "rank": 3,
+      "anilistId": 435,
+      "tmdbId": 34158,
+      "mediaType": "tv",
+      "title": "Magic Knight Rayearth",
+      "rating": 7.3
+    },
+    {
+      "rank": 4,
+      "anilistId": 331,
+      "tmdbId": 36247,
+      "mediaType": "tv",
+      "title": "Mahoujin Guruguru",
+      "rating": 7.29
+    },
+    {
+      "rank": 5,
+      "anilistId": 1674,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa J",
+      "rating": 7.09
+    },
+    {
+      "rank": 6,
+      "anilistId": 998,
+      "tmdbId": 12634,
+      "mediaType": "tv",
+      "title": "Blue Seed",
+      "rating": 6.97
+    },
+    {
+      "rank": 7,
+      "anilistId": 1397,
+      "tmdbId": 21735,
+      "mediaType": "tv",
+      "title": "Macross 7",
+      "rating": 6.94
+    },
+    {
+      "rank": 8,
+      "anilistId": 1457,
+      "tmdbId": 46599,
+      "mediaType": "tv",
+      "title": "Key the Metal Idol",
+      "rating": 6.88
+    },
+    {
+      "rank": 9,
+      "anilistId": 563,
+      "tmdbId": 43384,
+      "mediaType": "tv",
+      "title": "DNA²",
+      "rating": 6.68
+    },
+    {
+      "rank": 10,
+      "anilistId": 2682,
+      "tmdbId": 34173,
+      "mediaType": "tv",
+      "title": "Aoki Densetsu Shoot! (Movie)",
+      "rating": 6.68
+    },
+    {
+      "rank": 11,
+      "anilistId": 1233,
+      "tmdbId": 35195,
+      "mediaType": "tv",
+      "title": "Aozora Shoujo-tai",
+      "rating": 6.55
+    },
+    {
+      "rank": 12,
+      "anilistId": 3154,
+      "tmdbId": 13549,
+      "mediaType": "tv",
+      "title": "Gatchaman",
+      "rating": 6.46
+    },
+    {
+      "rank": 13,
+      "anilistId": 1867,
+      "tmdbId": 75599,
+      "mediaType": "tv",
+      "title": "Oira Uchuu no Tankoufu",
+      "rating": 6.42
+    },
+    {
+      "rank": 14,
+      "anilistId": 1959,
+      "tmdbId": 53424,
+      "mediaType": "tv",
+      "title": "Wild 7",
+      "rating": 6.26
+    },
+    {
+      "rank": 15,
+      "anilistId": 2041,
+      "tmdbId": 71961,
+      "mediaType": "tv",
+      "title": "Ai to Yuuki no Pig Girl Tonde Buurin",
+      "rating": 6.24
+    },
+    {
+      "rank": 16,
+      "anilistId": 16345,
+      "tmdbId": 90121,
+      "mediaType": "tv",
+      "title": "Ninkuu: Knife no Bohyou",
+      "rating": 5.97
+    },
+    {
+      "rank": 17,
+      "anilistId": 6718,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Yamato 2520",
+      "rating": 5.91
+    },
+    {
+      "rank": 18,
+      "anilistId": 1494,
+      "tmdbId": 51576,
+      "mediaType": "movie",
+      "title": "Darkside Blues",
+      "rating": 5.79
+    },
+    {
+      "rank": 19,
+      "anilistId": 1811,
+      "tmdbId": 97419,
+      "mediaType": "tv",
+      "title": "Bounty Dog: Getsumen no Eve",
+      "rating": 5.52
+    },
+    {
+      "rank": 20,
+      "anilistId": 3513,
+      "tmdbId": 138114,
+      "mediaType": "tv",
+      "title": "Tanjou: Debut",
+      "rating": 4.95
+    },
+    {
+      "rank": 21,
+      "anilistId": 105230,
+      "tmdbId": 1610810,
+      "mediaType": "movie",
+      "title": "Osawaga! Super Baby",
+      "rating": 4.93
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

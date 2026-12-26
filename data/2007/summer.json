@@ -1,0 +1,387 @@
+{
+  "year": 2007,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2251,
+      "tmdbId": 34121,
+      "mediaType": "tv",
+      "title": "Baccano!",
+      "rating": 8.26
+    },
+    {
+      "rank": 2,
+      "anilistId": 1889,
+      "tmdbId": 25760,
+      "mediaType": "tv",
+      "title": "Higurashi no Naku Koro ni Kai",
+      "rating": 8.18
+    },
+    {
+      "rank": 3,
+      "anilistId": 2246,
+      "tmdbId": 16660,
+      "mediaType": "tv",
+      "title": "Mononoke",
+      "rating": 8.17
+    },
+    {
+      "rank": 4,
+      "anilistId": 2418,
+      "tmdbId": 13980,
+      "mediaType": "movie",
+      "title": "Stranger: Mukou Hadan",
+      "rating": 8.17
+    },
+    {
+      "rank": 5,
+      "anilistId": 2759,
+      "tmdbId": 890,
+      "mediaType": "tv",
+      "title": "Evangelion Movie 1: Jo",
+      "rating": 8.08
+    },
+    {
+      "rank": 6,
+      "anilistId": 2563,
+      "tmdbId": 53787,
+      "mediaType": "tv",
+      "title": "Aria the OVA: Arietta",
+      "rating": 7.88
+    },
+    {
+      "rank": 7,
+      "anilistId": 2605,
+      "tmdbId": 42887,
+      "mediaType": "tv",
+      "title": "Sayonara Zetsubou Sensei",
+      "rating": 7.81
+    },
+    {
+      "rank": 8,
+      "anilistId": 2594,
+      "tmdbId": 59298,
+      "mediaType": "movie",
+      "title": "Piano no Mori",
+      "rating": 7.64
+    },
+    {
+      "rank": 9,
+      "anilistId": 1840,
+      "tmdbId": 35753,
+      "mediaType": "tv",
+      "title": "Zero no Tsukaima: Futatsuki no Kishi",
+      "rating": 7.52
+    },
+    {
+      "rank": 10,
+      "anilistId": 2848,
+      "tmdbId": 17234,
+      "mediaType": "movie",
+      "title": "Kappa no Coo to Natsuyasumi",
+      "rating": 7.47
+    },
+    {
+      "rank": 11,
+      "anilistId": 2608,
+      "tmdbId": 30146,
+      "mediaType": "tv",
+      "title": "Wangan Midnight",
+      "rating": 7.3
+    },
+    {
+      "rank": 12,
+      "anilistId": 1723,
+      "tmdbId": 24835,
+      "mediaType": "tv",
+      "title": "Clannad Movie",
+      "rating": 7.27
+    },
+    {
+      "rank": 13,
+      "anilistId": 2472,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden Movie 1",
+      "rating": 7.27
+    },
+    {
+      "rank": 14,
+      "anilistId": 2744,
+      "tmdbId": 56833,
+      "mediaType": "tv",
+      "title": "Potemayo",
+      "rating": 7.26
+    },
+    {
+      "rank": 15,
+      "anilistId": 2216,
+      "tmdbId": 34144,
+      "mediaType": "tv",
+      "title": "Shigurui",
+      "rating": 7.18
+    },
+    {
+      "rank": 16,
+      "anilistId": 2602,
+      "tmdbId": 79041,
+      "mediaType": "tv",
+      "title": "Kenkou Zenrakei Suiei-bu Umishou",
+      "rating": 7.13
+    },
+    {
+      "rank": 17,
+      "anilistId": 2683,
+      "tmdbId": 34726,
+      "mediaType": "tv",
+      "title": "Tokyo Majin Gakuen Kenpuuchou: Tou Dai Ni Maku",
+      "rating": 7.09
+    },
+    {
+      "rank": 18,
+      "anilistId": 2847,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 10: Dialga vs. Palkia vs. Darkrai",
+      "rating": 7.09
+    },
+    {
+      "rank": 19,
+      "anilistId": 3121,
+      "tmdbId": 46179,
+      "mediaType": "tv",
+      "title": "Kodomo no Jikan OVA",
+      "rating": 7.05
+    },
+    {
+      "rank": 20,
+      "anilistId": 2604,
+      "tmdbId": 46092,
+      "mediaType": "tv",
+      "title": "Sky Girls",
+      "rating": 7.04
+    },
+    {
+      "rank": 21,
+      "anilistId": 3508,
+      "tmdbId": 118406,
+      "mediaType": "tv",
+      "title": "Genius Party",
+      "rating": 7.04
+    },
+    {
+      "rank": 22,
+      "anilistId": 2751,
+      "tmdbId": 24154,
+      "mediaType": "movie",
+      "title": "Miyori no Mori",
+      "rating": 6.97
+    },
+    {
+      "rank": 23,
+      "anilistId": 1726,
+      "tmdbId": 12577,
+      "mediaType": "tv",
+      "title": "Devil May Cry",
+      "rating": 6.96
+    },
+    {
+      "rank": 24,
+      "anilistId": 1688,
+      "tmdbId": 92573,
+      "mediaType": "tv",
+      "title": "Nanatsu-iro★Drops",
+      "rating": 6.94
+    },
+    {
+      "rank": 25,
+      "anilistId": 2166,
+      "tmdbId": 77024,
+      "mediaType": "tv",
+      "title": "Doujin Work",
+      "rating": 6.86
+    },
+    {
+      "rank": 26,
+      "anilistId": 3019,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Kiri no Elusive",
+      "rating": 6.83
+    },
+    {
+      "rank": 27,
+      "anilistId": 3223,
+      "tmdbId": 55881,
+      "mediaType": "movie",
+      "title": "Kiddy Grade: Truth Dawn",
+      "rating": 6.8
+    },
+    {
+      "rank": 28,
+      "anilistId": 2404,
+      "tmdbId": 46314,
+      "mediaType": "tv",
+      "title": "Zombie-Loan",
+      "rating": 6.77
+    },
+    {
+      "rank": 29,
+      "anilistId": 2746,
+      "tmdbId": 13391,
+      "mediaType": "movie",
+      "title": "Vexille: 2077 Nihon Sakoku",
+      "rating": 6.76
+    },
+    {
+      "rank": 30,
+      "anilistId": 2131,
+      "tmdbId": 42870,
+      "mediaType": "tv",
+      "title": "Bokusatsu Tenshi Dokuro-chan 2",
+      "rating": 6.72
+    },
+    {
+      "rank": 31,
+      "anilistId": 2891,
+      "tmdbId": 21534,
+      "mediaType": "movie",
+      "title": "Iblard Jikan",
+      "rating": 6.71
+    },
+    {
+      "rank": 32,
+      "anilistId": 2603,
+      "tmdbId": 42826,
+      "mediaType": "tv",
+      "title": "Mushi-Uta",
+      "rating": 6.6
+    },
+    {
+      "rank": 33,
+      "anilistId": 6032,
+      "tmdbId": 8872,
+      "mediaType": "tv",
+      "title": "Aquarion Movie: Ippatsu Gyakuten-hen",
+      "rating": 6.59
+    },
+    {
+      "rank": 34,
+      "anilistId": 2564,
+      "tmdbId": 43322,
+      "mediaType": "tv",
+      "title": "Code-E",
+      "rating": 6.49
+    },
+    {
+      "rank": 35,
+      "anilistId": 2367,
+      "tmdbId": 46026,
+      "mediaType": "tv",
+      "title": "Moetan",
+      "rating": 6.42
+    },
+    {
+      "rank": 36,
+      "anilistId": 5136,
+      "tmdbId": 45047,
+      "mediaType": "tv",
+      "title": "Flag Director's Edition: Issenman no Kufura no Kiroku",
+      "rating": 6.37
+    },
+    {
+      "rank": 37,
+      "anilistId": 2552,
+      "tmdbId": 131925,
+      "mediaType": "tv",
+      "title": "Tetsuko no Tabi",
+      "rating": 6.17
+    },
+    {
+      "rank": 38,
+      "anilistId": 2267,
+      "tmdbId": 38790,
+      "mediaType": "tv",
+      "title": "Red Garden: Dead Girls",
+      "rating": 6.16
+    },
+    {
+      "rank": 39,
+      "anilistId": 2476,
+      "tmdbId": 28061,
+      "mediaType": "tv",
+      "title": "School Days",
+      "rating": 5.97
+    },
+    {
+      "rank": 40,
+      "anilistId": 5276,
+      "tmdbId": 195312,
+      "mediaType": "tv",
+      "title": "Happy Happy Clover",
+      "rating": 5.96
+    },
+    {
+      "rank": 41,
+      "anilistId": 3906,
+      "tmdbId": 332167,
+      "mediaType": "movie",
+      "title": "H.P. Lovecraft no Dunwich Horror Sonota no Monogatari",
+      "rating": 5.91
+    },
+    {
+      "rank": 42,
+      "anilistId": 7550,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu Tanken Club",
+      "rating": 5.83
+    },
+    {
+      "rank": 43,
+      "anilistId": 148664,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Shabondama no Purun",
+      "rating": 5.65
+    },
+    {
+      "rank": 44,
+      "anilistId": 121826,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Horrorman to Hora Horako",
+      "rating": 5.52
+    },
+    {
+      "rank": 45,
+      "anilistId": 19905,
+      "tmdbId": 959430,
+      "mediaType": "movie",
+      "title": "Dai-chan, Daisuki.",
+      "rating": 5.29
+    },
+    {
+      "rank": 46,
+      "anilistId": 3430,
+      "tmdbId": 94936,
+      "mediaType": "tv",
+      "title": "Blame! Prologue",
+      "rating": 5.0
+    },
+    {
+      "rank": 47,
+      "anilistId": 2967,
+      "tmdbId": 109444,
+      "mediaType": "tv",
+      "title": "Saishuu Shiken Kujira",
+      "rating": 4.84
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

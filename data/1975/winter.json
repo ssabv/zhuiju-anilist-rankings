@@ -1,0 +1,35 @@
+{
+  "year": 1975,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2553,
+      "tmdbId": 45657,
+      "mediaType": "tv",
+      "title": "Flanders no Inu",
+      "rating": 6.94
+    },
+    {
+      "rank": 2,
+      "anilistId": 3043,
+      "tmdbId": 59593,
+      "mediaType": "movie",
+      "title": "Andersen Douwa: Ningyohime",
+      "rating": 6.62
+    },
+    {
+      "rank": 3,
+      "anilistId": 4385,
+      "tmdbId": 74621,
+      "mediaType": "movie",
+      "title": "Great Mazinger tai Getter Robo",
+      "rating": 5.64
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

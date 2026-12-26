@@ -1,0 +1,355 @@
+{
+  "year": 2006,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 777,
+      "tmdbId": 61752,
+      "mediaType": "tv",
+      "title": "Hellsing Ultimate",
+      "rating": 8.33
+    },
+    {
+      "rank": 2,
+      "anilistId": 558,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major S2",
+      "rating": 8.16
+    },
+    {
+      "rank": 3,
+      "anilistId": 2448,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: Stand Alone Complex 2nd GIG - Individual Eleven",
+      "rating": 8.02
+    },
+    {
+      "rank": 4,
+      "anilistId": 790,
+      "tmdbId": 1097,
+      "mediaType": "tv",
+      "title": "Ergo Proxy",
+      "rating": 7.88
+    },
+    {
+      "rank": 5,
+      "anilistId": 995,
+      "tmdbId": 27845,
+      "mediaType": "tv",
+      "title": "Tennis no Oujisama: Zenkoku Taikai-hen",
+      "rating": 7.77
+    },
+    {
+      "rank": 6,
+      "anilistId": 587,
+      "tmdbId": 34746,
+      "mediaType": "tv",
+      "title": "Hanbun no Tsuki ga Noboru Sora",
+      "rating": 7.64
+    },
+    {
+      "rank": 7,
+      "anilistId": 710,
+      "tmdbId": 34195,
+      "mediaType": "tv",
+      "title": "Rec",
+      "rating": 7.43
+    },
+    {
+      "rank": 8,
+      "anilistId": 356,
+      "tmdbId": 37858,
+      "mediaType": "tv",
+      "title": "Fate/stay night",
+      "rating": 7.42
+    },
+    {
+      "rank": 9,
+      "anilistId": 2392,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 26: Nobita no Kyouryuu 2006",
+      "rating": 7.42
+    },
+    {
+      "rank": 10,
+      "anilistId": 798,
+      "tmdbId": 34760,
+      "mediaType": "tv",
+      "title": "Yomigaeru Sora: Rescue Wings",
+      "rating": 7.38
+    },
+    {
+      "rank": 11,
+      "anilistId": 837,
+      "tmdbId": 67256,
+      "mediaType": "tv",
+      "title": "Kyou no 5 no 2",
+      "rating": 7.3
+    },
+    {
+      "rank": 12,
+      "anilistId": 586,
+      "tmdbId": 42963,
+      "mediaType": "tv",
+      "title": "Ayakashi: Japanese Classic Horror",
+      "rating": 7.28
+    },
+    {
+      "rank": 13,
+      "anilistId": 1773,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken: Raoh Gaiden Junai-hen",
+      "rating": 7.27
+    },
+    {
+      "rank": 14,
+      "anilistId": 1368,
+      "tmdbId": 1041790,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 06: Kieta Daiya wo Oe! Conan & Heiji VS Kid!",
+      "rating": 7.23
+    },
+    {
+      "rank": 15,
+      "anilistId": 465,
+      "tmdbId": 44730,
+      "mediaType": "movie",
+      "title": "One Piece Movie 07: Karakuri-jou no Mecha Kyohei",
+      "rating": 7.15
+    },
+    {
+      "rank": 16,
+      "anilistId": 6463,
+      "tmdbId": 222661,
+      "mediaType": "movie",
+      "title": "Hoshi wo Katta Hi",
+      "rating": 7.12
+    },
+    {
+      "rank": 17,
+      "anilistId": 1534,
+      "tmdbId": 36324,
+      "mediaType": "tv",
+      "title": "Futari wa Precure: Splash☆Star",
+      "rating": 7.11
+    },
+    {
+      "rank": 18,
+      "anilistId": 1140,
+      "tmdbId": 14945,
+      "mediaType": "movie",
+      "title": "Giniro no Kami no Agito",
+      "rating": 7.08
+    },
+    {
+      "rank": 19,
+      "anilistId": 2407,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Keroro Gunsou Movie 1",
+      "rating": 7.04
+    },
+    {
+      "rank": 20,
+      "anilistId": 1969,
+      "tmdbId": 13674,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Z Gundam III: Hoshi no Kodou wa Ai",
+      "rating": 7.0
+    },
+    {
+      "rank": 21,
+      "anilistId": 933,
+      "tmdbId": 45286,
+      "mediaType": "tv",
+      "title": "Dai Mahou Touge",
+      "rating": 6.94
+    },
+    {
+      "rank": 22,
+      "anilistId": 1655,
+      "tmdbId": 26868,
+      "mediaType": "tv",
+      "title": "Nerima Daikon Brothers",
+      "rating": 6.92
+    },
+    {
+      "rank": 23,
+      "anilistId": 750,
+      "tmdbId": 25091,
+      "mediaType": "tv",
+      "title": "Binchou-tan",
+      "rating": 6.91
+    },
+    {
+      "rank": 24,
+      "anilistId": 4306,
+      "tmdbId": 222664,
+      "mediaType": "movie",
+      "title": "Mizugumo Monmon",
+      "rating": 6.86
+    },
+    {
+      "rank": 25,
+      "anilistId": 667,
+      "tmdbId": 28764,
+      "mediaType": "tv",
+      "title": "Kashimashi: Girl Meets Girl",
+      "rating": 6.8
+    },
+    {
+      "rank": 26,
+      "anilistId": 886,
+      "tmdbId": 42786,
+      "mediaType": "tv",
+      "title": "Amaenaide yo!! Katsu!!",
+      "rating": 6.79
+    },
+    {
+      "rank": 27,
+      "anilistId": 771,
+      "tmdbId": 34662,
+      "mediaType": "tv",
+      "title": "Ginyuu Mokushiroku Meine Liebe Wieder",
+      "rating": 6.77
+    },
+    {
+      "rank": 28,
+      "anilistId": 5968,
+      "tmdbId": 9550,
+      "mediaType": "tv",
+      "title": "Kinnikuman II Sei: Ultimate Muscle 2",
+      "rating": 6.77
+    },
+    {
+      "rank": 29,
+      "anilistId": 3737,
+      "tmdbId": 13961,
+      "mediaType": "tv",
+      "title": "Usavich",
+      "rating": 6.63
+    },
+    {
+      "rank": 30,
+      "anilistId": 590,
+      "tmdbId": 34206,
+      "mediaType": "tv",
+      "title": "Kage kara Mamoru!",
+      "rating": 6.6
+    },
+    {
+      "rank": 31,
+      "anilistId": 3570,
+      "tmdbId": 89821,
+      "mediaType": "movie",
+      "title": "Yadosagashi",
+      "rating": 6.58
+    },
+    {
+      "rank": 32,
+      "anilistId": 576,
+      "tmdbId": 34191,
+      "mediaType": "tv",
+      "title": "Magikano",
+      "rating": 6.42
+    },
+    {
+      "rank": 33,
+      "anilistId": 671,
+      "tmdbId": 35812,
+      "mediaType": "tv",
+      "title": "Lemon Angel Project",
+      "rating": 6.35
+    },
+    {
+      "rank": 34,
+      "anilistId": 817,
+      "tmdbId": 21260,
+      "mediaType": "tv",
+      "title": "Tactical Roar",
+      "rating": 6.34
+    },
+    {
+      "rank": 35,
+      "anilistId": 2244,
+      "tmdbId": 34710,
+      "mediaType": "tv",
+      "title": "Rakugo Tennyo Oyui",
+      "rating": 6.08
+    },
+    {
+      "rank": 36,
+      "anilistId": 577,
+      "tmdbId": 37105,
+      "mediaType": "tv",
+      "title": "Kagi Hime Monogatari: Eikyuu Alice Rondo",
+      "rating": 5.94
+    },
+    {
+      "rank": 37,
+      "anilistId": 1071,
+      "tmdbId": 45271,
+      "mediaType": "tv",
+      "title": "Memories Off #5 Togireta Film The Animation",
+      "rating": 5.89
+    },
+    {
+      "rank": 38,
+      "anilistId": 3659,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Majime ni Fumajime Kaiketsu Zorori: Nazo no Otakara Daisakusen",
+      "rating": 5.8
+    },
+    {
+      "rank": 39,
+      "anilistId": 5085,
+      "tmdbId": 367750,
+      "mediaType": "movie",
+      "title": "Nakedyouth",
+      "rating": 5.32
+    },
+    {
+      "rank": 40,
+      "anilistId": 1621,
+      "tmdbId": 409372,
+      "mediaType": "movie",
+      "title": "Haru no Ashioto The Movie: Ourin Dakkan",
+      "rating": 4.71
+    },
+    {
+      "rank": 41,
+      "anilistId": 2181,
+      "tmdbId": 45137,
+      "mediaType": "tv",
+      "title": "TANK S.W.A.T. 01",
+      "rating": 4.63
+    },
+    {
+      "rank": 42,
+      "anilistId": 3112,
+      "tmdbId": 44294,
+      "mediaType": "tv",
+      "title": "Papillon Rose",
+      "rating": 4.61
+    },
+    {
+      "rank": 43,
+      "anilistId": 2232,
+      "tmdbId": 43910,
+      "mediaType": "tv",
+      "title": "Funny Pets",
+      "rating": 4.36
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

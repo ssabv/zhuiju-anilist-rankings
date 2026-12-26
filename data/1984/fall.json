@@ -1,0 +1,99 @@
+{
+  "year": 1984,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 967,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken",
+      "rating": 7.55
+    },
+    {
+      "rank": 2,
+      "anilistId": 146310,
+      "tmdbId": 34114,
+      "mediaType": "tv",
+      "title": "Cat's♥Eye 2nd Season",
+      "rating": 7.1
+    },
+    {
+      "rank": 3,
+      "anilistId": 2361,
+      "tmdbId": 13889,
+      "mediaType": "tv",
+      "title": "Sei Juushi Bismarck",
+      "rating": 7.08
+    },
+    {
+      "rank": 4,
+      "anilistId": 1972,
+      "tmdbId": 21296,
+      "mediaType": "tv",
+      "title": "Meitantei Holmes",
+      "rating": 6.98
+    },
+    {
+      "rank": 5,
+      "anilistId": 2045,
+      "tmdbId": 35529,
+      "mediaType": "tv",
+      "title": "Mahou no Tenshi Creamy Mami: Eien no Once More",
+      "rating": 6.53
+    },
+    {
+      "rank": 6,
+      "anilistId": 3274,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Ooabare! Seigi Choujin",
+      "rating": 6.49
+    },
+    {
+      "rank": 7,
+      "anilistId": 6028,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 04: Arale-chan Hoyoyo! Nanaba Shiro no Hihou",
+      "rating": 6.27
+    },
+    {
+      "rank": 8,
+      "anilistId": 5153,
+      "tmdbId": 90414,
+      "mediaType": "tv",
+      "title": "Kikou Kai Galient",
+      "rating": 6.25
+    },
+    {
+      "rank": 9,
+      "anilistId": 2769,
+      "tmdbId": 45166,
+      "mediaType": "tv",
+      "title": "Galactic Patrol Lensman",
+      "rating": 6.21
+    },
+    {
+      "rank": 10,
+      "anilistId": 3131,
+      "tmdbId": 73905,
+      "mediaType": "tv",
+      "title": "Ashita Tenki ni Naare",
+      "rating": 6.16
+    },
+    {
+      "rank": 11,
+      "anilistId": 8130,
+      "tmdbId": 11739,
+      "mediaType": "tv",
+      "title": "Mighty Orbots",
+      "rating": 5.58
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

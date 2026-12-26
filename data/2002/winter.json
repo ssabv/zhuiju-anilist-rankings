@@ -1,0 +1,339 @@
+{
+  "year": 2002,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 137,
+      "tmdbId": 45952,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter: Original Video Animation",
+      "rating": 8.28
+    },
+    {
+      "rank": 2,
+      "anilistId": 71,
+      "tmdbId": 39379,
+      "mediaType": "tv",
+      "title": "Full Metal Panic!",
+      "rating": 7.81
+    },
+    {
+      "rank": 3,
+      "anilistId": 353,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Ojamajo Doremi Dokkaan!",
+      "rating": 7.6
+    },
+    {
+      "rank": 4,
+      "anilistId": 165,
+      "tmdbId": 13375,
+      "mediaType": "tv",
+      "title": "RahXephon",
+      "rating": 7.49
+    },
+    {
+      "rank": 5,
+      "anilistId": 190,
+      "tmdbId": 30992,
+      "mediaType": "tv",
+      "title": "Love Hina Again",
+      "rating": 7.33
+    },
+    {
+      "rank": 6,
+      "anilistId": 195,
+      "tmdbId": 19780,
+      "mediaType": "tv",
+      "title": "Onegai☆Teacher",
+      "rating": 7.33
+    },
+    {
+      "rank": 7,
+      "anilistId": 1072,
+      "tmdbId": 507022,
+      "mediaType": "movie",
+      "title": "Sweat Punch",
+      "rating": 7.29
+    },
+    {
+      "rank": 8,
+      "anilistId": 256,
+      "tmdbId": 37910,
+      "mediaType": "movie",
+      "title": "Hoshi no Koe",
+      "rating": 7.27
+    },
+    {
+      "rank": 9,
+      "anilistId": 708,
+      "tmdbId": 23557,
+      "mediaType": "tv",
+      "title": "Patapata Hikousen no Bouken",
+      "rating": 7.24
+    },
+    {
+      "rank": 10,
+      "anilistId": 2655,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 23: Nobita to Robot Kingdom",
+      "rating": 7.21
+    },
+    {
+      "rank": 11,
+      "anilistId": 2512,
+      "tmdbId": 1177702,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 02: 16-nin no Yougisha!?",
+      "rating": 7.15
+    },
+    {
+      "rank": 12,
+      "anilistId": 144,
+      "tmdbId": 72540,
+      "mediaType": "tv",
+      "title": "Kanon",
+      "rating": 7.11
+    },
+    {
+      "rank": 13,
+      "anilistId": 652,
+      "tmdbId": 42858,
+      "mediaType": "tv",
+      "title": "Galaxy Angel Z",
+      "rating": 6.97
+    },
+    {
+      "rank": 14,
+      "anilistId": 2652,
+      "tmdbId": 326238,
+      "mediaType": "movie",
+      "title": "Doraemon: The Day When I Was Born",
+      "rating": 6.9
+    },
+    {
+      "rank": 15,
+      "anilistId": 461,
+      "tmdbId": 44725,
+      "mediaType": "movie",
+      "title": "One Piece Movie 03: Chinjuu-jima no Chopper Oukoku",
+      "rating": 6.84
+    },
+    {
+      "rank": 16,
+      "anilistId": 3033,
+      "tmdbId": 9302,
+      "mediaType": "tv",
+      "title": "Digimon Tamers: Bousou Digimon Tokkyuu",
+      "rating": 6.83
+    },
+    {
+      "rank": 17,
+      "anilistId": 1290,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "WXIII Kidou Keisatsu Patlabor",
+      "rating": 6.81
+    },
+    {
+      "rank": 18,
+      "anilistId": 2797,
+      "tmdbId": 204172,
+      "mediaType": "tv",
+      "title": "Koukou Tekken-den Tough",
+      "rating": 6.63
+    },
+    {
+      "rank": 19,
+      "anilistId": 1141,
+      "tmdbId": 30491,
+      "mediaType": "movie",
+      "title": "Palme no Ki",
+      "rating": 6.55
+    },
+    {
+      "rank": 20,
+      "anilistId": 2010,
+      "tmdbId": 43032,
+      "mediaType": "tv",
+      "title": "Taiho Shichau zo in America",
+      "rating": 6.54
+    },
+    {
+      "rank": 21,
+      "anilistId": 623,
+      "tmdbId": 34161,
+      "mediaType": "tv",
+      "title": "Shichinin no Nana",
+      "rating": 6.47
+    },
+    {
+      "rank": 22,
+      "anilistId": 1980,
+      "tmdbId": 131941,
+      "mediaType": "tv",
+      "title": "Trava: Fist Planet",
+      "rating": 6.46
+    },
+    {
+      "rank": 23,
+      "anilistId": 3964,
+      "tmdbId": 75177,
+      "mediaType": "movie",
+      "title": "Turn A Gundam II: Gekkou Chou",
+      "rating": 6.38
+    },
+    {
+      "rank": 24,
+      "anilistId": 2733,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "MiniPato",
+      "rating": 6.36
+    },
+    {
+      "rank": 25,
+      "anilistId": 1669,
+      "tmdbId": 54728,
+      "mediaType": "tv",
+      "title": "Bakuten Shoot Beyblade 2002",
+      "rating": 6.35
+    },
+    {
+      "rank": 26,
+      "anilistId": 1707,
+      "tmdbId": 9550,
+      "mediaType": "tv",
+      "title": "Kinnikuman II Sei",
+      "rating": 6.33
+    },
+    {
+      "rank": 27,
+      "anilistId": 1370,
+      "tmdbId": 36072,
+      "mediaType": "movie",
+      "title": "Atama Yama",
+      "rating": 6.32
+    },
+    {
+      "rank": 28,
+      "anilistId": 1019,
+      "tmdbId": 1065,
+      "mediaType": "tv",
+      "title": "Honoo no Mirage",
+      "rating": 6.3
+    },
+    {
+      "rank": 29,
+      "anilistId": 3963,
+      "tmdbId": 75175,
+      "mediaType": "movie",
+      "title": "Turn A Gundam I: Chikyuukou",
+      "rating": 6.24
+    },
+    {
+      "rank": 30,
+      "anilistId": 1597,
+      "tmdbId": 44942,
+      "mediaType": "tv",
+      "title": "Panyo Panyo Di Gi Charat",
+      "rating": 6.14
+    },
+    {
+      "rank": 31,
+      "anilistId": 1224,
+      "tmdbId": 9113,
+      "mediaType": "tv",
+      "title": "Aquarian Age: Sign for Evolution",
+      "rating": 6.1
+    },
+    {
+      "rank": 32,
+      "anilistId": 425,
+      "tmdbId": 132166,
+      "mediaType": "tv",
+      "title": "Shiritsu Araiso Koutougakkou Seitokai Shikkoubu",
+      "rating": 6.08
+    },
+    {
+      "rank": 33,
+      "anilistId": 2133,
+      "tmdbId": 105280,
+      "mediaType": "movie",
+      "title": "Mari Iyagi",
+      "rating": 6.01
+    },
+    {
+      "rank": 34,
+      "anilistId": 2631,
+      "tmdbId": 57912,
+      "mediaType": "tv",
+      "title": "The☆Doraemons: Goal! Goal! Goal!!",
+      "rating": 5.92
+    },
+    {
+      "rank": 35,
+      "anilistId": 647,
+      "tmdbId": 27244,
+      "mediaType": "tv",
+      "title": "Harukanaru Toki no Naka de: Ajisai Yumegatari",
+      "rating": 5.88
+    },
+    {
+      "rank": 36,
+      "anilistId": 10262,
+      "tmdbId": 80007,
+      "mediaType": "tv",
+      "title": "Gag Manga Biyori: Jump Festa 2002 Special",
+      "rating": 5.87
+    },
+    {
+      "rank": 37,
+      "anilistId": 2287,
+      "tmdbId": 16098,
+      "mediaType": "tv",
+      "title": "Kakutou Ryouri Densetsu Bistro Recipe",
+      "rating": 5.74
+    },
+    {
+      "rank": 38,
+      "anilistId": 1596,
+      "tmdbId": 29241,
+      "mediaType": "tv",
+      "title": "Arcade Gamer Fubuki",
+      "rating": 5.31
+    },
+    {
+      "rank": 39,
+      "anilistId": 1705,
+      "tmdbId": 132169,
+      "mediaType": "tv",
+      "title": "Genma Taisen: Shinwa Zenya no Shou",
+      "rating": 4.99
+    },
+    {
+      "rank": 40,
+      "anilistId": 1102,
+      "tmdbId": 44535,
+      "mediaType": "tv",
+      "title": "Urda",
+      "rating": 4.6
+    },
+    {
+      "rank": 41,
+      "anilistId": 2146,
+      "tmdbId": 969251,
+      "mediaType": "movie",
+      "title": "Canary",
+      "rating": 4.51
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

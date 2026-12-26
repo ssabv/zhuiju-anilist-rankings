@@ -1,0 +1,19 @@
+{
+  "year": 1954,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 114344,
+      "tmdbId": 389335,
+      "mediaType": "movie",
+      "title": "Kappa Kawatarou",
+      "rating": 4.96
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

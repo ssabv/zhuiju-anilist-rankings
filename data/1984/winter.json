@@ -1,0 +1,147 @@
+{
+  "year": 1984,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 572,
+      "tmdbId": 81,
+      "mediaType": "movie",
+      "title": "Kaze no Tani no Nausicaä",
+      "rating": 8.32
+    },
+    {
+      "rank": 2,
+      "anilistId": 1921,
+      "tmdbId": 43967,
+      "mediaType": "movie",
+      "title": "Urusei Yatsura 2: Beautiful Dreamer",
+      "rating": 7.75
+    },
+    {
+      "rank": 3,
+      "anilistId": 2672,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 05: Nobita no Makai Daibouken",
+      "rating": 6.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 1207,
+      "tmdbId": 256838,
+      "mediaType": "movie",
+      "title": "Wata no Kuni Hoshi",
+      "rating": 6.77
+    },
+    {
+      "rank": 5,
+      "anilistId": 2598,
+      "tmdbId": 9429,
+      "mediaType": "tv",
+      "title": "Juusenki L-Gaim",
+      "rating": 6.66
+    },
+    {
+      "rank": 6,
+      "anilistId": 9866,
+      "tmdbId": 602737,
+      "mediaType": "movie",
+      "title": "Oshin",
+      "rating": 6.63
+    },
+    {
+      "rank": 7,
+      "anilistId": 3162,
+      "tmdbId": 43702,
+      "mediaType": "tv",
+      "title": "Makiba no Shoujo Katri",
+      "rating": 6.62
+    },
+    {
+      "rank": 8,
+      "anilistId": 3021,
+      "tmdbId": 78071,
+      "mediaType": "tv",
+      "title": "Yume Senshi Wingman",
+      "rating": 6.61
+    },
+    {
+      "rank": 9,
+      "anilistId": 2614,
+      "tmdbId": 19239,
+      "mediaType": "tv",
+      "title": "Mirai Shounen Conan: Kyodaiki Gigant no Fukkatsu",
+      "rating": 6.57
+    },
+    {
+      "rank": 10,
+      "anilistId": 2579,
+      "tmdbId": 5150,
+      "mediaType": "tv",
+      "title": "Anime 80-nichikan Sekai Isshuu",
+      "rating": 6.56
+    },
+    {
+      "rank": 11,
+      "anilistId": 3522,
+      "tmdbId": 123951,
+      "mediaType": "movie",
+      "title": "Choujin Locke",
+      "rating": 6.37
+    },
+    {
+      "rank": 12,
+      "anilistId": 198768,
+      "tmdbId": 80885,
+      "mediaType": "tv",
+      "title": "Ninja Hattori-kun Plus Perman: Chounouryoku Wars",
+      "rating": 6.2
+    },
+    {
+      "rank": 13,
+      "anilistId": 5600,
+      "tmdbId": 73616,
+      "mediaType": "tv",
+      "title": "Little El Cid no Bouken",
+      "rating": 6.15
+    },
+    {
+      "rank": 14,
+      "anilistId": 121536,
+      "tmdbId": 522503,
+      "mediaType": "movie",
+      "title": "Chiisana Koi no Monogatari: Chichi to Sally Hatsukoi no Shiki",
+      "rating": 6.09
+    },
+    {
+      "rank": 15,
+      "anilistId": 6636,
+      "tmdbId": 9184,
+      "mediaType": "tv",
+      "title": "Chou Kousoku Galvion",
+      "rating": 5.55
+    },
+    {
+      "rank": 16,
+      "anilistId": 2311,
+      "tmdbId": 121495,
+      "mediaType": "movie",
+      "title": "Shounen Kenya",
+      "rating": 5.22
+    },
+    {
+      "rank": 17,
+      "anilistId": 16786,
+      "tmdbId": 166196,
+      "mediaType": "movie",
+      "title": "Bulsajo Robot Phoenix King",
+      "rating": 4.25
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

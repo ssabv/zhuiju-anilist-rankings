@@ -1,0 +1,19 @@
+{
+  "year": 1929,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5873,
+      "tmdbId": 190289,
+      "mediaType": "movie",
+      "title": "Tarou-san no Kisha",
+      "rating": 5.3
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,539 @@
+{
+  "year": 2016,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 21170,
+      "tmdbId": 62110,
+      "mediaType": "tv",
+      "title": "Ansatsu Kyoushitsu 2nd Season",
+      "rating": 8.39
+    },
+    {
+      "rank": 2,
+      "anilistId": 21234,
+      "tmdbId": 65249,
+      "mediaType": "tv",
+      "title": "Boku dake ga Inai Machi",
+      "rating": 8.37
+    },
+    {
+      "rank": 3,
+      "anilistId": 20972,
+      "tmdbId": 66862,
+      "mediaType": "tv",
+      "title": "Shouwa Genroku Rakugo Shinjuu",
+      "rating": 8.29
+    },
+    {
+      "rank": 4,
+      "anilistId": 21202,
+      "tmdbId": 65844,
+      "mediaType": "tv",
+      "title": "Kono Subarashii Sekai ni Shukufuku wo!",
+      "rating": 8.06
+    },
+    {
+      "rank": 5,
+      "anilistId": 21258,
+      "tmdbId": 63087,
+      "mediaType": "tv",
+      "title": "Akagami no Shirayuki-hime 2nd Season",
+      "rating": 8.04
+    },
+    {
+      "rank": 6,
+      "anilistId": 20880,
+      "tmdbId": 42410,
+      "mediaType": "tv",
+      "title": "Durarara!!x2 Ketsu",
+      "rating": 7.96
+    },
+    {
+      "rank": 7,
+      "anilistId": 21364,
+      "tmdbId": 63663,
+      "mediaType": "tv",
+      "title": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri Part 2",
+      "rating": 7.89
+    },
+    {
+      "rank": 8,
+      "anilistId": 21313,
+      "tmdbId": 63087,
+      "mediaType": "tv",
+      "title": "Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page",
+      "rating": 7.71
+    },
+    {
+      "rank": 9,
+      "anilistId": 21428,
+      "tmdbId": 65369,
+      "mediaType": "tv",
+      "title": "Hai to Gensou no Grimgar",
+      "rating": 7.7
+    },
+    {
+      "rank": 10,
+      "anilistId": 21678,
+      "tmdbId": 62110,
+      "mediaType": "tv",
+      "title": "Ansatsu Kyoushitsu: Kagaijugyou-hen",
+      "rating": 7.63
+    },
+    {
+      "rank": 11,
+      "anilistId": 21577,
+      "tmdbId": 67534,
+      "mediaType": "tv",
+      "title": "Kanojo to Kanojo no Neko: Everything Flows",
+      "rating": 7.62
+    },
+    {
+      "rank": 12,
+      "anilistId": 21520,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Koyomimonogatari",
+      "rating": 7.58
+    },
+    {
+      "rank": 13,
+      "anilistId": 21341,
+      "tmdbId": 65292,
+      "mediaType": "tv",
+      "title": "Ajin",
+      "rating": 7.45
+    },
+    {
+      "rank": 14,
+      "anilistId": 21629,
+      "tmdbId": 381355,
+      "mediaType": "movie",
+      "title": "Noblesse: Awakening",
+      "rating": 7.38
+    },
+    {
+      "rank": 15,
+      "anilistId": 21565,
+      "tmdbId": 64706,
+      "mediaType": "tv",
+      "title": "Prison School: Mad Wax",
+      "rating": 7.36
+    },
+    {
+      "rank": 16,
+      "anilistId": 21506,
+      "tmdbId": 102774,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Precure!",
+      "rating": 7.33
+    },
+    {
+      "rank": 17,
+      "anilistId": 21292,
+      "tmdbId": 71511,
+      "mediaType": "tv",
+      "title": "Nijiiro Days",
+      "rating": 7.27
+    },
+    {
+      "rank": 18,
+      "anilistId": 21256,
+      "tmdbId": 65712,
+      "mediaType": "tv",
+      "title": "Dimension W",
+      "rating": 7.2
+    },
+    {
+      "rank": 19,
+      "anilistId": 21504,
+      "tmdbId": 413164,
+      "mediaType": "movie",
+      "title": "Precure All Stars Movie: Minna de Utau♪ - Kiseki no Mahou",
+      "rating": 7.14
+    },
+    {
+      "rank": 20,
+      "anilistId": 21274,
+      "tmdbId": 372765,
+      "mediaType": "movie",
+      "title": "Selector Destructed WIXOSS Movie",
+      "rating": 7.11
+    },
+    {
+      "rank": 21,
+      "anilistId": 21442,
+      "tmdbId": 66856,
+      "mediaType": "tv",
+      "title": "Futsuu no Joshikousei ga \"Locodol\" Yattemita. OVA",
+      "rating": 7.11
+    },
+    {
+      "rank": 22,
+      "anilistId": 21314,
+      "tmdbId": 372762,
+      "mediaType": "movie",
+      "title": "Tantei Opera Milky Holmes Movie: Gyakushuu no Milky Holmes",
+      "rating": 7.09
+    },
+    {
+      "rank": 23,
+      "anilistId": 21497,
+      "tmdbId": 65206,
+      "mediaType": "tv",
+      "title": "Reikenzan: Hoshikuzu-tachi no Utage",
+      "rating": 7.08
+    },
+    {
+      "rank": 24,
+      "anilistId": 21472,
+      "tmdbId": 66504,
+      "mediaType": "tv",
+      "title": "Oshiete! Galko-chan",
+      "rating": 7.07
+    },
+    {
+      "rank": 25,
+      "anilistId": 21306,
+      "tmdbId": 65333,
+      "mediaType": "tv",
+      "title": "Musaigen no Phantom World",
+      "rating": 6.95
+    },
+    {
+      "rank": 26,
+      "anilistId": 119947,
+      "tmdbId": 62640,
+      "mediaType": "tv",
+      "title": "Nisekoi: OVA",
+      "rating": 6.93
+    },
+    {
+      "rank": 27,
+      "anilistId": 21728,
+      "tmdbId": 66987,
+      "mediaType": "tv",
+      "title": "Brotherhood: Final Fantasy XV",
+      "rating": 6.91
+    },
+    {
+      "rank": 28,
+      "anilistId": 21435,
+      "tmdbId": 90366,
+      "mediaType": "tv",
+      "title": "Kono Danshi, Mahou ga Oshigoto desu.",
+      "rating": 6.83
+    },
+    {
+      "rank": 29,
+      "anilistId": 21319,
+      "tmdbId": 65713,
+      "mediaType": "tv",
+      "title": "Ao no Kanata no Four Rhythm",
+      "rating": 6.82
+    },
+    {
+      "rank": 30,
+      "anilistId": 21330,
+      "tmdbId": 65980,
+      "mediaType": "tv",
+      "title": "Prince of Stride: Alternative",
+      "rating": 6.82
+    },
+    {
+      "rank": 31,
+      "anilistId": 21553,
+      "tmdbId": 99957,
+      "mediaType": "tv",
+      "title": "Rilu Rilu Fairilu: Yousei no Door",
+      "rating": 6.81
+    },
+    {
+      "rank": 32,
+      "anilistId": 21042,
+      "tmdbId": 372756,
+      "mediaType": "movie",
+      "title": "Glass no Hana to Kowasu Sekai",
+      "rating": 6.79
+    },
+    {
+      "rank": 33,
+      "anilistId": 21489,
+      "tmdbId": 64163,
+      "mediaType": "tv",
+      "title": "Shinmai Maou no Testament Burst: Toujou Basara no Shigoku Heiwa na Nichijou",
+      "rating": 6.77
+    },
+    {
+      "rank": 34,
+      "anilistId": 21201,
+      "tmdbId": 65837,
+      "mediaType": "tv",
+      "title": "Schwarzesmarken",
+      "rating": 6.75
+    },
+    {
+      "rank": 35,
+      "anilistId": 21188,
+      "tmdbId": 65816,
+      "mediaType": "tv",
+      "title": "Saijaku Muhai no Bahamut",
+      "rating": 6.71
+    },
+    {
+      "rank": 36,
+      "anilistId": 21365,
+      "tmdbId": 65523,
+      "mediaType": "tv",
+      "title": "Dagashi Kashi",
+      "rating": 6.69
+    },
+    {
+      "rank": 37,
+      "anilistId": 21490,
+      "tmdbId": 63330,
+      "mediaType": "tv",
+      "title": "Okusama ga Seitokaichou! Seitokaichou to Ofuro Asobi",
+      "rating": 6.68
+    },
+    {
+      "rank": 38,
+      "anilistId": 21469,
+      "tmdbId": 372757,
+      "mediaType": "movie",
+      "title": "Last Exile: Ginyoku no Fam Movie - Over the Wishes",
+      "rating": 6.67
+    },
+    {
+      "rank": 39,
+      "anilistId": 21821,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III (2015): Italian Game",
+      "rating": 6.64
+    },
+    {
+      "rank": 40,
+      "anilistId": 131641,
+      "tmdbId": 664858,
+      "mediaType": "movie",
+      "title": "Shimajirou no Wow! Movie 4: Shimajirou to Ehon no Kuni",
+      "rating": 6.64
+    },
+    {
+      "rank": 41,
+      "anilistId": 99657,
+      "tmdbId": 70607,
+      "mediaType": "tv",
+      "title": "Flowering Heart",
+      "rating": 6.62
+    },
+    {
+      "rank": 42,
+      "anilistId": 21239,
+      "tmdbId": 65298,
+      "mediaType": "tv",
+      "title": "Ojisan to Marshmallow",
+      "rating": 6.6
+    },
+    {
+      "rank": 43,
+      "anilistId": 21359,
+      "tmdbId": 68055,
+      "mediaType": "tv",
+      "title": "Ooya-san wa Shishunki!",
+      "rating": 6.56
+    },
+    {
+      "rank": 44,
+      "anilistId": 21441,
+      "tmdbId": 65926,
+      "mediaType": "tv",
+      "title": "Bakuon!! OVA",
+      "rating": 6.56
+    },
+    {
+      "rank": 45,
+      "anilistId": 21511,
+      "tmdbId": 72838,
+      "mediaType": "tv",
+      "title": "Koukaku no Pandora",
+      "rating": 6.54
+    },
+    {
+      "rank": 46,
+      "anilistId": 21444,
+      "tmdbId": 65661,
+      "mediaType": "tv",
+      "title": "Shoujo-tachi wa Kouya wo Mezasu",
+      "rating": 6.5
+    },
+    {
+      "rank": 47,
+      "anilistId": 21431,
+      "tmdbId": 65661,
+      "mediaType": "tv",
+      "title": "Shoujo-tachi wa Kouya wo Mezasu: Iubeki Monokashira",
+      "rating": 6.46
+    },
+    {
+      "rank": 48,
+      "anilistId": 21493,
+      "tmdbId": 67553,
+      "mediaType": "tv",
+      "title": "Kuusen Madoushi Kouhosei no Kyoukan: Lecty no, Ikimonogatari",
+      "rating": 6.46
+    },
+    {
+      "rank": 49,
+      "anilistId": 21388,
+      "tmdbId": 45502,
+      "mediaType": "tv",
+      "title": "Queen's Blade: Grimoire",
+      "rating": 6.45
+    },
+    {
+      "rank": 50,
+      "anilistId": 21213,
+      "tmdbId": 65177,
+      "mediaType": "tv",
+      "title": "HaruChika: Haruta to Chika wa Seishun suru",
+      "rating": 6.39
+    },
+    {
+      "rank": 51,
+      "anilistId": 20643,
+      "tmdbId": 66120,
+      "mediaType": "tv",
+      "title": "Norn9: Norn+Nonet",
+      "rating": 6.37
+    },
+    {
+      "rank": 52,
+      "anilistId": 21397,
+      "tmdbId": 433510,
+      "mediaType": "movie",
+      "title": "Kacchikenee!",
+      "rating": 6.33
+    },
+    {
+      "rank": 53,
+      "anilistId": 21264,
+      "tmdbId": 65209,
+      "mediaType": "tv",
+      "title": "Phantasy Star Online 2 The Animation",
+      "rating": 6.31
+    },
+    {
+      "rank": 54,
+      "anilistId": 21473,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 3",
+      "rating": 6.24
+    },
+    {
+      "rank": 55,
+      "anilistId": 21329,
+      "tmdbId": 65774,
+      "mediaType": "tv",
+      "title": "Sekkou Boys",
+      "rating": 6.15
+    },
+    {
+      "rank": 56,
+      "anilistId": 21849,
+      "tmdbId": 74191,
+      "mediaType": "tv",
+      "title": "Wake Up, Girls! no Miyagi PR Yarasete Kudasai!",
+      "rating": 6.15
+    },
+    {
+      "rank": 57,
+      "anilistId": 21471,
+      "tmdbId": 65210,
+      "mediaType": "tv",
+      "title": "Bubuki Buranki",
+      "rating": 6.13
+    },
+    {
+      "rank": 58,
+      "anilistId": 21482,
+      "tmdbId": 65211,
+      "mediaType": "tv",
+      "title": "Luck & Logic",
+      "rating": 6.11
+    },
+    {
+      "rank": 59,
+      "anilistId": 21422,
+      "tmdbId": 68136,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Nante Mou Ii desu kara.",
+      "rating": 6.07
+    },
+    {
+      "rank": 60,
+      "anilistId": 21440,
+      "tmdbId": 90377,
+      "mediaType": "tv",
+      "title": "Nurse Witch Komugi-chan R",
+      "rating": 6.0
+    },
+    {
+      "rank": 61,
+      "anilistId": 21396,
+      "tmdbId": 433156,
+      "mediaType": "movie",
+      "title": "Utopa",
+      "rating": 5.9
+    },
+    {
+      "rank": 62,
+      "anilistId": 21417,
+      "tmdbId": 65214,
+      "mediaType": "tv",
+      "title": "Active Raid: Kidou Kyoushuushitsu Dai Hachi Gakari",
+      "rating": 5.84
+    },
+    {
+      "rank": 63,
+      "anilistId": 21528,
+      "tmdbId": 49248,
+      "mediaType": "tv",
+      "title": "Ketsuekigata-kun! 4",
+      "rating": 5.72
+    },
+    {
+      "rank": 64,
+      "anilistId": 21380,
+      "tmdbId": 66730,
+      "mediaType": "tv",
+      "title": "Divine Gate",
+      "rating": 5.58
+    },
+    {
+      "rank": 65,
+      "anilistId": 176877,
+      "tmdbId": 241888,
+      "mediaType": "tv",
+      "title": "Uchuu Neko: Mardock no Bouken",
+      "rating": 5.45
+    },
+    {
+      "rank": 66,
+      "anilistId": 21502,
+      "tmdbId": 65783,
+      "mediaType": "tv",
+      "title": "Sushi Police",
+      "rating": 4.76
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

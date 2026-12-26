@@ -1,0 +1,171 @@
+{
+  "year": 1998,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 437,
+      "tmdbId": 10494,
+      "mediaType": "movie",
+      "title": "Perfect Blue",
+      "rating": 8.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 3371,
+      "tmdbId": 68312,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu Gaiden",
+      "rating": 8.04
+    },
+    {
+      "rank": 3,
+      "anilistId": 400,
+      "tmdbId": 35106,
+      "mediaType": "tv",
+      "title": "Seihou Bukyou Outlaw Star",
+      "rating": 7.68
+    },
+    {
+      "rank": 4,
+      "anilistId": 582,
+      "tmdbId": 36666,
+      "mediaType": "tv",
+      "title": "Sexy Commando Gaiden: Sugoi yo!! Masaru-san",
+      "rating": 7.17
+    },
+    {
+      "rank": 5,
+      "anilistId": 2664,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 19: Nobita no Nankai Daibouken",
+      "rating": 7.14
+    },
+    {
+      "rank": 6,
+      "anilistId": 8503,
+      "tmdbId": 46277,
+      "mediaType": "tv",
+      "title": "Fushigi Mahou Fun Fun Pharmacy",
+      "rating": 6.9
+    },
+    {
+      "rank": 7,
+      "anilistId": 2651,
+      "tmdbId": 326148,
+      "mediaType": "movie",
+      "title": "Doraemon: Kaette Kita Doraemon (Movie)",
+      "rating": 6.73
+    },
+    {
+      "rank": 8,
+      "anilistId": 115,
+      "tmdbId": 138118,
+      "mediaType": "tv",
+      "title": "Ijigen no Sekai El-Hazard",
+      "rating": 6.71
+    },
+    {
+      "rank": 9,
+      "anilistId": 2709,
+      "tmdbId": 81157,
+      "mediaType": "tv",
+      "title": "Bakusou Kyoudai Let's & Go MAX",
+      "rating": 6.62
+    },
+    {
+      "rank": 10,
+      "anilistId": 3602,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999: Eternal Fantasy",
+      "rating": 6.58
+    },
+    {
+      "rank": 11,
+      "anilistId": 370,
+      "tmdbId": 43417,
+      "mediaType": "tv",
+      "title": "Burn Up Excess",
+      "rating": 6.46
+    },
+    {
+      "rank": 12,
+      "anilistId": 375,
+      "tmdbId": 29152,
+      "mediaType": "tv",
+      "title": "Bannou Bunka Neko-Musume (1998)",
+      "rating": 6.3
+    },
+    {
+      "rank": 13,
+      "anilistId": 2067,
+      "tmdbId": 35544,
+      "mediaType": "tv",
+      "title": "Gekiganger 3: The Movie",
+      "rating": 6.18
+    },
+    {
+      "rank": 14,
+      "anilistId": 2626,
+      "tmdbId": 57912,
+      "mediaType": "tv",
+      "title": "The☆Doraemons: Mushimushi Pyonpyon Daisakusen!",
+      "rating": 5.98
+    },
+    {
+      "rank": 15,
+      "anilistId": 119824,
+      "tmdbId": 1447920,
+      "mediaType": "movie",
+      "title": "Cello Hiki no Gauche (OVA)",
+      "rating": 5.8
+    },
+    {
+      "rank": 16,
+      "anilistId": 1672,
+      "tmdbId": 16823,
+      "mediaType": "tv",
+      "title": "Bomberman B-Daman Bakugaiden",
+      "rating": 5.68
+    },
+    {
+      "rank": 17,
+      "anilistId": 1245,
+      "tmdbId": 20089,
+      "mediaType": "movie",
+      "title": "Shihaisha no Tasogare",
+      "rating": 5.61
+    },
+    {
+      "rank": 18,
+      "anilistId": 12951,
+      "tmdbId": 22900,
+      "mediaType": "tv",
+      "title": "AWOL",
+      "rating": 5.49
+    },
+    {
+      "rank": 19,
+      "anilistId": 537,
+      "tmdbId": 17830,
+      "mediaType": "movie",
+      "title": "Tekken",
+      "rating": 5.02
+    },
+    {
+      "rank": 20,
+      "anilistId": 1455,
+      "tmdbId": 80221,
+      "mediaType": "tv",
+      "title": "Makai Tenshou",
+      "rating": 4.89
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

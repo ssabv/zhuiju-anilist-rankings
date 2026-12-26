@@ -1,0 +1,51 @@
+{
+  "year": 1976,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2800,
+      "tmdbId": 9160,
+      "mediaType": "tv",
+      "title": "Candy Candy",
+      "rating": 7.29
+    },
+    {
+      "rank": 2,
+      "anilistId": 4013,
+      "tmdbId": 42955,
+      "mediaType": "tv",
+      "title": "Paul no Miracle Daisakusen",
+      "rating": 6.06
+    },
+    {
+      "rank": 3,
+      "anilistId": 3932,
+      "tmdbId": 20531,
+      "mediaType": "tv",
+      "title": "Magnerobo Ga-Keen",
+      "rating": 5.88
+    },
+    {
+      "rank": 4,
+      "anilistId": 10815,
+      "tmdbId": 20075,
+      "mediaType": "tv",
+      "title": "UFO Senshi Dai Apolon 2",
+      "rating": 5.86
+    },
+    {
+      "rank": 5,
+      "anilistId": 16562,
+      "tmdbId": 492087,
+      "mediaType": "movie",
+      "title": "Robot Taekwon V: Wooju Jakjeon",
+      "rating": 4.91
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

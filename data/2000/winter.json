@@ -1,0 +1,187 @@
+{
+  "year": 2000,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1382,
+      "tmdbId": 45116,
+      "mediaType": "tv",
+      "title": "Yuusha-Ou GaoGaiGar Final",
+      "rating": 7.87
+    },
+    {
+      "rank": 2,
+      "anilistId": 2397,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure: Bokura no War Game!",
+      "rating": 7.51
+    },
+    {
+      "rank": 3,
+      "anilistId": 351,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Ojamajo Doremi Sharp",
+      "rating": 7.21
+    },
+    {
+      "rank": 4,
+      "anilistId": 7045,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 21: Nobita no Taiyou Ou Densetsu",
+      "rating": 7.21
+    },
+    {
+      "rank": 5,
+      "anilistId": 369,
+      "tmdbId": 34152,
+      "mediaType": "tv",
+      "title": "Boogiepop wa Warawanai",
+      "rating": 7.17
+    },
+    {
+      "rank": 6,
+      "anilistId": 2649,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon: Obaachan no Omoide",
+      "rating": 7.17
+    },
+    {
+      "rank": 7,
+      "anilistId": 459,
+      "tmdbId": 19576,
+      "mediaType": "movie",
+      "title": "One Piece Movie 01",
+      "rating": 7.03
+    },
+    {
+      "rank": 8,
+      "anilistId": 606,
+      "tmdbId": 21320,
+      "mediaType": "tv",
+      "title": "Kazemakase Tsukikage Ran",
+      "rating": 6.99
+    },
+    {
+      "rank": 9,
+      "anilistId": 207033,
+      "tmdbId": 24614,
+      "mediaType": "movie",
+      "title": "Legend of the Sacred Stone (2000)",
+      "rating": 6.8
+    },
+    {
+      "rank": 10,
+      "anilistId": 6246,
+      "tmdbId": 30083,
+      "mediaType": "tv",
+      "title": "Black Jack: Sora kara Kita Kodomo",
+      "rating": 6.78
+    },
+    {
+      "rank": 11,
+      "anilistId": 1658,
+      "tmdbId": 55296,
+      "mediaType": "movie",
+      "title": "Karakuri no Kimi",
+      "rating": 6.54
+    },
+    {
+      "rank": 12,
+      "anilistId": 2633,
+      "tmdbId": 57912,
+      "mediaType": "tv",
+      "title": "The☆Doraemons: Dokidoki Kikansha Daibakusou!",
+      "rating": 6.42
+    },
+    {
+      "rank": 13,
+      "anilistId": 783,
+      "tmdbId": 11856,
+      "mediaType": "tv",
+      "title": "Miami Guns",
+      "rating": 6.3
+    },
+    {
+      "rank": 14,
+      "anilistId": 888,
+      "tmdbId": 27736,
+      "mediaType": "tv",
+      "title": "Megami Kouhosei",
+      "rating": 6.22
+    },
+    {
+      "rank": 15,
+      "anilistId": 6560,
+      "tmdbId": 35427,
+      "mediaType": "tv",
+      "title": "Popee the Performer",
+      "rating": 6.17
+    },
+    {
+      "rank": 16,
+      "anilistId": 4962,
+      "tmdbId": 19260,
+      "mediaType": "tv",
+      "title": "Rokumon Tengai Mon Colle Knights",
+      "rating": 5.99
+    },
+    {
+      "rank": 17,
+      "anilistId": 2536,
+      "tmdbId": 35153,
+      "mediaType": "tv",
+      "title": "Angelique: Shiroi Tsubasa no Memoire",
+      "rating": 5.54
+    },
+    {
+      "rank": 18,
+      "anilistId": 1769,
+      "tmdbId": 34087,
+      "mediaType": "tv",
+      "title": "Oh! Super Milk-chan",
+      "rating": 5.39
+    },
+    {
+      "rank": 19,
+      "anilistId": 11717,
+      "tmdbId": 14891,
+      "mediaType": "tv",
+      "title": "Hoshi no Kirby: Pilot",
+      "rating": 5.34
+    },
+    {
+      "rank": 20,
+      "anilistId": 725,
+      "tmdbId": 960466,
+      "mediaType": "movie",
+      "title": "First Kiss Monogatari",
+      "rating": 4.89
+    },
+    {
+      "rank": 21,
+      "anilistId": 3463,
+      "tmdbId": 276878,
+      "mediaType": "movie",
+      "title": "A.LI.CE",
+      "rating": 4.65
+    },
+    {
+      "rank": 22,
+      "anilistId": 121828,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Outa to Teasobi Tanoshii ne",
+      "rating": 4.19
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

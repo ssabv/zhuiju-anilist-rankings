@@ -1,0 +1,563 @@
+{
+  "year": 2018,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 21827,
+      "tmdbId": 75214,
+      "mediaType": "tv",
+      "title": "Violet Evergarden",
+      "rating": 8.58
+    },
+    {
+      "rank": 2,
+      "anilistId": 99426,
+      "tmdbId": 76059,
+      "mediaType": "tv",
+      "title": "Sora yori mo Tooi Basho",
+      "rating": 8.39
+    },
+    {
+      "rank": 3,
+      "anilistId": 98034,
+      "tmdbId": 67676,
+      "mediaType": "tv",
+      "title": "Saiki Kusuo no Ψ-nan 2",
+      "rating": 8.35
+    },
+    {
+      "rank": 4,
+      "anilistId": 99457,
+      "tmdbId": 476292,
+      "mediaType": "movie",
+      "title": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
+      "rating": 8.32
+    },
+    {
+      "rank": 5,
+      "anilistId": 98635,
+      "tmdbId": 66941,
+      "mediaType": "tv",
+      "title": "ReLIFE: Kanketsu-hen",
+      "rating": 8.22
+    },
+    {
+      "rank": 6,
+      "anilistId": 98444,
+      "tmdbId": 76075,
+      "mediaType": "tv",
+      "title": "Yuru Camp△",
+      "rating": 8.21
+    },
+    {
+      "rank": 7,
+      "anilistId": 98762,
+      "tmdbId": 460399,
+      "mediaType": "movie",
+      "title": "Chuunibyou demo Koi ga Shitai! Movie: Take On Me",
+      "rating": 8.08
+    },
+    {
+      "rank": 8,
+      "anilistId": 100465,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin Season 2 Movie: Kakusei no Houkou",
+      "rating": 7.92
+    },
+    {
+      "rank": 9,
+      "anilistId": 98437,
+      "tmdbId": 64196,
+      "mediaType": "tv",
+      "title": "Overlord II",
+      "rating": 7.87
+    },
+    {
+      "rank": 10,
+      "anilistId": 98503,
+      "tmdbId": 76124,
+      "mediaType": "tv",
+      "title": "Gakuen Babysitters",
+      "rating": 7.87
+    },
+    {
+      "rank": 11,
+      "anilistId": 98384,
+      "tmdbId": 483455,
+      "mediaType": "movie",
+      "title": "Bungou Stray Dogs: Dead Apple",
+      "rating": 7.83
+    },
+    {
+      "rank": 12,
+      "anilistId": 99539,
+      "tmdbId": 62104,
+      "mediaType": "tv",
+      "title": "Nanatsu no Taizai: Imashime no Fukkatsu",
+      "rating": 7.83
+    },
+    {
+      "rank": 13,
+      "anilistId": 101169,
+      "tmdbId": 117534,
+      "mediaType": "tv",
+      "title": "IDOLiSH7 Vibrato",
+      "rating": 7.77
+    },
+    {
+      "rank": 14,
+      "anilistId": 97881,
+      "tmdbId": 35790,
+      "mediaType": "tv",
+      "title": "Cardcaptor Sakura: Clear Card-hen",
+      "rating": 7.67
+    },
+    {
+      "rank": 15,
+      "anilistId": 100661,
+      "tmdbId": 76866,
+      "mediaType": "tv",
+      "title": "Hug tto! Precure",
+      "rating": 7.66
+    },
+    {
+      "rank": 16,
+      "anilistId": 99468,
+      "tmdbId": 75865,
+      "mediaType": "tv",
+      "title": "Karakai Jouzu no Takagi-san",
+      "rating": 7.65
+    },
+    {
+      "rank": 17,
+      "anilistId": 99748,
+      "tmdbId": 76127,
+      "mediaType": "tv",
+      "title": "Hakumei to Mikochi",
+      "rating": 7.65
+    },
+    {
+      "rank": 18,
+      "anilistId": 98460,
+      "tmdbId": 75208,
+      "mediaType": "tv",
+      "title": "Devilman: Crybaby",
+      "rating": 7.57
+    },
+    {
+      "rank": 19,
+      "anilistId": 98385,
+      "tmdbId": 75777,
+      "mediaType": "tv",
+      "title": "Koi wa Ameagari no You ni",
+      "rating": 7.55
+    },
+    {
+      "rank": 20,
+      "anilistId": 100855,
+      "tmdbId": 76047,
+      "mediaType": "tv",
+      "title": "Emiya-san Chi no Kyou no Gohan",
+      "rating": 7.55
+    },
+    {
+      "rank": 21,
+      "anilistId": 99476,
+      "tmdbId": 61441,
+      "mediaType": "tv",
+      "title": "Yowamushi Pedal: Glory Line",
+      "rating": 7.52
+    },
+    {
+      "rank": 22,
+      "anilistId": 87495,
+      "tmdbId": 76128,
+      "mediaType": "tv",
+      "title": "IDOLiSH7",
+      "rating": 7.51
+    },
+    {
+      "rank": 23,
+      "anilistId": 97910,
+      "tmdbId": 66979,
+      "mediaType": "tv",
+      "title": "Days: Touin Gakuen-sen!",
+      "rating": 7.44
+    },
+    {
+      "rank": 24,
+      "anilistId": 99423,
+      "tmdbId": 76121,
+      "mediaType": "tv",
+      "title": "Darling in the FranXX",
+      "rating": 7.43
+    },
+    {
+      "rank": 25,
+      "anilistId": 99390,
+      "tmdbId": 76132,
+      "mediaType": "tv",
+      "title": "Miira no Kaikata",
+      "rating": 7.42
+    },
+    {
+      "rank": 26,
+      "anilistId": 99084,
+      "tmdbId": 495925,
+      "mediaType": "movie",
+      "title": "Doraemon Movie 38: Nobita no Takarajima",
+      "rating": 7.36
+    },
+    {
+      "rank": 27,
+      "anilistId": 100813,
+      "tmdbId": 69344,
+      "mediaType": "tv",
+      "title": "Ling Qi 2",
+      "rating": 7.32
+    },
+    {
+      "rank": 28,
+      "anilistId": 98439,
+      "tmdbId": 76134,
+      "mediaType": "tv",
+      "title": "Mitsuboshi Colors",
+      "rating": 7.31
+    },
+    {
+      "rank": 29,
+      "anilistId": 99483,
+      "tmdbId": 76126,
+      "mediaType": "tv",
+      "title": "Hakata Tonkotsu Ramens",
+      "rating": 7.31
+    },
+    {
+      "rank": 30,
+      "anilistId": 21665,
+      "tmdbId": 77529,
+      "mediaType": "tv",
+      "title": "B: The Beginning",
+      "rating": 7.28
+    },
+    {
+      "rank": 31,
+      "anilistId": 100353,
+      "tmdbId": 67075,
+      "mediaType": "tv",
+      "title": "Mob Psycho 100: Reigen - Shirarezaru Kiseki no Reinouryokusha",
+      "rating": 7.25
+    },
+    {
+      "rank": 32,
+      "anilistId": 97768,
+      "tmdbId": 76125,
+      "mediaType": "tv",
+      "title": "Grancrest Senki",
+      "rating": 7.17
+    },
+    {
+      "rank": 33,
+      "anilistId": 98520,
+      "tmdbId": 68100,
+      "mediaType": "tv",
+      "title": "Zoku Touken Ranbu: Hanamaru",
+      "rating": 7.07
+    },
+    {
+      "rank": 34,
+      "anilistId": 100332,
+      "tmdbId": 76131,
+      "mediaType": "tv",
+      "title": "Kokkoku",
+      "rating": 7.07
+    },
+    {
+      "rank": 35,
+      "anilistId": 98693,
+      "tmdbId": 76099,
+      "mediaType": "tv",
+      "title": "Slow Start",
+      "rating": 7.05
+    },
+    {
+      "rank": 36,
+      "anilistId": 99734,
+      "tmdbId": 65523,
+      "mediaType": "tv",
+      "title": "Dagashi Kashi 2",
+      "rating": 6.95
+    },
+    {
+      "rank": 37,
+      "anilistId": 100451,
+      "tmdbId": 507732,
+      "mediaType": "movie",
+      "title": "Shinmai Maou no Testament Departures",
+      "rating": 6.94
+    },
+    {
+      "rank": 38,
+      "anilistId": 101126,
+      "tmdbId": 66111,
+      "mediaType": "tv",
+      "title": "Macross Δ Movie: Gekijou no Walküre",
+      "rating": 6.93
+    },
+    {
+      "rank": 39,
+      "anilistId": 99507,
+      "tmdbId": 76141,
+      "mediaType": "tv",
+      "title": "Ryuuou no Oshigoto!",
+      "rating": 6.89
+    },
+    {
+      "rank": 40,
+      "anilistId": 98747,
+      "tmdbId": 75864,
+      "mediaType": "tv",
+      "title": "Toji no Miko",
+      "rating": 6.88
+    },
+    {
+      "rank": 41,
+      "anilistId": 101101,
+      "tmdbId": 76866,
+      "mediaType": "tv",
+      "title": "Precure Super Stars! Movie",
+      "rating": 6.88
+    },
+    {
+      "rank": 42,
+      "anilistId": 98549,
+      "tmdbId": 76139,
+      "mediaType": "tv",
+      "title": "Poputepipikku",
+      "rating": 6.83
+    },
+    {
+      "rank": 43,
+      "anilistId": 99725,
+      "tmdbId": 77778,
+      "mediaType": "tv",
+      "title": "A.I.C.O. Incarnation",
+      "rating": 6.78
+    },
+    {
+      "rank": 44,
+      "anilistId": 97907,
+      "tmdbId": 76122,
+      "mediaType": "tv",
+      "title": "Death March kara Hajimaru Isekai Kyousoukyoku",
+      "rating": 6.77
+    },
+    {
+      "rank": 45,
+      "anilistId": 98389,
+      "tmdbId": 76130,
+      "mediaType": "tv",
+      "title": "Killing Bites",
+      "rating": 6.7
+    },
+    {
+      "rank": 46,
+      "anilistId": 97832,
+      "tmdbId": 76063,
+      "mediaType": "tv",
+      "title": "Citrus",
+      "rating": 6.63
+    },
+    {
+      "rank": 47,
+      "anilistId": 98529,
+      "tmdbId": 75793,
+      "mediaType": "tv",
+      "title": "Ramen Daisuki Koizumi-san",
+      "rating": 6.58
+    },
+    {
+      "rank": 48,
+      "anilistId": 100620,
+      "tmdbId": 76100,
+      "mediaType": "tv",
+      "title": "Shinkansen Henkei Robo Shinkalion The Animation",
+      "rating": 6.56
+    },
+    {
+      "rank": 49,
+      "anilistId": 99148,
+      "tmdbId": 71005,
+      "mediaType": "tv",
+      "title": "Gin no Guardian II",
+      "rating": 6.54
+    },
+    {
+      "rank": 50,
+      "anilistId": 117398,
+      "tmdbId": 53138,
+      "mediaType": "tv",
+      "title": "Puchimas!: Petit iDOLM@STER (OVA)",
+      "rating": 6.54
+    },
+    {
+      "rank": 51,
+      "anilistId": 100518,
+      "tmdbId": 74083,
+      "mediaType": "tv",
+      "title": "Boku no Kanojo ga Majimesugiru Sho-bitch na Ken OVA",
+      "rating": 6.51
+    },
+    {
+      "rank": 52,
+      "anilistId": 98217,
+      "tmdbId": 76140,
+      "mediaType": "tv",
+      "title": "Sanrio Danshi",
+      "rating": 6.47
+    },
+    {
+      "rank": 53,
+      "anilistId": 99637,
+      "tmdbId": 76120,
+      "mediaType": "tv",
+      "title": "Dame x Prince Anime Caravan",
+      "rating": 6.44
+    },
+    {
+      "rank": 54,
+      "anilistId": 21717,
+      "tmdbId": 76123,
+      "mediaType": "tv",
+      "title": "Fate/Extra: Last Encore",
+      "rating": 6.41
+    },
+    {
+      "rank": 55,
+      "anilistId": 99940,
+      "tmdbId": 75775,
+      "mediaType": "tv",
+      "title": "Itou Junji: Collection",
+      "rating": 6.4
+    },
+    {
+      "rank": 56,
+      "anilistId": 100849,
+      "tmdbId": 76133,
+      "mediaType": "tv",
+      "title": "Micchiri Neko",
+      "rating": 6.35
+    },
+    {
+      "rank": 57,
+      "anilistId": 99753,
+      "tmdbId": 76076,
+      "mediaType": "tv",
+      "title": "Takunomi.",
+      "rating": 6.3
+    },
+    {
+      "rank": 58,
+      "anilistId": 100245,
+      "tmdbId": 76062,
+      "mediaType": "tv",
+      "title": "Beatless",
+      "rating": 6.2
+    },
+    {
+      "rank": 59,
+      "anilistId": 100873,
+      "tmdbId": 76174,
+      "mediaType": "tv",
+      "title": "Hataraku Oniisan!",
+      "rating": 6.02
+    },
+    {
+      "rank": 60,
+      "anilistId": 99888,
+      "tmdbId": 68097,
+      "mediaType": "tv",
+      "title": "Kaijuu Girls: Ultra Kaijuu Gijinka Keikaku 2nd Season",
+      "rating": 5.92
+    },
+    {
+      "rank": 61,
+      "anilistId": 20875,
+      "tmdbId": 78239,
+      "mediaType": "tv",
+      "title": "Sword Gai The Animation",
+      "rating": 5.91
+    },
+    {
+      "rank": 62,
+      "anilistId": 100871,
+      "tmdbId": 76923,
+      "mediaType": "tv",
+      "title": "Mameneko",
+      "rating": 5.72
+    },
+    {
+      "rank": 63,
+      "anilistId": 100361,
+      "tmdbId": 495867,
+      "mediaType": "movie",
+      "title": "Midnight Crazy Trail",
+      "rating": 5.67
+    },
+    {
+      "rank": 64,
+      "anilistId": 99569,
+      "tmdbId": 9410,
+      "mediaType": "tv",
+      "title": "Basilisk: Ouka Ninpouchou",
+      "rating": 5.66
+    },
+    {
+      "rank": 65,
+      "anilistId": 99720,
+      "tmdbId": 75776,
+      "mediaType": "tv",
+      "title": "Märchen Mädchen",
+      "rating": 5.63
+    },
+    {
+      "rank": 66,
+      "anilistId": 100644,
+      "tmdbId": 76138,
+      "mediaType": "tv",
+      "title": "Nanatsu no Bitoku",
+      "rating": 5.38
+    },
+    {
+      "rank": 67,
+      "anilistId": 111433,
+      "tmdbId": 97407,
+      "mediaType": "tv",
+      "title": "Hentatsu",
+      "rating": 5.3
+    },
+    {
+      "rank": 68,
+      "anilistId": 100527,
+      "tmdbId": 76927,
+      "mediaType": "tv",
+      "title": "gdMen",
+      "rating": 5.13
+    },
+    {
+      "rank": 69,
+      "anilistId": 99727,
+      "tmdbId": 75863,
+      "mediaType": "tv",
+      "title": "Hakyuu Houshin Engi",
+      "rating": 5.08
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

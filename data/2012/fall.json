@@ -1,0 +1,555 @@
+{
+  "year": 2012,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 15417,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama': Enchousen",
+      "rating": 8.76
+    },
+    {
+      "rank": 2,
+      "anilistId": 12365,
+      "tmdbId": 36041,
+      "mediaType": "tv",
+      "title": "Bakuman. 3rd Season",
+      "rating": 8.42
+    },
+    {
+      "rank": 3,
+      "anilistId": 13601,
+      "tmdbId": 43865,
+      "mediaType": "tv",
+      "title": "Psycho-Pass",
+      "rating": 8.25
+    },
+    {
+      "rank": 4,
+      "anilistId": 11977,
+      "tmdbId": 39218,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Madoka★Magica Movie 1: Hajimari no Monogatari",
+      "rating": 8.15
+    },
+    {
+      "rank": 5,
+      "anilistId": 13125,
+      "tmdbId": 53052,
+      "mediaType": "tv",
+      "title": "Shinsekai yori",
+      "rating": 8.1
+    },
+    {
+      "rank": 6,
+      "anilistId": 12859,
+      "tmdbId": 176983,
+      "mediaType": "movie",
+      "title": "One Piece Film: Z",
+      "rating": 8.09
+    },
+    {
+      "rank": 7,
+      "anilistId": 13759,
+      "tmdbId": 50325,
+      "mediaType": "tv",
+      "title": "Sakura-sou no Pet na Kanojo",
+      "rating": 7.99
+    },
+    {
+      "rank": 8,
+      "anilistId": 14713,
+      "tmdbId": 62741,
+      "mediaType": "tv",
+      "title": "Kamisama Hajimemashita",
+      "rating": 7.99
+    },
+    {
+      "rank": 9,
+      "anilistId": 15059,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D Fifth Stage",
+      "rating": 7.97
+    },
+    {
+      "rank": 10,
+      "anilistId": 15689,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Nekomonogatari: Kuro",
+      "rating": 7.97
+    },
+    {
+      "rank": 11,
+      "anilistId": 14719,
+      "tmdbId": 45790,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken (TV)",
+      "rating": 7.93
+    },
+    {
+      "rank": 12,
+      "anilistId": 13331,
+      "tmdbId": 46279,
+      "mediaType": "tv",
+      "title": "Jormungand: Perfect Order",
+      "rating": 7.92
+    },
+    {
+      "rank": 13,
+      "anilistId": 14513,
+      "tmdbId": 60654,
+      "mediaType": "tv",
+      "title": "Magi: The Labyrinth of Magic",
+      "rating": 7.92
+    },
+    {
+      "rank": 14,
+      "anilistId": 11239,
+      "tmdbId": 45893,
+      "mediaType": "tv",
+      "title": "Hidamari Sketch x Honeycomb",
+      "rating": 7.87
+    },
+    {
+      "rank": 15,
+      "anilistId": 14741,
+      "tmdbId": 45501,
+      "mediaType": "tv",
+      "title": "Chuunibyou demo Koi ga Shitai!",
+      "rating": 7.81
+    },
+    {
+      "rank": 16,
+      "anilistId": 14075,
+      "tmdbId": 46283,
+      "mediaType": "tv",
+      "title": "Zetsuen no Tempest",
+      "rating": 7.79
+    },
+    {
+      "rank": 17,
+      "anilistId": 15117,
+      "tmdbId": 56351,
+      "mediaType": "tv",
+      "title": "Kami nomi zo Shiru Sekai: Tenri-hen",
+      "rating": 7.65
+    },
+    {
+      "rank": 18,
+      "anilistId": 3785,
+      "tmdbId": 890,
+      "mediaType": "tv",
+      "title": "Evangelion Movie 3: Q",
+      "rating": 7.64
+    },
+    {
+      "rank": 19,
+      "anilistId": 11737,
+      "tmdbId": 38464,
+      "mediaType": "tv",
+      "title": "Ao no Exorcist Movie",
+      "rating": 7.6
+    },
+    {
+      "rank": 20,
+      "anilistId": 13767,
+      "tmdbId": 37548,
+      "mediaType": "tv",
+      "title": "Junjou Romantica OVA",
+      "rating": 7.59
+    },
+    {
+      "rank": 21,
+      "anilistId": 15959,
+      "tmdbId": 37471,
+      "mediaType": "tv",
+      "title": "Nurarihyon no Mago OVA",
+      "rating": 7.58
+    },
+    {
+      "rank": 22,
+      "anilistId": 14131,
+      "tmdbId": 43967,
+      "mediaType": "tv",
+      "title": "Girls & Panzer",
+      "rating": 7.56
+    },
+    {
+      "rank": 23,
+      "anilistId": 14227,
+      "tmdbId": 46041,
+      "mediaType": "tv",
+      "title": "Tonari no Kaibutsu-kun",
+      "rating": 7.56
+    },
+    {
+      "rank": 24,
+      "anilistId": 13663,
+      "tmdbId": 34742,
+      "mediaType": "tv",
+      "title": "To LOVE-Ru Darkness",
+      "rating": 7.54
+    },
+    {
+      "rank": 25,
+      "anilistId": 14289,
+      "tmdbId": 52878,
+      "mediaType": "tv",
+      "title": "Suki tte Ii na yo.",
+      "rating": 7.45
+    },
+    {
+      "rank": 26,
+      "anilistId": 15061,
+      "tmdbId": 65503,
+      "mediaType": "tv",
+      "title": "Aikatsu!",
+      "rating": 7.44
+    },
+    {
+      "rank": 27,
+      "anilistId": 14575,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke Omatase",
+      "rating": 7.37
+    },
+    {
+      "rank": 28,
+      "anilistId": 14467,
+      "tmdbId": 45799,
+      "mediaType": "tv",
+      "title": "K",
+      "rating": 7.36
+    },
+    {
+      "rank": 29,
+      "anilistId": 13599,
+      "tmdbId": 46435,
+      "mediaType": "tv",
+      "title": "Robotics;Notes",
+      "rating": 7.35
+    },
+    {
+      "rank": 30,
+      "anilistId": 10464,
+      "tmdbId": 56783,
+      "mediaType": "tv",
+      "title": "Seitokai no Ichizon Lv.2",
+      "rating": 7.33
+    },
+    {
+      "rank": 31,
+      "anilistId": 14527,
+      "tmdbId": 45858,
+      "mediaType": "tv",
+      "title": "Medaka Box Abnormal",
+      "rating": 7.32
+    },
+    {
+      "rank": 32,
+      "anilistId": 15437,
+      "tmdbId": 38420,
+      "mediaType": "tv",
+      "title": "Kore wa Zombie desu ka? of the Dead: Hai, Minotake ni Attemasu",
+      "rating": 7.32
+    },
+    {
+      "rank": 33,
+      "anilistId": 13655,
+      "tmdbId": 53715,
+      "mediaType": "tv",
+      "title": "Little Busters!",
+      "rating": 7.31
+    },
+    {
+      "rank": 34,
+      "anilistId": 14345,
+      "tmdbId": 45125,
+      "mediaType": "tv",
+      "title": "Btooom!",
+      "rating": 7.29
+    },
+    {
+      "rank": 35,
+      "anilistId": 15307,
+      "tmdbId": 179883,
+      "mediaType": "movie",
+      "title": "Smile Precure! Movie: Ehon no Naka wa Minna Chiguhagu!",
+      "rating": 7.22
+    },
+    {
+      "rank": 36,
+      "anilistId": 15775,
+      "tmdbId": 102500,
+      "mediaType": "tv",
+      "title": "Saint☆Oniisan",
+      "rating": 7.22
+    },
+    {
+      "rank": 37,
+      "anilistId": 13335,
+      "tmdbId": 204755,
+      "mediaType": "movie",
+      "title": "Fuse: Teppou Musume no Torimonochou",
+      "rating": 7.17
+    },
+    {
+      "rank": 38,
+      "anilistId": 14645,
+      "tmdbId": 45005,
+      "mediaType": "tv",
+      "title": "Hiiro no Kakera 2nd Season",
+      "rating": 7.09
+    },
+    {
+      "rank": 39,
+      "anilistId": 14835,
+      "tmdbId": 63463,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Shiny Festa",
+      "rating": 7.08
+    },
+    {
+      "rank": 40,
+      "anilistId": 15785,
+      "tmdbId": 42912,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven Go vs. Danball Senki W Movie",
+      "rating": 7.07
+    },
+    {
+      "rank": 41,
+      "anilistId": 15819,
+      "tmdbId": 23587,
+      "mediaType": "tv",
+      "title": "Kindaichi Shounen no Jikenbo: Kuromajutsu Satsujin Jiken-hen",
+      "rating": 6.99
+    },
+    {
+      "rank": 42,
+      "anilistId": 14293,
+      "tmdbId": 135915,
+      "mediaType": "movie",
+      "title": "Nerawareta Gakuen",
+      "rating": 6.94
+    },
+    {
+      "rank": 43,
+      "anilistId": 14653,
+      "tmdbId": 56355,
+      "mediaType": "tv",
+      "title": "Hayate no Gotoku! Can't Take My Eyes Off You",
+      "rating": 6.94
+    },
+    {
+      "rank": 44,
+      "anilistId": 15783,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Touhou Kenbunroku - Another Page",
+      "rating": 6.93
+    },
+    {
+      "rank": 45,
+      "anilistId": 14765,
+      "tmdbId": 45822,
+      "mediaType": "tv",
+      "title": "Ixion Saga DT",
+      "rating": 6.92
+    },
+    {
+      "rank": 46,
+      "anilistId": 15489,
+      "tmdbId": 45854,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Zexal Second",
+      "rating": 6.84
+    },
+    {
+      "rank": 47,
+      "anilistId": 16033,
+      "tmdbId": 65675,
+      "mediaType": "tv",
+      "title": "Karneval",
+      "rating": 6.69
+    },
+    {
+      "rank": 48,
+      "anilistId": 11703,
+      "tmdbId": 57287,
+      "mediaType": "tv",
+      "title": "Code:Breaker",
+      "rating": 6.66
+    },
+    {
+      "rank": 49,
+      "anilistId": 15633,
+      "tmdbId": 57287,
+      "mediaType": "tv",
+      "title": "Code:Breaker OVA",
+      "rating": 6.56
+    },
+    {
+      "rank": 50,
+      "anilistId": 13185,
+      "tmdbId": 56402,
+      "mediaType": "tv",
+      "title": "Juusen Battle Monsuno",
+      "rating": 6.53
+    },
+    {
+      "rank": 51,
+      "anilistId": 11755,
+      "tmdbId": 127544,
+      "mediaType": "movie",
+      "title": "009 Re:Cyborg",
+      "rating": 6.49
+    },
+    {
+      "rank": 52,
+      "anilistId": 14199,
+      "tmdbId": 62696,
+      "mediaType": "tv",
+      "title": "Oniichan dakedo Ai sae Areba Kankeinai yo ne!",
+      "rating": 6.47
+    },
+    {
+      "rank": 53,
+      "anilistId": 14173,
+      "tmdbId": 45190,
+      "mediaType": "tv",
+      "title": "Upotte!! Miatte Waratte",
+      "rating": 6.46
+    },
+    {
+      "rank": 54,
+      "anilistId": 15125,
+      "tmdbId": 53020,
+      "mediaType": "tv",
+      "title": "Teekyuu",
+      "rating": 6.3
+    },
+    {
+      "rank": 55,
+      "anilistId": 14989,
+      "tmdbId": 76897,
+      "mediaType": "tv",
+      "title": "Chousoku Henkei Gyrozetter",
+      "rating": 6.27
+    },
+    {
+      "rank": 56,
+      "anilistId": 14373,
+      "tmdbId": 162975,
+      "mediaType": "movie",
+      "title": "Arata naru Sekai: World's/Start/Load/End",
+      "rating": 6.25
+    },
+    {
+      "rank": 57,
+      "anilistId": 13239,
+      "tmdbId": 119685,
+      "mediaType": "movie",
+      "title": "Mass Effect: Paragon Lost",
+      "rating": 6.21
+    },
+    {
+      "rank": 58,
+      "anilistId": 15781,
+      "tmdbId": 53138,
+      "mediaType": "tv",
+      "title": "Puchimas!: Petit iDOLM@STER Episode 0",
+      "rating": 6.14
+    },
+    {
+      "rank": 59,
+      "anilistId": 15067,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Kaiketsu Zorori Da-Da-Da-Daibouken!",
+      "rating": 6.05
+    },
+    {
+      "rank": 60,
+      "anilistId": 15043,
+      "tmdbId": 79030,
+      "mediaType": "tv",
+      "title": "Haitai Nanafa",
+      "rating": 5.99
+    },
+    {
+      "rank": 61,
+      "anilistId": 15313,
+      "tmdbId": 52889,
+      "mediaType": "tv",
+      "title": "Wooser no Sono Higurashi",
+      "rating": 5.91
+    },
+    {
+      "rank": 62,
+      "anilistId": 15133,
+      "tmdbId": 46227,
+      "mediaType": "tv",
+      "title": "Aoi Sekai no Chuushin de",
+      "rating": 5.79
+    },
+    {
+      "rank": 63,
+      "anilistId": 15979,
+      "tmdbId": 889,
+      "mediaType": "tv",
+      "title": "Aratanari Fukaki Ao",
+      "rating": 5.67
+    },
+    {
+      "rank": 64,
+      "anilistId": 7781,
+      "tmdbId": 230644,
+      "mediaType": "movie",
+      "title": "Gothicmade: Hana no Utame",
+      "rating": 5.58
+    },
+    {
+      "rank": 65,
+      "anilistId": 16183,
+      "tmdbId": 123200,
+      "mediaType": "tv",
+      "title": "Lupin Shanshei",
+      "rating": 5.26
+    },
+    {
+      "rank": 66,
+      "anilistId": 18133,
+      "tmdbId": 53009,
+      "mediaType": "tv",
+      "title": "Ikeike! Momon-chan",
+      "rating": 5.05
+    },
+    {
+      "rank": 67,
+      "anilistId": 15045,
+      "tmdbId": 53722,
+      "mediaType": "tv",
+      "title": "Litchi DE Hikari Club",
+      "rating": 4.78
+    },
+    {
+      "rank": 68,
+      "anilistId": 15545,
+      "tmdbId": 113075,
+      "mediaType": "tv",
+      "title": "Oshiri Kajiri Mushi (TV)",
+      "rating": 4.49
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

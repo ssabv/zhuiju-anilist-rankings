@@ -1,0 +1,59 @@
+{
+  "year": 1970,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1550,
+      "tmdbId": 46348,
+      "mediaType": "tv",
+      "title": "Attack No.1",
+      "rating": 6.54
+    },
+    {
+      "rank": 2,
+      "anilistId": 18061,
+      "tmdbId": 25114,
+      "mediaType": "tv",
+      "title": "Tiger Mask (Movie)",
+      "rating": 6.23
+    },
+    {
+      "rank": 3,
+      "anilistId": 9163,
+      "tmdbId": 46348,
+      "mediaType": "tv",
+      "title": "Attack No.1 (1970)",
+      "rating": 6.21
+    },
+    {
+      "rank": 4,
+      "anilistId": 2830,
+      "tmdbId": 355345,
+      "mediaType": "movie",
+      "title": "Chibikko Remi to Meiken Kapi",
+      "rating": 5.94
+    },
+    {
+      "rank": 5,
+      "anilistId": 17445,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Kyojin no Hoshi: Dai League Ball",
+      "rating": 5.64
+    },
+    {
+      "rank": 6,
+      "anilistId": 7259,
+      "tmdbId": 261269,
+      "mediaType": "movie",
+      "title": "Kenju Giga",
+      "rating": 4.68
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

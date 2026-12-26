@@ -1,0 +1,211 @@
+{
+  "year": 2000,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 372,
+      "tmdbId": 35790,
+      "mediaType": "tv",
+      "title": "Cardcaptor Sakura Movie 2: Fuuin Sareta Card",
+      "rating": 8.06
+    },
+    {
+      "rank": 2,
+      "anilistId": 543,
+      "tmdbId": 15999,
+      "mediaType": "movie",
+      "title": "Vampire Hunter D (2000)",
+      "rating": 7.85
+    },
+    {
+      "rank": 3,
+      "anilistId": 1422,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: $1 Money Wars",
+      "rating": 7.13
+    },
+    {
+      "rank": 4,
+      "anilistId": 1124,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Danshou: Tanjou",
+      "rating": 7.1
+    },
+    {
+      "rank": 5,
+      "anilistId": 1450,
+      "tmdbId": 9297,
+      "mediaType": "tv",
+      "title": "Brigadoon: Marin to Melan",
+      "rating": 7.05
+    },
+    {
+      "rank": 6,
+      "anilistId": 2962,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure 02 Movies",
+      "rating": 6.92
+    },
+    {
+      "rank": 7,
+      "anilistId": 2947,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Ojamajo Doremi Sharp Movie",
+      "rating": 6.89
+    },
+    {
+      "rank": 8,
+      "anilistId": 318,
+      "tmdbId": 34749,
+      "mediaType": "tv",
+      "title": "Hand Maid May",
+      "rating": 6.8
+    },
+    {
+      "rank": 9,
+      "anilistId": 1118,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 03: Kesshoutou no Teiou Entei",
+      "rating": 6.74
+    },
+    {
+      "rank": 10,
+      "anilistId": 377,
+      "tmdbId": 37181,
+      "mediaType": "tv",
+      "title": "eX-Driver",
+      "rating": 6.62
+    },
+    {
+      "rank": 11,
+      "anilistId": 757,
+      "tmdbId": 77194,
+      "mediaType": "movie",
+      "title": "Kaze wo Mita Shounen",
+      "rating": 6.56
+    },
+    {
+      "rank": 12,
+      "anilistId": 4793,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pichu to Pikachu",
+      "rating": 6.46
+    },
+    {
+      "rank": 13,
+      "anilistId": 557,
+      "tmdbId": 34751,
+      "mediaType": "tv",
+      "title": "Koutetsu Tenshi Kurumi Encore",
+      "rating": 6.45
+    },
+    {
+      "rank": 14,
+      "anilistId": 1159,
+      "tmdbId": 99659,
+      "mediaType": "tv",
+      "title": "Geobreeders 2: Mouryou Yuugekitai File-XX Ransen Toppa",
+      "rating": 6.43
+    },
+    {
+      "rank": 15,
+      "anilistId": 171,
+      "tmdbId": 45064,
+      "mediaType": "tv",
+      "title": "Strange Dawn",
+      "rating": 6.39
+    },
+    {
+      "rank": 16,
+      "anilistId": 4052,
+      "tmdbId": 11235,
+      "mediaType": "tv",
+      "title": "Medarot Damashii",
+      "rating": 6.36
+    },
+    {
+      "rank": 17,
+      "anilistId": 1754,
+      "tmdbId": 42694,
+      "mediaType": "tv",
+      "title": "Di Gi Charat Summer Special 2000",
+      "rating": 6.22
+    },
+    {
+      "rank": 18,
+      "anilistId": 581,
+      "tmdbId": 131899,
+      "mediaType": "tv",
+      "title": "Honoo no Labyrinth",
+      "rating": 6.21
+    },
+    {
+      "rank": 19,
+      "anilistId": 508,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou",
+      "rating": 6.17
+    },
+    {
+      "rank": 20,
+      "anilistId": 105255,
+      "tmdbId": 696105,
+      "mediaType": "movie",
+      "title": "Glass no Chikyuu wo Sukue Unico Special",
+      "rating": 5.9
+    },
+    {
+      "rank": 21,
+      "anilistId": 8490,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure 3D: Digimon Grand Prix!",
+      "rating": 5.38
+    },
+    {
+      "rank": 22,
+      "anilistId": 112006,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Yakisobapanman to Black Sabotenman",
+      "rating": 5.13
+    },
+    {
+      "rank": 23,
+      "anilistId": 9451,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Ningyohime no Namida",
+      "rating": 5.05
+    },
+    {
+      "rank": 24,
+      "anilistId": 17659,
+      "tmdbId": 71999,
+      "mediaType": "tv",
+      "title": "Gunnm 3D Special",
+      "rating": 4.89
+    },
+    {
+      "rank": 25,
+      "anilistId": 5943,
+      "tmdbId": 461711,
+      "mediaType": "movie",
+      "title": "The Aurora: Umi no Aurora",
+      "rating": 4.33
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

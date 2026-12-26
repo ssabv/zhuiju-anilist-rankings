@@ -1,0 +1,249 @@
+#!/usr/bin/env python3
+"""Publish seasonal archives and an upcoming chart linked to TMDB via Fribb."""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import defaultdict
+from itertools import count
+from pathlib import Path
+
+ANILIST_URL = "https://graphql.anilist.co"
+ARCHIVE_URL = "https://github.com/manami-project/anime-offline-database/releases/download/latest/anime-offline-database-minified.json"
+MAPPING_URL = "https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-mini.json"
+USER_AGENT = "zhuiju-anilist-rankings/1.0"
+SEASONS = ("winter", "spring", "summer", "fall")
+ANILIST_LINK = re.compile(r"https://anilist\.co/anime/([1-9][0-9]*)/?")
+DATA_LICENSE = "ODbL-1.0"
+MATCHED_BY = "Fribb/anime-lists"
+Mapping = dict[int, set[tuple[str, int]]]
+
+
+def request_json(url: str, payload: dict | None = None):
+    headers = {"Accept": "application/json", "User-Agent": USER_AGENT}
+    body = None
+    if payload is not None:
+        body = json.dumps(payload).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    request = urllib.request.Request(url, data=body, headers=headers)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=90) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code not in {429, 500, 502, 503, 504} or attempt == 3:
+                raise
+            retry_after = error.headers.get("Retry-After", "")
+            delay = 60 if error.code == 429 else 3 * 2**attempt
+            time.sleep(int(retry_after) if retry_after.isdecimal() else delay)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+            if attempt == 3:
+                raise
+            time.sleep(3 * 2**attempt)
+
+
+def positive_int(value: object) -> int | None:
+    if isinstance(value, str) and value.isascii() and value.isdecimal():
+        value = int(value)
+    return value if type(value) is int and value > 0 else None
+
+
+def build_mapping(rows: list[dict]) -> Mapping:
+    mapping: Mapping = defaultdict(set)
+    for row in rows:
+        anilist_id = positive_int(row.get("anilist_id"))
+        if anilist_id is None:
+            continue
+        tmdb = row.get("themoviedb_id") or {}
+        tv_id = positive_int(tmdb.get("tv"))
+        if tv_id is not None:
+            mapping[anilist_id].add(("tv", tv_id))
+        for value in tmdb.get("movie") or []:
+            movie_id = positive_int(value)
+            if movie_id is not None:
+                mapping[anilist_id].add(("movie", movie_id))
+    if not mapping:
+        raise ValueError("Fribb returned no TMDB mappings")
+    return mapping
+
+
+def matched_item(anilist_id: int, title: str, anime_format: str | None, mapping: Mapping) -> dict | None:
+    targets = mapping.get(anilist_id)
+    if not targets or not title:
+        return None
+    preferred = "movie" if anime_format == "MOVIE" else "tv"
+    kind, tmdb_id = min(targets, key=lambda target: (target[0] != preferred, target[1], target[0]))
+    return {"anilistId": anilist_id, "tmdbId": tmdb_id, "mediaType": kind, "title": title}
+
+
+def archive_charts(rows: list[dict], mapping: Mapping) -> dict[tuple[int, str], list[dict]]:
+    charts: dict[tuple[int, str], dict[int, dict]] = defaultdict(dict)
+    for anime in rows:
+        season_info = anime.get("animeSeason") or {}
+        year = positive_int(season_info.get("year"))
+        season = str(season_info.get("season", "")).lower()
+        if year is None or season not in SEASONS:
+            continue
+        for url in anime["sources"]:
+            link = ANILIST_LINK.fullmatch(url)
+            if not link:
+                continue
+            anilist_id = int(link[1])
+            item = matched_item(anilist_id, anime["title"], anime.get("type"), mapping)
+            if item is None:
+                continue
+            score = (anime.get("score") or {}).get("arithmeticGeometricMean")
+            if score is not None:
+                item["rating"] = round(score, 2)
+            charts[(year, season)][anilist_id] = item
+    if not charts:
+        raise ValueError("The archive contains no seasonal AniList entries mapped to TMDB")
+    return {
+        season: sorted(items.values(), key=lambda item: (-item.get("rating", 0), item["anilistId"]))
+        for season, items in charts.items()
+    }
+
+
+def date_string(parts: dict) -> str | None:
+    try:
+        return dt.date(parts.get("year"), parts.get("month"), parts.get("day")).isoformat()
+    except (TypeError, ValueError):
+        return None
+
+
+def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping) -> list[dict]:
+    status_filter = "status: NOT_YET_RELEASED" if only_unaired else "status_not: CANCELLED"
+    query = """
+      query UpcomingAnime($season: MediaSeason!, $year: Int!, $page: Int!) {
+        Page(page: $page, perPage: 50) {
+          pageInfo { hasNextPage }
+          media(type: ANIME, season: $season, seasonYear: $year, STATUS_FILTER,
+                isAdult: false, sort: [POPULARITY_DESC, ID]) {
+            id
+            format
+            status
+            title { userPreferred native }
+            startDate { year month day }
+            popularity
+          }
+        }
+      }
+    """.replace("STATUS_FILTER", status_filter)
+    items = []
+    for page in count(1):
+        root = request_json(ANILIST_URL, {
+            "query": query,
+            "variables": {"season": season.upper(), "year": year, "page": page},
+        })
+        if root.get("errors"):
+            raise ValueError(f"AniList GraphQL errors: {root['errors']}")
+        page_data = root["data"]["Page"]
+        for anime in page_data["media"]:
+            title = anime["title"].get("userPreferred") or anime["title"].get("native") or ""
+            item = matched_item(anime["id"], title, anime.get("format"), mapping)
+            if item is not None:
+                items.append({
+                    **item,
+                    "status": anime["status"],
+                    "firstAirDate": date_string(anime.get("startDate") or {}),
+                    "season": season,
+                    "seasonYear": year,
+                    "popularity": anime.get("popularity") or 0,
+                })
+        if not page_data["pageInfo"]["hasNextPage"]:
+            return items
+        time.sleep(2.1)
+
+
+def build_upcoming(today: dt.date, mapping: Mapping) -> tuple[list[dict], dict]:
+    index = (today.month - 1) // 3
+    year, season = today.year, SEASONS[index]
+    next_year, next_season = today.year + (index == 3), SEASONS[(index + 1) % 4]
+    current = upcoming_items(year, season, only_unaired=True, mapping=mapping)
+    following = upcoming_items(next_year, next_season, only_unaired=False, mapping=mapping)
+    ordered = sorted(current + following, key=lambda item: (-item["popularity"], item["anilistId"]))
+    unique = {}
+    for item in ordered:
+        # Fribb may map separate AniList seasons to the same TMDB series.
+        unique.setdefault((item["mediaType"], item["tmdbId"]), item)
+    return list(unique.values()), {
+        "source": "AniList",
+        "currentSeason": f"{year}-{season}",
+        "nextSeason": f"{next_year}-{next_season}",
+    }
+
+
+def write_chart(path: Path, items: list[dict], metadata: dict) -> None:
+    payload = {
+        **metadata,
+        "matchedBy": MATCHED_BY,
+        "license": DATA_LICENSE,
+        "items": [{"rank": rank, **item} for rank, item in enumerate(items, start=1)],
+    }
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        previous.pop("updatedAt", None)
+        if previous == payload:
+            return
+    payload["updatedAt"] = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--archive-only", action="store_true")
+    mode.add_argument("--upcoming-only", action="store_true")
+    parser.add_argument("--start-year", type=int, help="First archive year, default is earliest available")
+    parser.add_argument("--end-year", type=int, help="Last archive year, default includes next year")
+    parser.add_argument("--output-dir", type=Path, default=Path("data"))
+    args = parser.parse_args()
+    for year in (args.start_year, args.end_year):
+        if year is not None and not 1 <= year <= 9999:
+            parser.error("year must be between 1 and 9999")
+    if args.upcoming_only and (args.start_year is not None or args.end_year is not None):
+        parser.error("year bounds apply to the archive")
+
+    today = dt.datetime.now(dt.timezone.utc).date()
+    mapping = build_mapping(request_json(MAPPING_URL))
+    if not args.upcoming_only:
+        archive = request_json(ARCHIVE_URL)
+        charts = archive_charts(archive["data"], mapping)
+        start = args.start_year or min(year for year, _ in charts)
+        end = args.end_year or max(today.year + 1, max(year for year, _ in charts))
+        if start > end:
+            parser.error("start year must be <= end year")
+        total = 0
+        for year in range(start, end + 1):
+            for season in SEASONS:
+                rows = charts.get((year, season), [])
+                write_chart(args.output_dir / str(year) / f"{season}.json", rows, {
+                    "year": year,
+                    "season": season,
+                    "source": "manami-project/anime-offline-database",
+                    "rankedBy": "aggregate community score",
+                })
+                total += len(rows)
+        print(f"Archive {start}–{end}: {(end - start + 1) * 4} seasons, {total} mapped entries")
+    if not args.archive_only:
+        items, metadata = build_upcoming(today, mapping)
+        write_chart(args.output_dir / "anilist-upcoming.json", items, metadata)
+        print(f"Upcoming {metadata['currentSeason']} and {metadata['nextSeason']}: {len(items)} mapped entries")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, ValueError, KeyError) as error:
+        print(f"error: {error}", file=sys.stderr)
+        raise SystemExit(1) from error

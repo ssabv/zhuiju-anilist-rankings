@@ -1,0 +1,131 @@
+{
+  "year": 1990,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1289,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "Kidou Keisatsu Patlabor: New OVA",
+      "rating": 7.58
+    },
+    {
+      "rank": 2,
+      "anilistId": 986,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Special 1: Tatta Hitori no Saishuu Kessen",
+      "rating": 7.37
+    },
+    {
+      "rank": 3,
+      "anilistId": 5274,
+      "tmdbId": 44303,
+      "mediaType": "tv",
+      "title": "Magical★Taruruuto-kun",
+      "rating": 6.8
+    },
+    {
+      "rank": 4,
+      "anilistId": 6713,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½: Nettou Uta Gassen",
+      "rating": 6.68
+    },
+    {
+      "rank": 5,
+      "anilistId": 3203,
+      "tmdbId": 57775,
+      "mediaType": "tv",
+      "title": "Chibi Maruko-chan Movie",
+      "rating": 6.66
+    },
+    {
+      "rank": 6,
+      "anilistId": 1793,
+      "tmdbId": 42070,
+      "mediaType": "movie",
+      "title": "Kaze no Na wa Amnesia",
+      "rating": 6.41
+    },
+    {
+      "rank": 7,
+      "anilistId": 1280,
+      "tmdbId": 43564,
+      "mediaType": "tv",
+      "title": "Mamono Hunter Youko",
+      "rating": 6.34
+    },
+    {
+      "rank": 8,
+      "anilistId": 1822,
+      "tmdbId": 28954,
+      "mediaType": "tv",
+      "title": "The Hakkenden",
+      "rating": 6.24
+    },
+    {
+      "rank": 9,
+      "anilistId": 9792,
+      "tmdbId": 21268,
+      "mediaType": "tv",
+      "title": "Licca-chan Fushigi na Fushigi na Yunia Monogatari",
+      "rating": 6.2
+    },
+    {
+      "rank": 10,
+      "anilistId": 3448,
+      "tmdbId": 45287,
+      "mediaType": "tv",
+      "title": "Mad★Bull 34",
+      "rating": 6.1
+    },
+    {
+      "rank": 11,
+      "anilistId": 9043,
+      "tmdbId": 101219,
+      "mediaType": "tv",
+      "title": "Majuu Sensen",
+      "rating": 5.7
+    },
+    {
+      "rank": 12,
+      "anilistId": 9404,
+      "tmdbId": 300128,
+      "mediaType": "tv",
+      "title": "Shiawase no Katachi",
+      "rating": 5.46
+    },
+    {
+      "rank": 13,
+      "anilistId": 6792,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Kidou Senshi SD Gundam Mk-V",
+      "rating": 5.45
+    },
+    {
+      "rank": 14,
+      "anilistId": 1343,
+      "tmdbId": 96654,
+      "mediaType": "movie",
+      "title": "Violence Jack: Hell's Wind-hen",
+      "rating": 5.38
+    },
+    {
+      "rank": 15,
+      "anilistId": 1451,
+      "tmdbId": 68922,
+      "mediaType": "movie",
+      "title": "Shuranosuke Zanmaken: Shikamamon no Otoko",
+      "rating": 4.64
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

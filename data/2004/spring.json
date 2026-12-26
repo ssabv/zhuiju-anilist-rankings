@@ -1,0 +1,435 @@
+{
+  "year": 2004,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 19,
+      "tmdbId": 30981,
+      "mediaType": "tv",
+      "title": "Monster",
+      "rating": 8.64
+    },
+    {
+      "rank": 2,
+      "anilistId": 205,
+      "tmdbId": 1063,
+      "mediaType": "tv",
+      "title": "Samurai Champloo",
+      "rating": 8.41
+    },
+    {
+      "rank": 3,
+      "anilistId": 18,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D Fourth Stage",
+      "rating": 8.16
+    },
+    {
+      "rank": 4,
+      "anilistId": 1367,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 08: Ginyoku no Magician",
+      "rating": 7.95
+    },
+    {
+      "rank": 5,
+      "anilistId": 1376,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Ojamajo Doremi Na-i-sho",
+      "rating": 7.7
+    },
+    {
+      "rank": 6,
+      "anilistId": 102,
+      "tmdbId": 34072,
+      "mediaType": "tv",
+      "title": "Aishiteruze Baby★★",
+      "rating": 7.6
+    },
+    {
+      "rank": 7,
+      "anilistId": 251,
+      "tmdbId": 43232,
+      "mediaType": "tv",
+      "title": "Kyou kara Maou!",
+      "rating": 7.51
+    },
+    {
+      "rank": 8,
+      "anilistId": 340,
+      "tmdbId": 60790,
+      "mediaType": "tv",
+      "title": "Mutsu Enmei Ryuu Gaiden: Shura no Toki",
+      "rating": 7.5
+    },
+    {
+      "rank": 9,
+      "anilistId": 516,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Keroro Gunsou",
+      "rating": 7.5
+    },
+    {
+      "rank": 10,
+      "anilistId": 330,
+      "tmdbId": 42824,
+      "mediaType": "tv",
+      "title": "Midori no Hibi",
+      "rating": 7.4
+    },
+    {
+      "rank": 11,
+      "anilistId": 1110,
+      "tmdbId": 42862,
+      "mediaType": "tv",
+      "title": "Mermaid Melody Pichi Pichi Pitch Pure",
+      "rating": 7.31
+    },
+    {
+      "rank": 12,
+      "anilistId": 2978,
+      "tmdbId": 45133,
+      "mediaType": "tv",
+      "title": "Shin Getter Robo",
+      "rating": 7.28
+    },
+    {
+      "rank": 13,
+      "anilistId": 252,
+      "tmdbId": 11284,
+      "mediaType": "tv",
+      "title": "Madlax",
+      "rating": 7.27
+    },
+    {
+      "rank": 14,
+      "anilistId": 634,
+      "tmdbId": 42861,
+      "mediaType": "tv",
+      "title": "Koi Kaze",
+      "rating": 7.23
+    },
+    {
+      "rank": 15,
+      "anilistId": 2337,
+      "tmdbId": 44887,
+      "mediaType": "tv",
+      "title": "Tetsujin 28-gou (2004)",
+      "rating": 7.23
+    },
+    {
+      "rank": 16,
+      "anilistId": 1086,
+      "tmdbId": 21997,
+      "mediaType": "tv",
+      "title": "Kenran Butou Sai: The Mars Daybreak",
+      "rating": 7.22
+    },
+    {
+      "rank": 17,
+      "anilistId": 131,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Saiyuuki Reload Gunlock",
+      "rating": 7.18
+    },
+    {
+      "rank": 18,
+      "anilistId": 54,
+      "tmdbId": 45348,
+      "mediaType": "tv",
+      "title": "Appleseed (Movie)",
+      "rating": 7.09
+    },
+    {
+      "rank": 19,
+      "anilistId": 384,
+      "tmdbId": 11279,
+      "mediaType": "tv",
+      "title": "Gantz",
+      "rating": 7.03
+    },
+    {
+      "rank": 20,
+      "anilistId": 872,
+      "tmdbId": 37803,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo-tai Arusu",
+      "rating": 7.02
+    },
+    {
+      "rank": 21,
+      "anilistId": 8364,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 12: Arashi wo Yobu! Yuuhi no Kasukabe Boys",
+      "rating": 6.94
+    },
+    {
+      "rank": 22,
+      "anilistId": 174,
+      "tmdbId": 34732,
+      "mediaType": "tv",
+      "title": "Tenjou Tenge",
+      "rating": 6.92
+    },
+    {
+      "rank": 23,
+      "anilistId": 1371,
+      "tmdbId": 23674,
+      "mediaType": "tv",
+      "title": "Hi no Tori",
+      "rating": 6.87
+    },
+    {
+      "rank": 24,
+      "anilistId": 109,
+      "tmdbId": 31701,
+      "mediaType": "tv",
+      "title": "Bakuretsu Tenshi",
+      "rating": 6.83
+    },
+    {
+      "rank": 25,
+      "anilistId": 649,
+      "tmdbId": 42672,
+      "mediaType": "tv",
+      "title": "Hanaukyou Maid-tai: La Verite",
+      "rating": 6.83
+    },
+    {
+      "rank": 26,
+      "anilistId": 514,
+      "tmdbId": 73501,
+      "mediaType": "tv",
+      "title": "Cossette no Shouzou",
+      "rating": 6.82
+    },
+    {
+      "rank": 27,
+      "anilistId": 146,
+      "tmdbId": 34148,
+      "mediaType": "tv",
+      "title": "Kono Minikuku mo Utsukushii Sekai",
+      "rating": 6.78
+    },
+    {
+      "rank": 28,
+      "anilistId": 262,
+      "tmdbId": 12427,
+      "mediaType": "tv",
+      "title": "Happy☆Lesson The Final",
+      "rating": 6.69
+    },
+    {
+      "rank": 29,
+      "anilistId": 422,
+      "tmdbId": 34182,
+      "mediaType": "tv",
+      "title": "Stratos 4 OVA",
+      "rating": 6.66
+    },
+    {
+      "rank": 30,
+      "anilistId": 1590,
+      "tmdbId": 22149,
+      "mediaType": "tv",
+      "title": "Legendz: Yomigaeru Ryuuou Densetsu",
+      "rating": 6.66
+    },
+    {
+      "rank": 31,
+      "anilistId": 533,
+      "tmdbId": 34733,
+      "mediaType": "tv",
+      "title": "Sensei no Ojikan: Dokidoki School Hours",
+      "rating": 6.64
+    },
+    {
+      "rank": 32,
+      "anilistId": 5691,
+      "tmdbId": 42692,
+      "mediaType": "tv",
+      "title": "Rekka no Honoo: Final Burning",
+      "rating": 6.63
+    },
+    {
+      "rank": 33,
+      "anilistId": 1104,
+      "tmdbId": 31711,
+      "mediaType": "tv",
+      "title": "Shinkon Gattai Godannar!! 2nd Season",
+      "rating": 6.61
+    },
+    {
+      "rank": 34,
+      "anilistId": 3182,
+      "tmdbId": 22208,
+      "mediaType": "tv",
+      "title": "Massugu ni Ikou. 2nd Season",
+      "rating": 6.59
+    },
+    {
+      "rank": 35,
+      "anilistId": 234,
+      "tmdbId": 23282,
+      "mediaType": "tv",
+      "title": "Dan Doh!!",
+      "rating": 6.56
+    },
+    {
+      "rank": 36,
+      "anilistId": 622,
+      "tmdbId": 54390,
+      "mediaType": "tv",
+      "title": "Natsu-iro no Sunadokei",
+      "rating": 6.49
+    },
+    {
+      "rank": 37,
+      "anilistId": 5967,
+      "tmdbId": 9550,
+      "mediaType": "tv",
+      "title": "Kinnikuman II Sei: Ultimate Muscle",
+      "rating": 6.47
+    },
+    {
+      "rank": 38,
+      "anilistId": 417,
+      "tmdbId": 45615,
+      "mediaType": "tv",
+      "title": "Ragnarök The Animation",
+      "rating": 6.33
+    },
+    {
+      "rank": 39,
+      "anilistId": 159,
+      "tmdbId": 34802,
+      "mediaType": "tv",
+      "title": "Boukyaku no Senritsu",
+      "rating": 6.28
+    },
+    {
+      "rank": 40,
+      "anilistId": 547,
+      "tmdbId": 27816,
+      "mediaType": "tv",
+      "title": "Wind: A Breath of Heart OVA",
+      "rating": 6.21
+    },
+    {
+      "rank": 41,
+      "anilistId": 1500,
+      "tmdbId": 74090,
+      "mediaType": "tv",
+      "title": "Teizokurei Daydream",
+      "rating": 6.12
+    },
+    {
+      "rank": 42,
+      "anilistId": 363,
+      "tmdbId": 45271,
+      "mediaType": "tv",
+      "title": "Memories Off 3.5",
+      "rating": 6.09
+    },
+    {
+      "rank": 43,
+      "anilistId": 2307,
+      "tmdbId": 27942,
+      "mediaType": "tv",
+      "title": "Lime-iro Senkitan: Nankoku Yume Roman",
+      "rating": 6.0
+    },
+    {
+      "rank": 44,
+      "anilistId": 9818,
+      "tmdbId": 85508,
+      "mediaType": "movie",
+      "title": "McDull: Boluo You Wang Zi",
+      "rating": 5.97
+    },
+    {
+      "rank": 45,
+      "anilistId": 275,
+      "tmdbId": 44530,
+      "mediaType": "tv",
+      "title": "Love♥Love?",
+      "rating": 5.9
+    },
+    {
+      "rank": 46,
+      "anilistId": 1839,
+      "tmdbId": 9668,
+      "mediaType": "tv",
+      "title": "Jagainu-kun",
+      "rating": 5.72
+    },
+    {
+      "rank": 47,
+      "anilistId": 2234,
+      "tmdbId": 26396,
+      "mediaType": "tv",
+      "title": "Panda-Z: The Robonimation",
+      "rating": 5.65
+    },
+    {
+      "rank": 48,
+      "anilistId": 786,
+      "tmdbId": 34702,
+      "mediaType": "tv",
+      "title": "Pugyuru",
+      "rating": 5.63
+    },
+    {
+      "rank": 49,
+      "anilistId": 108750,
+      "tmdbId": 8726,
+      "mediaType": "tv",
+      "title": "Aqua Kids",
+      "rating": 5.62
+    },
+    {
+      "rank": 50,
+      "anilistId": 1586,
+      "tmdbId": 208847,
+      "mediaType": "tv",
+      "title": "Aoi Umi no Tristia",
+      "rating": 5.61
+    },
+    {
+      "rank": 51,
+      "anilistId": 3821,
+      "tmdbId": 465582,
+      "mediaType": "movie",
+      "title": "Portable Kuukou",
+      "rating": 5.53
+    },
+    {
+      "rank": 52,
+      "anilistId": 964,
+      "tmdbId": 34089,
+      "mediaType": "tv",
+      "title": "Hit wo Nerae!",
+      "rating": 5.43
+    },
+    {
+      "rank": 53,
+      "anilistId": 4443,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters Charge",
+      "rating": 5.39
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,139 @@
+{
+  "year": 1986,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1453,
+      "tmdbId": 43018,
+      "mediaType": "tv",
+      "title": "Maison Ikkoku",
+      "rating": 8.04
+    },
+    {
+      "rank": 2,
+      "anilistId": 1825,
+      "tmdbId": 14088,
+      "mediaType": "movie",
+      "title": "Hadashi no Gen 2",
+      "rating": 7.33
+    },
+    {
+      "rank": 3,
+      "anilistId": 212,
+      "tmdbId": 87054,
+      "mediaType": "tv",
+      "title": "Project A-Ko",
+      "rating": 6.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 86,
+      "tmdbId": 5660,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam ZZ",
+      "rating": 6.65
+    },
+    {
+      "rank": 5,
+      "anilistId": 2491,
+      "tmdbId": 411931,
+      "mediaType": "movie",
+      "title": "Touch: Sebangou no Nai Ace",
+      "rating": 6.6
+    },
+    {
+      "rank": 6,
+      "anilistId": 2224,
+      "tmdbId": 13629,
+      "mediaType": "tv",
+      "title": "Hikari no Densetsu",
+      "rating": 6.58
+    },
+    {
+      "rank": 7,
+      "anilistId": 4723,
+      "tmdbId": 22311,
+      "mediaType": "tv",
+      "title": "Seishun Anime Zenshuu",
+      "rating": 6.52
+    },
+    {
+      "rank": 8,
+      "anilistId": 129595,
+      "tmdbId": 119590,
+      "mediaType": "tv",
+      "title": "Megazone 23 Part II",
+      "rating": 6.49
+    },
+    {
+      "rank": 9,
+      "anilistId": 3660,
+      "tmdbId": 28460,
+      "mediaType": "tv",
+      "title": "Mahou no Idol Pastel Yumi",
+      "rating": 6.28
+    },
+    {
+      "rank": 10,
+      "anilistId": 5014,
+      "tmdbId": 474512,
+      "mediaType": "movie",
+      "title": "Sango Shou Densetsu: Aoi Umi no Elfie",
+      "rating": 6.28
+    },
+    {
+      "rank": 11,
+      "anilistId": 2256,
+      "tmdbId": 9478,
+      "mediaType": "tv",
+      "title": "Choujuu Kishin Dancougar: Ushinawareta Mono-tachi e no Requiem",
+      "rating": 6.19
+    },
+    {
+      "rank": 12,
+      "anilistId": 3787,
+      "tmdbId": 215000,
+      "mediaType": "movie",
+      "title": "The Supergal",
+      "rating": 6.1
+    },
+    {
+      "rank": 13,
+      "anilistId": 6800,
+      "tmdbId": 19237,
+      "mediaType": "tv",
+      "title": "Transformers: Scramble City",
+      "rating": 5.6
+    },
+    {
+      "rank": 14,
+      "anilistId": 1341,
+      "tmdbId": 59332,
+      "mediaType": "movie",
+      "title": "Violence Jack: Harem Bomber-hen",
+      "rating": 5.11
+    },
+    {
+      "rank": 15,
+      "anilistId": 136227,
+      "tmdbId": 334409,
+      "mediaType": "movie",
+      "title": "Go Go Toraemon",
+      "rating": 5.08
+    },
+    {
+      "rank": 16,
+      "anilistId": 1285,
+      "tmdbId": 71444,
+      "mediaType": "movie",
+      "title": "Soukihei MD Geist",
+      "rating": 4.95
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

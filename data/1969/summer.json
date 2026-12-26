@@ -1,0 +1,27 @@
+{
+  "year": 1969,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2811,
+      "tmdbId": 76722,
+      "mediaType": "movie",
+      "title": "Soratobu Yuureisen",
+      "rating": 6.11
+    },
+    {
+      "rank": 2,
+      "anilistId": 17441,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Kyojin no Hoshi: Chizome no Kesshousen",
+      "rating": 5.58
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

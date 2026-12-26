@@ -1,0 +1,315 @@
+{
+  "year": 2004,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 444,
+      "tmdbId": 42468,
+      "mediaType": "tv",
+      "title": "Maria-sama ga Miteru: Haru",
+      "rating": 7.78
+    },
+    {
+      "rank": 2,
+      "anilistId": 226,
+      "tmdbId": 42671,
+      "mediaType": "tv",
+      "title": "Elfen Lied",
+      "rating": 7.73
+    },
+    {
+      "rank": 3,
+      "anilistId": 875,
+      "tmdbId": 21712,
+      "mediaType": "movie",
+      "title": "Mind Game",
+      "rating": 7.64
+    },
+    {
+      "rank": 4,
+      "anilistId": 428,
+      "tmdbId": 12501,
+      "mediaType": "tv",
+      "title": "Kaleido Star: Aratanaru Tsubasa - Extra Stage",
+      "rating": 7.52
+    },
+    {
+      "rank": 5,
+      "anilistId": 166,
+      "tmdbId": 5863,
+      "mediaType": "tv",
+      "title": "Samurai 7",
+      "rating": 7.51
+    },
+    {
+      "rank": 6,
+      "anilistId": 565,
+      "tmdbId": 8953,
+      "mediaType": "movie",
+      "title": "Steamboy",
+      "rating": 7.32
+    },
+    {
+      "rank": 7,
+      "anilistId": 483,
+      "tmdbId": 31692,
+      "mediaType": "tv",
+      "title": "Kurau Phantom Memory",
+      "rating": 7.3
+    },
+    {
+      "rank": 8,
+      "anilistId": 75,
+      "tmdbId": 42836,
+      "mediaType": "tv",
+      "title": "Soukyuu no Fafner: Dead Aggressor",
+      "rating": 7.27
+    },
+    {
+      "rank": 9,
+      "anilistId": 151,
+      "tmdbId": 68411,
+      "mediaType": "tv",
+      "title": "Re: Cutie Honey",
+      "rating": 7.23
+    },
+    {
+      "rank": 10,
+      "anilistId": 844,
+      "tmdbId": 35894,
+      "mediaType": "tv",
+      "title": "Konjiki no Gash Bell!!: 101-banme no Mamono",
+      "rating": 7.15
+    },
+    {
+      "rank": 11,
+      "anilistId": 1429,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Nusumareta Lupin - Copycat wa Manatsu no Chou",
+      "rating": 7.12
+    },
+    {
+      "rank": 12,
+      "anilistId": 442,
+      "tmdbId": 46260,
+      "mediaType": "tv",
+      "title": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Ninpouchou Dattebayo!",
+      "rating": 7.04
+    },
+    {
+      "rank": 13,
+      "anilistId": 655,
+      "tmdbId": 42858,
+      "mediaType": "tv",
+      "title": "Galaxy Angel 4",
+      "rating": 6.99
+    },
+    {
+      "rank": 14,
+      "anilistId": 229,
+      "tmdbId": 28326,
+      "mediaType": "tv",
+      "title": "Ninin ga Shinobuden",
+      "rating": 6.93
+    },
+    {
+      "rank": 15,
+      "anilistId": 1122,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 07: Rekkuu no Houmonsha Deoxys",
+      "rating": 6.77
+    },
+    {
+      "rank": 16,
+      "anilistId": 63,
+      "tmdbId": 30180,
+      "mediaType": "tv",
+      "title": "DearS",
+      "rating": 6.74
+    },
+    {
+      "rank": 17,
+      "anilistId": 525,
+      "tmdbId": 34739,
+      "mediaType": "tv",
+      "title": "Otogizoushi",
+      "rating": 6.74
+    },
+    {
+      "rank": 18,
+      "anilistId": 1377,
+      "tmdbId": 45266,
+      "mediaType": "tv",
+      "title": "Uchuu Koukyoushi Maetel: Ginga Tetsudou 999 Gaiden",
+      "rating": 6.74
+    },
+    {
+      "rank": 19,
+      "anilistId": 1192,
+      "tmdbId": 27812,
+      "mediaType": "movie",
+      "title": "Kakurenbo",
+      "rating": 6.66
+    },
+    {
+      "rank": 20,
+      "anilistId": 244,
+      "tmdbId": 47134,
+      "mediaType": "tv",
+      "title": "Agatha Christie no Meitantei Poirot to Marple",
+      "rating": 6.64
+    },
+    {
+      "rank": 21,
+      "anilistId": 921,
+      "tmdbId": 35976,
+      "mediaType": "tv",
+      "title": "Nurse Witch Komugi-chan Magikarte Z",
+      "rating": 6.6
+    },
+    {
+      "rank": 22,
+      "anilistId": 1917,
+      "tmdbId": 44919,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam MS IGLOO: 1-nen Sensou Hiroku",
+      "rating": 6.6
+    },
+    {
+      "rank": 23,
+      "anilistId": 1020,
+      "tmdbId": 1065,
+      "mediaType": "tv",
+      "title": "Honoo no Mirage: Minagiwa no Hangyakusha",
+      "rating": 6.55
+    },
+    {
+      "rank": 24,
+      "anilistId": 241,
+      "tmdbId": 34793,
+      "mediaType": "tv",
+      "title": "Girls Bravo: First Season",
+      "rating": 6.53
+    },
+    {
+      "rank": 25,
+      "anilistId": 1894,
+      "tmdbId": 902,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Hikari no Pyramid",
+      "rating": 6.43
+    },
+    {
+      "rank": 26,
+      "anilistId": 5343,
+      "tmdbId": 49280,
+      "mediaType": "tv",
+      "title": "Monkey Punch: Manga Katsudou Daishashin",
+      "rating": 6.28
+    },
+    {
+      "rank": 27,
+      "anilistId": 158699,
+      "tmdbId": 23674,
+      "mediaType": "tv",
+      "title": "Hi no Tori: Hagoromo-hen",
+      "rating": 6.16
+    },
+    {
+      "rank": 28,
+      "anilistId": 5845,
+      "tmdbId": 504309,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu no Natsumatsuri",
+      "rating": 6.04
+    },
+    {
+      "rank": 29,
+      "anilistId": 648,
+      "tmdbId": 37104,
+      "mediaType": "tv",
+      "title": "Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary",
+      "rating": 6.03
+    },
+    {
+      "rank": 30,
+      "anilistId": 2741,
+      "tmdbId": 70038,
+      "mediaType": "tv",
+      "title": "Monkey Turn V",
+      "rating": 6.03
+    },
+    {
+      "rank": 31,
+      "anilistId": 546,
+      "tmdbId": 27816,
+      "mediaType": "tv",
+      "title": "Wind: A Breath of Heart (TV)",
+      "rating": 6.0
+    },
+    {
+      "rank": 32,
+      "anilistId": 932,
+      "tmdbId": 582825,
+      "mediaType": "movie",
+      "title": "Ichigeki Sacchuu!! Hoihoi-san",
+      "rating": 5.96
+    },
+    {
+      "rank": 33,
+      "anilistId": 6695,
+      "tmdbId": 115543,
+      "mediaType": "movie",
+      "title": "Mangchi",
+      "rating": 5.81
+    },
+    {
+      "rank": 34,
+      "anilistId": 766,
+      "tmdbId": 44509,
+      "mediaType": "tv",
+      "title": "Kishin Houkou Demonbane",
+      "rating": 5.74
+    },
+    {
+      "rank": 35,
+      "anilistId": 132325,
+      "tmdbId": 795977,
+      "mediaType": "movie",
+      "title": "Chiisai Sensuikan ni Koi wo Shita Dekasugiru Kujira no Hanashi",
+      "rating": 5.45
+    },
+    {
+      "rank": 36,
+      "anilistId": 2727,
+      "tmdbId": 37267,
+      "mediaType": "tv",
+      "title": "Sweet Valerian",
+      "rating": 5.39
+    },
+    {
+      "rank": 37,
+      "anilistId": 174124,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Yumeneko no Kuni no Nyanii",
+      "rating": 5.24
+    },
+    {
+      "rank": 38,
+      "anilistId": 171928,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Tsukiko to Shiratama - Tokimeki Dancing",
+      "rating": 4.72
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

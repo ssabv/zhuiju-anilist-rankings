@@ -1,0 +1,43 @@
+{
+  "year": 1970,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 18063,
+      "tmdbId": 25114,
+      "mediaType": "tv",
+      "title": "Tiger Mask Fuku Men League Sen",
+      "rating": 5.98
+    },
+    {
+      "rank": 2,
+      "anilistId": 17447,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Kyojin no Hoshi: Shukumei no Taiketsu",
+      "rating": 5.84
+    },
+    {
+      "rank": 3,
+      "anilistId": 9165,
+      "tmdbId": 46348,
+      "mediaType": "tv",
+      "title": "Attack No.1: Namida no Kaiten Receive",
+      "rating": 5.83
+    },
+    {
+      "rank": 4,
+      "anilistId": 9172,
+      "tmdbId": 104682,
+      "mediaType": "movie",
+      "title": "Kaitei Sanman Mile",
+      "rating": 5.7
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "year": 1931,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 107670,
+      "tmdbId": 461706,
+      "mediaType": "movie",
+      "title": "Manga Revue Haru",
+      "rating": 4.86
+    },
+    {
+      "rank": 2,
+      "anilistId": 4393,
+      "tmdbId": 319131,
+      "mediaType": "movie",
+      "title": "Kokka Kimigayo",
+      "rating": 4.51
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

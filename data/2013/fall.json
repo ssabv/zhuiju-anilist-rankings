@@ -1,0 +1,579 @@
+{
+  "year": 2013,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 19647,
+      "tmdbId": 42705,
+      "mediaType": "tv",
+      "title": "Hajime no Ippo: Rising",
+      "rating": 8.45
+    },
+    {
+      "rank": 2,
+      "anilistId": 18115,
+      "tmdbId": 60654,
+      "mediaType": "tv",
+      "title": "Magi: The Kingdom of Magic",
+      "rating": 8.15
+    },
+    {
+      "rank": 3,
+      "anilistId": 16894,
+      "tmdbId": 45783,
+      "mediaType": "tv",
+      "title": "Kuroko no Basket 2nd Season",
+      "rating": 8.12
+    },
+    {
+      "rank": 4,
+      "anilistId": 16664,
+      "tmdbId": 149871,
+      "mediaType": "movie",
+      "title": "Kaguya-hime no Monogatari",
+      "rating": 8.11
+    },
+    {
+      "rank": 5,
+      "anilistId": 17265,
+      "tmdbId": 60846,
+      "mediaType": "tv",
+      "title": "Log Horizon",
+      "rating": 8.01
+    },
+    {
+      "rank": 6,
+      "anilistId": 18679,
+      "tmdbId": 60728,
+      "mediaType": "tv",
+      "title": "Kill la Kill",
+      "rating": 8.01
+    },
+    {
+      "rank": 7,
+      "anilistId": 18195,
+      "tmdbId": 53715,
+      "mediaType": "tv",
+      "title": "Little Busters! Refrain",
+      "rating": 7.99
+    },
+    {
+      "rank": 8,
+      "anilistId": 12477,
+      "tmdbId": 212167,
+      "mediaType": "movie",
+      "title": "Sakasama no Patema",
+      "rating": 7.97
+    },
+    {
+      "rank": 9,
+      "anilistId": 17739,
+      "tmdbId": 45893,
+      "mediaType": "tv",
+      "title": "Hidamari Sketch: Sae Hiro Sotsugyou-hen",
+      "rating": 7.92
+    },
+    {
+      "rank": 10,
+      "anilistId": 16067,
+      "tmdbId": 61408,
+      "mediaType": "tv",
+      "title": "Nagi no Asu kara",
+      "rating": 7.89
+    },
+    {
+      "rank": 11,
+      "anilistId": 17549,
+      "tmdbId": 66875,
+      "mediaType": "tv",
+      "title": "Non Non Biyori",
+      "rating": 7.88
+    },
+    {
+      "rank": 12,
+      "anilistId": 18397,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin OVA",
+      "rating": 7.88
+    },
+    {
+      "rank": 13,
+      "anilistId": 18689,
+      "tmdbId": 60761,
+      "mediaType": "tv",
+      "title": "Diamond no Ace",
+      "rating": 7.88
+    },
+    {
+      "rank": 14,
+      "anilistId": 18179,
+      "tmdbId": 61441,
+      "mediaType": "tv",
+      "title": "Yowamushi Pedal",
+      "rating": 7.82
+    },
+    {
+      "rank": 15,
+      "anilistId": 18429,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Lupin III vs. Meitantei Conan: The Movie",
+      "rating": 7.8
+    },
+    {
+      "rank": 16,
+      "anilistId": 17895,
+      "tmdbId": 67389,
+      "mediaType": "tv",
+      "title": "Golden Time",
+      "rating": 7.78
+    },
+    {
+      "rank": 17,
+      "anilistId": 18245,
+      "tmdbId": 70072,
+      "mediaType": "tv",
+      "title": "White Album 2",
+      "rating": 7.65
+    },
+    {
+      "rank": 18,
+      "anilistId": 20159,
+      "tmdbId": 61295,
+      "mediaType": "tv",
+      "title": "Pokemon: The Origin",
+      "rating": 7.64
+    },
+    {
+      "rank": 19,
+      "anilistId": 19703,
+      "tmdbId": 85065,
+      "mediaType": "tv",
+      "title": "Kyousou Giga (TV)",
+      "rating": 7.63
+    },
+    {
+      "rank": 20,
+      "anilistId": 18153,
+      "tmdbId": 61695,
+      "mediaType": "tv",
+      "title": "Kyoukai no Kanata",
+      "rating": 7.61
+    },
+    {
+      "rank": 21,
+      "anilistId": 18849,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Natsume Yuujinchou: Nyanko-sensei to Hajimete no Otsukai",
+      "rating": 7.58
+    },
+    {
+      "rank": 22,
+      "anilistId": 19319,
+      "tmdbId": 60667,
+      "mediaType": "tv",
+      "title": "Gundam Build Fighters",
+      "rating": 7.58
+    },
+    {
+      "rank": 23,
+      "anilistId": 16011,
+      "tmdbId": 67395,
+      "mediaType": "tv",
+      "title": "Tokyo Ravens",
+      "rating": 7.47
+    },
+    {
+      "rank": 24,
+      "anilistId": 18497,
+      "tmdbId": 80500,
+      "mediaType": "tv",
+      "title": "Yozakura Quartet: Hana no Uta",
+      "rating": 7.43
+    },
+    {
+      "rank": 25,
+      "anilistId": 19291,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon XY",
+      "rating": 7.42
+    },
+    {
+      "rank": 26,
+      "anilistId": 19669,
+      "tmdbId": 45783,
+      "mediaType": "tv",
+      "title": "Kuroko no Basket: Baka ja Katenai no yo!",
+      "rating": 7.42
+    },
+    {
+      "rank": 27,
+      "anilistId": 15813,
+      "tmdbId": 239530,
+      "mediaType": "movie",
+      "title": "Majokko Shimai no Yoyo to Nene",
+      "rating": 7.41
+    },
+    {
+      "rank": 28,
+      "anilistId": 18499,
+      "tmdbId": 80500,
+      "mediaType": "tv",
+      "title": "Yozakura Quartet: Tsuki ni Naku",
+      "rating": 7.37
+    },
+    {
+      "rank": 29,
+      "anilistId": 17641,
+      "tmdbId": 46004,
+      "mediaType": "tv",
+      "title": "Date A Live: Date to Date",
+      "rating": 7.34
+    },
+    {
+      "rank": 30,
+      "anilistId": 18893,
+      "tmdbId": 57406,
+      "mediaType": "tv",
+      "title": "Aoki Hagane no Arpeggio: Ars Nova",
+      "rating": 7.34
+    },
+    {
+      "rank": 31,
+      "anilistId": 18295,
+      "tmdbId": 52896,
+      "mediaType": "tv",
+      "title": "Kakumeiki Valvrave 2nd Season",
+      "rating": 7.31
+    },
+    {
+      "rank": 32,
+      "anilistId": 18411,
+      "tmdbId": 72911,
+      "mediaType": "tv",
+      "title": "Gingitsune",
+      "rating": 7.25
+    },
+    {
+      "rank": 33,
+      "anilistId": 19369,
+      "tmdbId": 62691,
+      "mediaType": "tv",
+      "title": "Outbreak Company",
+      "rating": 7.25
+    },
+    {
+      "rank": 34,
+      "anilistId": 19951,
+      "tmdbId": 46298,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter Movie 2: The Last Mission",
+      "rating": 7.25
+    },
+    {
+      "rank": 35,
+      "anilistId": 15651,
+      "tmdbId": 42555,
+      "mediaType": "tv",
+      "title": "Phi Brain: Kami no Puzzle - Shukuteki! Rätsel-hen",
+      "rating": 7.24
+    },
+    {
+      "rank": 36,
+      "anilistId": 18277,
+      "tmdbId": 61440,
+      "mediaType": "tv",
+      "title": "Strike the Blood",
+      "rating": 7.21
+    },
+    {
+      "rank": 37,
+      "anilistId": 19159,
+      "tmdbId": 34708,
+      "mediaType": "tv",
+      "title": "Genshiken Nidaime OVA",
+      "rating": 7.19
+    },
+    {
+      "rank": 38,
+      "anilistId": 17247,
+      "tmdbId": 68640,
+      "mediaType": "tv",
+      "title": "Machine-Doll wa Kizutsukanai",
+      "rating": 7.14
+    },
+    {
+      "rank": 39,
+      "anilistId": 18441,
+      "tmdbId": 57577,
+      "mediaType": "tv",
+      "title": "Blood Lad: Wagahai wa Neko de wa Nai",
+      "rating": 7.12
+    },
+    {
+      "rank": 40,
+      "anilistId": 19221,
+      "tmdbId": 72798,
+      "mediaType": "tv",
+      "title": "Ore no Nounai Sentakushi ga, Gakuen Love Comedy wo Zenryoku de Jama Shiteiru",
+      "rating": 7.12
+    },
+    {
+      "rank": 41,
+      "anilistId": 19759,
+      "tmdbId": 62110,
+      "mediaType": "tv",
+      "title": "Ansatsu Kyoushitsu: Jump Festa 2013 Special",
+      "rating": 7.11
+    },
+    {
+      "rank": 42,
+      "anilistId": 19653,
+      "tmdbId": 243914,
+      "mediaType": "movie",
+      "title": "Neppuu Kairiku Bushi Road",
+      "rating": 7.04
+    },
+    {
+      "rank": 43,
+      "anilistId": 20039,
+      "tmdbId": 73598,
+      "mediaType": "tv",
+      "title": "Kill Me Baby: Butsuzou Kegatte Nise Halloween",
+      "rating": 6.98
+    },
+    {
+      "rank": 44,
+      "anilistId": 20471,
+      "tmdbId": 273450,
+      "mediaType": "movie",
+      "title": "Hinata no Aoshigure",
+      "rating": 6.9
+    },
+    {
+      "rank": 45,
+      "anilistId": 18677,
+      "tmdbId": 71441,
+      "mediaType": "tv",
+      "title": "Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita.",
+      "rating": 6.85
+    },
+    {
+      "rank": 46,
+      "anilistId": 20141,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Princess of the Breeze - Kakusareta Kuuchuu Toshi",
+      "rating": 6.85
+    },
+    {
+      "rank": 47,
+      "anilistId": 17357,
+      "tmdbId": 270482,
+      "mediaType": "movie",
+      "title": "Dokidoki! Precure Movie: Mana Kekkon!!? Mirai ni Tsunagu Kibou no Dress",
+      "rating": 6.83
+    },
+    {
+      "rank": 48,
+      "anilistId": 18001,
+      "tmdbId": 38441,
+      "mediaType": "tv",
+      "title": "Freezing Vibration",
+      "rating": 6.78
+    },
+    {
+      "rank": 49,
+      "anilistId": 19365,
+      "tmdbId": 61363,
+      "mediaType": "tv",
+      "title": "Samurai Flamenco",
+      "rating": 6.78
+    },
+    {
+      "rank": 50,
+      "anilistId": 20021,
+      "tmdbId": 45782,
+      "mediaType": "tv",
+      "title": "Sword Art Online: Extra Edition",
+      "rating": 6.77
+    },
+    {
+      "rank": 51,
+      "anilistId": 20554,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Love Live! School Idol Project OVA",
+      "rating": 6.77
+    },
+    {
+      "rank": 52,
+      "anilistId": 19841,
+      "tmdbId": 58381,
+      "mediaType": "tv",
+      "title": "Super Seisyun Brothers",
+      "rating": 6.64
+    },
+    {
+      "rank": 53,
+      "anilistId": 20442,
+      "tmdbId": 242546,
+      "mediaType": "movie",
+      "title": "Bayonetta: Bloody Fate",
+      "rating": 6.64
+    },
+    {
+      "rank": 54,
+      "anilistId": 100931,
+      "tmdbId": 211247,
+      "mediaType": "movie",
+      "title": "Saibi",
+      "rating": 6.62
+    },
+    {
+      "rank": 55,
+      "anilistId": 18247,
+      "tmdbId": 46025,
+      "mediaType": "tv",
+      "title": "IS: Infinite Stratos 2",
+      "rating": 6.6
+    },
+    {
+      "rank": 56,
+      "anilistId": 120122,
+      "tmdbId": 63406,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Cinderella Girls 2-shuunen Kinen PV",
+      "rating": 6.5
+    },
+    {
+      "rank": 57,
+      "anilistId": 19367,
+      "tmdbId": 57008,
+      "mediaType": "tv",
+      "title": "Galilei Donna",
+      "rating": 6.46
+    },
+    {
+      "rank": 58,
+      "anilistId": 9479,
+      "tmdbId": 60659,
+      "mediaType": "tv",
+      "title": "Coppelion",
+      "rating": 6.42
+    },
+    {
+      "rank": 59,
+      "anilistId": 20033,
+      "tmdbId": 76219,
+      "mediaType": "tv",
+      "title": "Miss Monochrome The Animation",
+      "rating": 6.34
+    },
+    {
+      "rank": 60,
+      "anilistId": 20673,
+      "tmdbId": 257837,
+      "mediaType": "movie",
+      "title": "Wonder Garden",
+      "rating": 6.33
+    },
+    {
+      "rank": 61,
+      "anilistId": 19151,
+      "tmdbId": 60868,
+      "mediaType": "tv",
+      "title": "Walkure Romanze",
+      "rating": 6.32
+    },
+    {
+      "rank": 62,
+      "anilistId": 19919,
+      "tmdbId": 57407,
+      "mediaType": "tv",
+      "title": "Tesagure! Bukatsumono",
+      "rating": 6.29
+    },
+    {
+      "rank": 63,
+      "anilistId": 20557,
+      "tmdbId": 116058,
+      "mediaType": "tv",
+      "title": "Mou Hitotsu no Mirai wo.",
+      "rating": 6.24
+    },
+    {
+      "rank": 64,
+      "anilistId": 18767,
+      "tmdbId": 68485,
+      "mediaType": "tv",
+      "title": "BlazBlue: Alter Memory",
+      "rating": 6.02
+    },
+    {
+      "rank": 65,
+      "anilistId": 19871,
+      "tmdbId": 58380,
+      "mediaType": "tv",
+      "title": "Gaist Crusher",
+      "rating": 5.92
+    },
+    {
+      "rank": 66,
+      "anilistId": 19257,
+      "tmdbId": 108911,
+      "mediaType": "tv",
+      "title": "Megane-bu!",
+      "rating": 5.72
+    },
+    {
+      "rank": 67,
+      "anilistId": 11763,
+      "tmdbId": 76721,
+      "mediaType": "tv",
+      "title": "Sekai de Ichiban Tsuyoku Naritai!",
+      "rating": 5.55
+    },
+    {
+      "rank": 68,
+      "anilistId": 19587,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Kaiketsu Zorori: Mamoru ze! Kyouryuu no Tamago",
+      "rating": 5.43
+    },
+    {
+      "rank": 69,
+      "anilistId": 17513,
+      "tmdbId": 61512,
+      "mediaType": "tv",
+      "title": "Diabolik Lovers",
+      "rating": 5.3
+    },
+    {
+      "rank": 70,
+      "anilistId": 19755,
+      "tmdbId": 113075,
+      "mediaType": "tv",
+      "title": "Oshiri Kajiri Mushi (TV) 2nd Season",
+      "rating": 4.96
+    },
+    {
+      "rank": 71,
+      "anilistId": 20532,
+      "tmdbId": 132168,
+      "mediaType": "tv",
+      "title": "Double Circle",
+      "rating": 4.74
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

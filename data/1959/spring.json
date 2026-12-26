@@ -1,0 +1,19 @@
+{
+  "year": 1959,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6994,
+      "tmdbId": 334848,
+      "mediaType": "movie",
+      "title": "Koneko no Studio",
+      "rating": 6.15
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

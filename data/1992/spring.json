@@ -1,0 +1,115 @@
+{
+  "year": 1992,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 966,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan",
+      "rating": 7.45
+    },
+    {
+      "rank": 2,
+      "anilistId": 530,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon",
+      "rating": 7.36
+    },
+    {
+      "rank": 3,
+      "anilistId": 2419,
+      "tmdbId": 44907,
+      "mediaType": "tv",
+      "title": "Spirit of Wonder: China-san no Yuuutsu",
+      "rating": 6.5
+    },
+    {
+      "rank": 4,
+      "anilistId": 3874,
+      "tmdbId": 103757,
+      "mediaType": "tv",
+      "title": "Ashita e Free Kick",
+      "rating": 6.48
+    },
+    {
+      "rank": 5,
+      "anilistId": 1262,
+      "tmdbId": 82247,
+      "mediaType": "tv",
+      "title": "Macross II: Lovers Again",
+      "rating": 6.45
+    },
+    {
+      "rank": 6,
+      "anilistId": 8123,
+      "tmdbId": 261945,
+      "mediaType": "tv",
+      "title": "Cooking Papa",
+      "rating": 6.45
+    },
+    {
+      "rank": 7,
+      "anilistId": 602,
+      "tmdbId": 45284,
+      "mediaType": "tv",
+      "title": "KO Seiki Beast Sanjuushi",
+      "rating": 6.35
+    },
+    {
+      "rank": 8,
+      "anilistId": 2068,
+      "tmdbId": 43782,
+      "mediaType": "tv",
+      "title": "Sousei Kishi Gaiarth",
+      "rating": 6.35
+    },
+    {
+      "rank": 9,
+      "anilistId": 2916,
+      "tmdbId": 98904,
+      "mediaType": "tv",
+      "title": "Genki Bakuhatsu Ganbaruger",
+      "rating": 6.33
+    },
+    {
+      "rank": 10,
+      "anilistId": 723,
+      "tmdbId": 9160,
+      "mediaType": "tv",
+      "title": "Candy Candy (Movie)",
+      "rating": 6.19
+    },
+    {
+      "rank": 11,
+      "anilistId": 5535,
+      "tmdbId": 345380,
+      "mediaType": "movie",
+      "title": "Tottoi",
+      "rating": 6.13
+    },
+    {
+      "rank": 12,
+      "anilistId": 3155,
+      "tmdbId": 113381,
+      "mediaType": "tv",
+      "title": "Kingyo Chuuihou! (Movie)",
+      "rating": 6.02
+    },
+    {
+      "rank": 13,
+      "anilistId": 165983,
+      "tmdbId": 282707,
+      "mediaType": "tv",
+      "title": "Nemurenu Yoru no Chiisana Ohanashi",
+      "rating": 4.48
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "year": 1979,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1301,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999 (Movie)",
+      "rating": 7.43
+    },
+    {
+      "rank": 2,
+      "anilistId": 7308,
+      "tmdbId": 497537,
+      "mediaType": "movie",
+      "title": "Mirai Shounen Conan (Movie)",
+      "rating": 7.09
+    },
+    {
+      "rank": 3,
+      "anilistId": 313,
+      "tmdbId": 46419,
+      "mediaType": "tv",
+      "title": "Ace wo Nerae! (1979)",
+      "rating": 6.72
+    },
+    {
+      "rank": 4,
+      "anilistId": 3071,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato: Aratanaru Tabidachi",
+      "rating": 6.71
+    },
+    {
+      "rank": 5,
+      "anilistId": 3175,
+      "tmdbId": 266566,
+      "mediaType": "movie",
+      "title": "Kaitei Choutokkyuu: Marine Express",
+      "rating": 6.13
+    },
+    {
+      "rank": 6,
+      "anilistId": 7729,
+      "tmdbId": 362574,
+      "mediaType": "movie",
+      "title": "Hokkyoku no Muushika Miishika",
+      "rating": 5.51
+    },
+    {
+      "rank": 7,
+      "anilistId": 6671,
+      "tmdbId": 421234,
+      "mediaType": "movie",
+      "title": "Byeolnala Samchongsa",
+      "rating": 5.07
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

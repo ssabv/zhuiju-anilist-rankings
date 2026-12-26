@@ -1,0 +1,35 @@
+{
+  "year": 1971,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3842,
+      "tmdbId": 34834,
+      "mediaType": "movie",
+      "title": "Doubutsu Takarajima",
+      "rating": 6.38
+    },
+    {
+      "rank": 2,
+      "anilistId": 7779,
+      "tmdbId": 44376,
+      "mediaType": "tv",
+      "title": "Andersen Monogatari (TV)",
+      "rating": 5.98
+    },
+    {
+      "rank": 3,
+      "anilistId": 9164,
+      "tmdbId": 46348,
+      "mediaType": "tv",
+      "title": "Attack No.1: Namida no Fushichou",
+      "rating": 5.81
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

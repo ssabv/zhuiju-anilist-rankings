@@ -1,0 +1,91 @@
+{
+  "year": 1981,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1302,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Sayonara Ginga Tetsudou 999: Andromeda Shuuchakueki",
+      "rating": 7.16
+    },
+    {
+      "rank": 2,
+      "anilistId": 1090,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam I",
+      "rating": 7.15
+    },
+    {
+      "rank": 3,
+      "anilistId": 2544,
+      "tmdbId": 37799,
+      "mediaType": "tv",
+      "title": "Kazoku Robinson Hyouryuuki: Fushigi na Shima no Flone",
+      "rating": 6.98
+    },
+    {
+      "rank": 4,
+      "anilistId": 2427,
+      "tmdbId": 38563,
+      "mediaType": "movie",
+      "title": "Unico",
+      "rating": 6.9
+    },
+    {
+      "rank": 5,
+      "anilistId": 3186,
+      "tmdbId": 85787,
+      "mediaType": "movie",
+      "title": "Sekai Meisaku Douwa: Hakuchou no Mizuumi",
+      "rating": 6.74
+    },
+    {
+      "rank": 6,
+      "anilistId": 2662,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 02: Nobita no Uchuu Kaitakushi",
+      "rating": 6.63
+    },
+    {
+      "rank": 7,
+      "anilistId": 4574,
+      "tmdbId": 205231,
+      "mediaType": "tv",
+      "title": "Saikyou Robot Daiouja",
+      "rating": 5.92
+    },
+    {
+      "rank": 8,
+      "anilistId": 4154,
+      "tmdbId": 45050,
+      "mediaType": "tv",
+      "title": "Time Bokan Series: Yattodetaman",
+      "rating": 5.91
+    },
+    {
+      "rank": 9,
+      "anilistId": 2621,
+      "tmdbId": 179998,
+      "mediaType": "movie",
+      "title": "Natsu e no Tobira",
+      "rating": 5.88
+    },
+    {
+      "rank": 10,
+      "anilistId": 128021,
+      "tmdbId": 66251,
+      "mediaType": "tv",
+      "title": "Kaibutsu-kun: Kaibutsu Land e no Shoutai",
+      "rating": 5.58
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

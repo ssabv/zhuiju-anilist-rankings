@@ -1,0 +1,27 @@
+{
+  "year": 1968,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5834,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Kyojin no Hoshi",
+      "rating": 6.46
+    },
+    {
+      "rank": 2,
+      "anilistId": 8394,
+      "tmdbId": 56427,
+      "mediaType": "tv",
+      "title": "Cyborg 009 (TV)",
+      "rating": 6.22
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

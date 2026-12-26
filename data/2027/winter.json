@@ -1,0 +1,174 @@
+{
+  "year": 2027,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 177704,
+      "tmdbId": 204832,
+      "mediaType": "tv",
+      "title": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+      "rating": 9.2
+    },
+    {
+      "rank": 2,
+      "anilistId": 181641,
+      "tmdbId": 235758,
+      "mediaType": "tv",
+      "title": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san Season 2",
+      "rating": 8.44
+    },
+    {
+      "rank": 3,
+      "anilistId": 183272,
+      "tmdbId": 274711,
+      "mediaType": "tv",
+      "title": "Blade & Bastard"
+    },
+    {
+      "rank": 4,
+      "anilistId": 186007,
+      "tmdbId": 281334,
+      "mediaType": "tv",
+      "title": "Ghost of Tsushima: Legends"
+    },
+    {
+      "rank": 5,
+      "anilistId": 186741,
+      "tmdbId": 284563,
+      "mediaType": "tv",
+      "title": "Himekishi-sama no Himo"
+    },
+    {
+      "rank": 6,
+      "anilistId": 186822,
+      "tmdbId": 284751,
+      "mediaType": "tv",
+      "title": "Kininatteru Hito ga Otoko ja Nakatta"
+    },
+    {
+      "rank": 7,
+      "anilistId": 193699,
+      "tmdbId": 292731,
+      "mediaType": "tv",
+      "title": "Akuyaku Reijou no Naka no Hito"
+    },
+    {
+      "rank": 8,
+      "anilistId": 194030,
+      "tmdbId": 327596,
+      "mediaType": "tv",
+      "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero"
+    },
+    {
+      "rank": 9,
+      "anilistId": 196333,
+      "tmdbId": 296551,
+      "mediaType": "tv",
+      "title": "Hirayasumi"
+    },
+    {
+      "rank": 10,
+      "anilistId": 197619,
+      "tmdbId": 298802,
+      "mediaType": "tv",
+      "title": "Kekkaishi no Ichirinka"
+    },
+    {
+      "rank": 11,
+      "anilistId": 198728,
+      "tmdbId": 300700,
+      "mediaType": "tv",
+      "title": "Kaze wo Tsugumono"
+    },
+    {
+      "rank": 12,
+      "anilistId": 199006,
+      "tmdbId": 300837,
+      "mediaType": "tv",
+      "title": "Fuun kara no Saikyou Otoko"
+    },
+    {
+      "rank": 13,
+      "anilistId": 199590,
+      "tmdbId": 324599,
+      "mediaType": "tv",
+      "title": "Matsurika Kanriden"
+    },
+    {
+      "rank": 14,
+      "anilistId": 200578,
+      "tmdbId": 314118,
+      "mediaType": "tv",
+      "title": "Isshiki-san wa Koi wo Shiritai."
+    },
+    {
+      "rank": 15,
+      "anilistId": 202253,
+      "tmdbId": 305560,
+      "mediaType": "tv",
+      "title": "Death Stranding: Isolation"
+    },
+    {
+      "rank": 16,
+      "anilistId": 202503,
+      "tmdbId": 306120,
+      "mediaType": "tv",
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+    },
+    {
+      "rank": 17,
+      "anilistId": 204579,
+      "tmdbId": 309176,
+      "mediaType": "tv",
+      "title": "Jirai nan desu ka? Chihara-san"
+    },
+    {
+      "rank": 18,
+      "anilistId": 207251,
+      "tmdbId": 313215,
+      "mediaType": "tv",
+      "title": "Mairimashita! Iruma-kun: If Episode of Mafia"
+    },
+    {
+      "rank": 19,
+      "anilistId": 210945,
+      "tmdbId": 285994,
+      "mediaType": "tv",
+      "title": "Majo to Youhei"
+    },
+    {
+      "rank": 20,
+      "anilistId": 213020,
+      "tmdbId": 324862,
+      "mediaType": "tv",
+      "title": "Juuheisou-gata Joshikousei"
+    },
+    {
+      "rank": 21,
+      "anilistId": 213052,
+      "tmdbId": 325101,
+      "mediaType": "tv",
+      "title": "Dengeki Daisy"
+    },
+    {
+      "rank": 22,
+      "anilistId": 213131,
+      "tmdbId": 284391,
+      "mediaType": "tv",
+      "title": "Koiseyo Mayakashi Tenshi-domo"
+    },
+    {
+      "rank": 23,
+      "anilistId": 213360,
+      "tmdbId": 297438,
+      "mediaType": "tv",
+      "title": "Akane-banashi 2nd Season"
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

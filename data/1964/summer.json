@@ -1,0 +1,43 @@
+{
+  "year": 1964,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 10342,
+      "tmdbId": 10826,
+      "mediaType": "tv",
+      "title": "Tetsuwan Atom: Uchuu no Yuusha",
+      "rating": 6.25
+    },
+    {
+      "rank": 2,
+      "anilistId": 2047,
+      "tmdbId": 85797,
+      "mediaType": "movie",
+      "title": "Ningyo",
+      "rating": 6.16
+    },
+    {
+      "rank": 3,
+      "anilistId": 1984,
+      "tmdbId": 85796,
+      "mediaType": "movie",
+      "title": "Memory",
+      "rating": 5.93
+    },
+    {
+      "rank": 4,
+      "anilistId": 9613,
+      "tmdbId": 203793,
+      "mediaType": "tv",
+      "title": "Big X",
+      "rating": 5.19
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

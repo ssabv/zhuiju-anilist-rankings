@@ -1,0 +1,43 @@
+{
+  "year": 1976,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1663,
+      "tmdbId": 8962,
+      "mediaType": "tv",
+      "title": "Haha wo Tazunete Sanzenri",
+      "rating": 7.08
+    },
+    {
+      "rank": 2,
+      "anilistId": 4387,
+      "tmdbId": 9148,
+      "mediaType": "tv",
+      "title": "UFO Robo Grendizer tai Great Mazinger",
+      "rating": 6.22
+    },
+    {
+      "rank": 3,
+      "anilistId": 3752,
+      "tmdbId": 126150,
+      "mediaType": "movie",
+      "title": "Nagagutsu wo Haita Neko: 80-nichikan Sekai Isshuu",
+      "rating": 6.2
+    },
+    {
+      "rank": 4,
+      "anilistId": 6680,
+      "tmdbId": 153119,
+      "mediaType": "movie",
+      "title": "Doujouji",
+      "rating": 5.91
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

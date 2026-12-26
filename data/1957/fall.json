@@ -1,0 +1,19 @@
+{
+  "year": 1957,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 103936,
+      "tmdbId": 679968,
+      "mediaType": "movie",
+      "title": "Fukusuke",
+      "rating": 5.49
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

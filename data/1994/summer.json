@@ -1,0 +1,195 @@
+{
+  "year": 1994,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 540,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! Ryououki 2nd Season",
+      "rating": 7.68
+    },
+    {
+      "rank": 2,
+      "anilistId": 474,
+      "tmdbId": 21733,
+      "mediaType": "tv",
+      "title": "Macross Plus",
+      "rating": 7.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 1577,
+      "tmdbId": 43032,
+      "mediaType": "tv",
+      "title": "Taiho Shichau zo",
+      "rating": 7.56
+    },
+    {
+      "rank": 4,
+      "anilistId": 1861,
+      "tmdbId": 338380,
+      "mediaType": "movie",
+      "title": "Slam Dunk: Zenkoku Seiha Da! - Sakuragi Hanamichi",
+      "rating": 7.33
+    },
+    {
+      "rank": 5,
+      "anilistId": 1010,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½: Chou Musabetsu Kessen! Ranma Team vs. Densetsu no Houou",
+      "rating": 7.3
+    },
+    {
+      "rank": 6,
+      "anilistId": 1362,
+      "tmdbId": 31713,
+      "mediaType": "tv",
+      "title": "Street Fighter II Movie",
+      "rating": 7.05
+    },
+    {
+      "rank": 7,
+      "anilistId": 1417,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Moeyo Zantetsuken!",
+      "rating": 7.0
+    },
+    {
+      "rank": 8,
+      "anilistId": 9959,
+      "tmdbId": 447389,
+      "mediaType": "movie",
+      "title": "Raiyantsuuri no Uta",
+      "rating": 6.74
+    },
+    {
+      "rank": 9,
+      "anilistId": 599,
+      "tmdbId": 44422,
+      "mediaType": "tv",
+      "title": "Yuugen Kaisha",
+      "rating": 6.64
+    },
+    {
+      "rank": 10,
+      "anilistId": 1859,
+      "tmdbId": 56425,
+      "mediaType": "tv",
+      "title": "Grappler Baki",
+      "rating": 6.63
+    },
+    {
+      "rank": 11,
+      "anilistId": 3037,
+      "tmdbId": 46390,
+      "mediaType": "tv",
+      "title": "GS Mikami: Gokuraku Daisakusen!!",
+      "rating": 6.5
+    },
+    {
+      "rank": 12,
+      "anilistId": 6413,
+      "tmdbId": 480294,
+      "mediaType": "movie",
+      "title": "Go! Go! Ackman",
+      "rating": 6.37
+    },
+    {
+      "rank": 13,
+      "anilistId": 504,
+      "tmdbId": 28697,
+      "mediaType": "movie",
+      "title": "Garou Densetsu: The Motion Picture",
+      "rating": 6.33
+    },
+    {
+      "rank": 14,
+      "anilistId": 1849,
+      "tmdbId": 104283,
+      "mediaType": "tv",
+      "title": "Haou Taikei Ryuu Knight: Adeu Legend",
+      "rating": 6.33
+    },
+    {
+      "rank": 15,
+      "anilistId": 3913,
+      "tmdbId": 45319,
+      "mediaType": "tv",
+      "title": "Onikirimaru",
+      "rating": 6.3
+    },
+    {
+      "rank": 16,
+      "anilistId": 7158,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 09: Arale-chan N-cha!! Wakuwaku Heart no Natsuyasumi",
+      "rating": 6.28
+    },
+    {
+      "rank": 17,
+      "anilistId": 1460,
+      "tmdbId": 20565,
+      "mediaType": "tv",
+      "title": "Uchuu no Kishi Tekkaman Blade II",
+      "rating": 6.09
+    },
+    {
+      "rank": 18,
+      "anilistId": 1175,
+      "tmdbId": 19197,
+      "mediaType": "tv",
+      "title": "Metal Fighter Miku",
+      "rating": 6.0
+    },
+    {
+      "rank": 19,
+      "anilistId": 904,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 11: Super Senshi Gekiha!! Katsu no wa Ore da",
+      "rating": 5.97
+    },
+    {
+      "rank": 20,
+      "anilistId": 1620,
+      "tmdbId": 113380,
+      "mediaType": "tv",
+      "title": "Maps",
+      "rating": 5.95
+    },
+    {
+      "rank": 21,
+      "anilistId": 19627,
+      "tmdbId": 552122,
+      "mediaType": "movie",
+      "title": "Junkers Come Here: Memories of You",
+      "rating": 5.47
+    },
+    {
+      "rank": 22,
+      "anilistId": 143548,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Minna Atsumare! Anpanman World",
+      "rating": 4.99
+    },
+    {
+      "rank": 23,
+      "anilistId": 121838,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Lyrical☆Magical Mahou no Gakkou",
+      "rating": 4.94
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

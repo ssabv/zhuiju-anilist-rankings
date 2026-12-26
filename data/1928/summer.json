@@ -1,0 +1,19 @@
+{
+  "year": 1928,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7498,
+      "tmdbId": 447810,
+      "mediaType": "movie",
+      "title": "Doubutsu Olympic Taikai",
+      "rating": 5.42
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

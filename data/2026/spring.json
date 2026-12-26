@@ -1,0 +1,563 @@
+{
+  "year": 2026,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 189046,
+      "tmdbId": 65942,
+      "mediaType": "tv",
+      "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+      "rating": 8.65
+    },
+    {
+      "rank": 2,
+      "anilistId": 147105,
+      "tmdbId": 196950,
+      "mediaType": "tv",
+      "title": "Tongari Boushi no Atelier",
+      "rating": 8.4
+    },
+    {
+      "rank": 3,
+      "anilistId": 204356,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia No. 170+1: More",
+      "rating": 8.34
+    },
+    {
+      "rank": 4,
+      "anilistId": 188035,
+      "tmdbId": 1449433,
+      "mediaType": "movie",
+      "title": "Saishuu Gakushou Hibike! Euphonium: Zenpen",
+      "rating": 8.26
+    },
+    {
+      "rank": 5,
+      "anilistId": 173172,
+      "tmdbId": 94404,
+      "mediaType": "tv",
+      "title": "Dorohedoro Season 2",
+      "rating": 8.25
+    },
+    {
+      "rank": 6,
+      "anilistId": 182300,
+      "tmdbId": 245842,
+      "mediaType": "tv",
+      "title": "Tsue to Tsurugi no Wistoria Season 2",
+      "rating": 8.22
+    },
+    {
+      "rank": 7,
+      "anilistId": 182205,
+      "tmdbId": 82684,
+      "mediaType": "tv",
+      "title": "Tensei shitara Slime Datta Ken 4th Season",
+      "rating": 8.14
+    },
+    {
+      "rank": 8,
+      "anilistId": 206914,
+      "tmdbId": 312474,
+      "mediaType": "tv",
+      "title": "Nippon Sangoku",
+      "rating": 8.11
+    },
+    {
+      "rank": 9,
+      "anilistId": 199221,
+      "tmdbId": 86031,
+      "mediaType": "tv",
+      "title": "Dr. Stone: Science Future Part 3",
+      "rating": 8.09
+    },
+    {
+      "rank": 10,
+      "anilistId": 195600,
+      "tmdbId": 260463,
+      "mediaType": "tv",
+      "title": "Yomi no Tsugai",
+      "rating": 7.94
+    },
+    {
+      "rank": 11,
+      "anilistId": 171110,
+      "tmdbId": 91768,
+      "mediaType": "tv",
+      "title": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo",
+      "rating": 7.93
+    },
+    {
+      "rank": 12,
+      "anilistId": 177634,
+      "tmdbId": 60761,
+      "mediaType": "tv",
+      "title": "Diamond no Ace: Act II Second Season",
+      "rating": 7.93
+    },
+    {
+      "rank": 13,
+      "anilistId": 186497,
+      "tmdbId": 283428,
+      "mediaType": "tv",
+      "title": "Koori no Jouheki",
+      "rating": 7.93
+    },
+    {
+      "rank": 14,
+      "anilistId": 178707,
+      "tmdbId": 1310387,
+      "mediaType": "movie",
+      "title": "Mahouka Koukou no Rettousei Movie: Yotsuba Keishou-hen",
+      "rating": 7.92
+    },
+    {
+      "rank": 15,
+      "anilistId": 196935,
+      "tmdbId": 297438,
+      "mediaType": "tv",
+      "title": "Akane-banashi",
+      "rating": 7.88
+    },
+    {
+      "rank": 16,
+      "anilistId": 180745,
+      "tmdbId": 72517,
+      "mediaType": "tv",
+      "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki",
+      "rating": 7.85
+    },
+    {
+      "rank": 17,
+      "anilistId": 184492,
+      "tmdbId": 91801,
+      "mediaType": "tv",
+      "title": "Mairimashita! Iruma-kun 4th Season",
+      "rating": 7.85
+    },
+    {
+      "rank": 18,
+      "anilistId": 169580,
+      "tmdbId": 290019,
+      "mediaType": "tv",
+      "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+      "rating": 7.67
+    },
+    {
+      "rank": 19,
+      "anilistId": 182578,
+      "tmdbId": 216467,
+      "mediaType": "tv",
+      "title": "Yozakura-san Chi no Daisakusen 2nd Season",
+      "rating": 7.63
+    },
+    {
+      "rank": 20,
+      "anilistId": 192808,
+      "tmdbId": 288590,
+      "mediaType": "tv",
+      "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+      "rating": 7.56
+    },
+    {
+      "rank": 21,
+      "anilistId": 180228,
+      "tmdbId": 274622,
+      "mediaType": "tv",
+      "title": "Ganbare! Nakamura-kun!!",
+      "rating": 7.55
+    },
+    {
+      "rank": 22,
+      "anilistId": 199588,
+      "tmdbId": 309163,
+      "mediaType": "tv",
+      "title": "Otaku ni Yasashii Gal wa Inai!?",
+      "rating": 7.51
+    },
+    {
+      "rank": 23,
+      "anilistId": 187869,
+      "tmdbId": 283905,
+      "mediaType": "tv",
+      "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+      "rating": 7.48
+    },
+    {
+      "rank": 24,
+      "anilistId": 190143,
+      "tmdbId": 288659,
+      "mediaType": "tv",
+      "title": "Shunkashuutou Daikousha: Haru no Mai",
+      "rating": 7.44
+    },
+    {
+      "rank": 25,
+      "anilistId": 199547,
+      "tmdbId": 301944,
+      "mediaType": "tv",
+      "title": "Marriagetoxin",
+      "rating": 7.44
+    },
+    {
+      "rank": 26,
+      "anilistId": 170019,
+      "tmdbId": 154743,
+      "mediaType": "tv",
+      "title": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2",
+      "rating": 7.42
+    },
+    {
+      "rank": 27,
+      "anilistId": 189987,
+      "tmdbId": 288551,
+      "mediaType": "tv",
+      "title": "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi",
+      "rating": 7.4
+    },
+    {
+      "rank": 28,
+      "anilistId": 197824,
+      "tmdbId": 196285,
+      "mediaType": "tv",
+      "title": "Isekai Nonbiri Nouka 2",
+      "rating": 7.33
+    },
+    {
+      "rank": 29,
+      "anilistId": 194393,
+      "tmdbId": 293697,
+      "mediaType": "tv",
+      "title": "Aishiteru Game wo Owarasetai",
+      "rating": 7.31
+    },
+    {
+      "rank": 30,
+      "anilistId": 198113,
+      "tmdbId": 300131,
+      "mediaType": "tv",
+      "title": "Kill Ao",
+      "rating": 7.31
+    },
+    {
+      "rank": 31,
+      "anilistId": 208352,
+      "tmdbId": 316973,
+      "mediaType": "tv",
+      "title": "Dandelion",
+      "rating": 7.22
+    },
+    {
+      "rank": 32,
+      "anilistId": 196029,
+      "tmdbId": 296870,
+      "mediaType": "tv",
+      "title": "Kami no Niwatsuki Kusunoki-tei",
+      "rating": 7.17
+    },
+    {
+      "rank": 33,
+      "anilistId": 201817,
+      "tmdbId": 304820,
+      "mediaType": "tv",
+      "title": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken",
+      "rating": 7.06
+    },
+    {
+      "rank": 34,
+      "anilistId": 190704,
+      "tmdbId": 285818,
+      "mediaType": "tv",
+      "title": "Kanan-sama wa Akumade Choroi",
+      "rating": 7.01
+    },
+    {
+      "rank": 35,
+      "anilistId": 195268,
+      "tmdbId": 213326,
+      "mediaType": "tv",
+      "title": "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu. Season 2",
+      "rating": 6.98
+    },
+    {
+      "rank": 36,
+      "anilistId": 177501,
+      "tmdbId": 291403,
+      "mediaType": "tv",
+      "title": "Awajima Hyakkei",
+      "rating": 6.97
+    },
+    {
+      "rank": 37,
+      "anilistId": 196012,
+      "tmdbId": 295999,
+      "mediaType": "tv",
+      "title": "Mao",
+      "rating": 6.95
+    },
+    {
+      "rank": 38,
+      "anilistId": 182483,
+      "tmdbId": 273467,
+      "mediaType": "tv",
+      "title": "Himekishi wa Barbaroi no Yome",
+      "rating": 6.91
+    },
+    {
+      "rank": 39,
+      "anilistId": 186744,
+      "tmdbId": 284568,
+      "mediaType": "tv",
+      "title": "Replica datte, Koi wo Suru.",
+      "rating": 6.88
+    },
+    {
+      "rank": 40,
+      "anilistId": 179813,
+      "tmdbId": 259819,
+      "mediaType": "tv",
+      "title": "Niwatori Fighter",
+      "rating": 6.84
+    },
+    {
+      "rank": 41,
+      "anilistId": 185211,
+      "tmdbId": 284447,
+      "mediaType": "tv",
+      "title": "Yowayowa Sensei",
+      "rating": 6.83
+    },
+    {
+      "rank": 42,
+      "anilistId": 197754,
+      "tmdbId": 300126,
+      "mediaType": "tv",
+      "title": "Liar Game",
+      "rating": 6.81
+    },
+    {
+      "rank": 43,
+      "anilistId": 206951,
+      "tmdbId": 312522,
+      "mediaType": "tv",
+      "title": "Megami \"Isekai Tensei Nani ni Naritai desu ka\" Ore \"Yuusha no Rokkotsu de\"",
+      "rating": 6.81
+    },
+    {
+      "rank": 44,
+      "anilistId": 198939,
+      "tmdbId": 207564,
+      "mediaType": "tv",
+      "title": "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 3rd Season",
+      "rating": 6.75
+    },
+    {
+      "rank": 45,
+      "anilistId": 202102,
+      "tmdbId": 305329,
+      "mediaType": "tv",
+      "title": "Needy Girl Overdose",
+      "rating": 6.73
+    },
+    {
+      "rank": 46,
+      "anilistId": 181284,
+      "tmdbId": 303870,
+      "mediaType": "tv",
+      "title": "Kirio Fanclub",
+      "rating": 6.71
+    },
+    {
+      "rank": 47,
+      "anilistId": 197868,
+      "tmdbId": 299134,
+      "mediaType": "tv",
+      "title": "Maid-san wa Taberu dake",
+      "rating": 6.69
+    },
+    {
+      "rank": 48,
+      "anilistId": 194317,
+      "tmdbId": 274671,
+      "mediaType": "tv",
+      "title": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru? Season 2",
+      "rating": 6.68
+    },
+    {
+      "rank": 49,
+      "anilistId": 196974,
+      "tmdbId": 297557,
+      "mediaType": "tv",
+      "title": "Kuroneko to Majo no Kyoushitsu",
+      "rating": 6.68
+    },
+    {
+      "rank": 50,
+      "anilistId": 195333,
+      "tmdbId": 316424,
+      "mediaType": "tv",
+      "title": "Haibara-kun no Tsuyokute Seishun New Game",
+      "rating": 6.66
+    },
+    {
+      "rank": 51,
+      "anilistId": 196144,
+      "tmdbId": 296232,
+      "mediaType": "tv",
+      "title": "Snowball Earth",
+      "rating": 6.66
+    },
+    {
+      "rank": 52,
+      "anilistId": 202985,
+      "tmdbId": 306790,
+      "mediaType": "tv",
+      "title": "Tadaima, Ojamasaremasu!",
+      "rating": 6.58
+    },
+    {
+      "rank": 53,
+      "anilistId": 195734,
+      "tmdbId": 295751,
+      "mediaType": "tv",
+      "title": "Ichijouma Mankitsugurashi!",
+      "rating": 6.57
+    },
+    {
+      "rank": 54,
+      "anilistId": 169228,
+      "tmdbId": 295357,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken: Fist of the North Star",
+      "rating": 6.4
+    },
+    {
+      "rank": 55,
+      "anilistId": 199029,
+      "tmdbId": 96316,
+      "mediaType": "tv",
+      "title": "Kanojo, Okarishimasu 5th Season",
+      "rating": 6.4
+    },
+    {
+      "rank": 56,
+      "anilistId": 177508,
+      "tmdbId": 283888,
+      "mediaType": "tv",
+      "title": "Kujima Utaeba Ie Hororo",
+      "rating": 6.36
+    },
+    {
+      "rank": 57,
+      "anilistId": 178749,
+      "tmdbId": 286361,
+      "mediaType": "tv",
+      "title": "Mahou no Shimai Lulutto Lilly",
+      "rating": 6.28
+    },
+    {
+      "rank": 58,
+      "anilistId": 179950,
+      "tmdbId": 261780,
+      "mediaType": "tv",
+      "title": "Reincarnation no Kaben",
+      "rating": 6.23
+    },
+    {
+      "rank": 59,
+      "anilistId": 210234,
+      "tmdbId": 310921,
+      "mediaType": "tv",
+      "title": "Mamonogurai no Boukensha: Ore dake Mamono wo Kuratte Tsuyoku Naru",
+      "rating": 6.15
+    },
+    {
+      "rank": 60,
+      "anilistId": 202508,
+      "tmdbId": 306121,
+      "mediaType": "tv",
+      "title": "Kami no Shizuku",
+      "rating": 6.12
+    },
+    {
+      "rank": 61,
+      "anilistId": 158036,
+      "tmdbId": 305567,
+      "mediaType": "tv",
+      "title": "Hidarikiki no Eren",
+      "rating": 6.11
+    },
+    {
+      "rank": 62,
+      "anilistId": 200769,
+      "tmdbId": 303460,
+      "mediaType": "tv",
+      "title": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
+      "rating": 6.07
+    },
+    {
+      "rank": 63,
+      "anilistId": 202381,
+      "tmdbId": 312293,
+      "mediaType": "tv",
+      "title": "Mata Korosarete Shimatta no desu ne, Tantei-sama",
+      "rating": 6.02
+    },
+    {
+      "rank": 64,
+      "anilistId": 196840,
+      "tmdbId": 80867,
+      "mediaType": "tv",
+      "title": "Iya na Kao sare nagara Opantsu Misete Moraitai Returns",
+      "rating": 5.74
+    },
+    {
+      "rank": 65,
+      "anilistId": 183231,
+      "tmdbId": 299144,
+      "mediaType": "tv",
+      "title": "Rilakkuma",
+      "rating": 5.71
+    },
+    {
+      "rank": 66,
+      "anilistId": 201090,
+      "tmdbId": 303796,
+      "mediaType": "tv",
+      "title": "Ghost Concert: Missing Songs",
+      "rating": 5.65
+    },
+    {
+      "rank": 67,
+      "anilistId": 202523,
+      "tmdbId": 315816,
+      "mediaType": "tv",
+      "title": "Marika-chan no Koukando wa Bukkowareteiru",
+      "rating": 5.55
+    },
+    {
+      "rank": 68,
+      "anilistId": 206523,
+      "tmdbId": 312123,
+      "mediaType": "tv",
+      "title": "Onegai AiPri",
+      "rating": 5.26
+    },
+    {
+      "rank": 69,
+      "anilistId": 209940,
+      "tmdbId": 317727,
+      "mediaType": "tv",
+      "title": "Komekami! Girls",
+      "rating": 4.27
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

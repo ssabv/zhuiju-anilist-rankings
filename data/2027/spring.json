@@ -1,0 +1,33 @@
+{
+  "year": 2027,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 211496,
+      "tmdbId": 320905,
+      "mediaType": "tv",
+      "title": "Kagurabachi",
+      "rating": 10.0
+    },
+    {
+      "rank": 2,
+      "anilistId": 199597,
+      "tmdbId": 308720,
+      "mediaType": "tv",
+      "title": "Youchien WARS"
+    },
+    {
+      "rank": 3,
+      "anilistId": 200927,
+      "tmdbId": 220542,
+      "mediaType": "tv",
+      "title": "Kusuriya no Hitorigoto 3rd Season Part 2"
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

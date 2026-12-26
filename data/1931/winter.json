@@ -1,0 +1,83 @@
+{
+  "year": 1931,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5869,
+      "tmdbId": 319127,
+      "mediaType": "movie",
+      "title": "Chou no Sainan",
+      "rating": 5.14
+    },
+    {
+      "rank": 2,
+      "anilistId": 4398,
+      "tmdbId": 156374,
+      "mediaType": "movie",
+      "title": "Kuro Nyago",
+      "rating": 4.94
+    },
+    {
+      "rank": 3,
+      "anilistId": 112792,
+      "tmdbId": 402940,
+      "mediaType": "movie",
+      "title": "Nonsense Monogatari Dai Ippen: Sarugashima",
+      "rating": 4.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 6431,
+      "tmdbId": 342078,
+      "mediaType": "movie",
+      "title": "Chameko no Ichinichi",
+      "rating": 4.93
+    },
+    {
+      "rank": 5,
+      "anilistId": 6852,
+      "tmdbId": 380374,
+      "mediaType": "movie",
+      "title": "Ahiru no Otegara",
+      "rating": 4.93
+    },
+    {
+      "rank": 6,
+      "anilistId": 104457,
+      "tmdbId": 455492,
+      "mediaType": "movie",
+      "title": "Kokoro no Chikara",
+      "rating": 4.81
+    },
+    {
+      "rank": 7,
+      "anilistId": 5868,
+      "tmdbId": 214495,
+      "mediaType": "movie",
+      "title": "Haru no Uta",
+      "rating": 4.55
+    },
+    {
+      "rank": 8,
+      "anilistId": 5813,
+      "tmdbId": 220803,
+      "mediaType": "movie",
+      "title": "Urashima Tarou (1931)",
+      "rating": 4.44
+    },
+    {
+      "rank": 9,
+      "anilistId": 5811,
+      "tmdbId": 319125,
+      "mediaType": "movie",
+      "title": "Nezumi no Rusuban",
+      "rating": 4.17
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

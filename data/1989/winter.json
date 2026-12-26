@@ -1,0 +1,131 @@
+{
+  "year": 1989,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 82,
+      "tmdbId": 46512,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam 0080: Pocket no Naka no Sensou",
+      "rating": 7.72
+    },
+    {
+      "rank": 2,
+      "anilistId": 917,
+      "tmdbId": 55374,
+      "mediaType": "movie",
+      "title": "Riding Bean",
+      "rating": 7.04
+    },
+    {
+      "rank": 3,
+      "anilistId": 2666,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 10: Nobita no Nippon Tanjou",
+      "rating": 6.9
+    },
+    {
+      "rank": 4,
+      "anilistId": 2696,
+      "tmdbId": 111271,
+      "mediaType": "tv",
+      "title": "Crusher Joe OVA",
+      "rating": 6.84
+    },
+    {
+      "rank": 5,
+      "anilistId": 1260,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Saishuu Seisen no Senshi-tachi",
+      "rating": 6.82
+    },
+    {
+      "rank": 6,
+      "anilistId": 544,
+      "tmdbId": 31769,
+      "mediaType": "movie",
+      "title": "Venus Senki",
+      "rating": 6.81
+    },
+    {
+      "rank": 7,
+      "anilistId": 4485,
+      "tmdbId": 116431,
+      "mediaType": "tv",
+      "title": "Kasei Yakyoku",
+      "rating": 6.81
+    },
+    {
+      "rank": 8,
+      "anilistId": 2042,
+      "tmdbId": 34375,
+      "mediaType": "movie",
+      "title": "Five Star Stories",
+      "rating": 6.58
+    },
+    {
+      "rank": 9,
+      "anilistId": 1879,
+      "tmdbId": 45471,
+      "mediaType": "tv",
+      "title": "Midnight Eye: Gokuu",
+      "rating": 6.48
+    },
+    {
+      "rank": 10,
+      "anilistId": 2334,
+      "tmdbId": 20784,
+      "mediaType": "tv",
+      "title": "Anime Sanjuushi: Aramis no Bouken",
+      "rating": 6.36
+    },
+    {
+      "rank": 11,
+      "anilistId": 1638,
+      "tmdbId": 14578,
+      "mediaType": "tv",
+      "title": "Peter Pan no Bouken",
+      "rating": 6.32
+    },
+    {
+      "rank": 12,
+      "anilistId": 13553,
+      "tmdbId": 928685,
+      "mediaType": "movie",
+      "title": "Bakusou Circuit Roman Twin",
+      "rating": 5.8
+    },
+    {
+      "rank": 13,
+      "anilistId": 19879,
+      "tmdbId": 121372,
+      "mediaType": "tv",
+      "title": "Osomatsu-kun: Suika no Hoshi kara Konnichiwa zansu!",
+      "rating": 5.74
+    },
+    {
+      "rank": 14,
+      "anilistId": 5921,
+      "tmdbId": 838442,
+      "mediaType": "movie",
+      "title": "Utsunomiko",
+      "rating": 5.61
+    },
+    {
+      "rank": 15,
+      "anilistId": 145276,
+      "tmdbId": 587200,
+      "mediaType": "movie",
+      "title": "Super Mario no Shouboutai",
+      "rating": 4.67
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

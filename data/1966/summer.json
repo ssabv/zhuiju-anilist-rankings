@@ -1,0 +1,27 @@
+{
+  "year": 1966,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20381,
+      "tmdbId": 8853,
+      "mediaType": "tv",
+      "title": "Jungle Taitei Movie",
+      "rating": 5.98
+    },
+    {
+      "rank": 2,
+      "anilistId": 6872,
+      "tmdbId": 56427,
+      "mediaType": "tv",
+      "title": "Cyborg 009",
+      "rating": 5.9
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

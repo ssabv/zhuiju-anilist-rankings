@@ -1,0 +1,83 @@
+{
+  "year": 1981,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1091,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam II: Ai Senshi-hen",
+      "rating": 7.23
+    },
+    {
+      "rank": 2,
+      "anilistId": 2922,
+      "tmdbId": 25117,
+      "mediaType": "tv",
+      "title": "Ashita no Joe 2 (Movie)",
+      "rating": 7.23
+    },
+    {
+      "rank": 3,
+      "anilistId": 2029,
+      "tmdbId": 42776,
+      "mediaType": "movie",
+      "title": "Sirius no Densetsu",
+      "rating": 6.74
+    },
+    {
+      "rank": 4,
+      "anilistId": 2510,
+      "tmdbId": 9474,
+      "mediaType": "tv",
+      "title": "Sengoku Majin Goushougun",
+      "rating": 6.42
+    },
+    {
+      "rank": 5,
+      "anilistId": 2650,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie: Boku, Momotarou no Nanna no Sa",
+      "rating": 6.25
+    },
+    {
+      "rank": 6,
+      "anilistId": 7666,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 01: Arale-chan Hello! Fushigi Shima",
+      "rating": 6.12
+    },
+    {
+      "rank": 7,
+      "anilistId": 8598,
+      "tmdbId": 315539,
+      "mediaType": "movie",
+      "title": "Yuki",
+      "rating": 6.07
+    },
+    {
+      "rank": 8,
+      "anilistId": 7252,
+      "tmdbId": 279987,
+      "mediaType": "movie",
+      "title": "Grick no Bouken",
+      "rating": 5.78
+    },
+    {
+      "rank": 9,
+      "anilistId": 6978,
+      "tmdbId": 3066,
+      "mediaType": "movie",
+      "title": "Kyoufu Densetsu Kaiki! Frankenstein",
+      "rating": 5.53
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

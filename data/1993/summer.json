@@ -1,0 +1,195 @@
+{
+  "year": 1993,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1096,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "Kidou Keisatsu Patlabor 2 the Movie",
+      "rating": 7.76
+    },
+    {
+      "rank": 2,
+      "anilistId": 1146,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! Ryououki: Omatsuri Zenjitsu no Yoru!",
+      "rating": 7.44
+    },
+    {
+      "rank": 3,
+      "anilistId": 1438,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Lupin Ansatsu Shirei",
+      "rating": 7.02
+    },
+    {
+      "rank": 4,
+      "anilistId": 902,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 09: Ginga Girigiri!! Bucchigiri no Sugoi Yatsu",
+      "rating": 7.0
+    },
+    {
+      "rank": 5,
+      "anilistId": 8358,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 01: Action Kamen vs. Haigure Maou",
+      "rating": 6.85
+    },
+    {
+      "rank": 6,
+      "anilistId": 1329,
+      "tmdbId": 56316,
+      "mediaType": "movie",
+      "title": "Ohoshi-sama no Rail",
+      "rating": 6.74
+    },
+    {
+      "rank": 7,
+      "anilistId": 882,
+      "tmdbId": 30669,
+      "mediaType": "tv",
+      "title": "Yuu☆Yuu☆Hakusho (Movie)",
+      "rating": 6.68
+    },
+    {
+      "rank": 8,
+      "anilistId": 984,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z: Saiya-jin Zetsumetsu Keikaku",
+      "rating": 6.68
+    },
+    {
+      "rank": 9,
+      "anilistId": 2017,
+      "tmdbId": 78617,
+      "mediaType": "tv",
+      "title": "Ningyo no Kizu",
+      "rating": 6.64
+    },
+    {
+      "rank": 10,
+      "anilistId": 1800,
+      "tmdbId": 72016,
+      "mediaType": "movie",
+      "title": "Battle Fighters Garou Densetsu 2",
+      "rating": 6.42
+    },
+    {
+      "rank": 11,
+      "anilistId": 3735,
+      "tmdbId": 125902,
+      "mediaType": "tv",
+      "title": "Ryuuseiki Gakusaver",
+      "rating": 6.41
+    },
+    {
+      "rank": 12,
+      "anilistId": 7157,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 07: Arale-chan N-cha! Penguin Mura yori Ai wo Komete",
+      "rating": 6.23
+    },
+    {
+      "rank": 13,
+      "anilistId": 1344,
+      "tmdbId": 67104,
+      "mediaType": "tv",
+      "title": "Eightman After",
+      "rating": 6.22
+    },
+    {
+      "rank": 14,
+      "anilistId": 1598,
+      "tmdbId": 20467,
+      "mediaType": "tv",
+      "title": "Casshern: Robot Hunter",
+      "rating": 6.11
+    },
+    {
+      "rank": 15,
+      "anilistId": 14231,
+      "tmdbId": 375972,
+      "mediaType": "movie",
+      "title": "Akuemon",
+      "rating": 6.04
+    },
+    {
+      "rank": 16,
+      "anilistId": 7967,
+      "tmdbId": 539973,
+      "mediaType": "movie",
+      "title": "Hiroshima ni Ichiban Densha ga Hashitta",
+      "rating": 5.91
+    },
+    {
+      "rank": 17,
+      "anilistId": 2465,
+      "tmdbId": 114254,
+      "mediaType": "tv",
+      "title": "Idol Bouei-tai Hummingbird",
+      "rating": 5.79
+    },
+    {
+      "rank": 18,
+      "anilistId": 1766,
+      "tmdbId": 405049,
+      "mediaType": "movie",
+      "title": "Youseiki Suikoden",
+      "rating": 5.75
+    },
+    {
+      "rank": 19,
+      "anilistId": 5447,
+      "tmdbId": 465997,
+      "mediaType": "movie",
+      "title": "A-Girl",
+      "rating": 5.73
+    },
+    {
+      "rank": 20,
+      "anilistId": 10056,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Kyouryuu Nosshii no Daibouken",
+      "rating": 5.61
+    },
+    {
+      "rank": 21,
+      "anilistId": 6965,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Kaiketsu Zorori: Mahoutsukai no Deshi/Dai Kaizoku no Takara Sagashi",
+      "rating": 5.52
+    },
+    {
+      "rank": 22,
+      "anilistId": 2622,
+      "tmdbId": 67090,
+      "mediaType": "movie",
+      "title": "Big Wars: Kami Utsu Akaki Kouya ni",
+      "rating": 5.34
+    },
+    {
+      "rank": 23,
+      "anilistId": 131519,
+      "tmdbId": 1227707,
+      "mediaType": "movie",
+      "title": "Mellow",
+      "rating": 5.07
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

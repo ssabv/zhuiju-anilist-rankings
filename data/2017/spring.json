@@ -1,0 +1,539 @@
+{
+  "year": 2017,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20958,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin Season 2",
+      "rating": 8.51
+    },
+    {
+      "rank": 2,
+      "anilistId": 97983,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Natsume Yuujinchou Roku",
+      "rating": 8.43
+    },
+    {
+      "rank": 3,
+      "anilistId": 21856,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia 2nd Season",
+      "rating": 8.25
+    },
+    {
+      "rank": 4,
+      "anilistId": 98202,
+      "tmdbId": 70880,
+      "mediaType": "tv",
+      "title": "Tsuki ga Kirei",
+      "rating": 7.99
+    },
+    {
+      "rank": 5,
+      "anilistId": 97642,
+      "tmdbId": 61338,
+      "mediaType": "tv",
+      "title": "Uchouten Kazoku 2",
+      "rating": 7.93
+    },
+    {
+      "rank": 6,
+      "anilistId": 97917,
+      "tmdbId": 430214,
+      "mediaType": "movie",
+      "title": "Yoru wa Mijikashi Arukeyo Otome",
+      "rating": 7.91
+    },
+    {
+      "rank": 7,
+      "anilistId": 98861,
+      "tmdbId": 71194,
+      "mediaType": "tv",
+      "title": "Quanzhi Gaoshou",
+      "rating": 7.85
+    },
+    {
+      "rank": 8,
+      "anilistId": 21180,
+      "tmdbId": 69367,
+      "mediaType": "tv",
+      "title": "Saenai Heroine no Sodatekata ♭",
+      "rating": 7.71
+    },
+    {
+      "rank": 9,
+      "anilistId": 21191,
+      "tmdbId": 433422,
+      "mediaType": "movie",
+      "title": "Fairy Tail Movie 2: Dragon Cry",
+      "rating": 7.7
+    },
+    {
+      "rank": 10,
+      "anilistId": 98222,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 21: Karakurenai no Love Letter",
+      "rating": 7.68
+    },
+    {
+      "rank": 11,
+      "anilistId": 21860,
+      "tmdbId": 70639,
+      "mediaType": "tv",
+      "title": "Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?",
+      "rating": 7.64
+    },
+    {
+      "rank": 12,
+      "anilistId": 21684,
+      "tmdbId": 431821,
+      "mediaType": "movie",
+      "title": "Mahouka Koukou no Rettousei Movie: Hoshi wo Yobu Shoujo",
+      "rating": 7.5
+    },
+    {
+      "rank": 13,
+      "anilistId": 97980,
+      "tmdbId": 70592,
+      "mediaType": "tv",
+      "title": "Re:Creators",
+      "rating": 7.5
+    },
+    {
+      "rank": 14,
+      "anilistId": 97903,
+      "tmdbId": 71013,
+      "mediaType": "tv",
+      "title": "Sakura Quest",
+      "rating": 7.45
+    },
+    {
+      "rank": 15,
+      "anilistId": 98249,
+      "tmdbId": 436120,
+      "mediaType": "movie",
+      "title": "Yoake Tsugeru Lu no Uta",
+      "rating": 7.42
+    },
+    {
+      "rank": 16,
+      "anilistId": 21184,
+      "tmdbId": 61445,
+      "mediaType": "tv",
+      "title": "Shingeki no Bahamut: Virgin Soul",
+      "rating": 7.41
+    },
+    {
+      "rank": 17,
+      "anilistId": 97932,
+      "tmdbId": 71008,
+      "mediaType": "tv",
+      "title": "Oushitsu Kyoushi Heine",
+      "rating": 7.37
+    },
+    {
+      "rank": 18,
+      "anilistId": 98425,
+      "tmdbId": 70972,
+      "mediaType": "tv",
+      "title": "Ani ni Tsukeru Kusuri wa Nai!",
+      "rating": 7.31
+    },
+    {
+      "rank": 19,
+      "anilistId": 98289,
+      "tmdbId": 67667,
+      "mediaType": "tv",
+      "title": "Beyblade Burst God",
+      "rating": 7.26
+    },
+    {
+      "rank": 20,
+      "anilistId": 21498,
+      "tmdbId": 94936,
+      "mediaType": "tv",
+      "title": "Blame! Movie",
+      "rating": 7.25
+    },
+    {
+      "rank": 21,
+      "anilistId": 97891,
+      "tmdbId": 38464,
+      "mediaType": "tv",
+      "title": "Ao no Exorcist: Kyoto Fujouou-hen OVA",
+      "rating": 7.25
+    },
+    {
+      "rank": 22,
+      "anilistId": 97682,
+      "tmdbId": 70875,
+      "mediaType": "tv",
+      "title": "Zero kara Hajimeru Mahou no Sho",
+      "rating": 7.21
+    },
+    {
+      "rank": 23,
+      "anilistId": 21676,
+      "tmdbId": 70590,
+      "mediaType": "tv",
+      "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria",
+      "rating": 7.2
+    },
+    {
+      "rank": 24,
+      "anilistId": 21700,
+      "tmdbId": 70637,
+      "mediaType": "tv",
+      "title": "Rokudenashi Majutsu Koushi to Akashic Records",
+      "rating": 7.2
+    },
+    {
+      "rank": 25,
+      "anilistId": 98420,
+      "tmdbId": 68146,
+      "mediaType": "tv",
+      "title": "Nobunaga no Shinobi: Ise Kanegasaki-hen",
+      "rating": 7.18
+    },
+    {
+      "rank": 26,
+      "anilistId": 97821,
+      "tmdbId": 70594,
+      "mediaType": "tv",
+      "title": "Alice to Zouroku",
+      "rating": 7.17
+    },
+    {
+      "rank": 27,
+      "anilistId": 97670,
+      "tmdbId": 62601,
+      "mediaType": "tv",
+      "title": "Kyoukai no Rinne 3rd Season",
+      "rating": 7.16
+    },
+    {
+      "rank": 28,
+      "anilistId": 97820,
+      "tmdbId": 71003,
+      "mediaType": "tv",
+      "title": "Starmyu 2nd Season",
+      "rating": 7.11
+    },
+    {
+      "rank": 29,
+      "anilistId": 97660,
+      "tmdbId": 71014,
+      "mediaType": "tv",
+      "title": "Sakurada Reset",
+      "rating": 7.09
+    },
+    {
+      "rank": 30,
+      "anilistId": 97625,
+      "tmdbId": 71000,
+      "mediaType": "tv",
+      "title": "Tsugumomo",
+      "rating": 7.07
+    },
+    {
+      "rank": 31,
+      "anilistId": 99152,
+      "tmdbId": 65383,
+      "mediaType": "tv",
+      "title": "Happy Party Train",
+      "rating": 7.07
+    },
+    {
+      "rank": 32,
+      "anilistId": 98107,
+      "tmdbId": 67627,
+      "mediaType": "tv",
+      "title": "Idol Time PriPara",
+      "rating": 7.05
+    },
+    {
+      "rank": 33,
+      "anilistId": 21464,
+      "tmdbId": 400136,
+      "mediaType": "movie",
+      "title": "Biohazard: Vendetta",
+      "rating": 6.94
+    },
+    {
+      "rank": 34,
+      "anilistId": 21851,
+      "tmdbId": 70882,
+      "mediaType": "tv",
+      "title": "Busou Shoujo Machiavellianism",
+      "rating": 6.9
+    },
+    {
+      "rank": 35,
+      "anilistId": 97643,
+      "tmdbId": 66053,
+      "mediaType": "tv",
+      "title": "Berserk 2nd Season",
+      "rating": 6.89
+    },
+    {
+      "rank": 36,
+      "anilistId": 21452,
+      "tmdbId": 71016,
+      "mediaType": "tv",
+      "title": "Seikaisuru Kado",
+      "rating": 6.84
+    },
+    {
+      "rank": 37,
+      "anilistId": 21773,
+      "tmdbId": 71004,
+      "mediaType": "tv",
+      "title": "Fukumenkei Noise",
+      "rating": 6.83
+    },
+    {
+      "rank": 38,
+      "anilistId": 21830,
+      "tmdbId": 70886,
+      "mediaType": "tv",
+      "title": "Atom: The Beginning",
+      "rating": 6.77
+    },
+    {
+      "rank": 39,
+      "anilistId": 87517,
+      "tmdbId": 71006,
+      "mediaType": "tv",
+      "title": "Hinako Note",
+      "rating": 6.73
+    },
+    {
+      "rank": 40,
+      "anilistId": 21517,
+      "tmdbId": 70883,
+      "mediaType": "tv",
+      "title": "Renai Boukun",
+      "rating": 6.71
+    },
+    {
+      "rank": 41,
+      "anilistId": 104105,
+      "tmdbId": 70607,
+      "mediaType": "tv",
+      "title": "Flowering Heart 2",
+      "rating": 6.71
+    },
+    {
+      "rank": 42,
+      "anilistId": 21361,
+      "tmdbId": 69820,
+      "mediaType": "tv",
+      "title": "Granblue Fantasy The Animation",
+      "rating": 6.7
+    },
+    {
+      "rank": 43,
+      "anilistId": 21894,
+      "tmdbId": 71007,
+      "mediaType": "tv",
+      "title": "ID-0",
+      "rating": 6.69
+    },
+    {
+      "rank": 44,
+      "anilistId": 98421,
+      "tmdbId": 99957,
+      "mediaType": "tv",
+      "title": "Rilu Rilu Fairilu: Mahou no Kagami",
+      "rating": 6.69
+    },
+    {
+      "rank": 45,
+      "anilistId": 21685,
+      "tmdbId": 70878,
+      "mediaType": "tv",
+      "title": "Eromanga-sensei",
+      "rating": 6.61
+    },
+    {
+      "rank": 46,
+      "anilistId": 98576,
+      "tmdbId": 479248,
+      "mediaType": "movie",
+      "title": "ChäoS;Child: Silent Sky",
+      "rating": 6.54
+    },
+    {
+      "rank": 47,
+      "anilistId": 97909,
+      "tmdbId": 71010,
+      "mediaType": "tv",
+      "title": "Kenka Banchou Otome: Girl Beats Boys",
+      "rating": 6.51
+    },
+    {
+      "rank": 48,
+      "anilistId": 87500,
+      "tmdbId": 71009,
+      "mediaType": "tv",
+      "title": "Kabuki-bu!",
+      "rating": 6.49
+    },
+    {
+      "rank": 49,
+      "anilistId": 97765,
+      "tmdbId": 71012,
+      "mediaType": "tv",
+      "title": "Cinderella Girls Gekijou",
+      "rating": 6.38
+    },
+    {
+      "rank": 50,
+      "anilistId": 21563,
+      "tmdbId": 70636,
+      "mediaType": "tv",
+      "title": "Clockwork Planet",
+      "rating": 6.36
+    },
+    {
+      "rank": 51,
+      "anilistId": 97938,
+      "tmdbId": 70881,
+      "mediaType": "tv",
+      "title": "Boruto: Naruto Next Generations",
+      "rating": 6.28
+    },
+    {
+      "rank": 52,
+      "anilistId": 21662,
+      "tmdbId": 71005,
+      "mediaType": "tv",
+      "title": "Gin no Guardian",
+      "rating": 6.2
+    },
+    {
+      "rank": 53,
+      "anilistId": 97874,
+      "tmdbId": 71001,
+      "mediaType": "tv",
+      "title": "Frame Arms Girl",
+      "rating": 6.17
+    },
+    {
+      "rank": 54,
+      "anilistId": 98069,
+      "tmdbId": 69084,
+      "mediaType": "tv",
+      "title": "Monster Strike Anime",
+      "rating": 6.07
+    },
+    {
+      "rank": 55,
+      "anilistId": 98239,
+      "tmdbId": 71073,
+      "mediaType": "tv",
+      "title": "Warau Salesman New",
+      "rating": 6.06
+    },
+    {
+      "rank": 56,
+      "anilistId": 98228,
+      "tmdbId": 71069,
+      "mediaType": "tv",
+      "title": "PriPri Chii-chan!!",
+      "rating": 6.04
+    },
+    {
+      "rank": 57,
+      "anilistId": 21865,
+      "tmdbId": 71021,
+      "mediaType": "tv",
+      "title": "Twin Angel Break",
+      "rating": 6.01
+    },
+    {
+      "rank": 58,
+      "anilistId": 20705,
+      "tmdbId": 71018,
+      "mediaType": "tv",
+      "title": "Sin: Nanatsu no Taizai",
+      "rating": 5.74
+    },
+    {
+      "rank": 59,
+      "anilistId": 98846,
+      "tmdbId": 74233,
+      "mediaType": "tv",
+      "title": "Monster Sonic! D'Artagnan no Idol Sengen",
+      "rating": 5.73
+    },
+    {
+      "rank": 60,
+      "anilistId": 98751,
+      "tmdbId": 44934,
+      "mediaType": "tv",
+      "title": "Furusato Meguri: Nippon no Mukashibanashi",
+      "rating": 5.72
+    },
+    {
+      "rank": 61,
+      "anilistId": 98553,
+      "tmdbId": 77239,
+      "mediaType": "tv",
+      "title": "World Fool News (TV) Part II",
+      "rating": 5.53
+    },
+    {
+      "rank": 62,
+      "anilistId": 97638,
+      "tmdbId": 71068,
+      "mediaType": "tv",
+      "title": "100% Pascal-sensei (TV)",
+      "rating": 5.52
+    },
+    {
+      "rank": 63,
+      "anilistId": 98504,
+      "tmdbId": 72485,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: Twilight Axis",
+      "rating": 5.18
+    },
+    {
+      "rank": 64,
+      "anilistId": 98238,
+      "tmdbId": 71066,
+      "mediaType": "tv",
+      "title": "Room Mate",
+      "rating": 4.93
+    },
+    {
+      "rank": 65,
+      "anilistId": 97862,
+      "tmdbId": 71011,
+      "mediaType": "tv",
+      "title": "Love Kome: We Love Rice",
+      "rating": 4.86
+    },
+    {
+      "rank": 66,
+      "anilistId": 98442,
+      "tmdbId": 71015,
+      "mediaType": "tv",
+      "title": "Sekai no Yami Zukan",
+      "rating": 4.83
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

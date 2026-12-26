@@ -1,0 +1,451 @@
+{
+  "year": 2011,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 10379,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Natsume Yuujinchou San",
+      "rating": 8.45
+    },
+    {
+      "rank": 2,
+      "anilistId": 10162,
+      "tmdbId": 45213,
+      "mediaType": "tv",
+      "title": "Usagi Drop",
+      "rating": 8.4
+    },
+    {
+      "rank": 3,
+      "anilistId": 10408,
+      "tmdbId": 92321,
+      "mediaType": "movie",
+      "title": "Hotarubi no Mori e",
+      "rating": 8.26
+    },
+    {
+      "rank": 4,
+      "anilistId": 10049,
+      "tmdbId": 37471,
+      "mediaType": "tv",
+      "title": "Nurarihyon no Mago: Sennen Makyou",
+      "rating": 7.94
+    },
+    {
+      "rank": 5,
+      "anilistId": 10029,
+      "tmdbId": 83389,
+      "mediaType": "movie",
+      "title": "Coquelicot-zaka kara",
+      "rating": 7.85
+    },
+    {
+      "rank": 6,
+      "anilistId": 10721,
+      "tmdbId": 39657,
+      "mediaType": "tv",
+      "title": "Mawaru Penguindrum",
+      "rating": 7.83
+    },
+    {
+      "rank": 7,
+      "anilistId": 8516,
+      "tmdbId": 56343,
+      "mediaType": "tv",
+      "title": "Baka to Test to Shoukanjuu Ni!",
+      "rating": 7.67
+    },
+    {
+      "rank": 8,
+      "anilistId": 10012,
+      "tmdbId": 43295,
+      "mediaType": "tv",
+      "title": "Carnival Phantasm",
+      "rating": 7.67
+    },
+    {
+      "rank": 9,
+      "anilistId": 10495,
+      "tmdbId": 52891,
+      "mediaType": "tv",
+      "title": "Yuru Yuri",
+      "rating": 7.52
+    },
+    {
+      "rank": 10,
+      "anilistId": 10568,
+      "tmdbId": 68379,
+      "mediaType": "tv",
+      "title": "Kamisama no Memochou",
+      "rating": 7.5
+    },
+    {
+      "rank": 11,
+      "anilistId": 10350,
+      "tmdbId": 44318,
+      "mediaType": "tv",
+      "title": "Hakuouki: Sekkaroku",
+      "rating": 7.44
+    },
+    {
+      "rank": 12,
+      "anilistId": 10278,
+      "tmdbId": 63463,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER",
+      "rating": 7.42
+    },
+    {
+      "rank": 13,
+      "anilistId": 10589,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden Movie 5 - Blood Prison",
+      "rating": 7.41
+    },
+    {
+      "rank": 14,
+      "anilistId": 9938,
+      "tmdbId": 72919,
+      "mediaType": "tv",
+      "title": "Ikoku Meiro no Croisée The Animation",
+      "rating": 7.39
+    },
+    {
+      "rank": 15,
+      "anilistId": 9135,
+      "tmdbId": 80518,
+      "mediaType": "movie",
+      "title": "Fullmetal Alchemist: The Sacred Star of Milos",
+      "rating": 7.34
+    },
+    {
+      "rank": 16,
+      "anilistId": 10161,
+      "tmdbId": 42504,
+      "mediaType": "tv",
+      "title": "No.6",
+      "rating": 7.34
+    },
+    {
+      "rank": 17,
+      "anilistId": 10110,
+      "tmdbId": 46169,
+      "mediaType": "tv",
+      "title": "Mayo Chiki!",
+      "rating": 7.3
+    },
+    {
+      "rank": 18,
+      "anilistId": 10573,
+      "tmdbId": 27845,
+      "mediaType": "tv",
+      "title": "Tennis no Oujisama: Another Story II - Ano Toki no Bokura",
+      "rating": 7.25
+    },
+    {
+      "rank": 19,
+      "anilistId": 10731,
+      "tmdbId": 259169,
+      "mediaType": "movie",
+      "title": "Tennis no Oujisama Movie 2: Eikokushiki Teikyuu Shiro Kessen!",
+      "rating": 7.21
+    },
+    {
+      "rank": 20,
+      "anilistId": 10805,
+      "tmdbId": 56351,
+      "mediaType": "tv",
+      "title": "Kami nomi zo Shiru Sekai: 4-nin to Idol",
+      "rating": 7.2
+    },
+    {
+      "rank": 21,
+      "anilistId": 8915,
+      "tmdbId": 42506,
+      "mediaType": "tv",
+      "title": "Dantalian no Shoka",
+      "rating": 7.12
+    },
+    {
+      "rank": 22,
+      "anilistId": 9958,
+      "tmdbId": 81505,
+      "mediaType": "movie",
+      "title": "Hayate no Gotoku! Heaven Is a Place on Earth",
+      "rating": 7.07
+    },
+    {
+      "rank": 23,
+      "anilistId": 10321,
+      "tmdbId": 46095,
+      "mediaType": "tv",
+      "title": "Uta no☆Prince-sama♪ Maji Love 1000%",
+      "rating": 7.04
+    },
+    {
+      "rank": 24,
+      "anilistId": 10686,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Honoo no Chuunin Shiken! Naruto vs. Konohamaru!!",
+      "rating": 7.03
+    },
+    {
+      "rank": 25,
+      "anilistId": 10372,
+      "tmdbId": 42141,
+      "mediaType": "tv",
+      "title": "Kamisama Dolls",
+      "rating": 7.0
+    },
+    {
+      "rank": 26,
+      "anilistId": 7135,
+      "tmdbId": 102070,
+      "mediaType": "movie",
+      "title": "Mahou Sensei Negima! Movie: Anime Final",
+      "rating": 6.88
+    },
+    {
+      "rank": 27,
+      "anilistId": 10572,
+      "tmdbId": 45953,
+      "mediaType": "tv",
+      "title": "Ro-Kyu-Bu!",
+      "rating": 6.82
+    },
+    {
+      "rank": 28,
+      "anilistId": 10685,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Utatte Teasobi! Anpanman to Mori no Takara",
+      "rating": 6.74
+    },
+    {
+      "rank": 29,
+      "anilistId": 10923,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Tantei Opera Milky Holmes: Summer Special",
+      "rating": 6.71
+    },
+    {
+      "rank": 30,
+      "anilistId": 11033,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Natsu-iro Egao de 1, 2, Jump!",
+      "rating": 6.7
+    },
+    {
+      "rank": 31,
+      "anilistId": 10740,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 14 Black: Victini to Shiroki Eiyuu Reshiram",
+      "rating": 6.67
+    },
+    {
+      "rank": 32,
+      "anilistId": 9917,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 14 White: Victini to Kuroki Eiyuu Zekrom",
+      "rating": 6.66
+    },
+    {
+      "rank": 33,
+      "anilistId": 10156,
+      "tmdbId": 42505,
+      "mediaType": "tv",
+      "title": "Sacred Seven",
+      "rating": 6.61
+    },
+    {
+      "rank": 34,
+      "anilistId": 10897,
+      "tmdbId": 60730,
+      "mediaType": "tv",
+      "title": "Boku wa Tomodachi ga Sukunai: Yaminabe wa Bishoujo ga Zannen na Nioi",
+      "rating": 6.6
+    },
+    {
+      "rank": 35,
+      "anilistId": 10702,
+      "tmdbId": 79516,
+      "mediaType": "movie",
+      "title": "Tekken: Blood Vengeance",
+      "rating": 6.58
+    },
+    {
+      "rank": 36,
+      "anilistId": 10582,
+      "tmdbId": 42508,
+      "mediaType": "tv",
+      "title": "Astarotte no Omocha! EX",
+      "rating": 6.55
+    },
+    {
+      "rank": 37,
+      "anilistId": 9750,
+      "tmdbId": 45203,
+      "mediaType": "tv",
+      "title": "Itsuka Tenma no Kuro Usagi",
+      "rating": 6.5
+    },
+    {
+      "rank": 38,
+      "anilistId": 9934,
+      "tmdbId": 56352,
+      "mediaType": "tv",
+      "title": "Nekogami Yaoyorozu",
+      "rating": 6.49
+    },
+    {
+      "rank": 39,
+      "anilistId": 10671,
+      "tmdbId": 44680,
+      "mediaType": "tv",
+      "title": "Morita-san wa Mukuchi.",
+      "rating": 6.49
+    },
+    {
+      "rank": 40,
+      "anilistId": 10490,
+      "tmdbId": 43270,
+      "mediaType": "tv",
+      "title": "Blood-C",
+      "rating": 6.46
+    },
+    {
+      "rank": 41,
+      "anilistId": 10491,
+      "tmdbId": 25760,
+      "mediaType": "tv",
+      "title": "Higurashi no Naku Koro ni Kira",
+      "rating": 6.44
+    },
+    {
+      "rank": 42,
+      "anilistId": 10611,
+      "tmdbId": 42510,
+      "mediaType": "tv",
+      "title": "R-15",
+      "rating": 6.41
+    },
+    {
+      "rank": 43,
+      "anilistId": 10197,
+      "tmdbId": 87364,
+      "mediaType": "tv",
+      "title": "Nyanpire The Animation",
+      "rating": 6.33
+    },
+    {
+      "rank": 44,
+      "anilistId": 10196,
+      "tmdbId": 104125,
+      "mediaType": "movie",
+      "title": "Baby Princess 3D Paradise 0 [Love]",
+      "rating": 6.32
+    },
+    {
+      "rank": 45,
+      "anilistId": 10849,
+      "tmdbId": 35447,
+      "mediaType": "tv",
+      "title": "Shinryaku! Ika Musume: Ika Ice Tabena-ika?",
+      "rating": 6.3
+    },
+    {
+      "rank": 46,
+      "anilistId": 6920,
+      "tmdbId": 62798,
+      "mediaType": "tv",
+      "title": "Blade",
+      "rating": 6.11
+    },
+    {
+      "rank": 47,
+      "anilistId": 10465,
+      "tmdbId": 71834,
+      "mediaType": "tv",
+      "title": "Manyuu Hikenchou",
+      "rating": 6.06
+    },
+    {
+      "rank": 48,
+      "anilistId": 11853,
+      "tmdbId": 665584,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu no Summer Bridge Story",
+      "rating": 5.97
+    },
+    {
+      "rank": 49,
+      "anilistId": 9990,
+      "tmdbId": 116299,
+      "mediaType": "movie",
+      "title": "Midori-ko",
+      "rating": 5.94
+    },
+    {
+      "rank": 50,
+      "anilistId": 10217,
+      "tmdbId": 45305,
+      "mediaType": "tv",
+      "title": "Kaitou Tenshi Twin Angel: Kyunkyun☆Tokimeki Paradise!!",
+      "rating": 5.81
+    },
+    {
+      "rank": 51,
+      "anilistId": 4713,
+      "tmdbId": 118306,
+      "mediaType": "movie",
+      "title": "Heart no Kuni no Alice: Wonderful Wonder World",
+      "rating": 5.54
+    },
+    {
+      "rank": 52,
+      "anilistId": 10801,
+      "tmdbId": 95660,
+      "mediaType": "tv",
+      "title": "Copihan",
+      "rating": 5.2
+    },
+    {
+      "rank": 53,
+      "anilistId": 10904,
+      "tmdbId": 744791,
+      "mediaType": "movie",
+      "title": "Waza no Tabibito",
+      "rating": 5.15
+    },
+    {
+      "rank": 54,
+      "anilistId": 10838,
+      "tmdbId": 77023,
+      "mediaType": "tv",
+      "title": "Double-J",
+      "rating": 5.1
+    },
+    {
+      "rank": 55,
+      "anilistId": 10684,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Sukue! Kokorin to Kiseki no Hoshi",
+      "rating": 4.88
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

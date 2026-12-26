@@ -1,0 +1,547 @@
+{
+  "year": 2013,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 15335,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama Movie 2: Kanketsu-hen - Yorozuya yo Eien Nare",
+      "rating": 8.66
+    },
+    {
+      "rank": 2,
+      "anilistId": 17074,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Monogatari Series: Second Season",
+      "rating": 8.58
+    },
+    {
+      "rank": 3,
+      "anilistId": 17389,
+      "tmdbId": 46437,
+      "mediaType": "tv",
+      "title": "Kingdom 2nd Season",
+      "rating": 8.1
+    },
+    {
+      "rank": 4,
+      "anilistId": 16662,
+      "tmdbId": 149870,
+      "mediaType": "movie",
+      "title": "Kaze Tachinu",
+      "rating": 8.03
+    },
+    {
+      "rank": 5,
+      "anilistId": 16918,
+      "tmdbId": 58237,
+      "mediaType": "tv",
+      "title": "Gin no Saji",
+      "rating": 8.01
+    },
+    {
+      "rank": 6,
+      "anilistId": 16706,
+      "tmdbId": 56351,
+      "mediaType": "tv",
+      "title": "Kami nomi zo Shiru Sekai: Megami-hen",
+      "rating": 7.98
+    },
+    {
+      "rank": 7,
+      "anilistId": 14807,
+      "tmdbId": 97825,
+      "mediaType": "tv",
+      "title": "Kara no Kyoukai Movie: Mirai Fukuin",
+      "rating": 7.95
+    },
+    {
+      "rank": 8,
+      "anilistId": 15039,
+      "tmdbId": 39434,
+      "mediaType": "tv",
+      "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie",
+      "rating": 7.84
+    },
+    {
+      "rank": 9,
+      "anilistId": 17909,
+      "tmdbId": 61338,
+      "mediaType": "tv",
+      "title": "Uchouten Kazoku",
+      "rating": 7.7
+    },
+    {
+      "rank": 10,
+      "anilistId": 18055,
+      "tmdbId": 48623,
+      "mediaType": "tv",
+      "title": "Hakkenden: Touhou Hakken Ibun 2nd Season",
+      "rating": 7.6
+    },
+    {
+      "rank": 11,
+      "anilistId": 18119,
+      "tmdbId": 75986,
+      "mediaType": "tv",
+      "title": "Servant x Service",
+      "rating": 7.6
+    },
+    {
+      "rank": 12,
+      "anilistId": 15451,
+      "tmdbId": 45950,
+      "mediaType": "tv",
+      "title": "High School DxD New",
+      "rating": 7.57
+    },
+    {
+      "rank": 13,
+      "anilistId": 18753,
+      "tmdbId": 65676,
+      "mediaType": "tv",
+      "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru. OVA",
+      "rating": 7.53
+    },
+    {
+      "rank": 14,
+      "anilistId": 15731,
+      "tmdbId": 45088,
+      "mediaType": "tv",
+      "title": "Tamayura: More Aggressive",
+      "rating": 7.51
+    },
+    {
+      "rank": 15,
+      "anilistId": 18465,
+      "tmdbId": 34708,
+      "mediaType": "tv",
+      "title": "Genshiken Nidaime",
+      "rating": 7.47
+    },
+    {
+      "rank": 16,
+      "anilistId": 18507,
+      "tmdbId": 61456,
+      "mediaType": "tv",
+      "title": "Free!",
+      "rating": 7.39
+    },
+    {
+      "rank": 17,
+      "anilistId": 20221,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke Natsuyasumi",
+      "rating": 7.36
+    },
+    {
+      "rank": 18,
+      "anilistId": 15793,
+      "tmdbId": 63322,
+      "mediaType": "tv",
+      "title": "Senki Zesshou Symphogear G",
+      "rating": 7.35
+    },
+    {
+      "rank": 19,
+      "anilistId": 17269,
+      "tmdbId": 192577,
+      "mediaType": "movie",
+      "title": "Captain Herlock",
+      "rating": 7.34
+    },
+    {
+      "rank": 20,
+      "anilistId": 11633,
+      "tmdbId": 57577,
+      "mediaType": "tv",
+      "title": "Blood Lad",
+      "rating": 7.33
+    },
+    {
+      "rank": 21,
+      "anilistId": 19021,
+      "tmdbId": 214553,
+      "mediaType": "movie",
+      "title": "Takanashi Rikka Kai: Chuunibyou demo Koi ga Shitai! Movie",
+      "rating": 7.31
+    },
+    {
+      "rank": 22,
+      "anilistId": 16353,
+      "tmdbId": 65602,
+      "mediaType": "tv",
+      "title": "Love Lab",
+      "rating": 7.3
+    },
+    {
+      "rank": 23,
+      "anilistId": 18041,
+      "tmdbId": 68963,
+      "mediaType": "tv",
+      "title": "Rozen Maiden (2013)",
+      "rating": 7.3
+    },
+    {
+      "rank": 24,
+      "anilistId": 20697,
+      "tmdbId": 97825,
+      "mediaType": "tv",
+      "title": "Kara no Kyoukai Movie: Mirai Fukuin - Extra Chorus",
+      "rating": 7.28
+    },
+    {
+      "rank": 25,
+      "anilistId": 15963,
+      "tmdbId": 56783,
+      "mediaType": "tv",
+      "title": "Seitokai no Ichizon Lv.2: Watasu Seitokai",
+      "rating": 7.24
+    },
+    {
+      "rank": 26,
+      "anilistId": 16009,
+      "tmdbId": 49473,
+      "mediaType": "tv",
+      "title": "Kamisama no Inai Nichiyoubi",
+      "rating": 7.24
+    },
+    {
+      "rank": 27,
+      "anilistId": 16732,
+      "tmdbId": 78589,
+      "mediaType": "tv",
+      "title": "Kiniro Mosaic",
+      "rating": 7.22
+    },
+    {
+      "rank": 28,
+      "anilistId": 16444,
+      "tmdbId": 56090,
+      "mediaType": "tv",
+      "title": "Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?: Onsen Manyuuki",
+      "rating": 7.2
+    },
+    {
+      "rank": 29,
+      "anilistId": 18177,
+      "tmdbId": 61441,
+      "mediaType": "tv",
+      "title": "Yowamushi Pedal: Special Ride",
+      "rating": 7.2
+    },
+    {
+      "rank": 30,
+      "anilistId": 18523,
+      "tmdbId": 52883,
+      "mediaType": "tv",
+      "title": "Senyuu. 2",
+      "rating": 7.2
+    },
+    {
+      "rank": 31,
+      "anilistId": 16868,
+      "tmdbId": 52878,
+      "mediaType": "tv",
+      "title": "Suki tte Ii na yo. Dareka ga",
+      "rating": 7.18
+    },
+    {
+      "rank": 32,
+      "anilistId": 16700,
+      "tmdbId": 25760,
+      "mediaType": "tv",
+      "title": "Higurashi no Naku Koro ni Kaku: Outbreak",
+      "rating": 7.16
+    },
+    {
+      "rank": 33,
+      "anilistId": 18229,
+      "tmdbId": 61527,
+      "mediaType": "tv",
+      "title": "Gatchaman Crowds",
+      "rating": 7.15
+    },
+    {
+      "rank": 34,
+      "anilistId": 17699,
+      "tmdbId": 38251,
+      "mediaType": "tv",
+      "title": "Toriko Movie: Bishokushin no Special Menu",
+      "rating": 7.14
+    },
+    {
+      "rank": 35,
+      "anilistId": 16592,
+      "tmdbId": 49471,
+      "mediaType": "tv",
+      "title": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation",
+      "rating": 7.12
+    },
+    {
+      "rank": 36,
+      "anilistId": 16051,
+      "tmdbId": 45953,
+      "mediaType": "tv",
+      "title": "Ro-Kyu-Bu! SS",
+      "rating": 7.11
+    },
+    {
+      "rank": 37,
+      "anilistId": 14829,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya",
+      "rating": 7.09
+    },
+    {
+      "rank": 38,
+      "anilistId": 16742,
+      "tmdbId": 61755,
+      "mediaType": "tv",
+      "title": "Watashi ga Motenai no wa Dou Kangaetemo Omaera ga Warui!",
+      "rating": 7.03
+    },
+    {
+      "rank": 39,
+      "anilistId": 18745,
+      "tmdbId": 45247,
+      "mediaType": "tv",
+      "title": "Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni",
+      "rating": 7.03
+    },
+    {
+      "rank": 40,
+      "anilistId": 16866,
+      "tmdbId": 46041,
+      "mediaType": "tv",
+      "title": "Tonari no Kaibutsu-kun: Tonari no Gokudou-kun",
+      "rating": 7.0
+    },
+    {
+      "rank": 41,
+      "anilistId": 17741,
+      "tmdbId": 70228,
+      "mediaType": "tv",
+      "title": "Kimi no Iru Machi",
+      "rating": 6.89
+    },
+    {
+      "rank": 42,
+      "anilistId": 19469,
+      "tmdbId": 67676,
+      "mediaType": "tv",
+      "title": "Saiki Kusuo no Ψ-nan (ONA)",
+      "rating": 6.89
+    },
+    {
+      "rank": 43,
+      "anilistId": 19383,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai",
+      "rating": 6.87
+    },
+    {
+      "rank": 44,
+      "anilistId": 16157,
+      "tmdbId": 63525,
+      "mediaType": "tv",
+      "title": "Choujigen Game Neptune The Animation",
+      "rating": 6.8
+    },
+    {
+      "rank": 45,
+      "anilistId": 17677,
+      "tmdbId": 240745,
+      "mediaType": "tv",
+      "title": "SHORT PEACE",
+      "rating": 6.79
+    },
+    {
+      "rank": 46,
+      "anilistId": 16678,
+      "tmdbId": 377909,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu to Eevee Friends",
+      "rating": 6.78
+    },
+    {
+      "rank": 47,
+      "anilistId": 17855,
+      "tmdbId": 53808,
+      "mediaType": "tv",
+      "title": "Namiuchigiwa no Muromi-san: Pangea Chou Tairiku no Muromi-san",
+      "rating": 6.78
+    },
+    {
+      "rank": 48,
+      "anilistId": 16890,
+      "tmdbId": 77260,
+      "mediaType": "tv",
+      "title": "Makai Ouji: Devils and Realist",
+      "rating": 6.75
+    },
+    {
+      "rank": 49,
+      "anilistId": 19099,
+      "tmdbId": 249424,
+      "mediaType": "movie",
+      "title": "Pokemon: Mewtwo - Kakusei e no Prologue",
+      "rating": 6.65
+    },
+    {
+      "rank": 50,
+      "anilistId": 18495,
+      "tmdbId": 54950,
+      "mediaType": "tv",
+      "title": "Kitaku-bu Katsudou Kiroku",
+      "rating": 6.6
+    },
+    {
+      "rank": 51,
+      "anilistId": 15037,
+      "tmdbId": 61178,
+      "mediaType": "tv",
+      "title": "Corpse Party: Tortured Souls - Bougyakusareta Tamashii no Jukyou",
+      "rating": 6.57
+    },
+    {
+      "rank": 52,
+      "anilistId": 18099,
+      "tmdbId": 52873,
+      "mediaType": "tv",
+      "title": "Recorder to Randoseru Mi☆",
+      "rating": 6.55
+    },
+    {
+      "rank": 53,
+      "anilistId": 17821,
+      "tmdbId": 54393,
+      "mediaType": "tv",
+      "title": "Stella Jogakuin Koutou-ka C³-bu",
+      "rating": 6.54
+    },
+    {
+      "rank": 54,
+      "anilistId": 16680,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 16: Shinsoku no Genosect - Mewtwo Kakusei",
+      "rating": 6.52
+    },
+    {
+      "rank": 55,
+      "anilistId": 17831,
+      "tmdbId": 49464,
+      "mediaType": "tv",
+      "title": "Inu to Hasami wa Tsukaiyou",
+      "rating": 6.52
+    },
+    {
+      "rank": 56,
+      "anilistId": 17655,
+      "tmdbId": 45835,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam AGE: Memory of Eden",
+      "rating": 6.43
+    },
+    {
+      "rank": 57,
+      "anilistId": 17651,
+      "tmdbId": 76899,
+      "mediaType": "tv",
+      "title": "Genei wo Kakeru Taiyou",
+      "rating": 6.39
+    },
+    {
+      "rank": 58,
+      "anilistId": 15883,
+      "tmdbId": 72120,
+      "mediaType": "tv",
+      "title": "Fantasista Doll",
+      "rating": 6.16
+    },
+    {
+      "rank": 59,
+      "anilistId": 15605,
+      "tmdbId": 57757,
+      "mediaType": "tv",
+      "title": "Brothers Conflict",
+      "rating": 6.13
+    },
+    {
+      "rank": 60,
+      "anilistId": 19575,
+      "tmdbId": 123274,
+      "mediaType": "tv",
+      "title": "Kobayashi ga Kawai sugite Tsurai!!",
+      "rating": 5.95
+    },
+    {
+      "rank": 61,
+      "anilistId": 20776,
+      "tmdbId": 62070,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai Arise: Ghost in the Shell - Logicoma Specials",
+      "rating": 5.94
+    },
+    {
+      "rank": 62,
+      "anilistId": 19165,
+      "tmdbId": 45845,
+      "mediaType": "tv",
+      "title": "Fate/Zero Cafe",
+      "rating": 5.9
+    },
+    {
+      "rank": 63,
+      "anilistId": 17267,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Futari wa Milky Holmes",
+      "rating": 5.84
+    },
+    {
+      "rank": 64,
+      "anilistId": 18357,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Tobase! Kibou no Handkerchief",
+      "rating": 5.72
+    },
+    {
+      "rank": 65,
+      "anilistId": 18771,
+      "tmdbId": 55912,
+      "mediaType": "tv",
+      "title": "Gifuu Doudou!!: Kanetsugu to Keiji",
+      "rating": 5.62
+    },
+    {
+      "rank": 66,
+      "anilistId": 19207,
+      "tmdbId": 55453,
+      "mediaType": "tv",
+      "title": "Maji de Otaku na English! Ribbon-chan: Eigo de Tatakau Mahou Shoujo - The TV",
+      "rating": 5.19
+    },
+    {
+      "rank": 67,
+      "anilistId": 19171,
+      "tmdbId": 211344,
+      "mediaType": "tv",
+      "title": "Sanjougattai Transformers Go!",
+      "rating": 5.08
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

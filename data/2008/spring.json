@@ -1,0 +1,435 @@
+{
+  "year": 2008,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2904,
+      "tmdbId": 31724,
+      "mediaType": "tv",
+      "title": "Code Geass: Hangyaku no Lelouch R2",
+      "rating": 8.83
+    },
+    {
+      "rank": 2,
+      "anilistId": 3091,
+      "tmdbId": 36250,
+      "mediaType": "tv",
+      "title": "xxxHOLiC◆Kei",
+      "rating": 8.16
+    },
+    {
+      "rank": 3,
+      "anilistId": 3701,
+      "tmdbId": 34747,
+      "mediaType": "tv",
+      "title": "Kaiba",
+      "rating": 8.02
+    },
+    {
+      "rank": 4,
+      "anilistId": 3572,
+      "tmdbId": 5857,
+      "mediaType": "tv",
+      "title": "Macross F",
+      "rating": 7.99
+    },
+    {
+      "rank": 5,
+      "anilistId": 3588,
+      "tmdbId": 37305,
+      "mediaType": "tv",
+      "title": "Soul Eater",
+      "rating": 7.95
+    },
+    {
+      "rank": 6,
+      "anilistId": 5365,
+      "tmdbId": 20722,
+      "mediaType": "movie",
+      "title": "Tsumiki no Ie",
+      "rating": 7.94
+    },
+    {
+      "rank": 7,
+      "anilistId": 4447,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 12: Senritsu no Full Score",
+      "rating": 7.74
+    },
+    {
+      "rank": 8,
+      "anilistId": 4080,
+      "tmdbId": 43232,
+      "mediaType": "tv",
+      "title": "Kyou kara Maou! 3rd Series",
+      "rating": 7.73
+    },
+    {
+      "rank": 9,
+      "anilistId": 4053,
+      "tmdbId": 27845,
+      "mediaType": "tv",
+      "title": "Tennis no Oujisama: Zenkoku Taikai-hen - Final",
+      "rating": 7.68
+    },
+    {
+      "rank": 10,
+      "anilistId": 3092,
+      "tmdbId": 37548,
+      "mediaType": "tv",
+      "title": "Junjou Romantica",
+      "rating": 7.6
+    },
+    {
+      "rank": 11,
+      "anilistId": 3673,
+      "tmdbId": 74943,
+      "mediaType": "tv",
+      "title": "Nijuu Mensou no Musume",
+      "rating": 7.56
+    },
+    {
+      "rank": 12,
+      "anilistId": 3731,
+      "tmdbId": 36005,
+      "mediaType": "tv",
+      "title": "Itazura na Kiss",
+      "rating": 7.52
+    },
+    {
+      "rank": 13,
+      "anilistId": 3841,
+      "tmdbId": 34186,
+      "mediaType": "tv",
+      "title": "Chi's Sweet Home",
+      "rating": 7.52
+    },
+    {
+      "rank": 14,
+      "anilistId": 3470,
+      "tmdbId": 37195,
+      "mediaType": "tv",
+      "title": "Special A",
+      "rating": 7.49
+    },
+    {
+      "rank": 15,
+      "anilistId": 3358,
+      "tmdbId": 35989,
+      "mediaType": "tv",
+      "title": "Kure-nai",
+      "rating": 7.48
+    },
+    {
+      "rank": 16,
+      "anilistId": 3549,
+      "tmdbId": 35501,
+      "mediaType": "tv",
+      "title": "Allison to Lillia",
+      "rating": 7.32
+    },
+    {
+      "rank": 17,
+      "anilistId": 3613,
+      "tmdbId": 89742,
+      "mediaType": "tv",
+      "title": "Toshokan Sensou",
+      "rating": 7.32
+    },
+    {
+      "rank": 18,
+      "anilistId": 5348,
+      "tmdbId": 1230946,
+      "mediaType": "movie",
+      "title": "Meitantei Conan Magic File 2: Kudou Shinichi Nazo no Kabe to Kuro Lab Jiken",
+      "rating": 7.31
+    },
+    {
+      "rank": 19,
+      "anilistId": 4039,
+      "tmdbId": 42395,
+      "mediaType": "tv",
+      "title": "Golgo 13 (TV)",
+      "rating": 7.25
+    },
+    {
+      "rank": 20,
+      "anilistId": 3627,
+      "tmdbId": 26444,
+      "mediaType": "tv",
+      "title": "D.C.II S.S.: Da Capo II Second Season",
+      "rating": 7.24
+    },
+    {
+      "rank": 21,
+      "anilistId": 3230,
+      "tmdbId": 37517,
+      "mediaType": "tv",
+      "title": "Druaga no Tou: The Aegis of Uruk",
+      "rating": 7.18
+    },
+    {
+      "rank": 22,
+      "anilistId": 4038,
+      "tmdbId": 42926,
+      "mediaType": "tv",
+      "title": "Zettai Karen Children",
+      "rating": 7.18
+    },
+    {
+      "rank": 23,
+      "anilistId": 3322,
+      "tmdbId": 36587,
+      "mediaType": "tv",
+      "title": "Wagaya no Oinari-sama.",
+      "rating": 7.16
+    },
+    {
+      "rank": 24,
+      "anilistId": 3655,
+      "tmdbId": 37529,
+      "mediaType": "tv",
+      "title": "Nabari no Ou",
+      "rating": 7.15
+    },
+    {
+      "rank": 25,
+      "anilistId": 3457,
+      "tmdbId": 17149,
+      "mediaType": "tv",
+      "title": "Vampire Knight",
+      "rating": 7.1
+    },
+    {
+      "rank": 26,
+      "anilistId": 3859,
+      "tmdbId": 79034,
+      "mediaType": "tv",
+      "title": "Top Secret: The Revelation",
+      "rating": 7.08
+    },
+    {
+      "rank": 27,
+      "anilistId": 3972,
+      "tmdbId": 20695,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! 5D's",
+      "rating": 7.06
+    },
+    {
+      "rank": 28,
+      "anilistId": 3455,
+      "tmdbId": 34742,
+      "mediaType": "tv",
+      "title": "To LOVE-Ru",
+      "rating": 7.02
+    },
+    {
+      "rank": 29,
+      "anilistId": 3577,
+      "tmdbId": 34683,
+      "mediaType": "tv",
+      "title": "Kyouran Kazoku Nikki",
+      "rating": 6.96
+    },
+    {
+      "rank": 30,
+      "anilistId": 4535,
+      "tmdbId": 61439,
+      "mediaType": "tv",
+      "title": "Candy Boy: Nonchalant Talk of the Certain Twin Sisters in Daily Life",
+      "rating": 6.92
+    },
+    {
+      "rank": 31,
+      "anilistId": 3363,
+      "tmdbId": 34773,
+      "mediaType": "tv",
+      "title": "RD Sennou Chousashitsu",
+      "rating": 6.91
+    },
+    {
+      "rank": 32,
+      "anilistId": 3616,
+      "tmdbId": 36360,
+      "mediaType": "tv",
+      "title": "Kamen no Maid Guy",
+      "rating": 6.9
+    },
+    {
+      "rank": 33,
+      "anilistId": 3359,
+      "tmdbId": 34738,
+      "mediaType": "tv",
+      "title": "Amatsuki",
+      "rating": 6.85
+    },
+    {
+      "rank": 34,
+      "anilistId": 4705,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann: Parallel Works",
+      "rating": 6.84
+    },
+    {
+      "rank": 35,
+      "anilistId": 3407,
+      "tmdbId": 34216,
+      "mediaType": "tv",
+      "title": "Blassreiter",
+      "rating": 6.81
+    },
+    {
+      "rank": 36,
+      "anilistId": 8367,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 16: Chou Arashi wo Yobu Kinpoko no Yuusha",
+      "rating": 6.8
+    },
+    {
+      "rank": 37,
+      "anilistId": 3656,
+      "tmdbId": 34138,
+      "mediaType": "tv",
+      "title": "Monochrome Factor",
+      "rating": 6.76
+    },
+    {
+      "rank": 38,
+      "anilistId": 4320,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Green vs. Red",
+      "rating": 6.69
+    },
+    {
+      "rank": 39,
+      "anilistId": 5854,
+      "tmdbId": 37558,
+      "mediaType": "tv",
+      "title": "Shin Chou Kyou Ryo: Condor Hero III",
+      "rating": 6.69
+    },
+    {
+      "rank": 40,
+      "anilistId": 3615,
+      "tmdbId": 35154,
+      "mediaType": "tv",
+      "title": "Neo Angelique Abyss",
+      "rating": 6.68
+    },
+    {
+      "rank": 41,
+      "anilistId": 4197,
+      "tmdbId": 36210,
+      "mediaType": "tv",
+      "title": "Blue Dragon: Tenkai no Shichi Ryuu",
+      "rating": 6.6
+    },
+    {
+      "rank": 42,
+      "anilistId": 4056,
+      "tmdbId": 80007,
+      "mediaType": "tv",
+      "title": "Masuda Kousuke Gekijou: Gag Manga Biyori 3",
+      "rating": 6.57
+    },
+    {
+      "rank": 43,
+      "anilistId": 3641,
+      "tmdbId": 216127,
+      "mediaType": "tv",
+      "title": "Naisho no Tsubomi",
+      "rating": 6.54
+    },
+    {
+      "rank": 44,
+      "anilistId": 4362,
+      "tmdbId": 21326,
+      "mediaType": "tv",
+      "title": "Fireball",
+      "rating": 6.48
+    },
+    {
+      "rank": 45,
+      "anilistId": 3503,
+      "tmdbId": 46414,
+      "mediaType": "tv",
+      "title": "Kanokon",
+      "rating": 6.45
+    },
+    {
+      "rank": 46,
+      "anilistId": 4136,
+      "tmdbId": 95709,
+      "mediaType": "tv",
+      "title": "Penguin Musume♥Heart",
+      "rating": 6.33
+    },
+    {
+      "rank": 47,
+      "anilistId": 4051,
+      "tmdbId": 44525,
+      "mediaType": "tv",
+      "title": "Net Ghost Pipopa",
+      "rating": 6.25
+    },
+    {
+      "rank": 48,
+      "anilistId": 3840,
+      "tmdbId": 35126,
+      "mediaType": "tv",
+      "title": "Crystal Blaze",
+      "rating": 5.93
+    },
+    {
+      "rank": 49,
+      "anilistId": 9447,
+      "tmdbId": 73785,
+      "mediaType": "movie",
+      "title": "Byulbyul Iyagi 2",
+      "rating": 5.76
+    },
+    {
+      "rank": 50,
+      "anilistId": 3962,
+      "tmdbId": 44477,
+      "mediaType": "tv",
+      "title": "Chocolate Underground",
+      "rating": 5.74
+    },
+    {
+      "rank": 51,
+      "anilistId": 3390,
+      "tmdbId": 44298,
+      "mediaType": "tv",
+      "title": "Hoshi no Umi no Amuri",
+      "rating": 5.49
+    },
+    {
+      "rank": 52,
+      "anilistId": 10527,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters Cross",
+      "rating": 5.47
+    },
+    {
+      "rank": 53,
+      "anilistId": 4331,
+      "tmdbId": 104398,
+      "mediaType": "tv",
+      "title": "Penguin no Mondai",
+      "rating": 5.21
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

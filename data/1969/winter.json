@@ -1,0 +1,35 @@
+{
+  "year": 1969,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2279,
+      "tmdbId": 58704,
+      "mediaType": "movie",
+      "title": "Nagagutsu wo Haita Neko",
+      "rating": 6.59
+    },
+    {
+      "rank": 2,
+      "anilistId": 3285,
+      "tmdbId": 102754,
+      "mediaType": "tv",
+      "title": "Himitsu no Akko-chan",
+      "rating": 6.55
+    },
+    {
+      "rank": 3,
+      "anilistId": 5225,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Pilot Film",
+      "rating": 6.34
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

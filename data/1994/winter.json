@@ -1,0 +1,155 @@
+{
+  "year": 1994,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1913,
+      "tmdbId": 43017,
+      "mediaType": "tv",
+      "title": "Shonan Junai Gumi!",
+      "rating": 7.41
+    },
+    {
+      "rank": 2,
+      "anilistId": 2676,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 15: Nobita to Mugen Sankenshi",
+      "rating": 7.29
+    },
+    {
+      "rank": 3,
+      "anilistId": 1764,
+      "tmdbId": 338379,
+      "mediaType": "movie",
+      "title": "Slam Dunk (Movie)",
+      "rating": 7.18
+    },
+    {
+      "rank": 4,
+      "anilistId": 3199,
+      "tmdbId": 34160,
+      "mediaType": "tv",
+      "title": "Nanatsu no Umi no Tico",
+      "rating": 7.15
+    },
+    {
+      "rank": 5,
+      "anilistId": 2586,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Kakuyaku taru Itan",
+      "rating": 6.93
+    },
+    {
+      "rank": 6,
+      "anilistId": 103,
+      "tmdbId": 34179,
+      "mediaType": "tv",
+      "title": "Akazukin Chacha",
+      "rating": 6.89
+    },
+    {
+      "rank": 7,
+      "anilistId": 5075,
+      "tmdbId": 17691,
+      "mediaType": "tv",
+      "title": "Yuusha Keisatsu J-Decker",
+      "rating": 6.83
+    },
+    {
+      "rank": 8,
+      "anilistId": 903,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 10: Kiken na Futari! Super Senshi wa Nemurenai",
+      "rating": 6.74
+    },
+    {
+      "rank": 9,
+      "anilistId": 2725,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou!: Galaxy Police Mihoshi Space Adventure",
+      "rating": 6.63
+    },
+    {
+      "rank": 10,
+      "anilistId": 8548,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 08: Arale-chan Hoyoyo!! Tasuketa Same ni Tsurerarete...",
+      "rating": 6.36
+    },
+    {
+      "rank": 11,
+      "anilistId": 2083,
+      "tmdbId": 115453,
+      "mediaType": "tv",
+      "title": "Natsuki Crisis",
+      "rating": 6.34
+    },
+    {
+      "rank": 12,
+      "anilistId": 9957,
+      "tmdbId": 491352,
+      "mediaType": "movie",
+      "title": "Hoshizora no Violin",
+      "rating": 6.31
+    },
+    {
+      "rank": 13,
+      "anilistId": 9768,
+      "tmdbId": 201740,
+      "mediaType": "tv",
+      "title": "Shima Shima Tora no Shimajirou",
+      "rating": 6.28
+    },
+    {
+      "rank": 14,
+      "anilistId": 2332,
+      "tmdbId": 16224,
+      "mediaType": "movie",
+      "title": "Plastic Little",
+      "rating": 6.27
+    },
+    {
+      "rank": 15,
+      "anilistId": 16702,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon: Nobita to Mirai Note",
+      "rating": 6.25
+    },
+    {
+      "rank": 16,
+      "anilistId": 2322,
+      "tmdbId": 69212,
+      "mediaType": "tv",
+      "title": "Giant Robo Gaiden Ginrei",
+      "rating": 6.03
+    },
+    {
+      "rank": 17,
+      "anilistId": 426,
+      "tmdbId": 67037,
+      "mediaType": "tv",
+      "title": "Final Fantasy",
+      "rating": 5.78
+    },
+    {
+      "rank": 18,
+      "anilistId": 5904,
+      "tmdbId": 73710,
+      "mediaType": "movie",
+      "title": "B.B. Fish",
+      "rating": 4.83
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

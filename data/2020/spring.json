@@ -1,0 +1,427 @@
+{
+  "year": 2020,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 113108,
+      "tmdbId": 46437,
+      "mediaType": "tv",
+      "title": "Kingdom 3rd Season",
+      "rating": 8.57
+    },
+    {
+      "rank": 2,
+      "anilistId": 112641,
+      "tmdbId": 83121,
+      "mediaType": "tv",
+      "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen",
+      "rating": 8.49
+    },
+    {
+      "rank": 3,
+      "anilistId": 111762,
+      "tmdbId": 85991,
+      "mediaType": "tv",
+      "title": "Fruits Basket 2nd Season",
+      "rating": 8.47
+    },
+    {
+      "rank": 4,
+      "anilistId": 113693,
+      "tmdbId": 91768,
+      "mediaType": "tv",
+      "title": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 2nd Season",
+      "rating": 8.2
+    },
+    {
+      "rank": 5,
+      "anilistId": 103110,
+      "tmdbId": 76128,
+      "mediaType": "tv",
+      "title": "IDOLiSH7 Second Beat!",
+      "rating": 7.87
+    },
+    {
+      "rank": 6,
+      "anilistId": 113311,
+      "tmdbId": 95433,
+      "mediaType": "tv",
+      "title": "Kakushigoto",
+      "rating": 7.87
+    },
+    {
+      "rank": 7,
+      "anilistId": 114555,
+      "tmdbId": 106402,
+      "mediaType": "tv",
+      "title": "Wan Sheng Jie",
+      "rating": 7.76
+    },
+    {
+      "rank": 8,
+      "anilistId": 112302,
+      "tmdbId": 78476,
+      "mediaType": "tv",
+      "title": "Major 2nd 2nd Season",
+      "rating": 7.67
+    },
+    {
+      "rank": 9,
+      "anilistId": 104647,
+      "tmdbId": 94904,
+      "mediaType": "tv",
+      "title": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta...",
+      "rating": 7.6
+    },
+    {
+      "rank": 10,
+      "anilistId": 113906,
+      "tmdbId": 80729,
+      "mediaType": "tv",
+      "title": "BanG Dream! Garupa☆Pico: Oomori",
+      "rating": 7.6
+    },
+    {
+      "rank": 11,
+      "anilistId": 108522,
+      "tmdbId": 80623,
+      "mediaType": "tv",
+      "title": "Baki: Dai Raitaisai-hen",
+      "rating": 7.59
+    },
+    {
+      "rank": 12,
+      "anilistId": 115230,
+      "tmdbId": 97860,
+      "mediaType": "tv",
+      "title": "Kami no Tou",
+      "rating": 7.58
+    },
+    {
+      "rank": 13,
+      "anilistId": 114888,
+      "tmdbId": 98491,
+      "mediaType": "tv",
+      "title": "Fugou Keiji: Balance:Unlimited",
+      "rating": 7.55
+    },
+    {
+      "rank": 14,
+      "anilistId": 114963,
+      "tmdbId": 667520,
+      "mediaType": "movie",
+      "title": "Nakitai Watashi wa Neko wo Kaburu",
+      "rating": 7.54
+    },
+    {
+      "rank": 15,
+      "anilistId": 110354,
+      "tmdbId": 92592,
+      "mediaType": "tv",
+      "title": "BNA",
+      "rating": 7.5
+    },
+    {
+      "rank": 16,
+      "anilistId": 108266,
+      "tmdbId": 71000,
+      "mediaType": "tv",
+      "title": "Tsugu Tsugumomo",
+      "rating": 7.49
+    },
+    {
+      "rank": 17,
+      "anilistId": 115800,
+      "tmdbId": 70311,
+      "mediaType": "tv",
+      "title": "Quanzhi Fashi IV",
+      "rating": 7.47
+    },
+    {
+      "rank": 18,
+      "anilistId": 114043,
+      "tmdbId": 62273,
+      "mediaType": "tv",
+      "title": "Shokugeki no Souma: Gou no Sara",
+      "rating": 7.46
+    },
+    {
+      "rank": 19,
+      "anilistId": 109019,
+      "tmdbId": 94631,
+      "mediaType": "tv",
+      "title": "Houkago Teibou Nisshi",
+      "rating": 7.43
+    },
+    {
+      "rank": 20,
+      "anilistId": 107294,
+      "tmdbId": 80713,
+      "mediaType": "tv",
+      "title": "Jashin-chan Dropkick'",
+      "rating": 7.36
+    },
+    {
+      "rank": 21,
+      "anilistId": 112353,
+      "tmdbId": 94405,
+      "mediaType": "tv",
+      "title": "Nami yo Kiitekure",
+      "rating": 7.33
+    },
+    {
+      "rank": 22,
+      "anilistId": 114233,
+      "tmdbId": 76821,
+      "mediaType": "tv",
+      "title": "Gundam Build Divers Re:Rise 2nd Season",
+      "rating": 7.33
+    },
+    {
+      "rank": 23,
+      "anilistId": 110547,
+      "tmdbId": 95697,
+      "mediaType": "tv",
+      "title": "Arte",
+      "rating": 7.32
+    },
+    {
+      "rank": 24,
+      "anilistId": 112444,
+      "tmdbId": 94498,
+      "mediaType": "tv",
+      "title": "Appare-Ranman!",
+      "rating": 7.28
+    },
+    {
+      "rank": 25,
+      "anilistId": 119964,
+      "tmdbId": 104518,
+      "mediaType": "tv",
+      "title": "Poketoon",
+      "rating": 7.27
+    },
+    {
+      "rank": 26,
+      "anilistId": 112296,
+      "tmdbId": 61440,
+      "mediaType": "tv",
+      "title": "Strike the Blood IV",
+      "rating": 7.22
+    },
+    {
+      "rank": 27,
+      "anilistId": 114136,
+      "tmdbId": 101099,
+      "mediaType": "tv",
+      "title": "Bai Yao Pu",
+      "rating": 7.2
+    },
+    {
+      "rank": 28,
+      "anilistId": 107871,
+      "tmdbId": 99084,
+      "mediaType": "tv",
+      "title": "Princess Connect! Re:Dive",
+      "rating": 7.12
+    },
+    {
+      "rank": 29,
+      "anilistId": 108241,
+      "tmdbId": 96203,
+      "mediaType": "tv",
+      "title": "Gleipnir",
+      "rating": 7.07
+    },
+    {
+      "rank": 30,
+      "anilistId": 109020,
+      "tmdbId": 95550,
+      "mediaType": "tv",
+      "title": "Yesterday wo Utatte",
+      "rating": 7.06
+    },
+    {
+      "rank": 31,
+      "anilistId": 105401,
+      "tmdbId": 67063,
+      "mediaType": "tv",
+      "title": "Yi Ren Zhi Xia 3: Rushi Pian",
+      "rating": 6.93
+    },
+    {
+      "rank": 32,
+      "anilistId": 106154,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: SAC_2045",
+      "rating": 6.92
+    },
+    {
+      "rank": 33,
+      "anilistId": 115186,
+      "tmdbId": 102282,
+      "mediaType": "tv",
+      "title": "Bessatsu Olympia Kyklos",
+      "rating": 6.73
+    },
+    {
+      "rank": 34,
+      "anilistId": 116786,
+      "tmdbId": 67667,
+      "mediaType": "tv",
+      "title": "Beyblade Burst Sparking",
+      "rating": 6.63
+    },
+    {
+      "rank": 35,
+      "anilistId": 106319,
+      "tmdbId": 99624,
+      "mediaType": "tv",
+      "title": "Hachi-nan tte, Sore wa Nai deshou!",
+      "rating": 6.56
+    },
+    {
+      "rank": 36,
+      "anilistId": 114811,
+      "tmdbId": 98034,
+      "mediaType": "tv",
+      "title": "Digimon Adventure:",
+      "rating": 6.52
+    },
+    {
+      "rank": 37,
+      "anilistId": 115656,
+      "tmdbId": 101562,
+      "mediaType": "tv",
+      "title": "Cardfight!! Vanguard Gaiden: If",
+      "rating": 6.3
+    },
+    {
+      "rank": 38,
+      "anilistId": 108629,
+      "tmdbId": 94277,
+      "mediaType": "tv",
+      "title": "Kitsutsuki Tanteidokoro",
+      "rating": 6.18
+    },
+    {
+      "rank": 39,
+      "anilistId": 114411,
+      "tmdbId": 100353,
+      "mediaType": "tv",
+      "title": "Bungou to Alchemist: Shinpan no Haguruma",
+      "rating": 6.13
+    },
+    {
+      "rank": 40,
+      "anilistId": 111323,
+      "tmdbId": 93570,
+      "mediaType": "tv",
+      "title": "Gal to Kyouryuu",
+      "rating": 6.06
+    },
+    {
+      "rank": 41,
+      "anilistId": 117096,
+      "tmdbId": 98665,
+      "mediaType": "tv",
+      "title": "Asatir: Mirai no Mukashi Banashi",
+      "rating": 6.03
+    },
+    {
+      "rank": 42,
+      "anilistId": 113570,
+      "tmdbId": 98584,
+      "mediaType": "tv",
+      "title": "Shachou, Battle no Jikan desu!",
+      "rating": 5.95
+    },
+    {
+      "rank": 43,
+      "anilistId": 110130,
+      "tmdbId": 93890,
+      "mediaType": "tv",
+      "title": "Tamayomi",
+      "rating": 5.94
+    },
+    {
+      "rank": 44,
+      "anilistId": 111500,
+      "tmdbId": 96371,
+      "mediaType": "tv",
+      "title": "Shin Sakura Taisen the Animation",
+      "rating": 5.86
+    },
+    {
+      "rank": 45,
+      "anilistId": 112325,
+      "tmdbId": 98823,
+      "mediaType": "tv",
+      "title": "Shadowverse",
+      "rating": 5.83
+    },
+    {
+      "rank": 46,
+      "anilistId": 114402,
+      "tmdbId": 105225,
+      "mediaType": "tv",
+      "title": "Hakushon Daimaou 2020",
+      "rating": 5.83
+    },
+    {
+      "rank": 47,
+      "anilistId": 116415,
+      "tmdbId": 87247,
+      "mediaType": "tv",
+      "title": "Bakugan: Armored Alliance",
+      "rating": 5.78
+    },
+    {
+      "rank": 48,
+      "anilistId": 109856,
+      "tmdbId": 98748,
+      "mediaType": "tv",
+      "title": "Listeners",
+      "rating": 5.65
+    },
+    {
+      "rank": 49,
+      "anilistId": 110458,
+      "tmdbId": 93649,
+      "mediaType": "tv",
+      "title": "Shironeko Project: Zero Chronicle",
+      "rating": 5.48
+    },
+    {
+      "rank": 50,
+      "anilistId": 114891,
+      "tmdbId": 96655,
+      "mediaType": "tv",
+      "title": "Zashiki Warashi no Tatami-chan",
+      "rating": 5.27
+    },
+    {
+      "rank": 51,
+      "anilistId": 114717,
+      "tmdbId": 97941,
+      "mediaType": "tv",
+      "title": "Tomica Kizuna Gattai: Earth Granner",
+      "rating": 5.0
+    },
+    {
+      "rank": 52,
+      "anilistId": 132696,
+      "tmdbId": 96117,
+      "mediaType": "tv",
+      "title": "Oshiri Tantei 4th Season",
+      "rating": 4.02
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

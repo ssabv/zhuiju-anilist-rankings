@@ -1,0 +1,27 @@
+{
+  "year": 1974,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2225,
+      "tmdbId": 29452,
+      "mediaType": "tv",
+      "title": "Alps no Shoujo Heidi",
+      "rating": 7.16
+    },
+    {
+      "rank": 2,
+      "anilistId": 7257,
+      "tmdbId": 61687,
+      "mediaType": "movie",
+      "title": "Shijin no Shougai",
+      "rating": 5.46
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

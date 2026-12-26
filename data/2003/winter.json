@@ -1,0 +1,267 @@
+{
+  "year": 2003,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 138,
+      "tmdbId": 45952,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter: Greed Island",
+      "rating": 8.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 202,
+      "tmdbId": 34801,
+      "mediaType": "tv",
+      "title": "Wolf's Rain",
+      "rating": 7.69
+    },
+    {
+      "rank": 3,
+      "anilistId": 462,
+      "tmdbId": 44727,
+      "mediaType": "movie",
+      "title": "One Piece Movie 04: Dead End no Bouken",
+      "rating": 7.59
+    },
+    {
+      "rank": 4,
+      "anilistId": 1946,
+      "tmdbId": 34821,
+      "mediaType": "tv",
+      "title": "Ashita no Nadja",
+      "rating": 7.53
+    },
+    {
+      "rank": 5,
+      "anilistId": 129608,
+      "tmdbId": 18241,
+      "mediaType": "tv",
+      "title": "The Big O II",
+      "rating": 7.31
+    },
+    {
+      "rank": 6,
+      "anilistId": 2393,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 24: Nobita to Fushigi Kaze Tsukai",
+      "rating": 7.12
+    },
+    {
+      "rank": 7,
+      "anilistId": 2513,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan OVA 03: Conan to Heiji to Kieta Shounen",
+      "rating": 6.98
+    },
+    {
+      "rank": 8,
+      "anilistId": 1205,
+      "tmdbId": 45212,
+      "mediaType": "tv",
+      "title": "Aru Tabibito no Nikki",
+      "rating": 6.85
+    },
+    {
+      "rank": 9,
+      "anilistId": 266,
+      "tmdbId": 42702,
+      "mediaType": "tv",
+      "title": "Gunparade March: Arata Naru Kougunka",
+      "rating": 6.8
+    },
+    {
+      "rank": 10,
+      "anilistId": 273,
+      "tmdbId": 34067,
+      "mediaType": "tv",
+      "title": "Mahoutsukai ni Taisetsu na Koto",
+      "rating": 6.8
+    },
+    {
+      "rank": 11,
+      "anilistId": 2363,
+      "tmdbId": 13230,
+      "mediaType": "tv",
+      "title": "Pokemon Side Stories",
+      "rating": 6.7
+    },
+    {
+      "rank": 12,
+      "anilistId": 1174,
+      "tmdbId": 109291,
+      "mediaType": "tv",
+      "title": "Munto",
+      "rating": 6.67
+    },
+    {
+      "rank": 13,
+      "anilistId": 298,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//Tasogare no Udewa Densetsu",
+      "rating": 6.66
+    },
+    {
+      "rank": 14,
+      "anilistId": 421,
+      "tmdbId": 34182,
+      "mediaType": "tv",
+      "title": "Stratos 4",
+      "rating": 6.62
+    },
+    {
+      "rank": 15,
+      "anilistId": 776,
+      "tmdbId": 34205,
+      "mediaType": "tv",
+      "title": "Nanaka 6/17",
+      "rating": 6.59
+    },
+    {
+      "rank": 16,
+      "anilistId": 1668,
+      "tmdbId": 54728,
+      "mediaType": "tv",
+      "title": "Bakuten Shoot Beyblade G Revolution",
+      "rating": 6.55
+    },
+    {
+      "rank": 17,
+      "anilistId": 1456,
+      "tmdbId": 42787,
+      "mediaType": "tv",
+      "title": "L/R: Licensed by Royal",
+      "rating": 6.28
+    },
+    {
+      "rank": 18,
+      "anilistId": 1675,
+      "tmdbId": 982,
+      "mediaType": "tv",
+      "title": "Chou Robot Seimeitai Transformers Micron Densetsu",
+      "rating": 6.24
+    },
+    {
+      "rank": 19,
+      "anilistId": 1904,
+      "tmdbId": 27244,
+      "mediaType": "tv",
+      "title": "Harukanaru Toki no Naka de 2: Shiroki Ryuu no Miko",
+      "rating": 6.21
+    },
+    {
+      "rank": 20,
+      "anilistId": 1964,
+      "tmdbId": 74944,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Ecole de Paris",
+      "rating": 6.21
+    },
+    {
+      "rank": 21,
+      "anilistId": 1748,
+      "tmdbId": 50866,
+      "mediaType": "tv",
+      "title": "Piyoko ni Omakase pyo!",
+      "rating": 6.18
+    },
+    {
+      "rank": 22,
+      "anilistId": 3098,
+      "tmdbId": 16810,
+      "mediaType": "tv",
+      "title": "Shutsugeki! Machine Robo Rescue",
+      "rating": 6.06
+    },
+    {
+      "rank": 23,
+      "anilistId": 1928,
+      "tmdbId": 131597,
+      "mediaType": "movie",
+      "title": "Early Reins",
+      "rating": 6.0
+    },
+    {
+      "rank": 24,
+      "anilistId": 362,
+      "tmdbId": 45271,
+      "mediaType": "tv",
+      "title": "Memories Off 2nd",
+      "rating": 5.97
+    },
+    {
+      "rank": 25,
+      "anilistId": 8949,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou OVA 2: Hamuchanzu no Takara Sagashi Daisaku - Hamuha! Suteki na Umi no Natsuyasumi",
+      "rating": 5.95
+    },
+    {
+      "rank": 26,
+      "anilistId": 624,
+      "tmdbId": 39025,
+      "mediaType": "tv",
+      "title": "Mouse",
+      "rating": 5.93
+    },
+    {
+      "rank": 27,
+      "anilistId": 3519,
+      "tmdbId": 31728,
+      "mediaType": "tv",
+      "title": "Garakuta-doori no Stain",
+      "rating": 5.92
+    },
+    {
+      "rank": 28,
+      "anilistId": 7048,
+      "tmdbId": 45004,
+      "mediaType": "tv",
+      "title": "Crush Gear Nitro",
+      "rating": 5.92
+    },
+    {
+      "rank": 29,
+      "anilistId": 1234,
+      "tmdbId": 411274,
+      "mediaType": "movie",
+      "title": "Hand Maid Mai",
+      "rating": 5.82
+    },
+    {
+      "rank": 30,
+      "anilistId": 1097,
+      "tmdbId": 27942,
+      "mediaType": "tv",
+      "title": "Lime-iro Senkitan",
+      "rating": 5.79
+    },
+    {
+      "rank": 31,
+      "anilistId": 1708,
+      "tmdbId": 101219,
+      "mediaType": "tv",
+      "title": "Majuu Sensen: The Apocalypse",
+      "rating": 5.05
+    },
+    {
+      "rank": 32,
+      "anilistId": 13405,
+      "tmdbId": 354113,
+      "mediaType": "movie",
+      "title": "Utsu Musume Sayuri",
+      "rating": 2.59
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

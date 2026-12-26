@@ -1,0 +1,579 @@
+{
+  "year": 2025,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 182896,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia: Final Season",
+      "rating": 8.55
+    },
+    {
+      "rank": 2,
+      "anilistId": 190840,
+      "tmdbId": 46437,
+      "mediaType": "tv",
+      "title": "Kingdom 6th Season",
+      "rating": 8.46
+    },
+    {
+      "rank": 3,
+      "anilistId": 194884,
+      "tmdbId": 83121,
+      "mediaType": "tv",
+      "title": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
+      "rating": 8.38
+    },
+    {
+      "rank": 4,
+      "anilistId": 195240,
+      "tmdbId": 262700,
+      "mediaType": "tv",
+      "title": "Uma Musume: Cinderella Gray Part 2",
+      "rating": 8.32
+    },
+    {
+      "rank": 5,
+      "anilistId": 177937,
+      "tmdbId": 120089,
+      "mediaType": "tv",
+      "title": "Spy x Family Season 3",
+      "rating": 8.21
+    },
+    {
+      "rank": 6,
+      "anilistId": 140337,
+      "tmdbId": 959646,
+      "mediaType": "movie",
+      "title": "Zombieland Saga Movie: Yumeginga Paradise",
+      "rating": 7.96
+    },
+    {
+      "rank": 7,
+      "anilistId": 198188,
+      "tmdbId": 299778,
+      "mediaType": "tv",
+      "title": "Fujimoto Tatsuki 17-26",
+      "rating": 7.93
+    },
+    {
+      "rank": 8,
+      "anilistId": 185731,
+      "tmdbId": 259140,
+      "mediaType": "tv",
+      "title": "Ranma ½ (2024) 2nd Season",
+      "rating": 7.8
+    },
+    {
+      "rank": 9,
+      "anilistId": 170577,
+      "tmdbId": 213402,
+      "mediaType": "tv",
+      "title": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "rating": 7.72
+    },
+    {
+      "rank": 10,
+      "anilistId": 187921,
+      "tmdbId": 114868,
+      "mediaType": "tv",
+      "title": "Shuumatsu no Walküre III",
+      "rating": 7.66
+    },
+    {
+      "rank": 11,
+      "anilistId": 187464,
+      "tmdbId": 285788,
+      "mediaType": "tv",
+      "title": "Toujima Tanzaburou wa Kamen Rider ni Naritai",
+      "rating": 7.63
+    },
+    {
+      "rank": 12,
+      "anilistId": 185857,
+      "tmdbId": 98123,
+      "mediaType": "tv",
+      "title": "Xian Wang de Richang Shenghuo 5",
+      "rating": 7.61
+    },
+    {
+      "rank": 13,
+      "anilistId": 162669,
+      "tmdbId": 97525,
+      "mediaType": "tv",
+      "title": "Fumetsu no Anata e Season 3",
+      "rating": 7.55
+    },
+    {
+      "rank": 14,
+      "anilistId": 170018,
+      "tmdbId": 197368,
+      "mediaType": "tv",
+      "title": "Ao no Orchestra Season 2",
+      "rating": 7.55
+    },
+    {
+      "rank": 15,
+      "anilistId": 179930,
+      "tmdbId": 209077,
+      "mediaType": "tv",
+      "title": "Undead Unluck: Winter-hen",
+      "rating": 7.51
+    },
+    {
+      "rank": 16,
+      "anilistId": 185801,
+      "tmdbId": 258579,
+      "mediaType": "tv",
+      "title": "Nageki no Bourei wa Intai shitai Part 2",
+      "rating": 7.49
+    },
+    {
+      "rank": 17,
+      "anilistId": 180523,
+      "tmdbId": 280042,
+      "mediaType": "tv",
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "rating": 7.46
+    },
+    {
+      "rank": 18,
+      "anilistId": 181447,
+      "tmdbId": 271605,
+      "mediaType": "tv",
+      "title": "Saigo ni Hitotsu dake Onegai shitemo Yoroshii deshou ka",
+      "rating": 7.44
+    },
+    {
+      "rank": 19,
+      "anilistId": 188034,
+      "tmdbId": 1591447,
+      "mediaType": "movie",
+      "title": "Girls & Panzer: Motto Love Love Sakusen desu!",
+      "rating": 7.41
+    },
+    {
+      "rank": 20,
+      "anilistId": 162890,
+      "tmdbId": 222624,
+      "mediaType": "tv",
+      "title": "3-nen Z-gumi Ginpachi-sensei",
+      "rating": 7.4
+    },
+    {
+      "rank": 21,
+      "anilistId": 183385,
+      "tmdbId": 274810,
+      "mediaType": "tv",
+      "title": "Watashi wo Tabetai, Hitodenashi",
+      "rating": 7.38
+    },
+    {
+      "rank": 22,
+      "anilistId": 194447,
+      "tmdbId": 87478,
+      "mediaType": "tv",
+      "title": "Isekai Quartet 3",
+      "rating": 7.37
+    },
+    {
+      "rank": 23,
+      "anilistId": 179302,
+      "tmdbId": 258901,
+      "mediaType": "tv",
+      "title": "Sanda",
+      "rating": 7.33
+    },
+    {
+      "rank": 24,
+      "anilistId": 185116,
+      "tmdbId": 278604,
+      "mediaType": "tv",
+      "title": "Gnosia",
+      "rating": 7.32
+    },
+    {
+      "rank": 25,
+      "anilistId": 173523,
+      "tmdbId": 284388,
+      "mediaType": "tv",
+      "title": "Egao no Taenai Shokuba desu.",
+      "rating": 7.3
+    },
+    {
+      "rank": 26,
+      "anilistId": 186161,
+      "tmdbId": 282662,
+      "mediaType": "tv",
+      "title": "Kimi to Koete Koi ni Naru",
+      "rating": 7.29
+    },
+    {
+      "rank": 27,
+      "anilistId": 193923,
+      "tmdbId": 1492347,
+      "mediaType": "movie",
+      "title": "Kono Hon wo Nusumu Mono wa",
+      "rating": 7.29
+    },
+    {
+      "rank": 28,
+      "anilistId": 183965,
+      "tmdbId": 276349,
+      "mediaType": "tv",
+      "title": "Yano-kun no Futsuu no Hibi",
+      "rating": 7.25
+    },
+    {
+      "rank": 29,
+      "anilistId": 183291,
+      "tmdbId": 274814,
+      "mediaType": "tv",
+      "title": "Akujiki Reijou to Kyouketsu Koushaku",
+      "rating": 7.24
+    },
+    {
+      "rank": 30,
+      "anilistId": 184322,
+      "tmdbId": 278635,
+      "mediaType": "tv",
+      "title": "Shinjiteita Nakama-tachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakama-tachi wo Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu!",
+      "rating": 7.23
+    },
+    {
+      "rank": 31,
+      "anilistId": 186621,
+      "tmdbId": 283818,
+      "mediaType": "tv",
+      "title": "Taiyou yori mo Mabushii Hoshi",
+      "rating": 7.19
+    },
+    {
+      "rank": 32,
+      "anilistId": 185575,
+      "tmdbId": 284433,
+      "mediaType": "tv",
+      "title": "Bukiyou na Senpai.",
+      "rating": 7.17
+    },
+    {
+      "rank": 33,
+      "anilistId": 180082,
+      "tmdbId": 261343,
+      "mediaType": "tv",
+      "title": "Chitose-kun wa Ramune Bin no Naka",
+      "rating": 7.15
+    },
+    {
+      "rank": 34,
+      "anilistId": 177271,
+      "tmdbId": 78483,
+      "mediaType": "tv",
+      "title": "Kakuriyo no Yadomeshi Ni",
+      "rating": 7.05
+    },
+    {
+      "rank": 35,
+      "anilistId": 187940,
+      "tmdbId": 286388,
+      "mediaType": "tv",
+      "title": "Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun",
+      "rating": 7.05
+    },
+    {
+      "rank": 36,
+      "anilistId": 186190,
+      "tmdbId": 289217,
+      "mediaType": "tv",
+      "title": "Alma-chan wa Kazoku ni Naritai",
+      "rating": 7.04
+    },
+    {
+      "rank": 37,
+      "anilistId": 180436,
+      "tmdbId": 262259,
+      "mediaType": "tv",
+      "title": "Wandance",
+      "rating": 7.03
+    },
+    {
+      "rank": 38,
+      "anilistId": 188388,
+      "tmdbId": 286791,
+      "mediaType": "tv",
+      "title": "Digimon Beatbreak",
+      "rating": 6.96
+    },
+    {
+      "rank": 39,
+      "anilistId": 186920,
+      "tmdbId": 283935,
+      "mediaType": "tv",
+      "title": "Shuumatsu Touring",
+      "rating": 6.95
+    },
+    {
+      "rank": 40,
+      "anilistId": 186524,
+      "tmdbId": 283689,
+      "mediaType": "tv",
+      "title": "Chanto Suenai Kyuuketsuki-chan",
+      "rating": 6.92
+    },
+    {
+      "rank": 41,
+      "anilistId": 179992,
+      "tmdbId": 287278,
+      "mediaType": "tv",
+      "title": "Kikaijikake no Marie",
+      "rating": 6.91
+    },
+    {
+      "rank": 42,
+      "anilistId": 173692,
+      "tmdbId": 280048,
+      "mediaType": "tv",
+      "title": "Chichi wa Eiyuu, Haha wa Seirei, Musume no Watashi wa Tenseisha.",
+      "rating": 6.84
+    },
+    {
+      "rank": 43,
+      "anilistId": 186794,
+      "tmdbId": 284644,
+      "mediaType": "tv",
+      "title": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+      "rating": 6.77
+    },
+    {
+      "rank": 44,
+      "anilistId": 195153,
+      "tmdbId": 294867,
+      "mediaType": "tv",
+      "title": "Towa no Yuugure",
+      "rating": 6.72
+    },
+    {
+      "rank": 45,
+      "anilistId": 174914,
+      "tmdbId": 286404,
+      "mediaType": "tv",
+      "title": "Tensei Akujo no Kuro Rekishi",
+      "rating": 6.71
+    },
+    {
+      "rank": 46,
+      "anilistId": 188529,
+      "tmdbId": 297743,
+      "mediaType": "tv",
+      "title": "Ugoku! Neko Mukashibanashi",
+      "rating": 6.71
+    },
+    {
+      "rank": 47,
+      "anilistId": 193968,
+      "tmdbId": 293010,
+      "mediaType": "tv",
+      "title": "Let's Play: Quest-darake no My Life",
+      "rating": 6.66
+    },
+    {
+      "rank": 48,
+      "anilistId": 129195,
+      "tmdbId": 117879,
+      "mediaType": "tv",
+      "title": "Tomodachi no Imouto ga Ore ni dake Uzai",
+      "rating": 6.65
+    },
+    {
+      "rank": 49,
+      "anilistId": 185773,
+      "tmdbId": 1406657,
+      "mediaType": "movie",
+      "title": "Hateshinaki Scarlet",
+      "rating": 6.62
+    },
+    {
+      "rank": 50,
+      "anilistId": 187166,
+      "tmdbId": 301747,
+      "mediaType": "tv",
+      "title": "GANSO! BanG Dream Chan",
+      "rating": 6.61
+    },
+    {
+      "rank": 51,
+      "anilistId": 184997,
+      "tmdbId": 278059,
+      "mediaType": "tv",
+      "title": "Shabake",
+      "rating": 6.6
+    },
+    {
+      "rank": 52,
+      "anilistId": 176298,
+      "tmdbId": 218493,
+      "mediaType": "tv",
+      "title": "Kekkon Yubiwa Monogatari II",
+      "rating": 6.58
+    },
+    {
+      "rank": 53,
+      "anilistId": 170936,
+      "tmdbId": 296287,
+      "mediaType": "tv",
+      "title": "Debu to Love to Ayamachi to!",
+      "rating": 6.54
+    },
+    {
+      "rank": 54,
+      "anilistId": 201151,
+      "tmdbId": 304577,
+      "mediaType": "tv",
+      "title": "THE LENTICULARS",
+      "rating": 6.54
+    },
+    {
+      "rank": 55,
+      "anilistId": 169969,
+      "tmdbId": 236565,
+      "mediaType": "tv",
+      "title": "Mushoku no Eiyuu: Betsu ni Skill Nanka Iranakatta n da ga",
+      "rating": 6.5
+    },
+    {
+      "rank": 56,
+      "anilistId": 188487,
+      "tmdbId": 286984,
+      "mediaType": "tv",
+      "title": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou sarete Saikyou wo Mezasu",
+      "rating": 6.47
+    },
+    {
+      "rank": 57,
+      "anilistId": 140291,
+      "tmdbId": 136342,
+      "mediaType": "tv",
+      "title": "Disney Twisted-Wonderland The Animation: Episode of Heartslabyul",
+      "rating": 6.46
+    },
+    {
+      "rank": 58,
+      "anilistId": 187860,
+      "tmdbId": 286236,
+      "mediaType": "tv",
+      "title": "Nohara Hiroshi: Hiru Meshi no Ryuugi",
+      "rating": 6.36
+    },
+    {
+      "rank": 59,
+      "anilistId": 187331,
+      "tmdbId": 283880,
+      "mediaType": "tv",
+      "title": "Sawaranaide Kotesashi-kun",
+      "rating": 6.31
+    },
+    {
+      "rank": 60,
+      "anilistId": 198561,
+      "tmdbId": 297286,
+      "mediaType": "tv",
+      "title": "Potion, Wagami wo Tasukeru",
+      "rating": 6.28
+    },
+    {
+      "rank": 61,
+      "anilistId": 198117,
+      "tmdbId": 299595,
+      "mediaType": "tv",
+      "title": "Ganglion",
+      "rating": 6.27
+    },
+    {
+      "rank": 62,
+      "anilistId": 186914,
+      "tmdbId": 285070,
+      "mediaType": "tv",
+      "title": "Ninja to Gokudou",
+      "rating": 6.25
+    },
+    {
+      "rank": 63,
+      "anilistId": 187663,
+      "tmdbId": 284442,
+      "mediaType": "tv",
+      "title": "Sozai Saishuka no Isekai Ryokouki",
+      "rating": 6.22
+    },
+    {
+      "rank": 64,
+      "anilistId": 196553,
+      "tmdbId": 296851,
+      "mediaType": "tv",
+      "title": "SI-VIS: The Sound of Heroes",
+      "rating": 6.14
+    },
+    {
+      "rank": 65,
+      "anilistId": 198312,
+      "tmdbId": 299743,
+      "mediaType": "tv",
+      "title": "Heika Watashi wo Wasurete Kudasai",
+      "rating": 5.78
+    },
+    {
+      "rank": 66,
+      "anilistId": 194389,
+      "tmdbId": 296933,
+      "mediaType": "tv",
+      "title": "Koala Enikki",
+      "rating": 5.63
+    },
+    {
+      "rank": 67,
+      "anilistId": 196230,
+      "tmdbId": 300323,
+      "mediaType": "tv",
+      "title": "Monster Strike: Deadverse Reloaded",
+      "rating": 5.58
+    },
+    {
+      "rank": 68,
+      "anilistId": 153800,
+      "tmdbId": 63926,
+      "mediaType": "tv",
+      "title": "One Punch Man 3",
+      "rating": 5.53
+    },
+    {
+      "rank": 69,
+      "anilistId": 198408,
+      "tmdbId": 298889,
+      "mediaType": "tv",
+      "title": "Chikyuu no Latair",
+      "rating": 5.0
+    },
+    {
+      "rank": 70,
+      "anilistId": 199009,
+      "tmdbId": 301124,
+      "mediaType": "tv",
+      "title": "2200-nen Neko no Kuni Nippon",
+      "rating": 4.97
+    },
+    {
+      "rank": 71,
+      "anilistId": 199794,
+      "tmdbId": 302169,
+      "mediaType": "tv",
+      "title": "Anila to Cocora",
+      "rating": 4.89
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "year": 1947,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5662,
+      "tmdbId": 85815,
+      "mediaType": "movie",
+      "title": "Suteneko Tora-chan",
+      "rating": 5.83
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

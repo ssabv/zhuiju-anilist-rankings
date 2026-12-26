@@ -1,0 +1,187 @@
+{
+  "year": 1990,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1476,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter: Hyakuman Dollar no Inbou",
+      "rating": 7.31
+    },
+    {
+      "rank": 2,
+      "anilistId": 1475,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter: Bay City Wars",
+      "rating": 7.3
+    },
+    {
+      "rank": 3,
+      "anilistId": 1421,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Hemingway Paper no Nazo",
+      "rating": 6.88
+    },
+    {
+      "rank": 4,
+      "anilistId": 2543,
+      "tmdbId": 37578,
+      "mediaType": "tv",
+      "title": "Robin Hood no Daibouken",
+      "rating": 6.88
+    },
+    {
+      "rank": 5,
+      "anilistId": 896,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 03: Chikyuu Marugoto Choukessen",
+      "rating": 6.59
+    },
+    {
+      "rank": 6,
+      "anilistId": 2059,
+      "tmdbId": 132173,
+      "mediaType": "tv",
+      "title": "Mainichi ga Nichiyoubi",
+      "rating": 6.34
+    },
+    {
+      "rank": 7,
+      "anilistId": 1295,
+      "tmdbId": 87054,
+      "mediaType": "tv",
+      "title": "A-Ko The Versus",
+      "rating": 6.18
+    },
+    {
+      "rank": 8,
+      "anilistId": 2468,
+      "tmdbId": 73797,
+      "mediaType": "movie",
+      "title": "Nineteen",
+      "rating": 6.15
+    },
+    {
+      "rank": 9,
+      "anilistId": 19941,
+      "tmdbId": 787847,
+      "mediaType": "movie",
+      "title": "Kimu no Juujika",
+      "rating": 6.06
+    },
+    {
+      "rank": 10,
+      "anilistId": 2292,
+      "tmdbId": 43851,
+      "mediaType": "tv",
+      "title": "Bouken! Iczer 3",
+      "rating": 5.92
+    },
+    {
+      "rank": 11,
+      "anilistId": 11659,
+      "tmdbId": 495197,
+      "mediaType": "movie",
+      "title": "Pink Mizu Dorobou Ame Dorobou",
+      "rating": 5.71
+    },
+    {
+      "rank": 12,
+      "anilistId": 2304,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Kidou Senshi SD Gundam Mk-IV",
+      "rating": 5.7
+    },
+    {
+      "rank": 13,
+      "anilistId": 18603,
+      "tmdbId": 553167,
+      "mediaType": "movie",
+      "title": "Kennosuke-sama",
+      "rating": 5.63
+    },
+    {
+      "rank": 14,
+      "anilistId": 2243,
+      "tmdbId": 83539,
+      "mediaType": "tv",
+      "title": "Karasu Tengu Kabuto",
+      "rating": 5.39
+    },
+    {
+      "rank": 15,
+      "anilistId": 5986,
+      "tmdbId": 124313,
+      "mediaType": "tv",
+      "title": "Tengai Makyou: Ziria Oboro-hen",
+      "rating": 5.37
+    },
+    {
+      "rank": 16,
+      "anilistId": 130527,
+      "tmdbId": 884005,
+      "mediaType": "movie",
+      "title": "OL Kaizou Kouza",
+      "rating": 5.32
+    },
+    {
+      "rank": 17,
+      "anilistId": 5931,
+      "tmdbId": 763776,
+      "mediaType": "movie",
+      "title": "Ai to Ken no Camelot: Mangaka Marina Time Slip Jiken",
+      "rating": 5.28
+    },
+    {
+      "rank": 18,
+      "anilistId": 145477,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Minami no Umi wo Sukue!",
+      "rating": 5.27
+    },
+    {
+      "rank": 19,
+      "anilistId": 10061,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Baikinman no Gyakushuu",
+      "rating": 5.22
+    },
+    {
+      "rank": 20,
+      "anilistId": 5922,
+      "tmdbId": 1126130,
+      "mediaType": "movie",
+      "title": "Tenjouhen: Utsunomiko",
+      "rating": 5.19
+    },
+    {
+      "rank": 21,
+      "anilistId": 3511,
+      "tmdbId": 308810,
+      "mediaType": "movie",
+      "title": "Riki-Oh 2: Horobi no Ko",
+      "rating": 5.14
+    },
+    {
+      "rank": 22,
+      "anilistId": 19433,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Omusubiman",
+      "rating": 4.92
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

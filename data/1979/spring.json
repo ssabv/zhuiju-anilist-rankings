@@ -1,0 +1,91 @@
+{
+  "year": 1979,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 80,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam",
+      "rating": 7.59
+    },
+    {
+      "rank": 2,
+      "anilistId": 2471,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon (1979)",
+      "rating": 7.15
+    },
+    {
+      "rank": 3,
+      "anilistId": 4690,
+      "tmdbId": 131647,
+      "mediaType": "tv",
+      "title": "Cyborg 009 (1979)",
+      "rating": 6.79
+    },
+    {
+      "rank": 4,
+      "anilistId": 4411,
+      "tmdbId": 16820,
+      "mediaType": "tv",
+      "title": "Mirai Robo Daltanias",
+      "rating": 6.55
+    },
+    {
+      "rank": 5,
+      "anilistId": 4515,
+      "tmdbId": 58606,
+      "mediaType": "tv",
+      "title": "Seton Doubutsuki: Risu no Banner",
+      "rating": 6.45
+    },
+    {
+      "rank": 6,
+      "anilistId": 2428,
+      "tmdbId": 38564,
+      "mediaType": "movie",
+      "title": "Tanpen Unico: Kuroi Kumo to Shiroi Hane",
+      "rating": 6.31
+    },
+    {
+      "rank": 7,
+      "anilistId": 8783,
+      "tmdbId": 74037,
+      "mediaType": "movie",
+      "title": "Nezha Nao Hai",
+      "rating": 6.2
+    },
+    {
+      "rank": 8,
+      "anilistId": 16486,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Shin Kyojin no Hoshi II",
+      "rating": 6.17
+    },
+    {
+      "rank": 9,
+      "anilistId": 7626,
+      "tmdbId": 13411,
+      "mediaType": "tv",
+      "title": "Umi no Triton (1979)",
+      "rating": 5.59
+    },
+    {
+      "rank": 10,
+      "anilistId": 5272,
+      "tmdbId": 479656,
+      "mediaType": "movie",
+      "title": "Tondemo Nezumi Daikatsuyaku",
+      "rating": 5.46
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

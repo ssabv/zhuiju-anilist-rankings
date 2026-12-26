@@ -1,0 +1,571 @@
+{
+  "year": 2019,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 101348,
+      "tmdbId": 88803,
+      "mediaType": "tv",
+      "title": "Vinland Saga",
+      "rating": 8.61
+    },
+    {
+      "rank": 2,
+      "anilistId": 109190,
+      "tmdbId": 610892,
+      "mediaType": "movie",
+      "title": "Violet Evergarden Gaiden: Eien to Jidou Shuki Ningyou",
+      "rating": 8.4
+    },
+    {
+      "rank": 3,
+      "anilistId": 104458,
+      "tmdbId": 80732,
+      "mediaType": "tv",
+      "title": "Mo Dao Zu Shi: Xian Yun Pian",
+      "rating": 8.31
+    },
+    {
+      "rank": 4,
+      "anilistId": 106286,
+      "tmdbId": 568160,
+      "mediaType": "movie",
+      "title": "Tenki no Ko",
+      "rating": 8.31
+    },
+    {
+      "rank": 5,
+      "anilistId": 102976,
+      "tmdbId": 532067,
+      "mediaType": "movie",
+      "title": "Kono Subarashii Sekai ni Shukufuku wo! Movie: Kurenai Densetsu",
+      "rating": 8.3
+    },
+    {
+      "rank": 6,
+      "anilistId": 105333,
+      "tmdbId": 86031,
+      "mediaType": "tv",
+      "title": "Dr. Stone",
+      "rating": 8.26
+    },
+    {
+      "rank": 7,
+      "anilistId": 108430,
+      "tmdbId": 88040,
+      "mediaType": "tv",
+      "title": "Given",
+      "rating": 8.15
+    },
+    {
+      "rank": 8,
+      "anilistId": 112023,
+      "tmdbId": 620249,
+      "mediaType": "movie",
+      "title": "Luo Xiaohei Zhanji (Movie)",
+      "rating": 8.07
+    },
+    {
+      "rank": 9,
+      "anilistId": 107068,
+      "tmdbId": 75865,
+      "mediaType": "tv",
+      "title": "Karakai Jouzu no Takagi-san 2",
+      "rating": 8.05
+    },
+    {
+      "rank": 10,
+      "anilistId": 105143,
+      "tmdbId": 568012,
+      "mediaType": "movie",
+      "title": "One Piece Movie 14: Stampede",
+      "rating": 8.03
+    },
+    {
+      "rank": 11,
+      "anilistId": 107663,
+      "tmdbId": 88041,
+      "mediaType": "tv",
+      "title": "Kanata no Astra",
+      "rating": 7.96
+    },
+    {
+      "rank": 12,
+      "anilistId": 108981,
+      "tmdbId": 71194,
+      "mediaType": "tv",
+      "title": "Quanzhi Gaoshou: Dianfeng Rongyao",
+      "rating": 7.96
+    },
+    {
+      "rank": 13,
+      "anilistId": 21673,
+      "tmdbId": 63322,
+      "mediaType": "tv",
+      "title": "Senki Zesshou Symphogear XV",
+      "rating": 7.91
+    },
+    {
+      "rank": 14,
+      "anilistId": 105310,
+      "tmdbId": 88046,
+      "mediaType": "tv",
+      "title": "Enen no Shouboutai",
+      "rating": 7.73
+    },
+    {
+      "rank": 15,
+      "anilistId": 106509,
+      "tmdbId": 82684,
+      "mediaType": "tv",
+      "title": "Tensei shitara Slime Datta Ken OVA",
+      "rating": 7.69
+    },
+    {
+      "rank": 16,
+      "anilistId": 109819,
+      "tmdbId": 67075,
+      "mediaType": "tv",
+      "title": "Mob Psycho 100: Dai Ikkai Rei toka Soudansho Ian Ryokou - Kokoro Mitasu Iyashi no Tabi",
+      "rating": 7.67
+    },
+    {
+      "rank": 17,
+      "anilistId": 107202,
+      "tmdbId": 576618,
+      "mediaType": "movie",
+      "title": "Free! Movie 3: Road to the World - Yume",
+      "rating": 7.65
+    },
+    {
+      "rank": 18,
+      "anilistId": 104199,
+      "tmdbId": 60843,
+      "mediaType": "tv",
+      "title": "Gochuumon wa Usagi desu ka?? Sing for You",
+      "rating": 7.63
+    },
+    {
+      "rank": 19,
+      "anilistId": 102090,
+      "tmdbId": 52891,
+      "mediaType": "tv",
+      "title": "Yuru Yuri,",
+      "rating": 7.62
+    },
+    {
+      "rank": 20,
+      "anilistId": 107490,
+      "tmdbId": 88806,
+      "mediaType": "tv",
+      "title": "Machikado Mazoku",
+      "rating": 7.61
+    },
+    {
+      "rank": 21,
+      "anilistId": 108735,
+      "tmdbId": 69236,
+      "mediaType": "tv",
+      "title": "BanG Dream! Film Live",
+      "rating": 7.55
+    },
+    {
+      "rank": 22,
+      "anilistId": 105081,
+      "tmdbId": 88062,
+      "mediaType": "tv",
+      "title": "Joshikousei no Mudazukai",
+      "rating": 7.54
+    },
+    {
+      "rank": 23,
+      "anilistId": 101167,
+      "tmdbId": 62745,
+      "mediaType": "tv",
+      "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II",
+      "rating": 7.53
+    },
+    {
+      "rank": 24,
+      "anilistId": 110459,
+      "tmdbId": 91097,
+      "mediaType": "tv",
+      "title": "Ling Long: Incarnation",
+      "rating": 7.52
+    },
+    {
+      "rank": 25,
+      "anilistId": 108354,
+      "tmdbId": 587873,
+      "mediaType": "movie",
+      "title": "Totsukuni no Shoujo",
+      "rating": 7.45
+    },
+    {
+      "rank": 26,
+      "anilistId": 106240,
+      "tmdbId": 604605,
+      "mediaType": "movie",
+      "title": "Hello World",
+      "rating": 7.44
+    },
+    {
+      "rank": 27,
+      "anilistId": 105932,
+      "tmdbId": 88042,
+      "mediaType": "tv",
+      "title": "Araburu Kisetsu no Otome-domo yo.",
+      "rating": 7.41
+    },
+    {
+      "rank": 28,
+      "anilistId": 106918,
+      "tmdbId": 85368,
+      "mediaType": "tv",
+      "title": "Lord El-Melloi II-sei no Jikenbo: Rail Zeppelin Grace Note",
+      "rating": 7.41
+    },
+    {
+      "rank": 29,
+      "anilistId": 100891,
+      "tmdbId": 90660,
+      "mediaType": "tv",
+      "title": "Kengan Ashura",
+      "rating": 7.35
+    },
+    {
+      "rank": 30,
+      "anilistId": 104291,
+      "tmdbId": 79208,
+      "mediaType": "tv",
+      "title": "Majimoji Rurumo: Kanketsu-hen",
+      "rating": 7.35
+    },
+    {
+      "rank": 31,
+      "anilistId": 107226,
+      "tmdbId": 88045,
+      "mediaType": "tv",
+      "title": "Dumbbell Nan Kilo Moteru?",
+      "rating": 7.31
+    },
+    {
+      "rank": 32,
+      "anilistId": 104463,
+      "tmdbId": 90546,
+      "mediaType": "tv",
+      "title": "Toaru Kagaku no Accelerator",
+      "rating": 7.27
+    },
+    {
+      "rank": 33,
+      "anilistId": 107956,
+      "tmdbId": 88804,
+      "mediaType": "tv",
+      "title": "Uchi no Ko no Tame naraba, Ore wa Moshikashitara Maou mo Taoseru kamo Shirenai.",
+      "rating": 7.25
+    },
+    {
+      "rank": 34,
+      "anilistId": 110646,
+      "tmdbId": 94209,
+      "mediaType": "tv",
+      "title": "Hanhua Riji",
+      "rating": 7.19
+    },
+    {
+      "rank": 35,
+      "anilistId": 108758,
+      "tmdbId": 63525,
+      "mediaType": "tv",
+      "title": "Choujigen Game Neptune The Animation OVA",
+      "rating": 7.1
+    },
+    {
+      "rank": 36,
+      "anilistId": 111733,
+      "tmdbId": 92710,
+      "mediaType": "tv",
+      "title": "Another World",
+      "rating": 7.07
+    },
+    {
+      "rank": 37,
+      "anilistId": 100668,
+      "tmdbId": 86034,
+      "mediaType": "tv",
+      "title": "Arifureta Shokugyou de Sekai Saikyou",
+      "rating": 7.05
+    },
+    {
+      "rank": 38,
+      "anilistId": 100280,
+      "tmdbId": 71003,
+      "mediaType": "tv",
+      "title": "Starmyu 3rd Season",
+      "rating": 7.0
+    },
+    {
+      "rank": 39,
+      "anilistId": 106893,
+      "tmdbId": 88050,
+      "mediaType": "tv",
+      "title": "Cop Craft",
+      "rating": 6.91
+    },
+    {
+      "rank": 40,
+      "anilistId": 107905,
+      "tmdbId": 592867,
+      "mediaType": "movie",
+      "title": "Dragon Quest: Your Story",
+      "rating": 6.85
+    },
+    {
+      "rank": 41,
+      "anilistId": 108111,
+      "tmdbId": 88805,
+      "mediaType": "tv",
+      "title": "Sounan desu ka?",
+      "rating": 6.83
+    },
+    {
+      "rank": 42,
+      "anilistId": 110382,
+      "tmdbId": 52891,
+      "mediaType": "tv",
+      "title": "Mini Yuri",
+      "rating": 6.83
+    },
+    {
+      "rank": 43,
+      "anilistId": 104252,
+      "tmdbId": 88044,
+      "mediaType": "tv",
+      "title": "Maou-sama, Retry!",
+      "rating": 6.79
+    },
+    {
+      "rank": 44,
+      "anilistId": 102926,
+      "tmdbId": 88048,
+      "mediaType": "tv",
+      "title": "Nakanohito Genome [Jikkyouchuu]",
+      "rating": 6.78
+    },
+    {
+      "rank": 45,
+      "anilistId": 21512,
+      "tmdbId": 88047,
+      "mediaType": "tv",
+      "title": "Ensemble Stars!",
+      "rating": 6.71
+    },
+    {
+      "rank": 46,
+      "anilistId": 108147,
+      "tmdbId": 88038,
+      "mediaType": "tv",
+      "title": "Granbelm",
+      "rating": 6.71
+    },
+    {
+      "rank": 47,
+      "anilistId": 107727,
+      "tmdbId": 594188,
+      "mediaType": "movie",
+      "title": "Ni no Kuni",
+      "rating": 6.7
+    },
+    {
+      "rank": 48,
+      "anilistId": 107961,
+      "tmdbId": 88061,
+      "mediaType": "tv",
+      "title": "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?",
+      "rating": 6.7
+    },
+    {
+      "rank": 49,
+      "anilistId": 103048,
+      "tmdbId": 88809,
+      "mediaType": "tv",
+      "title": "Re:Stage! Dream Days♪",
+      "rating": 6.67
+    },
+    {
+      "rank": 50,
+      "anilistId": 110686,
+      "tmdbId": 84646,
+      "mediaType": "tv",
+      "title": "Hero Mask 2nd Season",
+      "rating": 6.64
+    },
+    {
+      "rank": 51,
+      "anilistId": 107672,
+      "tmdbId": 88051,
+      "mediaType": "tv",
+      "title": "Katsute Kami Datta Kemono-tachi e",
+      "rating": 6.63
+    },
+    {
+      "rank": 52,
+      "anilistId": 105074,
+      "tmdbId": 88043,
+      "mediaType": "tv",
+      "title": "Tejina-senpai",
+      "rating": 6.6
+    },
+    {
+      "rank": 53,
+      "anilistId": 111131,
+      "tmdbId": 82257,
+      "mediaType": "tv",
+      "title": "Cannon Busters",
+      "rating": 6.47
+    },
+    {
+      "rank": 54,
+      "anilistId": 106287,
+      "tmdbId": 571891,
+      "mediaType": "movie",
+      "title": "Pokemon Movie 22: Mewtwo no Gyakushuu Evolution",
+      "rating": 6.46
+    },
+    {
+      "rank": 55,
+      "anilistId": 106894,
+      "tmdbId": 88065,
+      "mediaType": "tv",
+      "title": "Kochouki: Wakaki Nobunaga",
+      "rating": 6.46
+    },
+    {
+      "rank": 56,
+      "anilistId": 109153,
+      "tmdbId": 90865,
+      "mediaType": "tv",
+      "title": "Shoujo☆Conto All Starlight",
+      "rating": 6.36
+    },
+    {
+      "rank": 57,
+      "anilistId": 110521,
+      "tmdbId": 91643,
+      "mediaType": "tv",
+      "title": "Shaonu Qianxian: Renxing Xiao Juchang",
+      "rating": 6.34
+    },
+    {
+      "rank": 58,
+      "anilistId": 102427,
+      "tmdbId": 90855,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Knights of the Zodiac",
+      "rating": 6.27
+    },
+    {
+      "rank": 59,
+      "anilistId": 109603,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 7",
+      "rating": 6.16
+    },
+    {
+      "rank": 60,
+      "anilistId": 111932,
+      "tmdbId": 624989,
+      "mediaType": "movie",
+      "title": "Sound & Fury",
+      "rating": 6.13
+    },
+    {
+      "rank": 61,
+      "anilistId": 107876,
+      "tmdbId": 88063,
+      "mediaType": "tv",
+      "title": "Bem",
+      "rating": 6.09
+    },
+    {
+      "rank": 62,
+      "anilistId": 113138,
+      "tmdbId": 637607,
+      "mediaType": "movie",
+      "title": "Kidou Senshi Gundam: Hikaru Inochi Chronicle U.C.",
+      "rating": 6.02
+    },
+    {
+      "rank": 63,
+      "anilistId": 101547,
+      "tmdbId": 90215,
+      "mediaType": "tv",
+      "title": "Isekai Cheat Magician",
+      "rating": 5.8
+    },
+    {
+      "rank": 64,
+      "anilistId": 104723,
+      "tmdbId": 88808,
+      "mediaType": "tv",
+      "title": "Tsuujou Kougeki ga Zentai Kougeki de Ni-kai Kougeki no Okaasan wa Suki desu ka?",
+      "rating": 5.77
+    },
+    {
+      "rank": 65,
+      "anilistId": 111947,
+      "tmdbId": 740344,
+      "mediaType": "movie",
+      "title": "Southpaw",
+      "rating": 5.49
+    },
+    {
+      "rank": 66,
+      "anilistId": 109929,
+      "tmdbId": 90847,
+      "mediaType": "tv",
+      "title": "Hakata Mentai! Pirikarako-chan",
+      "rating": 5.01
+    },
+    {
+      "rank": 67,
+      "anilistId": 108444,
+      "tmdbId": 88064,
+      "mediaType": "tv",
+      "title": "Try Knights",
+      "rating": 4.96
+    },
+    {
+      "rank": 68,
+      "anilistId": 108041,
+      "tmdbId": 91566,
+      "mediaType": "tv",
+      "title": "SD Gundam World: Sangoku Souketsuden",
+      "rating": 4.9
+    },
+    {
+      "rank": 69,
+      "anilistId": 110201,
+      "tmdbId": 90733,
+      "mediaType": "tv",
+      "title": "Waresho! Warera! Shodobutsu Aigo Iinkai",
+      "rating": 4.46
+    },
+    {
+      "rank": 70,
+      "anilistId": 132695,
+      "tmdbId": 96117,
+      "mediaType": "tv",
+      "title": "Oshiri Tantei 3rd Season",
+      "rating": 2.92
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

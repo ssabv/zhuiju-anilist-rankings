@@ -1,0 +1,19 @@
+{
+  "year": 1926,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 104422,
+      "tmdbId": 403205,
+      "mediaType": "movie",
+      "title": "Baguda-jou no Touzoku",
+      "rating": 4.87
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

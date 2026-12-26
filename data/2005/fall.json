@@ -1,0 +1,403 @@
+{
+  "year": 2005,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 457,
+      "tmdbId": 26867,
+      "mediaType": "tv",
+      "title": "Mushishi",
+      "rating": 8.55
+    },
+    {
+      "rank": 2,
+      "anilistId": 77,
+      "tmdbId": 19836,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Lyrical Nanoha A's",
+      "rating": 7.94
+    },
+    {
+      "rank": 3,
+      "anilistId": 429,
+      "tmdbId": 12501,
+      "mediaType": "tv",
+      "title": "Kaleido Star: Legend of Phoenix - Layla Hamilton Monogatari",
+      "rating": 7.85
+    },
+    {
+      "rank": 4,
+      "anilistId": 388,
+      "tmdbId": 34803,
+      "mediaType": "tv",
+      "title": "Capeta",
+      "rating": 7.8
+    },
+    {
+      "rank": 5,
+      "anilistId": 658,
+      "tmdbId": 42877,
+      "mediaType": "tv",
+      "title": "Touhai Densetsu Akagi: Yami ni Maiorita Tensai",
+      "rating": 7.78
+    },
+    {
+      "rank": 6,
+      "anilistId": 322,
+      "tmdbId": 34208,
+      "mediaType": "tv",
+      "title": "Paradise Kiss",
+      "rating": 7.77
+    },
+    {
+      "rank": 7,
+      "anilistId": 517,
+      "tmdbId": 31665,
+      "mediaType": "tv",
+      "title": "School Rumble: Ichi Gakki Hoshuu",
+      "rating": 7.72
+    },
+    {
+      "rank": 8,
+      "anilistId": 150,
+      "tmdbId": 19849,
+      "mediaType": "tv",
+      "title": "Blood+",
+      "rating": 7.68
+    },
+    {
+      "rank": 9,
+      "anilistId": 355,
+      "tmdbId": 22634,
+      "mediaType": "tv",
+      "title": "Shakugan no Shana",
+      "rating": 7.63
+    },
+    {
+      "rank": 10,
+      "anilistId": 477,
+      "tmdbId": 53787,
+      "mediaType": "tv",
+      "title": "Aria the Animation",
+      "rating": 7.63
+    },
+    {
+      "rank": 11,
+      "anilistId": 65,
+      "tmdbId": 42828,
+      "mediaType": "tv",
+      "title": "Rozen Maiden: Träumend",
+      "rating": 7.6
+    },
+    {
+      "rank": 12,
+      "anilistId": 584,
+      "tmdbId": 9041,
+      "mediaType": "tv",
+      "title": "Noein: Mou Hitori no Kimi e",
+      "rating": 7.6
+    },
+    {
+      "rank": 13,
+      "anilistId": 1253,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Meiou Hades Meikai-hen",
+      "rating": 7.56
+    },
+    {
+      "rank": 14,
+      "anilistId": 1961,
+      "tmdbId": 19961,
+      "mediaType": "movie",
+      "title": "Arashi no Yoru ni",
+      "rating": 7.55
+    },
+    {
+      "rank": 15,
+      "anilistId": 228,
+      "tmdbId": 8974,
+      "mediaType": "tv",
+      "title": "Jigoku Shoujo",
+      "rating": 7.51
+    },
+    {
+      "rank": 16,
+      "anilistId": 99,
+      "tmdbId": 42716,
+      "mediaType": "tv",
+      "title": "Mai-Otome",
+      "rating": 7.47
+    },
+    {
+      "rank": 17,
+      "anilistId": 560,
+      "tmdbId": 42836,
+      "mediaType": "tv",
+      "title": "Soukyuu no Fafner: Dead Aggressor - Right of Left",
+      "rating": 7.38
+    },
+    {
+      "rank": 18,
+      "anilistId": 68,
+      "tmdbId": 34065,
+      "mediaType": "tv",
+      "title": "Black Cat",
+      "rating": 7.37
+    },
+    {
+      "rank": 19,
+      "anilistId": 152,
+      "tmdbId": 26674,
+      "mediaType": "tv",
+      "title": "Solty Rei",
+      "rating": 7.37
+    },
+    {
+      "rank": 20,
+      "anilistId": 1241,
+      "tmdbId": 20111,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam SEED Destiny Final Plus: Erabareta Mirai",
+      "rating": 7.33
+    },
+    {
+      "rank": 21,
+      "anilistId": 770,
+      "tmdbId": 20683,
+      "mediaType": "movie",
+      "title": "Pale Cocoon",
+      "rating": 7.32
+    },
+    {
+      "rank": 22,
+      "anilistId": 476,
+      "tmdbId": 34134,
+      "mediaType": "tv",
+      "title": "Ginban Kaleidoscope",
+      "rating": 7.3
+    },
+    {
+      "rank": 23,
+      "anilistId": 469,
+      "tmdbId": 24318,
+      "mediaType": "tv",
+      "title": "Karin",
+      "rating": 7.27
+    },
+    {
+      "rank": 24,
+      "anilistId": 915,
+      "tmdbId": 91613,
+      "mediaType": "tv",
+      "title": "Ginga Densetsu Weed",
+      "rating": 7.18
+    },
+    {
+      "rank": 25,
+      "anilistId": 1778,
+      "tmdbId": 96223,
+      "mediaType": "tv",
+      "title": "Dae Jang Geum: Jang Geum's Dream",
+      "rating": 7.18
+    },
+    {
+      "rank": 26,
+      "anilistId": 282,
+      "tmdbId": 42999,
+      "mediaType": "tv",
+      "title": "Angel Heart",
+      "rating": 7.14
+    },
+    {
+      "rank": 27,
+      "anilistId": 1983,
+      "tmdbId": 35868,
+      "mediaType": "tv",
+      "title": "Black Jack: Futari no Kuroi Isha",
+      "rating": 7.07
+    },
+    {
+      "rank": 28,
+      "anilistId": 811,
+      "tmdbId": 43180,
+      "mediaType": "tv",
+      "title": "I''s Pure",
+      "rating": 6.97
+    },
+    {
+      "rank": 29,
+      "anilistId": 1931,
+      "tmdbId": 37508,
+      "mediaType": "tv",
+      "title": "Futari wa Precure: Max Heart Movie 2 - Yukizora no Tomodachi",
+      "rating": 6.95
+    },
+    {
+      "rank": 30,
+      "anilistId": 1968,
+      "tmdbId": 13674,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Z Gundam II: Koibito-tachi",
+      "rating": 6.91
+    },
+    {
+      "rank": 31,
+      "anilistId": 670,
+      "tmdbId": 74414,
+      "mediaType": "tv",
+      "title": "Lamune",
+      "rating": 6.9
+    },
+    {
+      "rank": 32,
+      "anilistId": 2110,
+      "tmdbId": 5653,
+      "mediaType": "tv",
+      "title": "Rockman.EXE Beast",
+      "rating": 6.87
+    },
+    {
+      "rank": 33,
+      "anilistId": 694,
+      "tmdbId": 32963,
+      "mediaType": "tv",
+      "title": "Canvas 2: Nijiiro no Sketch",
+      "rating": 6.86
+    },
+    {
+      "rank": 34,
+      "anilistId": 1845,
+      "tmdbId": 21210,
+      "mediaType": "tv",
+      "title": "Gaiking: Legend of Daiku-Maryu",
+      "rating": 6.8
+    },
+    {
+      "rank": 35,
+      "anilistId": 1123,
+      "tmdbId": 43276,
+      "mediaType": "tv",
+      "title": "Bouken Ou Beet Excellion",
+      "rating": 6.64
+    },
+    {
+      "rank": 36,
+      "anilistId": 1074,
+      "tmdbId": 46260,
+      "mediaType": "tv",
+      "title": "Naruto Narutimate Hero 3: Tsuini Gekitotsu! Jounin vs. Genin!! Musabetsu Dairansen Taikai Kaisai!!",
+      "rating": 6.57
+    },
+    {
+      "rank": 37,
+      "anilistId": 471,
+      "tmdbId": 27438,
+      "mediaType": "tv",
+      "title": "To Heart 2",
+      "rating": 6.42
+    },
+    {
+      "rank": 38,
+      "anilistId": 913,
+      "tmdbId": 34679,
+      "mediaType": "tv",
+      "title": "Kakutou Bijin Wulong",
+      "rating": 6.32
+    },
+    {
+      "rank": 39,
+      "anilistId": 950,
+      "tmdbId": 31713,
+      "mediaType": "tv",
+      "title": "Street Fighter Alpha: Generations",
+      "rating": 6.13
+    },
+    {
+      "rank": 40,
+      "anilistId": 1193,
+      "tmdbId": 37574,
+      "mediaType": "tv",
+      "title": "Happy Seven: The TV Manga",
+      "rating": 6.11
+    },
+    {
+      "rank": 41,
+      "anilistId": 588,
+      "tmdbId": 89688,
+      "mediaType": "tv",
+      "title": "Itsudatte My Santa!",
+      "rating": 6.09
+    },
+    {
+      "rank": 42,
+      "anilistId": 69,
+      "tmdbId": 34676,
+      "mediaType": "tv",
+      "title": "Cluster Edge",
+      "rating": 6.05
+    },
+    {
+      "rank": 43,
+      "anilistId": 746,
+      "tmdbId": 81655,
+      "mediaType": "tv",
+      "title": "Papa to Kiss in the Dark",
+      "rating": 5.97
+    },
+    {
+      "rank": 44,
+      "anilistId": 3004,
+      "tmdbId": 117595,
+      "mediaType": "tv",
+      "title": "Saint Beast: Ikusen no Hiru to Yoru-hen",
+      "rating": 5.97
+    },
+    {
+      "rank": 45,
+      "anilistId": 825,
+      "tmdbId": 88023,
+      "mediaType": "tv",
+      "title": "King of Fighters: Another Day",
+      "rating": 5.95
+    },
+    {
+      "rank": 46,
+      "anilistId": 858,
+      "tmdbId": 25113,
+      "mediaType": "tv",
+      "title": "Gunparade Orchestra",
+      "rating": 5.83
+    },
+    {
+      "rank": 47,
+      "anilistId": 15937,
+      "tmdbId": 15130,
+      "mediaType": "tv",
+      "title": "Monster Farm 5: Circus Caravan OVA - Kessei!! Orcoro Circus",
+      "rating": 5.52
+    },
+    {
+      "rank": 48,
+      "anilistId": 17469,
+      "tmdbId": 29153,
+      "mediaType": "tv",
+      "title": "Kouchuu Ouja Mushiking: Greatest Champion e no Michi",
+      "rating": 5.34
+    },
+    {
+      "rank": 49,
+      "anilistId": 3070,
+      "tmdbId": 123007,
+      "mediaType": "movie",
+      "title": "Wakusei Daikaiju Negadon",
+      "rating": 5.33
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

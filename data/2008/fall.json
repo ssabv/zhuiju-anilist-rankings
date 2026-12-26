@@ -1,0 +1,483 @@
+{
+  "year": 2008,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 4181,
+      "tmdbId": 24835,
+      "mediaType": "tv",
+      "title": "Clannad: After Story",
+      "rating": 8.79
+    },
+    {
+      "rank": 2,
+      "anilistId": 4224,
+      "tmdbId": 42916,
+      "mediaType": "tv",
+      "title": "Toradora!",
+      "rating": 8.24
+    },
+    {
+      "rank": 3,
+      "anilistId": 5040,
+      "tmdbId": 22366,
+      "mediaType": "tv",
+      "title": "One Outs",
+      "rating": 8.24
+    },
+    {
+      "rank": 4,
+      "anilistId": 4477,
+      "tmdbId": 45527,
+      "mediaType": "tv",
+      "title": "Nodame Cantabile: Paris-hen",
+      "rating": 8.14
+    },
+    {
+      "rank": 5,
+      "anilistId": 4722,
+      "tmdbId": 46669,
+      "mediaType": "tv",
+      "title": "Skip Beat!",
+      "rating": 8.13
+    },
+    {
+      "rank": 6,
+      "anilistId": 3927,
+      "tmdbId": 21732,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam 00 Second Season",
+      "rating": 8.12
+    },
+    {
+      "rank": 7,
+      "anilistId": 4789,
+      "tmdbId": 27866,
+      "mediaType": "tv",
+      "title": "ef: A Tale of Melodies.",
+      "rating": 7.99
+    },
+    {
+      "rank": 8,
+      "anilistId": 5029,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major Movie: Yuujou no Winning Shot",
+      "rating": 7.94
+    },
+    {
+      "rank": 9,
+      "anilistId": 4814,
+      "tmdbId": 37548,
+      "mediaType": "tv",
+      "title": "Junjou Romantica 2",
+      "rating": 7.84
+    },
+    {
+      "rank": 10,
+      "anilistId": 4872,
+      "tmdbId": 42887,
+      "mediaType": "tv",
+      "title": "Goku Sayonara Zetsubou Sensei",
+      "rating": 7.82
+    },
+    {
+      "rank": 11,
+      "anilistId": 4163,
+      "tmdbId": 56834,
+      "mediaType": "tv",
+      "title": "Seto no Hanayome OVA",
+      "rating": 7.67
+    },
+    {
+      "rank": 12,
+      "anilistId": 4898,
+      "tmdbId": 50712,
+      "mediaType": "tv",
+      "title": "Kuroshitsuji",
+      "rating": 7.66
+    },
+    {
+      "rank": 13,
+      "anilistId": 4087,
+      "tmdbId": 21311,
+      "mediaType": "tv",
+      "title": "Michiko to Hatchin",
+      "rating": 7.61
+    },
+    {
+      "rank": 14,
+      "anilistId": 4725,
+      "tmdbId": 26328,
+      "mediaType": "tv",
+      "title": "Ga-Rei: Zero",
+      "rating": 7.61
+    },
+    {
+      "rank": 15,
+      "anilistId": 5262,
+      "tmdbId": 14451,
+      "mediaType": "tv",
+      "title": "Shugo Chara!! Doki",
+      "rating": 7.56
+    },
+    {
+      "rank": 16,
+      "anilistId": 4981,
+      "tmdbId": 31730,
+      "mediaType": "tv",
+      "title": "Casshern Sins",
+      "rating": 7.52
+    },
+    {
+      "rank": 17,
+      "anilistId": 5005,
+      "tmdbId": 34755,
+      "mediaType": "tv",
+      "title": "Tentai Senshi Sunred",
+      "rating": 7.51
+    },
+    {
+      "rank": 18,
+      "anilistId": 4835,
+      "tmdbId": 17165,
+      "mediaType": "movie",
+      "title": "Bleach Movie 3: Fade to Black - Kimi no Na wo Yobu",
+      "rating": 7.48
+    },
+    {
+      "rank": 19,
+      "anilistId": 3713,
+      "tmdbId": 8974,
+      "mediaType": "tv",
+      "title": "Jigoku Shoujo Mitsuganae",
+      "rating": 7.46
+    },
+    {
+      "rank": 20,
+      "anilistId": 5231,
+      "tmdbId": 42912,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven",
+      "rating": 7.46
+    },
+    {
+      "rank": 21,
+      "anilistId": 3958,
+      "tmdbId": 34714,
+      "mediaType": "tv",
+      "title": "Kannagi",
+      "rating": 7.4
+    },
+    {
+      "rank": 22,
+      "anilistId": 4654,
+      "tmdbId": 30980,
+      "mediaType": "tv",
+      "title": "Toaru Majutsu no Index",
+      "rating": 7.4
+    },
+    {
+      "rank": 23,
+      "anilistId": 4581,
+      "tmdbId": 31721,
+      "mediaType": "tv",
+      "title": "Shikabane Hime: Aka",
+      "rating": 7.29
+    },
+    {
+      "rank": 24,
+      "anilistId": 4752,
+      "tmdbId": 17149,
+      "mediaType": "tv",
+      "title": "Vampire Knight Guilty",
+      "rating": 7.28
+    },
+    {
+      "rank": 25,
+      "anilistId": 5252,
+      "tmdbId": 422807,
+      "mediaType": "movie",
+      "title": "One Piece: Romance Dawn Story",
+      "rating": 7.25
+    },
+    {
+      "rank": 26,
+      "anilistId": 5291,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken Zero: Kenshirou Den",
+      "rating": 7.24
+    },
+    {
+      "rank": 27,
+      "anilistId": 4550,
+      "tmdbId": 34058,
+      "mediaType": "tv",
+      "title": "Hyakko",
+      "rating": 7.23
+    },
+    {
+      "rank": 28,
+      "anilistId": 4884,
+      "tmdbId": 37113,
+      "mediaType": "tv",
+      "title": "Tales of the Abyss",
+      "rating": 7.23
+    },
+    {
+      "rank": 29,
+      "anilistId": 5228,
+      "tmdbId": 34384,
+      "mediaType": "movie",
+      "title": "Initial D Extra Stage 2",
+      "rating": 7.23
+    },
+    {
+      "rank": 30,
+      "anilistId": 5538,
+      "tmdbId": 36629,
+      "mediaType": "tv",
+      "title": "Tegamibachi: Hikari to Ao no Gensou Yawa",
+      "rating": 7.22
+    },
+    {
+      "rank": 31,
+      "anilistId": 4551,
+      "tmdbId": 34139,
+      "mediaType": "tv",
+      "title": "Hakushaku to Yousei",
+      "rating": 7.17
+    },
+    {
+      "rank": 32,
+      "anilistId": 4879,
+      "tmdbId": 42960,
+      "mediaType": "tv",
+      "title": "Mouryou no Hako",
+      "rating": 7.13
+    },
+    {
+      "rank": 33,
+      "anilistId": 4903,
+      "tmdbId": 67256,
+      "mediaType": "tv",
+      "title": "Kyou no 5 no 2 (TV)",
+      "rating": 7.1
+    },
+    {
+      "rank": 34,
+      "anilistId": 4214,
+      "tmdbId": 36983,
+      "mediaType": "tv",
+      "title": "Rosario to Vampire Capu2",
+      "rating": 7.05
+    },
+    {
+      "rank": 35,
+      "anilistId": 6795,
+      "tmdbId": 118406,
+      "mediaType": "tv",
+      "title": "Genius Party Beyond",
+      "rating": 7.05
+    },
+    {
+      "rank": 36,
+      "anilistId": 4703,
+      "tmdbId": 34075,
+      "mediaType": "tv",
+      "title": "Yes! Precure 5 GoGo! Movie: Okashi no Kuni no Happy Birthday",
+      "rating": 7.04
+    },
+    {
+      "rank": 37,
+      "anilistId": 4765,
+      "tmdbId": 31731,
+      "mediaType": "tv",
+      "title": "Gunslinger Girl: Il Teatrino OVA",
+      "rating": 7.04
+    },
+    {
+      "rank": 38,
+      "anilistId": 5216,
+      "tmdbId": 26444,
+      "mediaType": "tv",
+      "title": "D.C.if: Da Capo if",
+      "rating": 6.96
+    },
+    {
+      "rank": 39,
+      "anilistId": 3446,
+      "tmdbId": 13648,
+      "mediaType": "movie",
+      "title": "Biohazard: Degeneration",
+      "rating": 6.93
+    },
+    {
+      "rank": 40,
+      "anilistId": 5042,
+      "tmdbId": 45998,
+      "mediaType": "tv",
+      "title": "Kiss x Sis",
+      "rating": 6.92
+    },
+    {
+      "rank": 41,
+      "anilistId": 4983,
+      "tmdbId": 129465,
+      "mediaType": "movie",
+      "title": "Hells",
+      "rating": 6.89
+    },
+    {
+      "rank": 42,
+      "anilistId": 3654,
+      "tmdbId": 29577,
+      "mediaType": "tv",
+      "title": "Macademi Wasshoi!",
+      "rating": 6.86
+    },
+    {
+      "rank": 43,
+      "anilistId": 5039,
+      "tmdbId": 34861,
+      "mediaType": "tv",
+      "title": "Kurozuka",
+      "rating": 6.84
+    },
+    {
+      "rank": 44,
+      "anilistId": 3574,
+      "tmdbId": 152376,
+      "mediaType": "tv",
+      "title": "Switch",
+      "rating": 6.81
+    },
+    {
+      "rank": 45,
+      "anilistId": 3653,
+      "tmdbId": 36248,
+      "mediaType": "tv",
+      "title": "Kurogane no Linebarrels",
+      "rating": 6.81
+    },
+    {
+      "rank": 46,
+      "anilistId": 4549,
+      "tmdbId": 23436,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken: Raoh Gaiden Ten no Haoh",
+      "rating": 6.81
+    },
+    {
+      "rank": 47,
+      "anilistId": 4066,
+      "tmdbId": 34691,
+      "mediaType": "tv",
+      "title": "Tytania",
+      "rating": 6.78
+    },
+    {
+      "rank": 48,
+      "anilistId": 4548,
+      "tmdbId": 34696,
+      "mediaType": "tv",
+      "title": "Yozakura Quartet",
+      "rating": 6.78
+    },
+    {
+      "rank": 49,
+      "anilistId": 5583,
+      "tmdbId": 10926,
+      "mediaType": "tv",
+      "title": "Sonic: Night of the WereHog",
+      "rating": 6.62
+    },
+    {
+      "rank": 50,
+      "anilistId": 4232,
+      "tmdbId": 44919,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam MS IGLOO 2: Juuryoku Sensen",
+      "rating": 6.61
+    },
+    {
+      "rank": 51,
+      "anilistId": 3464,
+      "tmdbId": 46171,
+      "mediaType": "tv",
+      "title": "Kemeko Deluxe!",
+      "rating": 6.58
+    },
+    {
+      "rank": 52,
+      "anilistId": 8145,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou: Nippon Bakuretsu",
+      "rating": 6.54
+    },
+    {
+      "rank": 53,
+      "anilistId": 4744,
+      "tmdbId": 37100,
+      "mediaType": "tv",
+      "title": "Akaneiro ni Somaru Saka",
+      "rating": 6.52
+    },
+    {
+      "rank": 54,
+      "anilistId": 4975,
+      "tmdbId": 56996,
+      "mediaType": "tv",
+      "title": "ChäoS;HEAd",
+      "rating": 6.44
+    },
+    {
+      "rank": 55,
+      "anilistId": 5027,
+      "tmdbId": 20757,
+      "mediaType": "tv",
+      "title": "Stitch!",
+      "rating": 5.68
+    },
+    {
+      "rank": 56,
+      "anilistId": 14519,
+      "tmdbId": 119304,
+      "mediaType": "tv",
+      "title": "Neko Ramen: Ore no Shouyu Aji",
+      "rating": 5.44
+    },
+    {
+      "rank": 57,
+      "anilistId": 4908,
+      "tmdbId": 111112,
+      "mediaType": "tv",
+      "title": "Bihada Ichizoku",
+      "rating": 5.37
+    },
+    {
+      "rank": 58,
+      "anilistId": 6517,
+      "tmdbId": 565368,
+      "mediaType": "movie",
+      "title": "Eiga! Tamagotchi Uchuu Ichi Happy na Monogatari!?",
+      "rating": 5.32
+    },
+    {
+      "rank": 59,
+      "anilistId": 5020,
+      "tmdbId": 87852,
+      "mediaType": "tv",
+      "title": "Zettai Shougeki: Platonic Heart",
+      "rating": 4.57
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

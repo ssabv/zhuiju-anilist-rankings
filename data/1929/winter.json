@@ -1,0 +1,27 @@
+{
+  "year": 1929,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 104423,
+      "tmdbId": 403203,
+      "mediaType": "movie",
+      "title": "Kogane no Hana",
+      "rating": 4.99
+    },
+    {
+      "rank": 2,
+      "anilistId": 3930,
+      "tmdbId": 233845,
+      "mediaType": "movie",
+      "title": "Issunboushi no Shusse",
+      "rating": 4.45
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

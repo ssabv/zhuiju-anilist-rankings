@@ -1,0 +1,307 @@
+{
+  "year": 2001,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 199,
+      "tmdbId": 129,
+      "mediaType": "movie",
+      "title": "Sen to Chihiro no Kamikakushi",
+      "rating": 8.66
+    },
+    {
+      "rank": 2,
+      "anilistId": 5,
+      "tmdbId": 30991,
+      "mediaType": "tv",
+      "title": "Cowboy Bebop: Tengoku no Tobira",
+      "rating": 8.27
+    },
+    {
+      "rank": 3,
+      "anilistId": 397,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Senki II",
+      "rating": 7.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 120,
+      "tmdbId": 36941,
+      "mediaType": "tv",
+      "title": "Fruits Basket",
+      "rating": 7.77
+    },
+    {
+      "rank": 5,
+      "anilistId": 154,
+      "tmdbId": 40143,
+      "mediaType": "tv",
+      "title": "Shaman King",
+      "rating": 7.5
+    },
+    {
+      "rank": 6,
+      "anilistId": 1064,
+      "tmdbId": 45154,
+      "mediaType": "tv",
+      "title": "Mazinkaiser",
+      "rating": 7.4
+    },
+    {
+      "rank": 7,
+      "anilistId": 551,
+      "tmdbId": 56425,
+      "mediaType": "tv",
+      "title": "Grappler Baki: Saidai Tournament-hen",
+      "rating": 7.31
+    },
+    {
+      "rank": 8,
+      "anilistId": 168,
+      "tmdbId": 42676,
+      "mediaType": "tv",
+      "title": "s.CRY.ed",
+      "rating": 7.29
+    },
+    {
+      "rank": 9,
+      "anilistId": 399,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Senki Special",
+      "rating": 7.13
+    },
+    {
+      "rank": 10,
+      "anilistId": 1413,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Alcatraz Connection",
+      "rating": 7.05
+    },
+    {
+      "rank": 11,
+      "anilistId": 2948,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Motto! Ojamajo Doremi: Kaeru Ishi no Himitsu",
+      "rating": 7.04
+    },
+    {
+      "rank": 12,
+      "anilistId": 484,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Gensoumaden Saiyuuki Movie: Requiem - Erabarezaru Mono e no Chinkonka",
+      "rating": 7.03
+    },
+    {
+      "rank": 13,
+      "anilistId": 509,
+      "tmdbId": 40178,
+      "mediaType": "tv",
+      "title": "I My Me! Strawberry Eggs",
+      "rating": 6.9
+    },
+    {
+      "rank": 14,
+      "anilistId": 1028,
+      "tmdbId": 59297,
+      "mediaType": "movie",
+      "title": "Arete Hime",
+      "rating": 6.86
+    },
+    {
+      "rank": 15,
+      "anilistId": 3032,
+      "tmdbId": 9302,
+      "mediaType": "tv",
+      "title": "Digimon Tamers: Boukensha-tachi no Tatakai",
+      "rating": 6.76
+    },
+    {
+      "rank": 16,
+      "anilistId": 1119,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 04: Celebi Toki wo Koeta Deai",
+      "rating": 6.71
+    },
+    {
+      "rank": 17,
+      "anilistId": 6310,
+      "tmdbId": 9550,
+      "mediaType": "tv",
+      "title": "Kinnikuman II Sei: Second Generations",
+      "rating": 6.55
+    },
+    {
+      "rank": 18,
+      "anilistId": 595,
+      "tmdbId": 3251,
+      "mediaType": "tv",
+      "title": "X OVA",
+      "rating": 6.52
+    },
+    {
+      "rank": 19,
+      "anilistId": 1676,
+      "tmdbId": 25708,
+      "mediaType": "tv",
+      "title": "Cosmo Warrior Zero",
+      "rating": 6.51
+    },
+    {
+      "rank": 20,
+      "anilistId": 259,
+      "tmdbId": 12427,
+      "mediaType": "tv",
+      "title": "Happy☆Lesson",
+      "rating": 6.45
+    },
+    {
+      "rank": 21,
+      "anilistId": 1361,
+      "tmdbId": 2114,
+      "mediaType": "movie",
+      "title": "Final Fantasy: The Spirits Within",
+      "rating": 6.41
+    },
+    {
+      "rank": 22,
+      "anilistId": 4794,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu no Dokidoki Kakurenbo",
+      "rating": 6.3
+    },
+    {
+      "rank": 23,
+      "anilistId": 9495,
+      "tmdbId": 608396,
+      "mediaType": "movie",
+      "title": "Inochi no Chikyuu: Dioxin no Natsu",
+      "rating": 6.3
+    },
+    {
+      "rank": 24,
+      "anilistId": 952,
+      "tmdbId": 28106,
+      "mediaType": "tv",
+      "title": "Magical Nyan Nyan Taruto",
+      "rating": 6.13
+    },
+    {
+      "rank": 25,
+      "anilistId": 8839,
+      "tmdbId": 13674,
+      "mediaType": "tv",
+      "title": "Gundam Neo Experience 0087: Green Divers",
+      "rating": 5.88
+    },
+    {
+      "rank": 26,
+      "anilistId": 1098,
+      "tmdbId": 46673,
+      "mediaType": "tv",
+      "title": "Samurai Girl Real Bout High School",
+      "rating": 5.84
+    },
+    {
+      "rank": 27,
+      "anilistId": 1056,
+      "tmdbId": 73716,
+      "mediaType": "movie",
+      "title": "Good Morning Call",
+      "rating": 5.77
+    },
+    {
+      "rank": 28,
+      "anilistId": 4524,
+      "tmdbId": 13273,
+      "mediaType": "movie",
+      "title": "Shenmue: The Movie",
+      "rating": 5.76
+    },
+    {
+      "rank": 29,
+      "anilistId": 17961,
+      "tmdbId": 12050,
+      "mediaType": "tv",
+      "title": "Tetsuwan Atom: Chikyuu Saigo no Hi",
+      "rating": 5.38
+    },
+    {
+      "rank": 30,
+      "anilistId": 3772,
+      "tmdbId": 4914,
+      "mediaType": "tv",
+      "title": "Saiko Robot Kombock",
+      "rating": 5.33
+    },
+    {
+      "rank": 31,
+      "anilistId": 119836,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Kaiketsu Naganegiman to Yakisobapanman",
+      "rating": 5.31
+    },
+    {
+      "rank": 32,
+      "anilistId": 1613,
+      "tmdbId": 63234,
+      "mediaType": "movie",
+      "title": "Jikuu Ihoujin Kyoko: Chocola ni Omakase!",
+      "rating": 5.16
+    },
+    {
+      "rank": 33,
+      "anilistId": 1949,
+      "tmdbId": 134879,
+      "mediaType": "movie",
+      "title": "Mahou no Chocolate",
+      "rating": 4.97
+    },
+    {
+      "rank": 34,
+      "anilistId": 119939,
+      "tmdbId": 43214,
+      "mediaType": "tv",
+      "title": "Tokyo Juushouden: Fuuma Gogyou Denshou",
+      "rating": 4.93
+    },
+    {
+      "rank": 35,
+      "anilistId": 675,
+      "tmdbId": 194694,
+      "mediaType": "tv",
+      "title": "One: Kagayaku Kisetsu e",
+      "rating": 4.9
+    },
+    {
+      "rank": 36,
+      "anilistId": 121837,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Gomira no Hoshi",
+      "rating": 4.69
+    },
+    {
+      "rank": 37,
+      "anilistId": 4733,
+      "tmdbId": 410145,
+      "mediaType": "movie",
+      "title": "Blue Remains",
+      "rating": 4.42
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

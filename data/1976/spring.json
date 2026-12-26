@@ -1,0 +1,51 @@
+{
+  "year": 1976,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 956,
+      "tmdbId": 43979,
+      "mediaType": "tv",
+      "title": "Daikuu Maryuu Gaiking",
+      "rating": 6.29
+    },
+    {
+      "rank": 2,
+      "anilistId": 1068,
+      "tmdbId": 44741,
+      "mediaType": "tv",
+      "title": "Chou Denji Robo Combattler V",
+      "rating": 6.16
+    },
+    {
+      "rank": 3,
+      "anilistId": 3361,
+      "tmdbId": 20075,
+      "mediaType": "tv",
+      "title": "UFO Senshi Dai Apolon",
+      "rating": 5.48
+    },
+    {
+      "rank": 4,
+      "anilistId": 10562,
+      "tmdbId": 51925,
+      "mediaType": "tv",
+      "title": "Machine Hayabusa",
+      "rating": 5.46
+    },
+    {
+      "rank": 5,
+      "anilistId": 104327,
+      "tmdbId": 137574,
+      "mediaType": "tv",
+      "title": "Youkaiden Nekome Kozou",
+      "rating": 5.16
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

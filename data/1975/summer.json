@@ -1,0 +1,35 @@
+{
+  "year": 1975,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1458,
+      "tmdbId": 35409,
+      "mediaType": "tv",
+      "title": "Uchuu no Kishi Tekkaman",
+      "rating": 5.99
+    },
+    {
+      "rank": 2,
+      "anilistId": 4386,
+      "tmdbId": 45485,
+      "mediaType": "tv",
+      "title": "Great Mazinger tai Getter Robo G: Kuuchuu Daigekitotsu",
+      "rating": 5.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 5620,
+      "tmdbId": 46252,
+      "mediaType": "tv",
+      "title": "Uchuu Enban Dai-Sensou",
+      "rating": 5.53
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

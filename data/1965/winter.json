@@ -1,0 +1,27 @@
+{
+  "year": 1965,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2833,
+      "tmdbId": 39951,
+      "mediaType": "movie",
+      "title": "Gulliver no Uchuu Ryokou",
+      "rating": 5.86
+    },
+    {
+      "rank": 2,
+      "anilistId": 15823,
+      "tmdbId": 873234,
+      "mediaType": "movie",
+      "title": "Shin Takarajima",
+      "rating": 5.65
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

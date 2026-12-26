@@ -1,0 +1,43 @@
+{
+  "year": 1968,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5688,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou (1968)",
+      "rating": 6.54
+    },
+    {
+      "rank": 2,
+      "anilistId": 11471,
+      "tmdbId": 21298,
+      "mediaType": "tv",
+      "title": "Dororo Pilot",
+      "rating": 5.78
+    },
+    {
+      "rank": 3,
+      "anilistId": 5098,
+      "tmdbId": 314223,
+      "mediaType": "movie",
+      "title": "Andersen Monogatari",
+      "rating": 5.74
+    },
+    {
+      "rank": 4,
+      "anilistId": 7255,
+      "tmdbId": 316768,
+      "mediaType": "movie",
+      "title": "Hanaori",
+      "rating": 5.2
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

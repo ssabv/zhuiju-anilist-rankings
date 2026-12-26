@@ -1,0 +1,35 @@
+{
+  "year": 1933,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7354,
+      "tmdbId": 801196,
+      "mediaType": "movie",
+      "title": "Chikara to Onna no Yo no Naka",
+      "rating": 5.05
+    },
+    {
+      "rank": 2,
+      "anilistId": 4395,
+      "tmdbId": 319161,
+      "mediaType": "movie",
+      "title": "Norakuro Nitouhei: Enshuu no Maki",
+      "rating": 4.9
+    },
+    {
+      "rank": 3,
+      "anilistId": 5871,
+      "tmdbId": 319157,
+      "mediaType": "movie",
+      "title": "Norakuro Nitouhei: Kyouren no Maki",
+      "rating": 4.81
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,187 @@
+{
+  "year": 1986,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 513,
+      "tmdbId": 10515,
+      "mediaType": "movie",
+      "title": "Tenkuu no Shiro Laputa",
+      "rating": 8.21
+    },
+    {
+      "rank": 2,
+      "anilistId": 2463,
+      "tmdbId": 66915,
+      "mediaType": "tv",
+      "title": "Shounan Bakusouzoku",
+      "rating": 7.4
+    },
+    {
+      "rank": 3,
+      "anilistId": 5755,
+      "tmdbId": 19829,
+      "mediaType": "tv",
+      "title": "Aoki Ryuusei SPT Layzner OVA",
+      "rating": 6.72
+    },
+    {
+      "rank": 4,
+      "anilistId": 2121,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa: Sekai Daikessen!! Jr. World Cup",
+      "rating": 6.65
+    },
+    {
+      "rank": 5,
+      "anilistId": 2584,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Big Battle",
+      "rating": 6.48
+    },
+    {
+      "rank": 6,
+      "anilistId": 2060,
+      "tmdbId": 141521,
+      "mediaType": "movie",
+      "title": "Gall Force 1: Eternal Story",
+      "rating": 6.42
+    },
+    {
+      "rank": 7,
+      "anilistId": 5956,
+      "tmdbId": 63265,
+      "mediaType": "tv",
+      "title": "High School! Kimengumi (Movie)",
+      "rating": 6.37
+    },
+    {
+      "rank": 8,
+      "anilistId": 1130,
+      "tmdbId": 52439,
+      "mediaType": "movie",
+      "title": "Windaria",
+      "rating": 6.32
+    },
+    {
+      "rank": 9,
+      "anilistId": 8443,
+      "tmdbId": 83479,
+      "mediaType": "tv",
+      "title": "Mahou no Star Magical Emi: Semishigure",
+      "rating": 6.29
+    },
+    {
+      "rank": 10,
+      "anilistId": 11537,
+      "tmdbId": 86638,
+      "mediaType": "movie",
+      "title": "Yamatarou Kaeru",
+      "rating": 6.24
+    },
+    {
+      "rank": 11,
+      "anilistId": 3676,
+      "tmdbId": 14290,
+      "mediaType": "tv",
+      "title": "Machine Robo: Cronos no Dai Gyakushuu",
+      "rating": 6.01
+    },
+    {
+      "rank": 12,
+      "anilistId": 3480,
+      "tmdbId": 166690,
+      "mediaType": "movie",
+      "title": "Nayuta",
+      "rating": 5.75
+    },
+    {
+      "rank": 13,
+      "anilistId": 2147,
+      "tmdbId": 166614,
+      "mediaType": "movie",
+      "title": "Call Me Tonight",
+      "rating": 5.72
+    },
+    {
+      "rank": 14,
+      "anilistId": 8678,
+      "tmdbId": 43853,
+      "mediaType": "tv",
+      "title": "Sangokushi II: Amakakeru Otoko-tachi",
+      "rating": 5.7
+    },
+    {
+      "rank": 15,
+      "anilistId": 5053,
+      "tmdbId": 78260,
+      "mediaType": "movie",
+      "title": "Ai City",
+      "rating": 5.62
+    },
+    {
+      "rank": 16,
+      "anilistId": 4150,
+      "tmdbId": 73712,
+      "mediaType": "movie",
+      "title": "Cosmos Pink Shock",
+      "rating": 5.55
+    },
+    {
+      "rank": 17,
+      "anilistId": 3886,
+      "tmdbId": 28152,
+      "mediaType": "movie",
+      "title": "Super Mario Brothers: Peach-hime Kyuushutsu Daisakusen!",
+      "rating": 5.51
+    },
+    {
+      "rank": 18,
+      "anilistId": 2249,
+      "tmdbId": 88852,
+      "mediaType": "movie",
+      "title": "Amon Saga",
+      "rating": 5.41
+    },
+    {
+      "rank": 19,
+      "anilistId": 8889,
+      "tmdbId": 334725,
+      "mediaType": "movie",
+      "title": "Majo demo Steady",
+      "rating": 5.05
+    },
+    {
+      "rank": 20,
+      "anilistId": 7192,
+      "tmdbId": 166688,
+      "mediaType": "movie",
+      "title": "Choujikuu Romanesque Samy: Missing 99",
+      "rating": 4.71
+    },
+    {
+      "rank": 21,
+      "anilistId": 3064,
+      "tmdbId": 44261,
+      "mediaType": "tv",
+      "title": "Kizuoibito",
+      "rating": 4.19
+    },
+    {
+      "rank": 22,
+      "anilistId": 2250,
+      "tmdbId": 166706,
+      "mediaType": "movie",
+      "title": "Roots Search: Shokushin Buttai X",
+      "rating": 4.08
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

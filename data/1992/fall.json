@@ -1,0 +1,179 @@
+{
+  "year": 1992,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 392,
+      "tmdbId": 30669,
+      "mediaType": "tv",
+      "title": "Yuu☆Yuu☆Hakusho",
+      "rating": 8.2
+    },
+    {
+      "rank": 2,
+      "anilistId": 9348,
+      "tmdbId": 57775,
+      "mediaType": "tv",
+      "title": "Chibi Maruko-chan: Watashi no Suki na Uta",
+      "rating": 7.41
+    },
+    {
+      "rank": 3,
+      "anilistId": 1392,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula 11",
+      "rating": 7.23
+    },
+    {
+      "rank": 4,
+      "anilistId": 2037,
+      "tmdbId": 43230,
+      "mediaType": "tv",
+      "title": "Hime-chan no Ribbon",
+      "rating": 7.22
+    },
+    {
+      "rank": 5,
+      "anilistId": 373,
+      "tmdbId": 29152,
+      "mediaType": "tv",
+      "title": "Bannou Bunka Neko-Musume",
+      "rating": 6.66
+    },
+    {
+      "rank": 6,
+      "anilistId": 1169,
+      "tmdbId": 104332,
+      "mediaType": "tv",
+      "title": "Green Legend Ran",
+      "rating": 6.61
+    },
+    {
+      "rank": 7,
+      "anilistId": 3015,
+      "tmdbId": 154501,
+      "mediaType": "movie",
+      "title": "Ginga Eiyuu Densetsu Gaiden: Ougon no Tsubasa",
+      "rating": 6.6
+    },
+    {
+      "rank": 8,
+      "anilistId": 2624,
+      "tmdbId": 44985,
+      "mediaType": "tv",
+      "title": "Flanders no Inu, Boku no Patrasche",
+      "rating": 6.57
+    },
+    {
+      "rank": 9,
+      "anilistId": 1277,
+      "tmdbId": 17755,
+      "mediaType": "tv",
+      "title": "Ys: Tenkuu no Shinden - Adol Christine no Bouken",
+      "rating": 6.49
+    },
+    {
+      "rank": 10,
+      "anilistId": 1043,
+      "tmdbId": 44485,
+      "mediaType": "tv",
+      "title": "Tokyo Babylon",
+      "rating": 6.35
+    },
+    {
+      "rank": 11,
+      "anilistId": 3132,
+      "tmdbId": 86930,
+      "mediaType": "tv",
+      "title": "Boukensha: The Man Was from Spain",
+      "rating": 6.2
+    },
+    {
+      "rank": 12,
+      "anilistId": 1799,
+      "tmdbId": 72015,
+      "mediaType": "movie",
+      "title": "Battle Fighters Garou Densetsu",
+      "rating": 6.08
+    },
+    {
+      "rank": 13,
+      "anilistId": 5689,
+      "tmdbId": 116332,
+      "mediaType": "tv",
+      "title": "Eien no Filena",
+      "rating": 6.01
+    },
+    {
+      "rank": 14,
+      "anilistId": 3461,
+      "tmdbId": 44009,
+      "mediaType": "tv",
+      "title": "Gensou Jotan Ellcia",
+      "rating": 6.0
+    },
+    {
+      "rank": 15,
+      "anilistId": 3025,
+      "tmdbId": 25330,
+      "mediaType": "tv",
+      "title": "Dragon Slayer Eiyuu Densetsu: Ouji no Tabidachi",
+      "rating": 5.77
+    },
+    {
+      "rank": 16,
+      "anilistId": 7004,
+      "tmdbId": 20959,
+      "mediaType": "tv",
+      "title": "Shin Calimero",
+      "rating": 5.7
+    },
+    {
+      "rank": 17,
+      "anilistId": 1759,
+      "tmdbId": 88856,
+      "mediaType": "movie",
+      "title": "Jigen Sengokushi: Kuro no Shishi - Jinnai-hen",
+      "rating": 5.52
+    },
+    {
+      "rank": 18,
+      "anilistId": 2503,
+      "tmdbId": 155242,
+      "mediaType": "tv",
+      "title": "Nangoku Shounen Papuwa-kun",
+      "rating": 5.33
+    },
+    {
+      "rank": 19,
+      "anilistId": 5930,
+      "tmdbId": 203038,
+      "mediaType": "tv",
+      "title": "Hayou no Tsurugi: Shikkoku no Mashou",
+      "rating": 5.33
+    },
+    {
+      "rank": 20,
+      "anilistId": 9526,
+      "tmdbId": 115842,
+      "mediaType": "tv",
+      "title": "Wolf Guy",
+      "rating": 5.22
+    },
+    {
+      "rank": 21,
+      "anilistId": 3451,
+      "tmdbId": 42528,
+      "mediaType": "tv",
+      "title": "Space Oz no Bouken",
+      "rating": 5.05
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

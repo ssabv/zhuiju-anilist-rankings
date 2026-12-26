@@ -1,0 +1,75 @@
+{
+  "year": 1978,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2618,
+      "tmdbId": 23956,
+      "mediaType": "tv",
+      "title": "Takarajima",
+      "rating": 7.64
+    },
+    {
+      "rank": 2,
+      "anilistId": 1491,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999",
+      "rating": 7.48
+    },
+    {
+      "rank": 3,
+      "anilistId": 1651,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato 2",
+      "rating": 7.31
+    },
+    {
+      "rank": 4,
+      "anilistId": 1435,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Lupin vs. Fukusei-ningen",
+      "rating": 7.02
+    },
+    {
+      "rank": 5,
+      "anilistId": 2561,
+      "tmdbId": 23004,
+      "mediaType": "tv",
+      "title": "Captain Future",
+      "rating": 6.99
+    },
+    {
+      "rank": 6,
+      "anilistId": 8542,
+      "tmdbId": 46419,
+      "mediaType": "tv",
+      "title": "Shin Ace wo Nerae!",
+      "rating": 6.51
+    },
+    {
+      "rank": 7,
+      "anilistId": 6374,
+      "tmdbId": 13549,
+      "mediaType": "tv",
+      "title": "Kagaku Ninja-tai Gatchaman II",
+      "rating": 6.23
+    },
+    {
+      "rank": 8,
+      "anilistId": 4509,
+      "tmdbId": 23004,
+      "mediaType": "tv",
+      "title": "Captain Future: Kareinaru Taiyokei Race",
+      "rating": 6.21
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

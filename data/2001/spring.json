@@ -1,0 +1,315 @@
+{
+  "year": 2001,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1364,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 05: Tengoku e no Countdown",
+      "rating": 8.01
+    },
+    {
+      "rank": 2,
+      "anilistId": 208,
+      "tmdbId": 27647,
+      "mediaType": "tv",
+      "title": "R.O.D: Read or Die",
+      "rating": 7.67
+    },
+    {
+      "rank": 3,
+      "anilistId": 253,
+      "tmdbId": 34812,
+      "mediaType": "tv",
+      "title": "Jungle wa Itsumo Hare nochi Guu",
+      "rating": 7.67
+    },
+    {
+      "rank": 4,
+      "anilistId": 2450,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 09: Arashi wo Yobu Mouretsu! Otona Teikoku no Gyakushuu",
+      "rating": 7.59
+    },
+    {
+      "rank": 5,
+      "anilistId": 2014,
+      "tmdbId": 43032,
+      "mediaType": "tv",
+      "title": "Taiho Shichau zo: Second Season",
+      "rating": 7.48
+    },
+    {
+      "rank": 6,
+      "anilistId": 272,
+      "tmdbId": 1041,
+      "mediaType": "tv",
+      "title": "Noir",
+      "rating": 7.38
+    },
+    {
+      "rank": 7,
+      "anilistId": 959,
+      "tmdbId": 37558,
+      "mediaType": "tv",
+      "title": "Shin Chou Kyou Ryo: Condor Hero",
+      "rating": 7.33
+    },
+    {
+      "rank": 8,
+      "anilistId": 522,
+      "tmdbId": 9606,
+      "mediaType": "movie",
+      "title": "Metropolis",
+      "rating": 7.31
+    },
+    {
+      "rank": 9,
+      "anilistId": 1126,
+      "tmdbId": 35465,
+      "mediaType": "tv",
+      "title": "Figure 17: Tsubasa & Hikaru",
+      "rating": 7.3
+    },
+    {
+      "rank": 10,
+      "anilistId": 874,
+      "tmdbId": 9302,
+      "mediaType": "tv",
+      "title": "Digimon Tamers",
+      "rating": 7.29
+    },
+    {
+      "rank": 11,
+      "anilistId": 52,
+      "tmdbId": 34722,
+      "mediaType": "tv",
+      "title": "Kidou Tenshi Angelic Layer",
+      "rating": 7.27
+    },
+    {
+      "rank": 12,
+      "anilistId": 192,
+      "tmdbId": 30992,
+      "mediaType": "tv",
+      "title": "Love Hina Haru Special: Kimi Sakura Chiru Nakare!!",
+      "rating": 7.27
+    },
+    {
+      "rank": 13,
+      "anilistId": 1728,
+      "tmdbId": 28261,
+      "mediaType": "tv",
+      "title": "Super GALS! Kotobuki Ran",
+      "rating": 7.23
+    },
+    {
+      "rank": 14,
+      "anilistId": 100,
+      "tmdbId": 42930,
+      "mediaType": "tv",
+      "title": "Shin Shirayuki-hime Densetsu Prétear",
+      "rating": 7.15
+    },
+    {
+      "rank": 15,
+      "anilistId": 1179,
+      "tmdbId": 113907,
+      "mediaType": "tv",
+      "title": "Gakuen Senki Muryou",
+      "rating": 7.04
+    },
+    {
+      "rank": 16,
+      "anilistId": 1164,
+      "tmdbId": 34092,
+      "mediaType": "tv",
+      "title": "Mahou Senshi Louie",
+      "rating": 6.98
+    },
+    {
+      "rank": 17,
+      "anilistId": 1249,
+      "tmdbId": 31026,
+      "mediaType": "tv",
+      "title": "Z.O.E Dolores, I",
+      "rating": 6.95
+    },
+    {
+      "rank": 18,
+      "anilistId": 2036,
+      "tmdbId": 34804,
+      "mediaType": "tv",
+      "title": "Cosmic Baton Girl Comet-san☆",
+      "rating": 6.95
+    },
+    {
+      "rank": 19,
+      "anilistId": 383,
+      "tmdbId": 42858,
+      "mediaType": "tv",
+      "title": "Galaxy Angel",
+      "rating": 6.94
+    },
+    {
+      "rank": 20,
+      "anilistId": 289,
+      "tmdbId": 25099,
+      "mediaType": "tv",
+      "title": "Comic Party",
+      "rating": 6.73
+    },
+    {
+      "rank": 21,
+      "anilistId": 1177,
+      "tmdbId": 43086,
+      "mediaType": "tv",
+      "title": "Alien 9",
+      "rating": 6.72
+    },
+    {
+      "rank": 22,
+      "anilistId": 1492,
+      "tmdbId": 34857,
+      "mediaType": "tv",
+      "title": "Project ARMS",
+      "rating": 6.7
+    },
+    {
+      "rank": 23,
+      "anilistId": 1005,
+      "tmdbId": 34734,
+      "mediaType": "tv",
+      "title": "Star Ocean EX",
+      "rating": 6.61
+    },
+    {
+      "rank": 24,
+      "anilistId": 836,
+      "tmdbId": 38107,
+      "mediaType": "tv",
+      "title": "Sister Princess",
+      "rating": 6.42
+    },
+    {
+      "rank": 25,
+      "anilistId": 2259,
+      "tmdbId": 23501,
+      "mediaType": "tv",
+      "title": "Dr. Rin ni Kiitemite!",
+      "rating": 6.39
+    },
+    {
+      "rank": 26,
+      "anilistId": 3288,
+      "tmdbId": 101719,
+      "mediaType": "tv",
+      "title": "Gundam Evolve",
+      "rating": 6.31
+    },
+    {
+      "rank": 27,
+      "anilistId": 1734,
+      "tmdbId": 43033,
+      "mediaType": "tv",
+      "title": "Ajimu: Kaigan Monogatari",
+      "rating": 6.28
+    },
+    {
+      "rank": 28,
+      "anilistId": 909,
+      "tmdbId": 42737,
+      "mediaType": "tv",
+      "title": "Geneshaft",
+      "rating": 6.13
+    },
+    {
+      "rank": 29,
+      "anilistId": 2495,
+      "tmdbId": 19752,
+      "mediaType": "tv",
+      "title": "Chance Triangle Session",
+      "rating": 6.12
+    },
+    {
+      "rank": 30,
+      "anilistId": 1048,
+      "tmdbId": 8654,
+      "mediaType": "tv",
+      "title": "The SoulTaker: Tamashii-gari",
+      "rating": 6.09
+    },
+    {
+      "rank": 31,
+      "anilistId": 2261,
+      "tmdbId": 50113,
+      "mediaType": "movie",
+      "title": "Malice@Doll",
+      "rating": 6.08
+    },
+    {
+      "rank": 32,
+      "anilistId": 555,
+      "tmdbId": 34751,
+      "mediaType": "tv",
+      "title": "Koutetsu Tenshi Kurumi 2",
+      "rating": 6.0
+    },
+    {
+      "rank": 33,
+      "anilistId": 556,
+      "tmdbId": 34751,
+      "mediaType": "tv",
+      "title": "Koutetsu Tenshi Kurumi Zero",
+      "rating": 5.87
+    },
+    {
+      "rank": 34,
+      "anilistId": 3151,
+      "tmdbId": 31661,
+      "mediaType": "tv",
+      "title": "Genei Toushi Bastof Lemon",
+      "rating": 5.66
+    },
+    {
+      "rank": 35,
+      "anilistId": 2521,
+      "tmdbId": 34176,
+      "mediaType": "tv",
+      "title": "Haja Kyosei G Dangaiou",
+      "rating": 5.54
+    },
+    {
+      "rank": 36,
+      "anilistId": 3736,
+      "tmdbId": 5743,
+      "mediaType": "tv",
+      "title": "Parappa the Rapper",
+      "rating": 5.33
+    },
+    {
+      "rank": 37,
+      "anilistId": 2796,
+      "tmdbId": 684583,
+      "mediaType": "movie",
+      "title": "Afro-Ken",
+      "rating": 5.0
+    },
+    {
+      "rank": 38,
+      "anilistId": 2362,
+      "tmdbId": 25220,
+      "mediaType": "tv",
+      "title": "Run=Dim",
+      "rating": 4.25
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

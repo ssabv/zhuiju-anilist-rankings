@@ -1,0 +1,323 @@
+{
+  "year": 2008,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3297,
+      "tmdbId": 53787,
+      "mediaType": "tv",
+      "title": "Aria the Origination",
+      "rating": 8.3
+    },
+    {
+      "rank": 2,
+      "anilistId": 2966,
+      "tmdbId": 26707,
+      "mediaType": "tv",
+      "title": "Ookami to Koushinryou",
+      "rating": 8.25
+    },
+    {
+      "rank": 3,
+      "anilistId": 3226,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major S4",
+      "rating": 8.16
+    },
+    {
+      "rank": 4,
+      "anilistId": 3228,
+      "tmdbId": 42887,
+      "mediaType": "tv",
+      "title": "Zoku Sayonara Zetsubou Sensei",
+      "rating": 7.87
+    },
+    {
+      "rank": 5,
+      "anilistId": 3420,
+      "tmdbId": 89664,
+      "mediaType": "tv",
+      "title": "Shigofumi",
+      "rating": 7.56
+    },
+    {
+      "rank": 6,
+      "anilistId": 3268,
+      "tmdbId": 42716,
+      "mediaType": "tv",
+      "title": "Mai-Otome 0: S.ifr",
+      "rating": 7.47
+    },
+    {
+      "rank": 7,
+      "anilistId": 2129,
+      "tmdbId": 34162,
+      "mediaType": "tv",
+      "title": "True Tears",
+      "rating": 7.46
+    },
+    {
+      "rank": 8,
+      "anilistId": 3515,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Meiou Hades Elysion-hen",
+      "rating": 7.38
+    },
+    {
+      "rank": 9,
+      "anilistId": 3225,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke Okawari",
+      "rating": 7.37
+    },
+    {
+      "rank": 10,
+      "anilistId": 3848,
+      "tmdbId": 44731,
+      "mediaType": "movie",
+      "title": "One Piece Movie 09: Episode of Chopper Plus - Fuyu ni Saku, Kiseki no Sakura",
+      "rating": 7.32
+    },
+    {
+      "rank": 11,
+      "anilistId": 3342,
+      "tmdbId": 42953,
+      "mediaType": "tv",
+      "title": "Mnemosyne: Mnemosyne no Musume-tachi",
+      "rating": 7.28
+    },
+    {
+      "rank": 12,
+      "anilistId": 5096,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 28: Nobita to Midori no Kyojin Den",
+      "rating": 7.27
+    },
+    {
+      "rank": 13,
+      "anilistId": 5290,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Keroro Gunsou Movie 3: Tenkuu Daikessen de Arimasu!",
+      "rating": 7.24
+    },
+    {
+      "rank": 14,
+      "anilistId": 3231,
+      "tmdbId": 31731,
+      "mediaType": "tv",
+      "title": "Gunslinger Girl: Il Teatrino",
+      "rating": 7.23
+    },
+    {
+      "rank": 15,
+      "anilistId": 4312,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken: Toki-den",
+      "rating": 7.2
+    },
+    {
+      "rank": 16,
+      "anilistId": 3229,
+      "tmdbId": 79044,
+      "mediaType": "tv",
+      "title": "Kimi ga Aruji de Shitsuji ga Ore de",
+      "rating": 7.15
+    },
+    {
+      "rank": 17,
+      "anilistId": 6198,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan OVA 08: Joshikousei Tantei Suzuki Sonoko no Jikenbo",
+      "rating": 7.03
+    },
+    {
+      "rank": 18,
+      "anilistId": 3298,
+      "tmdbId": 45265,
+      "mediaType": "tv",
+      "title": "Hatenkou Yuugi",
+      "rating": 6.97
+    },
+    {
+      "rank": 19,
+      "anilistId": 3299,
+      "tmdbId": 30631,
+      "mediaType": "tv",
+      "title": "H2O: Footprints in the Sand",
+      "rating": 6.96
+    },
+    {
+      "rank": 20,
+      "anilistId": 2993,
+      "tmdbId": 36983,
+      "mediaType": "tv",
+      "title": "Rosario to Vampire",
+      "rating": 6.93
+    },
+    {
+      "rank": 21,
+      "anilistId": 3501,
+      "tmdbId": 37538,
+      "mediaType": "tv",
+      "title": "Wellber no Monogatari: Sisters of Wellber Zwei",
+      "rating": 6.86
+    },
+    {
+      "rank": 22,
+      "anilistId": 4166,
+      "tmdbId": 27438,
+      "mediaType": "tv",
+      "title": "To Heart 2 AD",
+      "rating": 6.82
+    },
+    {
+      "rank": 23,
+      "anilistId": 3424,
+      "tmdbId": 43841,
+      "mediaType": "tv",
+      "title": "Porphy no Nagai Tabi",
+      "rating": 6.81
+    },
+    {
+      "rank": 24,
+      "anilistId": 3375,
+      "tmdbId": 85022,
+      "mediaType": "tv",
+      "title": "Kirepapa.",
+      "rating": 6.67
+    },
+    {
+      "rank": 25,
+      "anilistId": 3710,
+      "tmdbId": 37155,
+      "mediaType": "tv",
+      "title": "Hakaba Kitarou",
+      "rating": 6.67
+    },
+    {
+      "rank": 26,
+      "anilistId": 3366,
+      "tmdbId": 86123,
+      "mediaType": "tv",
+      "title": "Persona: Trinity Soul",
+      "rating": 6.59
+    },
+    {
+      "rank": 27,
+      "anilistId": 5725,
+      "tmdbId": 21409,
+      "mediaType": "tv",
+      "title": "Kodai Ouja Kyouryuu King: Yokuryuu Densetsu",
+      "rating": 6.51
+    },
+    {
+      "rank": 28,
+      "anilistId": 3389,
+      "tmdbId": 43141,
+      "mediaType": "tv",
+      "title": "Bus Gamer",
+      "rating": 6.34
+    },
+    {
+      "rank": 29,
+      "anilistId": 3323,
+      "tmdbId": 80219,
+      "mediaType": "tv",
+      "title": "Kite Liberator",
+      "rating": 6.33
+    },
+    {
+      "rank": 30,
+      "anilistId": 3011,
+      "tmdbId": 79764,
+      "mediaType": "tv",
+      "title": "Yotsunoha",
+      "rating": 6.23
+    },
+    {
+      "rank": 31,
+      "anilistId": 11919,
+      "tmdbId": 9477,
+      "mediaType": "tv",
+      "title": "Zoku Attacker You! Kin Medal e no Michi",
+      "rating": 6.15
+    },
+    {
+      "rank": 32,
+      "anilistId": 104436,
+      "tmdbId": 793730,
+      "mediaType": "movie",
+      "title": "Futari wa Precure: Splash☆Star Maji★Doki♥ Theater",
+      "rating": 6.11
+    },
+    {
+      "rank": 33,
+      "anilistId": 8332,
+      "tmdbId": 414413,
+      "mediaType": "movie",
+      "title": "Kudan",
+      "rating": 6.1
+    },
+    {
+      "rank": 34,
+      "anilistId": 3166,
+      "tmdbId": 79436,
+      "mediaType": "tv",
+      "title": "Ayakashi",
+      "rating": 6.05
+    },
+    {
+      "rank": 35,
+      "anilistId": 4187,
+      "tmdbId": 467972,
+      "mediaType": "movie",
+      "title": "Megumi",
+      "rating": 5.97
+    },
+    {
+      "rank": 36,
+      "anilistId": 4033,
+      "tmdbId": 63463,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Live For You!",
+      "rating": 5.85
+    },
+    {
+      "rank": 37,
+      "anilistId": 3295,
+      "tmdbId": 89323,
+      "mediaType": "tv",
+      "title": "Yatterman",
+      "rating": 5.79
+    },
+    {
+      "rank": 38,
+      "anilistId": 3759,
+      "tmdbId": 28061,
+      "mediaType": "tv",
+      "title": "School Days: Valentine Days",
+      "rating": 5.79
+    },
+    {
+      "rank": 39,
+      "anilistId": 3328,
+      "tmdbId": 28061,
+      "mediaType": "tv",
+      "title": "School Days: Magical Heart Kokoro-chan",
+      "rating": 5.6
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

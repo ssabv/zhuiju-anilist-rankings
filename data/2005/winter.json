@@ -1,0 +1,403 @@
+{
+  "year": 2005,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1379,
+      "tmdbId": 34166,
+      "mediaType": "tv",
+      "title": "Kino no Tabi: The Beautiful World - Nanika wo Suru Tame ni - Life Goes On.",
+      "rating": 7.72
+    },
+    {
+      "rank": 2,
+      "anilistId": 464,
+      "tmdbId": 44729,
+      "mediaType": "movie",
+      "title": "One Piece Movie 06: Omatsuri Danshaku to Himitsu no Shima",
+      "rating": 7.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 50,
+      "tmdbId": 912,
+      "mediaType": "tv",
+      "title": "Aa! Megami-sama! (TV)",
+      "rating": 7.46
+    },
+    {
+      "rank": 4,
+      "anilistId": 101,
+      "tmdbId": 26201,
+      "mediaType": "tv",
+      "title": "Air",
+      "rating": 7.37
+    },
+    {
+      "rank": 5,
+      "anilistId": 389,
+      "tmdbId": 69055,
+      "mediaType": "tv",
+      "title": "Karas",
+      "rating": 7.37
+    },
+    {
+      "rank": 6,
+      "anilistId": 519,
+      "tmdbId": 95919,
+      "mediaType": "tv",
+      "title": "Mahoraba: Heartful Days",
+      "rating": 7.36
+    },
+    {
+      "rank": 7,
+      "anilistId": 713,
+      "tmdbId": 26201,
+      "mediaType": "tv",
+      "title": "Air Movie",
+      "rating": 7.19
+    },
+    {
+      "rank": 8,
+      "anilistId": 960,
+      "tmdbId": 37558,
+      "mediaType": "tv",
+      "title": "Shin Chou Kyou Ryo: Condor Hero II",
+      "rating": 7.19
+    },
+    {
+      "rank": 9,
+      "anilistId": 364,
+      "tmdbId": 34147,
+      "mediaType": "tv",
+      "title": "Gallery Fake",
+      "rating": 7.16
+    },
+    {
+      "rank": 10,
+      "anilistId": 2515,
+      "tmdbId": 1221942,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 05: Target wa Kogorou!! Shounen Tanteidan Maruhi Report",
+      "rating": 7.11
+    },
+    {
+      "rank": 11,
+      "anilistId": 358,
+      "tmdbId": 98747,
+      "mediaType": "tv",
+      "title": "Iriya no Sora, UFO no Natsu",
+      "rating": 7.09
+    },
+    {
+      "rank": 12,
+      "anilistId": 815,
+      "tmdbId": 47341,
+      "mediaType": "movie",
+      "title": "Tennis no Oujisama Movie 1: Futari no Samurai - The First Game",
+      "rating": 7.08
+    },
+    {
+      "rank": 13,
+      "anilistId": 157,
+      "tmdbId": 8859,
+      "mediaType": "tv",
+      "title": "Mahou Sensei Negima!",
+      "rating": 7.04
+    },
+    {
+      "rank": 14,
+      "anilistId": 448,
+      "tmdbId": 34732,
+      "mediaType": "tv",
+      "title": "Tenjou Tenge: The Ultimate Fight",
+      "rating": 7.03
+    },
+    {
+      "rank": 15,
+      "anilistId": 342,
+      "tmdbId": 34790,
+      "mediaType": "tv",
+      "title": "Starship Operators",
+      "rating": 7.0
+    },
+    {
+      "rank": 16,
+      "anilistId": 325,
+      "tmdbId": 31729,
+      "mediaType": "tv",
+      "title": "Peach Girl",
+      "rating": 6.99
+    },
+    {
+      "rank": 17,
+      "anilistId": 2111,
+      "tmdbId": 5653,
+      "mediaType": "tv",
+      "title": "Rockman.EXE Movie: Hikari to Yami no Program",
+      "rating": 6.95
+    },
+    {
+      "rank": 18,
+      "anilistId": 814,
+      "tmdbId": 408973,
+      "mediaType": "movie",
+      "title": "Tennis no Oujisama: Atobe kara no Okurimono - Kimi ni Sasageru Tennis Prince Matsuri",
+      "rating": 6.93
+    },
+    {
+      "rank": 19,
+      "anilistId": 1929,
+      "tmdbId": 37508,
+      "mediaType": "tv",
+      "title": "Futari wa Precure: Max Heart",
+      "rating": 6.88
+    },
+    {
+      "rank": 20,
+      "anilistId": 485,
+      "tmdbId": 34064,
+      "mediaType": "tv",
+      "title": "Damekko Doubutsu",
+      "rating": 6.86
+    },
+    {
+      "rank": 21,
+      "anilistId": 1196,
+      "tmdbId": 80007,
+      "mediaType": "tv",
+      "title": "Masuda Kousuke Gekijou: Gag Manga Biyori",
+      "rating": 6.79
+    },
+    {
+      "rank": 22,
+      "anilistId": 760,
+      "tmdbId": 174815,
+      "mediaType": "movie",
+      "title": "Tenjou Tenge: The Past Chapter",
+      "rating": 6.75
+    },
+    {
+      "rank": 23,
+      "anilistId": 1532,
+      "tmdbId": 36251,
+      "mediaType": "tv",
+      "title": "Suki na Mono wa Suki Dakara Shou ga Nai!!",
+      "rating": 6.73
+    },
+    {
+      "rank": 24,
+      "anilistId": 2123,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon X-Evolution",
+      "rating": 6.73
+    },
+    {
+      "rank": 25,
+      "anilistId": 487,
+      "tmdbId": 34793,
+      "mediaType": "tv",
+      "title": "Girls Bravo: Second Season",
+      "rating": 6.72
+    },
+    {
+      "rank": 26,
+      "anilistId": 423,
+      "tmdbId": 34182,
+      "mediaType": "tv",
+      "title": "Stratos 4 Advance",
+      "rating": 6.71
+    },
+    {
+      "rank": 27,
+      "anilistId": 357,
+      "tmdbId": 42870,
+      "mediaType": "tv",
+      "title": "Bokusatsu Tenshi Dokuro-chan",
+      "rating": 6.68
+    },
+    {
+      "rank": 28,
+      "anilistId": 747,
+      "tmdbId": 285591,
+      "mediaType": "tv",
+      "title": "Haru wo Daiteita",
+      "rating": 6.62
+    },
+    {
+      "rank": 29,
+      "anilistId": 11019,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon 3D Adventure: Mew wo Sagase!",
+      "rating": 6.53
+    },
+    {
+      "rank": 30,
+      "anilistId": 145777,
+      "tmdbId": 56426,
+      "mediaType": "tv",
+      "title": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo: Ryoutsu vs. Nakimushi Idol!? Nihon 1-shuu Dai Sugoroku Game!!",
+      "rating": 6.53
+    },
+    {
+      "rank": 31,
+      "anilistId": 4099,
+      "tmdbId": 90933,
+      "mediaType": "movie",
+      "title": "Appaga Piryohae",
+      "rating": 6.37
+    },
+    {
+      "rank": 32,
+      "anilistId": 402,
+      "tmdbId": 817334,
+      "mediaType": "movie",
+      "title": "Otogi Juushi Akazukin OVA",
+      "rating": 6.34
+    },
+    {
+      "rank": 33,
+      "anilistId": 406,
+      "tmdbId": 44750,
+      "mediaType": "tv",
+      "title": "Buzzer Beater",
+      "rating": 6.3
+    },
+    {
+      "rank": 34,
+      "anilistId": 2707,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Majime ni Fumajime Kaiketsu Zorori",
+      "rating": 6.26
+    },
+    {
+      "rank": 35,
+      "anilistId": 4475,
+      "tmdbId": 85790,
+      "mediaType": "movie",
+      "title": "Toshi wo Totta Wani",
+      "rating": 6.22
+    },
+    {
+      "rank": 36,
+      "anilistId": 184,
+      "tmdbId": 34066,
+      "mediaType": "tv",
+      "title": "Xenosaga The Animation",
+      "rating": 6.18
+    },
+    {
+      "rank": 37,
+      "anilistId": 989,
+      "tmdbId": 407045,
+      "mediaType": "movie",
+      "title": "Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi",
+      "rating": 6.16
+    },
+    {
+      "rank": 38,
+      "anilistId": 928,
+      "tmdbId": 10085,
+      "mediaType": "tv",
+      "title": "Transformers Galaxy Force",
+      "rating": 6.1
+    },
+    {
+      "rank": 39,
+      "anilistId": 141,
+      "tmdbId": 24856,
+      "mediaType": "tv",
+      "title": "Jinki:Extend",
+      "rating": 6.05
+    },
+    {
+      "rank": 40,
+      "anilistId": 349,
+      "tmdbId": 25115,
+      "mediaType": "tv",
+      "title": "Magical Canan",
+      "rating": 6.04
+    },
+    {
+      "rank": 41,
+      "anilistId": 1223,
+      "tmdbId": 226798,
+      "mediaType": "movie",
+      "title": "Ame to Shoujo to Watashi no Tegami",
+      "rating": 5.65
+    },
+    {
+      "rank": 42,
+      "anilistId": 4667,
+      "tmdbId": 5594,
+      "mediaType": "tv",
+      "title": "B-Legend! Battle B-Daman Fire Spirits!",
+      "rating": 5.6
+    },
+    {
+      "rank": 43,
+      "anilistId": 3157,
+      "tmdbId": 45491,
+      "mediaType": "tv",
+      "title": "Guardian Hearts-Power UP!",
+      "rating": 5.55
+    },
+    {
+      "rank": 44,
+      "anilistId": 1933,
+      "tmdbId": 600056,
+      "mediaType": "movie",
+      "title": "Growlanser IV: Wayfarer of the Time",
+      "rating": 5.48
+    },
+    {
+      "rank": 45,
+      "anilistId": 354,
+      "tmdbId": 34827,
+      "mediaType": "tv",
+      "title": "UG☆Ultimate Girls",
+      "rating": 5.41
+    },
+    {
+      "rank": 46,
+      "anilistId": 3669,
+      "tmdbId": 58186,
+      "mediaType": "movie",
+      "title": "Duel Masters Movie 1: Yami no Shiro no Maryuuou",
+      "rating": 5.39
+    },
+    {
+      "rank": 47,
+      "anilistId": 1515,
+      "tmdbId": 410981,
+      "mediaType": "movie",
+      "title": "Sentou Yousei Shoujo Tasukete! Mave-chan",
+      "rating": 5.32
+    },
+    {
+      "rank": 48,
+      "anilistId": 2308,
+      "tmdbId": 27942,
+      "mediaType": "tv",
+      "title": "Lime-iro Ryuukitan X",
+      "rating": 5.26
+    },
+    {
+      "rank": 49,
+      "anilistId": 5889,
+      "tmdbId": 80779,
+      "mediaType": "movie",
+      "title": "Long Dao Qi Yuan",
+      "rating": 5.05
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

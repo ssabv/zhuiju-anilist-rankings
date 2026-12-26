@@ -1,0 +1,251 @@
+{
+  "year": 2000,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 263,
+      "tmdbId": 42705,
+      "mediaType": "tv",
+      "title": "Hajime no Ippo",
+      "rating": 8.67
+    },
+    {
+      "rank": 2,
+      "anilistId": 249,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha",
+      "rating": 7.65
+    },
+    {
+      "rank": 3,
+      "anilistId": 304,
+      "tmdbId": 912,
+      "mediaType": "tv",
+      "title": "Aa! Megami-sama! Movie",
+      "rating": 7.6
+    },
+    {
+      "rank": 4,
+      "anilistId": 1281,
+      "tmdbId": 35466,
+      "mediaType": "tv",
+      "title": "Gakkou no Kaidan",
+      "rating": 7.48
+    },
+    {
+      "rank": 5,
+      "anilistId": 191,
+      "tmdbId": 30992,
+      "mediaType": "tv",
+      "title": "Love Hina Christmas Special: Silent Eve",
+      "rating": 7.4
+    },
+    {
+      "rank": 6,
+      "anilistId": 180,
+      "tmdbId": 8863,
+      "mediaType": "tv",
+      "title": "Vandread",
+      "rating": 7.31
+    },
+    {
+      "rank": 7,
+      "anilistId": 3369,
+      "tmdbId": 101103,
+      "mediaType": "tv",
+      "title": "Shoubushi Densetsu Tetsuya",
+      "rating": 7.3
+    },
+    {
+      "rank": 8,
+      "anilistId": 1369,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan OVA 01: Conan vs. Kid vs. Yaiba - Houtou Soudatsu Daikessen!!",
+      "rating": 7.04
+    },
+    {
+      "rank": 9,
+      "anilistId": 243,
+      "tmdbId": 30979,
+      "mediaType": "tv",
+      "title": "Gravitation",
+      "rating": 7.02
+    },
+    {
+      "rank": 10,
+      "anilistId": 938,
+      "tmdbId": 67579,
+      "mediaType": "tv",
+      "title": "Shin Getter Robo tai Neo Getter Robo",
+      "rating": 7.02
+    },
+    {
+      "rank": 11,
+      "anilistId": 553,
+      "tmdbId": 12483,
+      "mediaType": "tv",
+      "title": "Yami no Matsuei",
+      "rating": 6.94
+    },
+    {
+      "rank": 12,
+      "anilistId": 2484,
+      "tmdbId": 34680,
+      "mediaType": "tv",
+      "title": "Gear Fighter Dendoh",
+      "rating": 6.83
+    },
+    {
+      "rank": 13,
+      "anilistId": 405,
+      "tmdbId": 19849,
+      "mediaType": "tv",
+      "title": "Blood: The Last Vampire",
+      "rating": 6.8
+    },
+    {
+      "rank": 14,
+      "anilistId": 1709,
+      "tmdbId": 36897,
+      "mediaType": "movie",
+      "title": "Pokemon: Mewtwo! Ware wa Koko ni Ari",
+      "rating": 6.77
+    },
+    {
+      "rank": 15,
+      "anilistId": 598,
+      "tmdbId": 20101,
+      "mediaType": "tv",
+      "title": "Jinzou Ningen Kikaider The Animation",
+      "rating": 6.68
+    },
+    {
+      "rank": 16,
+      "anilistId": 1593,
+      "tmdbId": 626218,
+      "mediaType": "movie",
+      "title": "Azumanga Web Daiou",
+      "rating": 6.65
+    },
+    {
+      "rank": 17,
+      "anilistId": 285,
+      "tmdbId": 32535,
+      "mediaType": "tv",
+      "title": "Argento Soma",
+      "rating": 6.64
+    },
+    {
+      "rank": 18,
+      "anilistId": 4941,
+      "tmdbId": 454882,
+      "mediaType": "movie",
+      "title": "Tezuka Osamu ga Kieta?! 20-seiki Saigo no Kaijiken",
+      "rating": 6.48
+    },
+    {
+      "rank": 19,
+      "anilistId": 3935,
+      "tmdbId": 9705,
+      "mediaType": "tv",
+      "title": "Karakuri Kiden: Hiwou Senki",
+      "rating": 6.46
+    },
+    {
+      "rank": 20,
+      "anilistId": 1495,
+      "tmdbId": 45266,
+      "mediaType": "tv",
+      "title": "Maetel Legend",
+      "rating": 6.44
+    },
+    {
+      "rank": 21,
+      "anilistId": 10055,
+      "tmdbId": 30083,
+      "mediaType": "tv",
+      "title": "Black Jack: Obaa-chan",
+      "rating": 6.36
+    },
+    {
+      "rank": 22,
+      "anilistId": 10917,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu no Fuyuyasumi (2001)",
+      "rating": 6.3
+    },
+    {
+      "rank": 23,
+      "anilistId": 1508,
+      "tmdbId": 127193,
+      "mediaType": "tv",
+      "title": "Sci-Fi Harry",
+      "rating": 6.25
+    },
+    {
+      "rank": 24,
+      "anilistId": 1975,
+      "tmdbId": 26965,
+      "mediaType": "tv",
+      "title": "Mutekiou Tri-Zenon",
+      "rating": 5.81
+    },
+    {
+      "rank": 25,
+      "anilistId": 5157,
+      "tmdbId": 35508,
+      "mediaType": "tv",
+      "title": "Alexander Senki Movie",
+      "rating": 5.76
+    },
+    {
+      "rank": 26,
+      "anilistId": 5314,
+      "tmdbId": 19260,
+      "mediaType": "tv",
+      "title": "Rokumon Tengai Mon Colle Knights Movie: Densetsu no Fire Dragon",
+      "rating": 5.28
+    },
+    {
+      "rank": 27,
+      "anilistId": 5624,
+      "tmdbId": 1102104,
+      "mediaType": "movie",
+      "title": "Biohazard 4D-Executer",
+      "rating": 5.25
+    },
+    {
+      "rank": 28,
+      "anilistId": 2538,
+      "tmdbId": 120546,
+      "mediaType": "tv",
+      "title": "With You: Mitsumeteitai",
+      "rating": 5.09
+    },
+    {
+      "rank": 29,
+      "anilistId": 2262,
+      "tmdbId": 34772,
+      "mediaType": "movie",
+      "title": "Sin: The Movie",
+      "rating": 4.85
+    },
+    {
+      "rank": 30,
+      "anilistId": 1529,
+      "tmdbId": 46683,
+      "mediaType": "tv",
+      "title": "De:vadasy",
+      "rating": 4.72
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

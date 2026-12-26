@@ -1,0 +1,171 @@
+{
+  "year": 1990,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1251,
+      "tmdbId": 24710,
+      "mediaType": "tv",
+      "title": "Fushigi no Umi no Nadia",
+      "rating": 7.47
+    },
+    {
+      "rank": 2,
+      "anilistId": 207,
+      "tmdbId": 42713,
+      "mediaType": "tv",
+      "title": "Lodoss-tou Senki",
+      "rating": 7.35
+    },
+    {
+      "rank": 3,
+      "anilistId": 2150,
+      "tmdbId": 67575,
+      "mediaType": "tv",
+      "title": "Tanoshii Muumin Ikka",
+      "rating": 7.28
+    },
+    {
+      "rank": 4,
+      "anilistId": 1352,
+      "tmdbId": 64210,
+      "mediaType": "tv",
+      "title": "Cyber City Oedo 808",
+      "rating": 7.09
+    },
+    {
+      "rank": 5,
+      "anilistId": 3868,
+      "tmdbId": 32676,
+      "mediaType": "tv",
+      "title": "Versailles no Bara: Seimei Aru Kagiri Aishite",
+      "rating": 6.89
+    },
+    {
+      "rank": 6,
+      "anilistId": 2084,
+      "tmdbId": 26110,
+      "mediaType": "tv",
+      "title": "NG Knight Ramune & 40",
+      "rating": 6.6
+    },
+    {
+      "rank": 7,
+      "anilistId": 2040,
+      "tmdbId": 20208,
+      "mediaType": "tv",
+      "title": "Mahou no Angel Sweet Mint",
+      "rating": 6.49
+    },
+    {
+      "rank": 8,
+      "anilistId": 1346,
+      "tmdbId": 67818,
+      "mediaType": "tv",
+      "title": "AD Police",
+      "rating": 6.4
+    },
+    {
+      "rank": 9,
+      "anilistId": 5936,
+      "tmdbId": 132376,
+      "mediaType": "movie",
+      "title": "Hashire! Shiroi Ookami",
+      "rating": 6.31
+    },
+    {
+      "rank": 10,
+      "anilistId": 4807,
+      "tmdbId": 19612,
+      "mediaType": "tv",
+      "title": "Mashin Eiyuuden Wataru 2",
+      "rating": 6.28
+    },
+    {
+      "rank": 11,
+      "anilistId": 3866,
+      "tmdbId": 452949,
+      "mediaType": "movie",
+      "title": "Kuro ga Ita Natsu",
+      "rating": 6.2
+    },
+    {
+      "rank": 12,
+      "anilistId": 9646,
+      "tmdbId": 80197,
+      "mediaType": "tv",
+      "title": "Goddamn",
+      "rating": 6.03
+    },
+    {
+      "rank": 13,
+      "anilistId": 2069,
+      "tmdbId": 411217,
+      "mediaType": "movie",
+      "title": "Onna Senshi Efe & Jira: Gude no Monshou",
+      "rating": 5.67
+    },
+    {
+      "rank": 14,
+      "anilistId": 10964,
+      "tmdbId": 588106,
+      "mediaType": "movie",
+      "title": "Heavy",
+      "rating": 5.6
+    },
+    {
+      "rank": 15,
+      "anilistId": 16458,
+      "tmdbId": 43951,
+      "mediaType": "tv",
+      "title": "Perrine Monogatari Movie",
+      "rating": 5.51
+    },
+    {
+      "rank": 16,
+      "anilistId": 1939,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "SD Gundam Gaiden",
+      "rating": 5.44
+    },
+    {
+      "rank": 17,
+      "anilistId": 3596,
+      "tmdbId": 221180,
+      "mediaType": "movie",
+      "title": "Lightning Trap: Leina & Laika",
+      "rating": 5.42
+    },
+    {
+      "rank": 18,
+      "anilistId": 2712,
+      "tmdbId": 762694,
+      "mediaType": "movie",
+      "title": "Shiratori Reiko de Gozaimasu!",
+      "rating": 5.29
+    },
+    {
+      "rank": 19,
+      "anilistId": 16954,
+      "tmdbId": 789395,
+      "mediaType": "movie",
+      "title": "Milky Passion: Dougenzaka - Ai no Shiro",
+      "rating": 5.28
+    },
+    {
+      "rank": 20,
+      "anilistId": 2219,
+      "tmdbId": 383331,
+      "mediaType": "movie",
+      "title": "Ryokunohara Labyrinth: Sparkling Phantom",
+      "rating": 4.75
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

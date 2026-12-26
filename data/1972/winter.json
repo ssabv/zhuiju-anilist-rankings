@@ -1,0 +1,67 @@
+{
+  "year": 1972,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2611,
+      "tmdbId": 21036,
+      "mediaType": "movie",
+      "title": "Panda! Go Panda!",
+      "rating": 6.56
+    },
+    {
+      "rank": 2,
+      "anilistId": 5006,
+      "tmdbId": 194395,
+      "mediaType": "movie",
+      "title": "Nagagutsu Sanjuushi",
+      "rating": 6.1
+    },
+    {
+      "rank": 3,
+      "anilistId": 8235,
+      "tmdbId": 153494,
+      "mediaType": "tv",
+      "title": "Muumin (1972)",
+      "rating": 6.08
+    },
+    {
+      "rank": 4,
+      "anilistId": 7171,
+      "tmdbId": 106569,
+      "mediaType": "movie",
+      "title": "Oni",
+      "rating": 5.86
+    },
+    {
+      "rank": 5,
+      "anilistId": 2574,
+      "tmdbId": 11520,
+      "mediaType": "tv",
+      "title": "Kashi no Ki Mokku",
+      "rating": 5.5
+    },
+    {
+      "rank": 6,
+      "anilistId": 4332,
+      "tmdbId": 89455,
+      "mediaType": "tv",
+      "title": "Seigi wo Aisuru Mono Gekkou Kamen",
+      "rating": 5.25
+    },
+    {
+      "rank": 7,
+      "anilistId": 7025,
+      "tmdbId": 97576,
+      "mediaType": "movie",
+      "title": "Kiseichuu no Ichiya",
+      "rating": 4.86
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

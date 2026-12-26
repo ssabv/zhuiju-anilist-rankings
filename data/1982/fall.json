@@ -1,0 +1,91 @@
+{
+  "year": 1982,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1088,
+      "tmdbId": 21734,
+      "mediaType": "tv",
+      "title": "Macross",
+      "rating": 7.82
+    },
+    {
+      "rank": 2,
+      "anilistId": 2451,
+      "tmdbId": 8880,
+      "mediaType": "tv",
+      "title": "Space Cobra",
+      "rating": 7.57
+    },
+    {
+      "rank": 3,
+      "anilistId": 2203,
+      "tmdbId": 37392,
+      "mediaType": "tv",
+      "title": "Waga Seishun no Arcadia: Mugen Kidou SSX",
+      "rating": 7.19
+    },
+    {
+      "rank": 4,
+      "anilistId": 3125,
+      "tmdbId": 34797,
+      "mediaType": "tv",
+      "title": "Tokimeki Tonight",
+      "rating": 7.08
+    },
+    {
+      "rank": 5,
+      "anilistId": 11307,
+      "tmdbId": 4727,
+      "mediaType": "tv",
+      "title": "Ginga Patrol PJ",
+      "rating": 6.55
+    },
+    {
+      "rank": 6,
+      "anilistId": 8373,
+      "tmdbId": 10620,
+      "mediaType": "tv",
+      "title": "Shin Mitsubachi Maya no Bouken",
+      "rating": 6.27
+    },
+    {
+      "rank": 7,
+      "anilistId": 8584,
+      "tmdbId": 71494,
+      "mediaType": "movie",
+      "title": "Future War 198X-nen",
+      "rating": 6.12
+    },
+    {
+      "rank": 8,
+      "anilistId": 7956,
+      "tmdbId": 45072,
+      "mediaType": "tv",
+      "title": "Cybot Robocchi",
+      "rating": 5.84
+    },
+    {
+      "rank": 9,
+      "anilistId": 9385,
+      "tmdbId": 22310,
+      "mediaType": "tv",
+      "title": "Rokushin Gattai GodMars (1982)",
+      "rating": 5.79
+    },
+    {
+      "rank": 10,
+      "anilistId": 7876,
+      "tmdbId": 66081,
+      "mediaType": "tv",
+      "title": "Oz no Mahoutsukai",
+      "rating": 5.61
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

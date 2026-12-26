@@ -1,0 +1,387 @@
+{
+  "year": 2011,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 9756,
+      "tmdbId": 39218,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Madoka★Magica",
+      "rating": 8.36
+    },
+    {
+      "rank": 2,
+      "anilistId": 9656,
+      "tmdbId": 68854,
+      "mediaType": "tv",
+      "title": "Kimi ni Todoke 2nd Season",
+      "rating": 8.1
+    },
+    {
+      "rank": 3,
+      "anilistId": 8425,
+      "tmdbId": 38560,
+      "mediaType": "tv",
+      "title": "Gosick",
+      "rating": 7.99
+    },
+    {
+      "rank": 4,
+      "anilistId": 10534,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 31: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi",
+      "rating": 7.93
+    },
+    {
+      "rank": 5,
+      "anilistId": 7222,
+      "tmdbId": 5857,
+      "mediaType": "tv",
+      "title": "Macross F Movie 2: Sayonara no Tsubasa",
+      "rating": 7.87
+    },
+    {
+      "rank": 6,
+      "anilistId": 8063,
+      "tmdbId": 42554,
+      "mediaType": "tv",
+      "title": "Sekaiichi Hatsukoi OVA",
+      "rating": 7.84
+    },
+    {
+      "rank": 7,
+      "anilistId": 9513,
+      "tmdbId": 38603,
+      "mediaType": "tv",
+      "title": "Beelzebub",
+      "rating": 7.69
+    },
+    {
+      "rank": 8,
+      "anilistId": 9510,
+      "tmdbId": 35532,
+      "mediaType": "tv",
+      "title": "Mitsudomoe Zouryouchuu!",
+      "rating": 7.65
+    },
+    {
+      "rank": 9,
+      "anilistId": 9471,
+      "tmdbId": 56343,
+      "mediaType": "tv",
+      "title": "Baka to Test to Shoukanjuu: Matsuri",
+      "rating": 7.54
+    },
+    {
+      "rank": 10,
+      "anilistId": 8426,
+      "tmdbId": 43926,
+      "mediaType": "tv",
+      "title": "Hourou Musuko",
+      "rating": 7.53
+    },
+    {
+      "rank": 11,
+      "anilistId": 108339,
+      "tmdbId": 30083,
+      "mediaType": "tv",
+      "title": "Black Jack Final",
+      "rating": 7.53
+    },
+    {
+      "rank": 12,
+      "anilistId": 9088,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Saiyuuki Gaiden",
+      "rating": 7.47
+    },
+    {
+      "rank": 13,
+      "anilistId": 9611,
+      "tmdbId": 912,
+      "mediaType": "tv",
+      "title": "Aa! Megami-sama! (2011)",
+      "rating": 7.42
+    },
+    {
+      "rank": 14,
+      "anilistId": 9834,
+      "tmdbId": 38559,
+      "mediaType": "tv",
+      "title": "Level E",
+      "rating": 7.37
+    },
+    {
+      "rank": 15,
+      "anilistId": 8841,
+      "tmdbId": 38420,
+      "mediaType": "tv",
+      "title": "Kore wa Zombie desu ka?",
+      "rating": 7.34
+    },
+    {
+      "rank": 16,
+      "anilistId": 8857,
+      "tmdbId": 44684,
+      "mediaType": "tv",
+      "title": "Nichijou: Nichijou no 0-wa",
+      "rating": 7.3
+    },
+    {
+      "rank": 17,
+      "anilistId": 9979,
+      "tmdbId": 43055,
+      "mediaType": "tv",
+      "title": "Precure All Stars Movie DX3: Mirai ni Todoke! Sekai wo Tsunagu☆Nijiiro no Hana",
+      "rating": 7.28
+    },
+    {
+      "rank": 18,
+      "anilistId": 9332,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//Quantum",
+      "rating": 7.26
+    },
+    {
+      "rank": 19,
+      "anilistId": 9893,
+      "tmdbId": 43055,
+      "mediaType": "tv",
+      "title": "Suite Precure♪",
+      "rating": 7.24
+    },
+    {
+      "rank": 20,
+      "anilistId": 10075,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto x UT",
+      "rating": 7.17
+    },
+    {
+      "rank": 21,
+      "anilistId": 9314,
+      "tmdbId": 38270,
+      "mediaType": "tv",
+      "title": "Fractale",
+      "rating": 7.04
+    },
+    {
+      "rank": 22,
+      "anilistId": 9331,
+      "tmdbId": 38671,
+      "mediaType": "tv",
+      "title": "Yumekui Merry",
+      "rating": 6.95
+    },
+    {
+      "rank": 23,
+      "anilistId": 8986,
+      "tmdbId": 32871,
+      "mediaType": "tv",
+      "title": "Supernatural The Animation",
+      "rating": 6.94
+    },
+    {
+      "rank": 24,
+      "anilistId": 8250,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Koei Futatabi",
+      "rating": 6.93
+    },
+    {
+      "rank": 25,
+      "anilistId": 9999,
+      "tmdbId": 79082,
+      "mediaType": "movie",
+      "title": "One Piece 3D: Mugiwara Chase",
+      "rating": 6.88
+    },
+    {
+      "rank": 26,
+      "anilistId": 9367,
+      "tmdbId": 38441,
+      "mediaType": "tv",
+      "title": "Freezing",
+      "rating": 6.87
+    },
+    {
+      "rank": 27,
+      "anilistId": 9347,
+      "tmdbId": 36873,
+      "mediaType": "tv",
+      "title": "Fortune Arterial: Akai Yakusoku - Tadoritsuita Basho",
+      "rating": 6.82
+    },
+    {
+      "rank": 28,
+      "anilistId": 9041,
+      "tmdbId": 46025,
+      "mediaType": "tv",
+      "title": "IS: Infinite Stratos",
+      "rating": 6.8
+    },
+    {
+      "rank": 29,
+      "anilistId": 9330,
+      "tmdbId": 38811,
+      "mediaType": "tv",
+      "title": "Dragon Crisis!",
+      "rating": 6.75
+    },
+    {
+      "rank": 30,
+      "anilistId": 10074,
+      "tmdbId": 38251,
+      "mediaType": "tv",
+      "title": "Toriko 3D: Kaimaku Gourmet Adventure!!",
+      "rating": 6.73
+    },
+    {
+      "rank": 31,
+      "anilistId": 9539,
+      "tmdbId": 35442,
+      "mediaType": "tv",
+      "title": "Cardfight!! Vanguard",
+      "rating": 6.66
+    },
+    {
+      "rank": 32,
+      "anilistId": 10013,
+      "tmdbId": 44577,
+      "mediaType": "tv",
+      "title": "Shouwa Monogatari (Movie)",
+      "rating": 6.57
+    },
+    {
+      "rank": 33,
+      "anilistId": 9774,
+      "tmdbId": 44680,
+      "mediaType": "tv",
+      "title": "Morita-san wa Mukuchi",
+      "rating": 6.53
+    },
+    {
+      "rank": 34,
+      "anilistId": 10114,
+      "tmdbId": 34860,
+      "mediaType": "tv",
+      "title": "Nintama Rantarou Movie: Ninjutsu Gakuen Zenin Shutsudou! no Dan",
+      "rating": 6.47
+    },
+    {
+      "rank": 35,
+      "anilistId": 10076,
+      "tmdbId": 36025,
+      "mediaType": "tv",
+      "title": "Kämpfer für die Liebe",
+      "rating": 6.46
+    },
+    {
+      "rank": 36,
+      "anilistId": 9587,
+      "tmdbId": 46170,
+      "mediaType": "tv",
+      "title": "Oniichan no Koto nanka Zenzen Suki ja Nai n da kara ne!!",
+      "rating": 6.2
+    },
+    {
+      "rank": 37,
+      "anilistId": 9911,
+      "tmdbId": 86762,
+      "mediaType": "tv",
+      "title": "Houkago no Pleiades",
+      "rating": 6.19
+    },
+    {
+      "rank": 38,
+      "anilistId": 9924,
+      "tmdbId": 93845,
+      "mediaType": "tv",
+      "title": "Shukufuku no Campanella: La Campanella Della Benedizione",
+      "rating": 6.15
+    },
+    {
+      "rank": 39,
+      "anilistId": 9782,
+      "tmdbId": 111608,
+      "mediaType": "movie",
+      "title": "Norageki!",
+      "rating": 6.04
+    },
+    {
+      "rank": 40,
+      "anilistId": 9598,
+      "tmdbId": 56106,
+      "mediaType": "tv",
+      "title": "Haiyoru! Nyaruani: Remember My Love(craft-sensei)",
+      "rating": 6.03
+    },
+    {
+      "rank": 41,
+      "anilistId": 6918,
+      "tmdbId": 38247,
+      "mediaType": "tv",
+      "title": "Wolverine",
+      "rating": 5.96
+    },
+    {
+      "rank": 42,
+      "anilistId": 10405,
+      "tmdbId": 199833,
+      "mediaType": "movie",
+      "title": "Xi Avant",
+      "rating": 5.96
+    },
+    {
+      "rank": 43,
+      "anilistId": 9940,
+      "tmdbId": 61695,
+      "mediaType": "movie",
+      "title": "Mai no Mahou to Katei no Hi",
+      "rating": 5.82
+    },
+    {
+      "rank": 44,
+      "anilistId": 9393,
+      "tmdbId": 115930,
+      "mediaType": "tv",
+      "title": "T.P. Sakura: Time Paladin Sakura",
+      "rating": 5.67
+    },
+    {
+      "rank": 45,
+      "anilistId": 8241,
+      "tmdbId": 38532,
+      "mediaType": "tv",
+      "title": "Rio: Rainbow Gate!",
+      "rating": 5.64
+    },
+    {
+      "rank": 46,
+      "anilistId": 10177,
+      "tmdbId": 130728,
+      "mediaType": "tv",
+      "title": "DD Hokuto no Ken",
+      "rating": 5.49
+    },
+    {
+      "rank": 47,
+      "anilistId": 18489,
+      "tmdbId": 52031,
+      "mediaType": "movie",
+      "title": "Xi Yangyang Yu Hui Tailang: Tu Nian Ding Gua Gua",
+      "rating": 5.06
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

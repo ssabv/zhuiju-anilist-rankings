@@ -1,0 +1,35 @@
+{
+  "year": 1977,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 19959,
+      "tmdbId": 65136,
+      "mediaType": "tv",
+      "title": "Barbapapa (1977)",
+      "rating": 5.9
+    },
+    {
+      "rank": 2,
+      "anilistId": 1986,
+      "tmdbId": 9619,
+      "mediaType": "tv",
+      "title": "Wakusei Robo Danguard Ace",
+      "rating": 5.72
+    },
+    {
+      "rank": 3,
+      "anilistId": 3294,
+      "tmdbId": 20184,
+      "mediaType": "tv",
+      "title": "Gasshin Sentai Mechander Robo",
+      "rating": 5.23
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

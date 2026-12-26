@@ -1,0 +1,635 @@
+{
+  "year": 2021,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 114129,
+      "tmdbId": 732203,
+      "mediaType": "movie",
+      "title": "Gintama: The Final",
+      "rating": 8.67
+    },
+    {
+      "rank": 2,
+      "anilistId": 110277,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin: The Final Season",
+      "rating": 8.66
+    },
+    {
+      "rank": 3,
+      "anilistId": 108511,
+      "tmdbId": 82684,
+      "mediaType": "tv",
+      "title": "Tensei shitara Slime Datta Ken 2nd Season",
+      "rating": 8.39
+    },
+    {
+      "rank": 4,
+      "anilistId": 104459,
+      "tmdbId": 76075,
+      "mediaType": "tv",
+      "title": "Yuru Camp△ Season 2",
+      "rating": 8.38
+    },
+    {
+      "rank": 5,
+      "anilistId": 119661,
+      "tmdbId": 65942,
+      "mediaType": "tv",
+      "title": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2",
+      "rating": 8.35
+    },
+    {
+      "rank": 6,
+      "anilistId": 3786,
+      "tmdbId": 890,
+      "mediaType": "tv",
+      "title": "Shin Evangelion Movie:||",
+      "rating": 8.33
+    },
+    {
+      "rank": 7,
+      "anilistId": 108465,
+      "tmdbId": 94664,
+      "mediaType": "tv",
+      "title": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+      "rating": 8.33
+    },
+    {
+      "rank": 8,
+      "anilistId": 109403,
+      "tmdbId": 66875,
+      "mediaType": "tv",
+      "title": "Non Non Biyori Nonstop",
+      "rating": 8.26
+    },
+    {
+      "rank": 9,
+      "anilistId": 124080,
+      "tmdbId": 110070,
+      "mediaType": "tv",
+      "title": "Horimiya",
+      "rating": 8.23
+    },
+    {
+      "rank": 10,
+      "anilistId": 127595,
+      "tmdbId": 79141,
+      "mediaType": "tv",
+      "title": "Wu Liuqi: Xuanwu Guo Pian",
+      "rating": 8.23
+    },
+    {
+      "rank": 11,
+      "anilistId": 126819,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama: The Semi-Final",
+      "rating": 8.2
+    },
+    {
+      "rank": 12,
+      "anilistId": 113936,
+      "tmdbId": 86031,
+      "mediaType": "tv",
+      "title": "Dr. Stone: Stone Wars",
+      "rating": 8.19
+    },
+    {
+      "rank": 13,
+      "anilistId": 122639,
+      "tmdbId": 79481,
+      "mediaType": "tv",
+      "title": "Doupo Cangqiong 4th Season",
+      "rating": 8.13
+    },
+    {
+      "rank": 14,
+      "anilistId": 109261,
+      "tmdbId": 84669,
+      "mediaType": "tv",
+      "title": "5-toubun no Hanayome ∬",
+      "rating": 8.08
+    },
+    {
+      "rank": 15,
+      "anilistId": 124132,
+      "tmdbId": 773621,
+      "mediaType": "movie",
+      "title": "Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha",
+      "rating": 8.05
+    },
+    {
+      "rank": 16,
+      "anilistId": 124223,
+      "tmdbId": 77694,
+      "mediaType": "tv",
+      "title": "Uma Musume: Pretty Derby Season 2",
+      "rating": 8.03
+    },
+    {
+      "rank": 17,
+      "anilistId": 114087,
+      "tmdbId": 61628,
+      "mediaType": "tv",
+      "title": "World Trigger 2nd Season",
+      "rating": 7.95
+    },
+    {
+      "rank": 18,
+      "anilistId": 124153,
+      "tmdbId": 110309,
+      "mediaType": "tv",
+      "title": "SK∞",
+      "rating": 7.91
+    },
+    {
+      "rank": 19,
+      "anilistId": 114194,
+      "tmdbId": 90937,
+      "mediaType": "tv",
+      "title": "Beastars 2nd Season",
+      "rating": 7.84
+    },
+    {
+      "rank": 20,
+      "anilistId": 120213,
+      "tmdbId": 118354,
+      "mediaType": "tv",
+      "title": "Shanhe Jian Xin",
+      "rating": 7.84
+    },
+    {
+      "rank": 21,
+      "anilistId": 117556,
+      "tmdbId": 726550,
+      "mediaType": "movie",
+      "title": "Aria the Crepuscolo",
+      "rating": 7.71
+    },
+    {
+      "rank": 22,
+      "anilistId": 113692,
+      "tmdbId": 653858,
+      "mediaType": "movie",
+      "title": "Seitokai Yakuindomo Movie 2",
+      "rating": 7.69
+    },
+    {
+      "rank": 23,
+      "anilistId": 127690,
+      "tmdbId": 117166,
+      "mediaType": "tv",
+      "title": "Pui Pui Molcar",
+      "rating": 7.67
+    },
+    {
+      "rank": 24,
+      "anilistId": 103632,
+      "tmdbId": 99618,
+      "mediaType": "tv",
+      "title": "Kumo desu ga, Nani ka?",
+      "rating": 7.6
+    },
+    {
+      "rank": 25,
+      "anilistId": 120150,
+      "tmdbId": 110837,
+      "mediaType": "tv",
+      "title": "Bungou Stray Dogs Wan!",
+      "rating": 7.59
+    },
+    {
+      "rank": 26,
+      "anilistId": 117533,
+      "tmdbId": 101873,
+      "mediaType": "tv",
+      "title": "Hataraku Saibou Black",
+      "rating": 7.55
+    },
+    {
+      "rank": 27,
+      "anilistId": 129462,
+      "tmdbId": 1086423,
+      "mediaType": "movie",
+      "title": "Heikousen",
+      "rating": 7.54
+    },
+    {
+      "rank": 28,
+      "anilistId": 124845,
+      "tmdbId": 111255,
+      "mediaType": "tv",
+      "title": "Wonder Egg Priority",
+      "rating": 7.49
+    },
+    {
+      "rank": 29,
+      "anilistId": 108631,
+      "tmdbId": 80671,
+      "mediaType": "tv",
+      "title": "Hataraku Saibou!!",
+      "rating": 7.46
+    },
+    {
+      "rank": 30,
+      "anilistId": 121026,
+      "tmdbId": 790092,
+      "mediaType": "movie",
+      "title": "Healin' Good♡Precure Movie: Yume no Machi de Kyun! Tto GoGo! Daihenshin!!",
+      "rating": 7.44
+    },
+    {
+      "rank": 31,
+      "anilistId": 126905,
+      "tmdbId": 119787,
+      "mediaType": "tv",
+      "title": "Tropical-Rouge! Precure",
+      "rating": 7.42
+    },
+    {
+      "rank": 32,
+      "anilistId": 114085,
+      "tmdbId": 100022,
+      "mediaType": "tv",
+      "title": "Kemono Jihen",
+      "rating": 7.41
+    },
+    {
+      "rank": 33,
+      "anilistId": 131770,
+      "tmdbId": 801293,
+      "mediaType": "movie",
+      "title": "Meitantei Conan: Hiiro no Fuzai Shoumei",
+      "rating": 7.36
+    },
+    {
+      "rank": 34,
+      "anilistId": 113814,
+      "tmdbId": 100935,
+      "mediaType": "tv",
+      "title": "Idoly Pride",
+      "rating": 7.34
+    },
+    {
+      "rank": 35,
+      "anilistId": 113595,
+      "tmdbId": 67078,
+      "mediaType": "tv",
+      "title": "Planetarian: Snow Globe",
+      "rating": 7.31
+    },
+    {
+      "rank": 36,
+      "anilistId": 113476,
+      "tmdbId": 110651,
+      "mediaType": "tv",
+      "title": "Show by Rock!! Stars!!",
+      "rating": 7.22
+    },
+    {
+      "rank": 37,
+      "anilistId": 114862,
+      "tmdbId": 60846,
+      "mediaType": "tv",
+      "title": "Log Horizon: Entaku Houkai",
+      "rating": 7.19
+    },
+    {
+      "rank": 38,
+      "anilistId": 132634,
+      "tmdbId": 827669,
+      "mediaType": "movie",
+      "title": "Initial D Battle Stage 3",
+      "rating": 7.17
+    },
+    {
+      "rank": 39,
+      "anilistId": 112443,
+      "tmdbId": 99083,
+      "mediaType": "tv",
+      "title": "Jaku-Chara Tomozaki-kun",
+      "rating": 7.16
+    },
+    {
+      "rank": 40,
+      "anilistId": 123779,
+      "tmdbId": 108952,
+      "mediaType": "tv",
+      "title": "Kai Byoui Ramune",
+      "rating": 7.09
+    },
+    {
+      "rank": 41,
+      "anilistId": 117696,
+      "tmdbId": 105044,
+      "mediaType": "tv",
+      "title": "Tenchi Souzou Design-bu",
+      "rating": 7.05
+    },
+    {
+      "rank": 42,
+      "anilistId": 117067,
+      "tmdbId": 101242,
+      "mediaType": "tv",
+      "title": "Maiko-san Chi no Makanai-san",
+      "rating": 7.01
+    },
+    {
+      "rank": 43,
+      "anilistId": 116752,
+      "tmdbId": 62104,
+      "mediaType": "tv",
+      "title": "Nanatsu no Taizai: Funnu no Shinpan",
+      "rating": 6.99
+    },
+    {
+      "rank": 44,
+      "anilistId": 128563,
+      "tmdbId": 120165,
+      "mediaType": "tv",
+      "title": "D4DJ Petit Mix",
+      "rating": 6.96
+    },
+    {
+      "rank": 45,
+      "anilistId": 114473,
+      "tmdbId": 109805,
+      "mediaType": "tv",
+      "title": "Azur Lane: Bisoku Zenshin!",
+      "rating": 6.93
+    },
+    {
+      "rank": 46,
+      "anilistId": 123476,
+      "tmdbId": 67249,
+      "mediaType": "tv",
+      "title": "Shin Tennis no Oujisama: Hyoutei vs. Rikkai - Game of Future",
+      "rating": 6.87
+    },
+    {
+      "rank": 47,
+      "anilistId": 125428,
+      "tmdbId": 112163,
+      "mediaType": "tv",
+      "title": "Tenkuu Shinpan",
+      "rating": 6.82
+    },
+    {
+      "rank": 48,
+      "anilistId": 114304,
+      "tmdbId": 96196,
+      "mediaType": "tv",
+      "title": "Shin Chuuka Ichiban! 2nd Season",
+      "rating": 6.77
+    },
+    {
+      "rank": 49,
+      "anilistId": 116287,
+      "tmdbId": 100077,
+      "mediaType": "tv",
+      "title": "Urasekai Picnic",
+      "rating": 6.77
+    },
+    {
+      "rank": 50,
+      "anilistId": 129832,
+      "tmdbId": 118651,
+      "mediaType": "tv",
+      "title": "Zhen Dao Ge",
+      "rating": 6.75
+    },
+    {
+      "rank": 51,
+      "anilistId": 129627,
+      "tmdbId": 85937,
+      "mediaType": "tv",
+      "title": "Chuukou Ikkan!! Kimetsu Gakuen Monogatari: Valentine-hen",
+      "rating": 6.68
+    },
+    {
+      "rank": 52,
+      "anilistId": 127536,
+      "tmdbId": 112501,
+      "mediaType": "tv",
+      "title": "Youjo Shachou",
+      "rating": 6.66
+    },
+    {
+      "rank": 53,
+      "anilistId": 131045,
+      "tmdbId": 119787,
+      "mediaType": "tv",
+      "title": "Tropical-Rouge! Precure Petit Tobikome! Collaboration ♡ Dance Party!",
+      "rating": 6.61
+    },
+    {
+      "rank": 54,
+      "anilistId": 112649,
+      "tmdbId": 100825,
+      "mediaType": "tv",
+      "title": "Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari",
+      "rating": 6.6
+    },
+    {
+      "rank": 55,
+      "anilistId": 130323,
+      "tmdbId": 75787,
+      "mediaType": "tv",
+      "title": "Huyao Xiao Hongniang 10: Liang Shenghua Pian",
+      "rating": 6.57
+    },
+    {
+      "rank": 56,
+      "anilistId": 109010,
+      "tmdbId": 112667,
+      "mediaType": "tv",
+      "title": "I★Chu: Halfway Through the Idol",
+      "rating": 6.54
+    },
+    {
+      "rank": 57,
+      "anilistId": 118375,
+      "tmdbId": 103157,
+      "mediaType": "tv",
+      "title": "Ore dake Haireru Kakushi Dungeon",
+      "rating": 6.52
+    },
+    {
+      "rank": 58,
+      "anilistId": 124394,
+      "tmdbId": 87473,
+      "mediaType": "tv",
+      "title": "Yatogame-chan Kansatsu Nikki Sansatsume",
+      "rating": 6.49
+    },
+    {
+      "rank": 59,
+      "anilistId": 121681,
+      "tmdbId": 212354,
+      "mediaType": "tv",
+      "title": "World Witches Hasshin Shimasu!",
+      "rating": 6.48
+    },
+    {
+      "rank": 60,
+      "anilistId": 114307,
+      "tmdbId": 96942,
+      "mediaType": "tv",
+      "title": "Back Arrow",
+      "rating": 6.42
+    },
+    {
+      "rank": 61,
+      "anilistId": 113585,
+      "tmdbId": 96042,
+      "mediaType": "tv",
+      "title": "Skate-Leading☆Stars",
+      "rating": 6.4
+    },
+    {
+      "rank": 62,
+      "anilistId": 102498,
+      "tmdbId": 77529,
+      "mediaType": "tv",
+      "title": "B: The Beginning Succession",
+      "rating": 6.38
+    },
+    {
+      "rank": 63,
+      "anilistId": 113231,
+      "tmdbId": 105004,
+      "mediaType": "tv",
+      "title": "2.43: Seiin Koukou Danshi Volley-bu",
+      "rating": 6.38
+    },
+    {
+      "rank": 64,
+      "anilistId": 117085,
+      "tmdbId": 91764,
+      "mediaType": "tv",
+      "title": "Majutsushi Orphen Hagure Tabi: Kimluck-hen",
+      "rating": 6.35
+    },
+    {
+      "rank": 65,
+      "anilistId": 128872,
+      "tmdbId": 107315,
+      "mediaType": "tv",
+      "title": "Aikatsu Planet!",
+      "rating": 6.34
+    },
+    {
+      "rank": 66,
+      "anilistId": 114301,
+      "tmdbId": 104852,
+      "mediaType": "tv",
+      "title": "Hortensia Saga",
+      "rating": 6.07
+    },
+    {
+      "rank": 67,
+      "anilistId": 126678,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 8",
+      "rating": 5.97
+    },
+    {
+      "rank": 68,
+      "anilistId": 116944,
+      "tmdbId": 110371,
+      "mediaType": "tv",
+      "title": "WIXOSS Diva(A)Live",
+      "rating": 5.96
+    },
+    {
+      "rank": 69,
+      "anilistId": 124131,
+      "tmdbId": 110207,
+      "mediaType": "tv",
+      "title": "Gekidol: Actidol Project",
+      "rating": 5.94
+    },
+    {
+      "rank": 70,
+      "anilistId": 108725,
+      "tmdbId": 83097,
+      "mediaType": "tv",
+      "title": "Yakusoku no Neverland 2nd Season",
+      "rating": 5.9
+    },
+    {
+      "rank": 71,
+      "anilistId": 119123,
+      "tmdbId": 104155,
+      "mediaType": "tv",
+      "title": "Soukou Musume Senki",
+      "rating": 5.82
+    },
+    {
+      "rank": 72,
+      "anilistId": 123785,
+      "tmdbId": 108977,
+      "mediaType": "tv",
+      "title": "Project Scard: Praeter no Kizu",
+      "rating": 5.62
+    },
+    {
+      "rank": 73,
+      "anilistId": 124136,
+      "tmdbId": 82958,
+      "mediaType": "tv",
+      "title": "Otona no Bouguya-san II",
+      "rating": 5.6
+    },
+    {
+      "rank": 74,
+      "anilistId": 21569,
+      "tmdbId": 1093461,
+      "mediaType": "movie",
+      "title": "Alice in Deadly School",
+      "rating": 5.52
+    },
+    {
+      "rank": 75,
+      "anilistId": 127692,
+      "tmdbId": 112895,
+      "mediaType": "tv",
+      "title": "Abciee Shuugyou Nikki",
+      "rating": 5.52
+    },
+    {
+      "rank": 76,
+      "anilistId": 124555,
+      "tmdbId": 110792,
+      "mediaType": "tv",
+      "title": "Idolls!",
+      "rating": 5.47
+    },
+    {
+      "rank": 77,
+      "anilistId": 148567,
+      "tmdbId": 980692,
+      "mediaType": "movie",
+      "title": "Sekai ga Horobiru Mae ni Kimi ni Aitai",
+      "rating": 4.9
+    },
+    {
+      "rank": 78,
+      "anilistId": 106503,
+      "tmdbId": 92401,
+      "mediaType": "tv",
+      "title": "Ex-Arm",
+      "rating": 2.93
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,243 @@
+{
+  "year": 2000,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1363,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 04: Hitomi no Naka no Ansatsusha",
+      "rating": 7.93
+    },
+    {
+      "rank": 2,
+      "anilistId": 227,
+      "tmdbId": 5895,
+      "mediaType": "tv",
+      "title": "FLCL",
+      "rating": 7.88
+    },
+    {
+      "rank": 3,
+      "anilistId": 396,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Senki",
+      "rating": 7.78
+    },
+    {
+      "rank": 4,
+      "anilistId": 570,
+      "tmdbId": 823,
+      "mediaType": "movie",
+      "title": "Jin-Rou",
+      "rating": 7.69
+    },
+    {
+      "rank": 5,
+      "anilistId": 233,
+      "tmdbId": 93483,
+      "mediaType": "tv",
+      "title": "Daa! Daa! Daa!",
+      "rating": 7.4
+    },
+    {
+      "rank": 6,
+      "anilistId": 2694,
+      "tmdbId": 34123,
+      "mediaType": "tv",
+      "title": "Hidamari no Ki",
+      "rating": 7.29
+    },
+    {
+      "rank": 7,
+      "anilistId": 129,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Gensoumaden Saiyuuki",
+      "rating": 7.27
+    },
+    {
+      "rank": 8,
+      "anilistId": 189,
+      "tmdbId": 30992,
+      "mediaType": "tv",
+      "title": "Love Hina",
+      "rating": 7.27
+    },
+    {
+      "rank": 9,
+      "anilistId": 665,
+      "tmdbId": 60862,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken: Adventure",
+      "rating": 7.19
+    },
+    {
+      "rank": 10,
+      "anilistId": 8362,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 08: Arashi wo Yobu Jungle",
+      "rating": 7.14
+    },
+    {
+      "rank": 11,
+      "anilistId": 104,
+      "tmdbId": 26935,
+      "mediaType": "tv",
+      "title": "Ayashi no Ceres",
+      "rating": 7.09
+    },
+    {
+      "rank": 12,
+      "anilistId": 481,
+      "tmdbId": 902,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Duel Monsters",
+      "rating": 7.09
+    },
+    {
+      "rank": 13,
+      "anilistId": 332,
+      "tmdbId": 36247,
+      "mediaType": "tv",
+      "title": "Dokidoki♡Densetsu: Mahoujin Guruguru",
+      "rating": 7.07
+    },
+    {
+      "rank": 14,
+      "anilistId": 1381,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Monshou Special",
+      "rating": 7.03
+    },
+    {
+      "rank": 15,
+      "anilistId": 1313,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure 02",
+      "rating": 7.02
+    },
+    {
+      "rank": 16,
+      "anilistId": 393,
+      "tmdbId": 16990,
+      "mediaType": "movie",
+      "title": "Escaflowne",
+      "rating": 6.97
+    },
+    {
+      "rank": 17,
+      "anilistId": 800,
+      "tmdbId": 28223,
+      "mediaType": "tv",
+      "title": "NieA Under 7",
+      "rating": 6.9
+    },
+    {
+      "rank": 18,
+      "anilistId": 561,
+      "tmdbId": 27885,
+      "mediaType": "tv",
+      "title": "Sakura Taisen",
+      "rating": 6.72
+    },
+    {
+      "rank": 19,
+      "anilistId": 127,
+      "tmdbId": 22401,
+      "mediaType": "tv",
+      "title": "Gate Keepers",
+      "rating": 6.68
+    },
+    {
+      "rank": 20,
+      "anilistId": 13201,
+      "tmdbId": 15130,
+      "mediaType": "tv",
+      "title": "Monster Farm: Legend e no Michi",
+      "rating": 6.65
+    },
+    {
+      "rank": 21,
+      "anilistId": 660,
+      "tmdbId": 24019,
+      "mediaType": "tv",
+      "title": "Denshin Mamotte Shugogetten",
+      "rating": 6.53
+    },
+    {
+      "rank": 22,
+      "anilistId": 2356,
+      "tmdbId": 68586,
+      "mediaType": "tv",
+      "title": "Amon: Devilman Mokushiroku",
+      "rating": 6.43
+    },
+    {
+      "rank": 23,
+      "anilistId": 51,
+      "tmdbId": 26173,
+      "mediaType": "tv",
+      "title": "Tenshi Kinryouku",
+      "rating": 6.4
+    },
+    {
+      "rank": 24,
+      "anilistId": 105,
+      "tmdbId": 34740,
+      "mediaType": "tv",
+      "title": "Boys Be...",
+      "rating": 6.28
+    },
+    {
+      "rank": 25,
+      "anilistId": 2284,
+      "tmdbId": 20469,
+      "mediaType": "tv",
+      "title": "Transformers: Car Robots",
+      "rating": 6.17
+    },
+    {
+      "rank": 26,
+      "anilistId": 676,
+      "tmdbId": 153878,
+      "mediaType": "tv",
+      "title": "Refrain Blue",
+      "rating": 5.97
+    },
+    {
+      "rank": 27,
+      "anilistId": 832,
+      "tmdbId": 34200,
+      "mediaType": "tv",
+      "title": "Ginsoukikou Ordian",
+      "rating": 5.74
+    },
+    {
+      "rank": 28,
+      "anilistId": 119946,
+      "tmdbId": 35869,
+      "mediaType": "tv",
+      "title": "Kita e: Pure Session",
+      "rating": 5.51
+    },
+    {
+      "rank": 29,
+      "anilistId": 3817,
+      "tmdbId": 441707,
+      "mediaType": "movie",
+      "title": "Space Travelers The Animation",
+      "rating": 5.05
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

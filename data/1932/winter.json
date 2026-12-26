@@ -1,0 +1,35 @@
+{
+  "year": 1932,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5872,
+      "tmdbId": 319183,
+      "mediaType": "movie",
+      "title": "Doubutsu Mura no Sports Day",
+      "rating": 4.94
+    },
+    {
+      "rank": 2,
+      "anilistId": 5661,
+      "tmdbId": 319145,
+      "mediaType": "movie",
+      "title": "Umi no Momotarou",
+      "rating": 4.58
+    },
+    {
+      "rank": 3,
+      "anilistId": 5814,
+      "tmdbId": 319137,
+      "mediaType": "movie",
+      "title": "Dankichi-jima no Olympic Taikai",
+      "rating": 4.17
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,315 @@
+{
+  "year": 2002,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1365,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 06: Baker Street no Bourei",
+      "rating": 8.12
+    },
+    {
+      "rank": 2,
+      "anilistId": 66,
+      "tmdbId": 12143,
+      "mediaType": "tv",
+      "title": "Azumanga Daiou The Animation",
+      "rating": 8.01
+    },
+    {
+      "rank": 3,
+      "anilistId": 153,
+      "tmdbId": 42729,
+      "mediaType": "tv",
+      "title": "Juuni Kokuki",
+      "rating": 7.99
+    },
+    {
+      "rank": 4,
+      "anilistId": 122,
+      "tmdbId": 21918,
+      "mediaType": "tv",
+      "title": "Full Moon wo Sagashite",
+      "rating": 7.87
+    },
+    {
+      "rank": 5,
+      "anilistId": 59,
+      "tmdbId": 37527,
+      "mediaType": "tv",
+      "title": "Chobits",
+      "rating": 7.52
+    },
+    {
+      "rank": 6,
+      "anilistId": 200,
+      "tmdbId": 42565,
+      "mediaType": "tv",
+      "title": "Tenshi na Konamaiki",
+      "rating": 7.38
+    },
+    {
+      "rank": 7,
+      "anilistId": 821,
+      "tmdbId": 1390599,
+      "mediaType": "movie",
+      "title": "Initial D Battle Stage",
+      "rating": 7.31
+    },
+    {
+      "rank": 8,
+      "anilistId": 183,
+      "tmdbId": 28397,
+      "mediaType": "tv",
+      "title": "Whistle!",
+      "rating": 7.26
+    },
+    {
+      "rank": 9,
+      "anilistId": 306,
+      "tmdbId": 12144,
+      "mediaType": "tv",
+      "title": "Abenobashi Mahou☆Shoutengai",
+      "rating": 7.23
+    },
+    {
+      "rank": 10,
+      "anilistId": 3744,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 10: Arashi wo Yobu Appare! Sengoku Daikassen",
+      "rating": 7.22
+    },
+    {
+      "rank": 11,
+      "anilistId": 53,
+      "tmdbId": 42567,
+      "mediaType": "tv",
+      "title": "Ai Yori Aoshi",
+      "rating": 7.19
+    },
+    {
+      "rank": 12,
+      "anilistId": 1133,
+      "tmdbId": 42881,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! GXP",
+      "rating": 7.16
+    },
+    {
+      "rank": 13,
+      "anilistId": 107,
+      "tmdbId": 34820,
+      "mediaType": "tv",
+      "title": "Ou Dorobou Jing",
+      "rating": 7.04
+    },
+    {
+      "rank": 14,
+      "anilistId": 48,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//Sign",
+      "rating": 6.98
+    },
+    {
+      "rank": 15,
+      "anilistId": 687,
+      "tmdbId": 46345,
+      "mediaType": "tv",
+      "title": "Tokyo Mew Mew",
+      "rating": 6.89
+    },
+    {
+      "rank": 16,
+      "anilistId": 162,
+      "tmdbId": 27952,
+      "mediaType": "tv",
+      "title": "Pita Ten",
+      "rating": 6.85
+    },
+    {
+      "rank": 17,
+      "anilistId": 3006,
+      "tmdbId": 9537,
+      "mediaType": "tv",
+      "title": "Atashin'chi",
+      "rating": 6.85
+    },
+    {
+      "rank": 18,
+      "anilistId": 492,
+      "tmdbId": 69980,
+      "mediaType": "tv",
+      "title": "Armitage III: Dual-Matrix",
+      "rating": 6.82
+    },
+    {
+      "rank": 19,
+      "anilistId": 1132,
+      "tmdbId": 8991,
+      "mediaType": "tv",
+      "title": "Digimon Frontier",
+      "rating": 6.8
+    },
+    {
+      "rank": 20,
+      "anilistId": 299,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//Liminality",
+      "rating": 6.72
+    },
+    {
+      "rank": 21,
+      "anilistId": 175,
+      "tmdbId": 34834,
+      "mediaType": "tv",
+      "title": "Tokyo Underground",
+      "rating": 6.68
+    },
+    {
+      "rank": 22,
+      "anilistId": 128,
+      "tmdbId": 22401,
+      "mediaType": "tv",
+      "title": "Gate Keepers 21",
+      "rating": 6.62
+    },
+    {
+      "rank": 23,
+      "anilistId": 260,
+      "tmdbId": 12427,
+      "mediaType": "tv",
+      "title": "Happy☆Lesson (TV)",
+      "rating": 6.59
+    },
+    {
+      "rank": 24,
+      "anilistId": 197,
+      "tmdbId": 34684,
+      "mediaType": "tv",
+      "title": "Rizelmine",
+      "rating": 6.52
+    },
+    {
+      "rank": 25,
+      "anilistId": 378,
+      "tmdbId": 41421,
+      "mediaType": "movie",
+      "title": "eX-Driver the Movie",
+      "rating": 6.49
+    },
+    {
+      "rank": 26,
+      "anilistId": 3271,
+      "tmdbId": 44231,
+      "mediaType": "tv",
+      "title": "Bakutou Sengen Daigunder",
+      "rating": 6.48
+    },
+    {
+      "rank": 27,
+      "anilistId": 1744,
+      "tmdbId": 5719,
+      "mediaType": "tv",
+      "title": "Wagamama Fairy Mirumo de Pon!",
+      "rating": 6.47
+    },
+    {
+      "rank": 28,
+      "anilistId": 1706,
+      "tmdbId": 25015,
+      "mediaType": "tv",
+      "title": "Gun Frontier",
+      "rating": 6.46
+    },
+    {
+      "rank": 29,
+      "anilistId": 1733,
+      "tmdbId": 37181,
+      "mediaType": "tv",
+      "title": "eX-Driver: Nina & Rei Danger Zone",
+      "rating": 6.27
+    },
+    {
+      "rank": 30,
+      "anilistId": 8431,
+      "tmdbId": 83479,
+      "mediaType": "tv",
+      "title": "Mahou no Star Magical Emi: Kumo Hikaru",
+      "rating": 6.25
+    },
+    {
+      "rank": 31,
+      "anilistId": 337,
+      "tmdbId": 115967,
+      "mediaType": "tv",
+      "title": "Psychic Academy",
+      "rating": 6.06
+    },
+    {
+      "rank": 32,
+      "anilistId": 887,
+      "tmdbId": 27736,
+      "mediaType": "tv",
+      "title": "Megami Kouhosei Special Curriculum",
+      "rating": 6.05
+    },
+    {
+      "rank": 33,
+      "anilistId": 1427,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Ikiteita Majutsushi",
+      "rating": 5.94
+    },
+    {
+      "rank": 34,
+      "anilistId": 982,
+      "tmdbId": 35440,
+      "mediaType": "tv",
+      "title": "Cosplay Complex",
+      "rating": 5.85
+    },
+    {
+      "rank": 35,
+      "anilistId": 1937,
+      "tmdbId": 404616,
+      "mediaType": "movie",
+      "title": "Nakoruru: Ano Hito kara no Okurimono",
+      "rating": 5.55
+    },
+    {
+      "rank": 36,
+      "anilistId": 8883,
+      "tmdbId": 285901,
+      "mediaType": "tv",
+      "title": "Kikou Heidan J-Phoenix: PF Lips Shoutai",
+      "rating": 5.26
+    },
+    {
+      "rank": 37,
+      "anilistId": 1745,
+      "tmdbId": 53424,
+      "mediaType": "tv",
+      "title": "Wild 7 Another Bouryaku Unga",
+      "rating": 4.34
+    },
+    {
+      "rank": 38,
+      "anilistId": 2777,
+      "tmdbId": 1126318,
+      "mediaType": "movie",
+      "title": "Generation of Chaos Next: Chikai no Pendant",
+      "rating": 3.66
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

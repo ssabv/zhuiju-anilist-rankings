@@ -1,0 +1,115 @@
+{
+  "year": 1983,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1920,
+      "tmdbId": 150023,
+      "mediaType": "movie",
+      "title": "Urusei Yatsura Movie 1: Only You",
+      "rating": 7.1
+    },
+    {
+      "rank": 2,
+      "anilistId": 2722,
+      "tmdbId": 111271,
+      "mediaType": "tv",
+      "title": "Crusher Joe",
+      "rating": 7.01
+    },
+    {
+      "rank": 3,
+      "anilistId": 3072,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato: Kanketsu-hen",
+      "rating": 6.97
+    },
+    {
+      "rank": 4,
+      "anilistId": 2667,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 04: Nobita no Kaitei Kiganjou",
+      "rating": 6.93
+    },
+    {
+      "rank": 5,
+      "anilistId": 2933,
+      "tmdbId": 45110,
+      "mediaType": "tv",
+      "title": "Mirai Keisatsu Urashiman",
+      "rating": 6.82
+    },
+    {
+      "rank": 6,
+      "anilistId": 929,
+      "tmdbId": 34190,
+      "mediaType": "tv",
+      "title": "Seisenshi Dunbine",
+      "rating": 6.77
+    },
+    {
+      "rank": 7,
+      "anilistId": 2546,
+      "tmdbId": 44257,
+      "mediaType": "tv",
+      "title": "Alps Monogatari: Watashi no Annette",
+      "rating": 6.71
+    },
+    {
+      "rank": 8,
+      "anilistId": 177144,
+      "tmdbId": 80885,
+      "mediaType": "tv",
+      "title": "Ninja Hattori-kun: Nin Nin Furusato Daisakusen no Maki",
+      "rating": 6.29
+    },
+    {
+      "rank": 9,
+      "anilistId": 6452,
+      "tmdbId": 96061,
+      "mediaType": "tv",
+      "title": "Akuu Daisakusen Srungle",
+      "rating": 6.19
+    },
+    {
+      "rank": 10,
+      "anilistId": 7667,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 03: Arale-chan Hoyoyo! Sekai Isshuu Dai Race",
+      "rating": 6.17
+    },
+    {
+      "rank": 11,
+      "anilistId": 1626,
+      "tmdbId": 132169,
+      "mediaType": "tv",
+      "title": "Genma Taisen",
+      "rating": 5.26
+    },
+    {
+      "rank": 12,
+      "anilistId": 109942,
+      "tmdbId": 79639,
+      "mediaType": "movie",
+      "title": "Manga Aesop Monogatari",
+      "rating": 5.15
+    },
+    {
+      "rank": 13,
+      "anilistId": 16794,
+      "tmdbId": 81927,
+      "mediaType": "movie",
+      "title": "Computer Haekjeonham Pokpa Daejakjeon",
+      "rating": 4.46
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

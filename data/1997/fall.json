@@ -1,0 +1,187 @@
+{
+  "year": 1997,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 33,
+      "tmdbId": 35935,
+      "mediaType": "tv",
+      "title": "Kenpuu Denki Berserk",
+      "rating": 8.4
+    },
+    {
+      "rank": 2,
+      "anilistId": 46,
+      "tmdbId": 28136,
+      "mediaType": "tv",
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Ishinshishi e no Chinkonka",
+      "rating": 7.47
+    },
+    {
+      "rank": 3,
+      "anilistId": 1191,
+      "tmdbId": 25850,
+      "mediaType": "tv",
+      "title": "Saber Marionette J Again",
+      "rating": 7.04
+    },
+    {
+      "rank": 4,
+      "anilistId": 690,
+      "tmdbId": 42460,
+      "mediaType": "tv",
+      "title": "Kyuuketsuhime Miyu (TV)",
+      "rating": 7.01
+    },
+    {
+      "rank": 5,
+      "anilistId": 1046,
+      "tmdbId": 12565,
+      "mediaType": "tv",
+      "title": "Elf wo Karu Mono-tachi II",
+      "rating": 6.91
+    },
+    {
+      "rank": 6,
+      "anilistId": 1944,
+      "tmdbId": 39383,
+      "mediaType": "tv",
+      "title": "Photon",
+      "rating": 6.91
+    },
+    {
+      "rank": 7,
+      "anilistId": 1186,
+      "tmdbId": 94196,
+      "mediaType": "tv",
+      "title": "Battle Athletess Daiundoukai (TV)",
+      "rating": 6.83
+    },
+    {
+      "rank": 8,
+      "anilistId": 3312,
+      "tmdbId": 113219,
+      "mediaType": "tv",
+      "title": "Dr. Slump",
+      "rating": 6.8
+    },
+    {
+      "rank": 9,
+      "anilistId": 1398,
+      "tmdbId": 21735,
+      "mediaType": "tv",
+      "title": "Macross Dynamite 7",
+      "rating": 6.72
+    },
+    {
+      "rank": 10,
+      "anilistId": 3432,
+      "tmdbId": 19612,
+      "mediaType": "tv",
+      "title": "Chou Mashin Eiyuuden Wataru",
+      "rating": 6.5
+    },
+    {
+      "rank": 11,
+      "anilistId": 1165,
+      "tmdbId": 74944,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Ouka Kenran",
+      "rating": 6.39
+    },
+    {
+      "rank": 12,
+      "anilistId": 1978,
+      "tmdbId": 72188,
+      "mediaType": "movie",
+      "title": "Onkyou Seimeitai Noiseman",
+      "rating": 6.37
+    },
+    {
+      "rank": 13,
+      "anilistId": 1806,
+      "tmdbId": 37532,
+      "mediaType": "tv",
+      "title": "Master Mosquiton '99",
+      "rating": 6.29
+    },
+    {
+      "rank": 14,
+      "anilistId": 661,
+      "tmdbId": 115598,
+      "mediaType": "tv",
+      "title": "Elf-ban Kakyuusei: Anata dake wo Mitsumete...",
+      "rating": 6.28
+    },
+    {
+      "rank": 15,
+      "anilistId": 3185,
+      "tmdbId": 29156,
+      "mediaType": "tv",
+      "title": "Fortune Quest L",
+      "rating": 6.21
+    },
+    {
+      "rank": 16,
+      "anilistId": 2693,
+      "tmdbId": 44938,
+      "mediaType": "tv",
+      "title": "Detatoko Princess",
+      "rating": 5.98
+    },
+    {
+      "rank": 17,
+      "anilistId": 722,
+      "tmdbId": 52242,
+      "mediaType": "movie",
+      "title": "Baby☆Love",
+      "rating": 5.94
+    },
+    {
+      "rank": 18,
+      "anilistId": 1026,
+      "tmdbId": 44754,
+      "mediaType": "tv",
+      "title": "Yakumotatsu",
+      "rating": 5.91
+    },
+    {
+      "rank": 19,
+      "anilistId": 2885,
+      "tmdbId": 8659,
+      "mediaType": "tv",
+      "title": "Ganbare Goemon",
+      "rating": 5.8
+    },
+    {
+      "rank": 20,
+      "anilistId": 5396,
+      "tmdbId": 98561,
+      "mediaType": "tv",
+      "title": "Yuusha Shirei Dagwon: Suishou no Hitomi no Shounen",
+      "rating": 5.72
+    },
+    {
+      "rank": 21,
+      "anilistId": 4929,
+      "tmdbId": 27537,
+      "mediaType": "tv",
+      "title": "Next Senki Ehrgeiz",
+      "rating": 5.39
+    },
+    {
+      "rank": 22,
+      "anilistId": 2364,
+      "tmdbId": 34094,
+      "mediaType": "tv",
+      "title": "Virus: Virus Buster Serge",
+      "rating": 5.24
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

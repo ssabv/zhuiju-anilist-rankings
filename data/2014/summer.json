@@ -1,0 +1,555 @@
+{
+  "year": 2014,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20722,
+      "tmdbId": 67048,
+      "mediaType": "tv",
+      "title": "Barakamon",
+      "rating": 8.22
+    },
+    {
+      "rank": 2,
+      "anilistId": 20555,
+      "tmdbId": 242828,
+      "mediaType": "movie",
+      "title": "Omoide no Marnie",
+      "rating": 8.04
+    },
+    {
+      "rank": 3,
+      "anilistId": 20606,
+      "tmdbId": 50712,
+      "mediaType": "tv",
+      "title": "Kuroshitsuji: Book of Circus",
+      "rating": 8.03
+    },
+    {
+      "rank": 4,
+      "anilistId": 20661,
+      "tmdbId": 61421,
+      "mediaType": "tv",
+      "title": "Zankyou no Terror",
+      "rating": 8.01
+    },
+    {
+      "rank": 5,
+      "anilistId": 20666,
+      "tmdbId": 60874,
+      "mediaType": "tv",
+      "title": "Space☆Dandy 2nd Season",
+      "rating": 7.96
+    },
+    {
+      "rank": 6,
+      "anilistId": 20593,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Hanamonogatari",
+      "rating": 7.95
+    },
+    {
+      "rank": 7,
+      "anilistId": 20668,
+      "tmdbId": 61379,
+      "mediaType": "tv",
+      "title": "Gekkan Shoujo Nozaki-kun",
+      "rating": 7.89
+    },
+    {
+      "rank": 8,
+      "anilistId": 20515,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Stand By Me Doraemon",
+      "rating": 7.81
+    },
+    {
+      "rank": 9,
+      "anilistId": 20605,
+      "tmdbId": 61374,
+      "mediaType": "tv",
+      "title": "Tokyo Ghoul",
+      "rating": 7.79
+    },
+    {
+      "rank": 10,
+      "anilistId": 18619,
+      "tmdbId": 43967,
+      "mediaType": "tv",
+      "title": "Girls & Panzer: Kore ga Hontou no Anzio-sen desu!",
+      "rating": 7.69
+    },
+    {
+      "rank": 11,
+      "anilistId": 20596,
+      "tmdbId": 62602,
+      "mediaType": "tv",
+      "title": "Ao Haru Ride",
+      "rating": 7.69
+    },
+    {
+      "rank": 12,
+      "anilistId": 20842,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "New Initial D Movie: Legend 1 - Kakusei",
+      "rating": 7.69
+    },
+    {
+      "rank": 13,
+      "anilistId": 20497,
+      "tmdbId": 66875,
+      "mediaType": "tv",
+      "title": "Non Non Biyori: Okinawa e Ikukoto ni Natta",
+      "rating": 7.6
+    },
+    {
+      "rank": 14,
+      "anilistId": 20613,
+      "tmdbId": 61223,
+      "mediaType": "tv",
+      "title": "Akame ga Kill!",
+      "rating": 7.59
+    },
+    {
+      "rank": 15,
+      "anilistId": 20614,
+      "tmdbId": 61456,
+      "mediaType": "tv",
+      "title": "Free! Eternal Summer",
+      "rating": 7.58
+    },
+    {
+      "rank": 16,
+      "anilistId": 16904,
+      "tmdbId": 45799,
+      "mediaType": "tv",
+      "title": "K: Missing Kings",
+      "rating": 7.57
+    },
+    {
+      "rank": 17,
+      "anilistId": 20449,
+      "tmdbId": 55011,
+      "mediaType": "tv",
+      "title": "Suisei no Gargantia: Meguru Kouro, Haruka",
+      "rating": 7.45
+    },
+    {
+      "rank": 18,
+      "anilistId": 20485,
+      "tmdbId": 53918,
+      "mediaType": "tv",
+      "title": "Yama no Susume Second Season",
+      "rating": 7.45
+    },
+    {
+      "rank": 19,
+      "anilistId": 20717,
+      "tmdbId": 62911,
+      "mediaType": "tv",
+      "title": "Nobunaga Concerto",
+      "rating": 7.44
+    },
+    {
+      "rank": 20,
+      "anilistId": 20559,
+      "tmdbId": 45209,
+      "mediaType": "tv",
+      "title": "Uchuu Kyoudai: Number Zero",
+      "rating": 7.41
+    },
+    {
+      "rank": 21,
+      "anilistId": 20632,
+      "tmdbId": 61259,
+      "mediaType": "tv",
+      "title": "Aldnoah.Zero",
+      "rating": 7.4
+    },
+    {
+      "rank": 22,
+      "anilistId": 20742,
+      "tmdbId": 67627,
+      "mediaType": "tv",
+      "title": "PriPara",
+      "rating": 7.35
+    },
+    {
+      "rank": 23,
+      "anilistId": 20575,
+      "tmdbId": 61528,
+      "mediaType": "tv",
+      "title": "Hanayamata",
+      "rating": 7.32
+    },
+    {
+      "rank": 24,
+      "anilistId": 20808,
+      "tmdbId": 292740,
+      "mediaType": "movie",
+      "title": "Yowamushi Pedal: Re:Ride",
+      "rating": 7.32
+    },
+    {
+      "rank": 25,
+      "anilistId": 20475,
+      "tmdbId": 61424,
+      "mediaType": "tv",
+      "title": "Sabage-bu!",
+      "rating": 7.31
+    },
+    {
+      "rank": 26,
+      "anilistId": 20520,
+      "tmdbId": 61534,
+      "mediaType": "tv",
+      "title": "Love Stage!!",
+      "rating": 7.31
+    },
+    {
+      "rank": 27,
+      "anilistId": 20467,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya 2wei!",
+      "rating": 7.27
+    },
+    {
+      "rank": 28,
+      "anilistId": 20856,
+      "tmdbId": 68634,
+      "mediaType": "tv",
+      "title": "D-Frag!*",
+      "rating": 7.26
+    },
+    {
+      "rank": 29,
+      "anilistId": 20685,
+      "tmdbId": 60663,
+      "mediaType": "tv",
+      "title": "Buddy Complex: Kanketsu-hen - Ano Sora ni Kaeru Mirai de",
+      "rating": 7.22
+    },
+    {
+      "rank": 30,
+      "anilistId": 20594,
+      "tmdbId": 45782,
+      "mediaType": "tv",
+      "title": "Sword Art Online II",
+      "rating": 7.19
+    },
+    {
+      "rank": 31,
+      "anilistId": 20711,
+      "tmdbId": 61791,
+      "mediaType": "tv",
+      "title": "Re:␣Hamatora",
+      "rating": 7.18
+    },
+    {
+      "rank": 32,
+      "anilistId": 20638,
+      "tmdbId": 70805,
+      "mediaType": "tv",
+      "title": "Rokujouma no Shinryakusha!?",
+      "rating": 7.12
+    },
+    {
+      "rank": 33,
+      "anilistId": 14751,
+      "tmdbId": 61339,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon Crystal",
+      "rating": 6.98
+    },
+    {
+      "rank": 34,
+      "anilistId": 20611,
+      "tmdbId": 66856,
+      "mediaType": "tv",
+      "title": "Futsuu no Joshikousei ga \"Locodol\" Yattemita.",
+      "rating": 6.95
+    },
+    {
+      "rank": 35,
+      "anilistId": 20909,
+      "tmdbId": 53809,
+      "mediaType": "tv",
+      "title": "Mushibugyou OVA",
+      "rating": 6.85
+    },
+    {
+      "rank": 36,
+      "anilistId": 20708,
+      "tmdbId": 79208,
+      "mediaType": "tv",
+      "title": "Majimoji Rurumo",
+      "rating": 6.79
+    },
+    {
+      "rank": 37,
+      "anilistId": 20663,
+      "tmdbId": 61287,
+      "mediaType": "tv",
+      "title": "Seireitsukai no Blade Dance",
+      "rating": 6.78
+    },
+    {
+      "rank": 38,
+      "anilistId": 20810,
+      "tmdbId": 287098,
+      "mediaType": "movie",
+      "title": "Cardfight!! Vanguard Movie: Neon Messiah",
+      "rating": 6.67
+    },
+    {
+      "rank": 39,
+      "anilistId": 20644,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 17: Hakai no Mayu to Diancie",
+      "rating": 6.66
+    },
+    {
+      "rank": 40,
+      "anilistId": 19199,
+      "tmdbId": 61202,
+      "mediaType": "tv",
+      "title": "Tokyo ESP",
+      "rating": 6.65
+    },
+    {
+      "rank": 41,
+      "anilistId": 20612,
+      "tmdbId": 25492,
+      "mediaType": "tv",
+      "title": "Sengoku Basara: Judge End",
+      "rating": 6.65
+    },
+    {
+      "rank": 42,
+      "anilistId": 106542,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Love Live! School Idol Project: μ's →NEXT LoveLive! 2014 - Endless Parade Encore Animation",
+      "rating": 6.65
+    },
+    {
+      "rank": 43,
+      "anilistId": 20713,
+      "tmdbId": 61465,
+      "mediaType": "tv",
+      "title": "Persona 4 the Golden Animation",
+      "rating": 6.63
+    },
+    {
+      "rank": 44,
+      "anilistId": 20887,
+      "tmdbId": 42140,
+      "mediaType": "tv",
+      "title": "gdgd Fairies Movie: tte Iu Eiga wa Dou kana...?",
+      "rating": 6.57
+    },
+    {
+      "rank": 45,
+      "anilistId": 103323,
+      "tmdbId": 433366,
+      "mediaType": "movie",
+      "title": "Mori no Densetsu: Dai Ni Gakushou",
+      "rating": 6.53
+    },
+    {
+      "rank": 46,
+      "anilistId": 20518,
+      "tmdbId": 60993,
+      "mediaType": "tv",
+      "title": "Jinsei",
+      "rating": 6.47
+    },
+    {
+      "rank": 47,
+      "anilistId": 20804,
+      "tmdbId": 94756,
+      "mediaType": "tv",
+      "title": "Nozo x Kimi",
+      "rating": 6.47
+    },
+    {
+      "rank": 48,
+      "anilistId": 20669,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 2",
+      "rating": 6.46
+    },
+    {
+      "rank": 49,
+      "anilistId": 20667,
+      "tmdbId": 64957,
+      "mediaType": "tv",
+      "title": "Shirogane no Ishi: Argevollen",
+      "rating": 6.43
+    },
+    {
+      "rank": 50,
+      "anilistId": 20583,
+      "tmdbId": 69607,
+      "mediaType": "tv",
+      "title": "Rail Wars!",
+      "rating": 6.42
+    },
+    {
+      "rank": 51,
+      "anilistId": 20948,
+      "tmdbId": 407482,
+      "mediaType": "movie",
+      "title": "Pokemon XY: Koukoku no Princess Diancie",
+      "rating": 6.24
+    },
+    {
+      "rank": 52,
+      "anilistId": 21271,
+      "tmdbId": 332485,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu, Kore Nan no Kagi?",
+      "rating": 6.24
+    },
+    {
+      "rank": 53,
+      "anilistId": 119784,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Ringo Boy to Minna no Negai",
+      "rating": 6.18
+    },
+    {
+      "rank": 54,
+      "anilistId": 20940,
+      "tmdbId": 82014,
+      "mediaType": "tv",
+      "title": "Ane Log: Moyako Neesan no Tomaranai Monologue",
+      "rating": 6.03
+    },
+    {
+      "rank": 55,
+      "anilistId": 20787,
+      "tmdbId": 69237,
+      "mediaType": "tv",
+      "title": "Chain Chronicle: Short Animation",
+      "rating": 6.02
+    },
+    {
+      "rank": 56,
+      "anilistId": 20677,
+      "tmdbId": 61438,
+      "mediaType": "tv",
+      "title": "DRAMAtical Murder",
+      "rating": 5.98
+    },
+    {
+      "rank": 57,
+      "anilistId": 20706,
+      "tmdbId": 72806,
+      "mediaType": "tv",
+      "title": "Shin Strange+",
+      "rating": 5.91
+    },
+    {
+      "rank": 58,
+      "anilistId": 107189,
+      "tmdbId": 65053,
+      "mediaType": "tv",
+      "title": "Bakumatsu Rock: Mystery! Onsen Kaijiken ze yo!!",
+      "rating": 5.91
+    },
+    {
+      "rank": 59,
+      "anilistId": 20634,
+      "tmdbId": 70718,
+      "mediaType": "tv",
+      "title": "Himegoto",
+      "rating": 5.88
+    },
+    {
+      "rank": 60,
+      "anilistId": 20756,
+      "tmdbId": 101358,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam-san",
+      "rating": 5.86
+    },
+    {
+      "rank": 61,
+      "anilistId": 20649,
+      "tmdbId": 65053,
+      "mediaType": "tv",
+      "title": "Bakumatsu Rock",
+      "rating": 5.85
+    },
+    {
+      "rank": 62,
+      "anilistId": 20689,
+      "tmdbId": 50071,
+      "mediaType": "tv",
+      "title": "Choboraunyopomi Gekijou Dai Ni Maku Ai Mai Mii: Mousou Catastrophe",
+      "rating": 5.76
+    },
+    {
+      "rank": 63,
+      "anilistId": 98745,
+      "tmdbId": 61400,
+      "mediaType": "tv",
+      "title": "Karen Senki",
+      "rating": 5.7
+    },
+    {
+      "rank": 64,
+      "anilistId": 20648,
+      "tmdbId": 90391,
+      "mediaType": "tv",
+      "title": "Shounen Hollywood: Holly Stage for 49",
+      "rating": 5.59
+    },
+    {
+      "rank": 65,
+      "anilistId": 20645,
+      "tmdbId": 69606,
+      "mediaType": "tv",
+      "title": "Glasslip",
+      "rating": 5.58
+    },
+    {
+      "rank": 66,
+      "anilistId": 20610,
+      "tmdbId": 70722,
+      "mediaType": "tv",
+      "title": "Momo Kyun Sword",
+      "rating": 5.55
+    },
+    {
+      "rank": 67,
+      "anilistId": 20748,
+      "tmdbId": 77234,
+      "mediaType": "tv",
+      "title": "Francesca",
+      "rating": 4.91
+    },
+    {
+      "rank": 68,
+      "anilistId": 20743,
+      "tmdbId": 112890,
+      "mediaType": "tv",
+      "title": "Minarai Diva",
+      "rating": 4.66
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

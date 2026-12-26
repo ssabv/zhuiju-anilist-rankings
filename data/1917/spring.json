@@ -1,0 +1,27 @@
+{
+  "year": 1917,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6654,
+      "tmdbId": 208624,
+      "mediaType": "movie",
+      "title": "Namakura Gatana",
+      "rating": 5.51
+    },
+    {
+      "rank": 2,
+      "anilistId": 10742,
+      "tmdbId": 381330,
+      "mediaType": "movie",
+      "title": "Saru to Kani no Gassen",
+      "rating": 4.72
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

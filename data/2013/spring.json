@@ -1,0 +1,435 @@
+{
+  "year": 2013,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 16498,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin",
+      "rating": 8.56
+    },
+    {
+      "rank": 2,
+      "anilistId": 11577,
+      "tmdbId": 225745,
+      "mediaType": "movie",
+      "title": "Steins;Gate Movie: Fuka Ryouiki no Déjà vu",
+      "rating": 8.37
+    },
+    {
+      "rank": 3,
+      "anilistId": 16049,
+      "tmdbId": 30977,
+      "mediaType": "tv",
+      "title": "Toaru Kagaku no Railgun S",
+      "rating": 8.0
+    },
+    {
+      "rank": 4,
+      "anilistId": 16782,
+      "tmdbId": 198375,
+      "mediaType": "movie",
+      "title": "Kotonoha no Niwa",
+      "rating": 7.97
+    },
+    {
+      "rank": 5,
+      "anilistId": 14813,
+      "tmdbId": 65676,
+      "mediaType": "tv",
+      "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru.",
+      "rating": 7.95
+    },
+    {
+      "rank": 6,
+      "anilistId": 15809,
+      "tmdbId": 45997,
+      "mediaType": "tv",
+      "title": "Hataraku Maou-sama!",
+      "rating": 7.78
+    },
+    {
+      "rank": 7,
+      "anilistId": 17249,
+      "tmdbId": 108906,
+      "mediaType": "tv",
+      "title": "Pretty Rhythm: Rainbow Live",
+      "rating": 7.59
+    },
+    {
+      "rank": 8,
+      "anilistId": 14735,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 17: Zekkai no Private Eye",
+      "rating": 7.58
+    },
+    {
+      "rank": 9,
+      "anilistId": 16524,
+      "tmdbId": 55011,
+      "mediaType": "tv",
+      "title": "Suisei no Gargantia",
+      "rating": 7.58
+    },
+    {
+      "rank": 10,
+      "anilistId": 15771,
+      "tmdbId": 102500,
+      "mediaType": "tv",
+      "title": "Saint☆Oniisan (Movie)",
+      "rating": 7.57
+    },
+    {
+      "rank": 11,
+      "anilistId": 14669,
+      "tmdbId": 225086,
+      "mediaType": "movie",
+      "title": "Aura: Maryuuin Kouga Saigo no Tatakai",
+      "rating": 7.39
+    },
+    {
+      "rank": 12,
+      "anilistId": 16528,
+      "tmdbId": 196761,
+      "mediaType": "movie",
+      "title": "Hal",
+      "rating": 7.36
+    },
+    {
+      "rank": 13,
+      "anilistId": 16241,
+      "tmdbId": 49294,
+      "mediaType": "tv",
+      "title": "Yondemasu yo, Azazel-san. Z",
+      "rating": 7.34
+    },
+    {
+      "rank": 14,
+      "anilistId": 15911,
+      "tmdbId": 52890,
+      "mediaType": "tv",
+      "title": "Yuyushiki",
+      "rating": 7.27
+    },
+    {
+      "rank": 15,
+      "anilistId": 15583,
+      "tmdbId": 46004,
+      "mediaType": "tv",
+      "title": "Date A Live",
+      "rating": 7.24
+    },
+    {
+      "rank": 16,
+      "anilistId": 16762,
+      "tmdbId": 46671,
+      "mediaType": "tv",
+      "title": "Mirai Nikki: Redial",
+      "rating": 7.24
+    },
+    {
+      "rank": 17,
+      "anilistId": 12711,
+      "tmdbId": 46095,
+      "mediaType": "tv",
+      "title": "Uta no☆Prince-sama♪ Maji Love 2000%",
+      "rating": 7.22
+    },
+    {
+      "rank": 18,
+      "anilistId": 15225,
+      "tmdbId": 53347,
+      "mediaType": "tv",
+      "title": "Hentai Ouji to Warawanai Neko.",
+      "rating": 7.21
+    },
+    {
+      "rank": 19,
+      "anilistId": 15699,
+      "tmdbId": 45254,
+      "mediaType": "tv",
+      "title": "Haiyore! Nyaruko-san W",
+      "rating": 7.21
+    },
+    {
+      "rank": 20,
+      "anilistId": 17875,
+      "tmdbId": 46183,
+      "mediaType": "tv",
+      "title": "Papa no Iukoto wo Kikinasai! OVA",
+      "rating": 7.21
+    },
+    {
+      "rank": 21,
+      "anilistId": 16668,
+      "tmdbId": 52896,
+      "mediaType": "tv",
+      "title": "Kakumeiki Valvrave",
+      "rating": 7.13
+    },
+    {
+      "rank": 22,
+      "anilistId": 17505,
+      "tmdbId": 53809,
+      "mediaType": "tv",
+      "title": "Mushibugyou",
+      "rating": 7.11
+    },
+    {
+      "rank": 23,
+      "anilistId": 15863,
+      "tmdbId": 53724,
+      "mediaType": "tv",
+      "title": "Ginga Kikoutai Majestic Prince",
+      "rating": 7.09
+    },
+    {
+      "rank": 24,
+      "anilistId": 13659,
+      "tmdbId": 56353,
+      "mediaType": "tv",
+      "title": "Ore no Imouto ga Konnani Kawaii Wake ga Nai.",
+      "rating": 7.08
+    },
+    {
+      "rank": 25,
+      "anilistId": 16201,
+      "tmdbId": 55006,
+      "mediaType": "tv",
+      "title": "Aku no Hana",
+      "rating": 6.96
+    },
+    {
+      "rank": 26,
+      "anilistId": 16982,
+      "tmdbId": 56355,
+      "mediaType": "tv",
+      "title": "Hayate no Gotoku! Cuties",
+      "rating": 6.95
+    },
+    {
+      "rank": 27,
+      "anilistId": 15807,
+      "tmdbId": 45953,
+      "mediaType": "tv",
+      "title": "Ro-Kyu-Bu!: Tomoka no Ichigo Sundae",
+      "rating": 6.94
+    },
+    {
+      "rank": 28,
+      "anilistId": 16035,
+      "tmdbId": 65675,
+      "mediaType": "tv",
+      "title": "Karneval (TV)",
+      "rating": 6.94
+    },
+    {
+      "rank": 29,
+      "anilistId": 16910,
+      "tmdbId": 53808,
+      "mediaType": "tv",
+      "title": "Namiuchigiwa no Muromi-san",
+      "rating": 6.9
+    },
+    {
+      "rank": 30,
+      "anilistId": 17917,
+      "tmdbId": 38812,
+      "mediaType": "tv",
+      "title": "Danball Senki Wars",
+      "rating": 6.89
+    },
+    {
+      "rank": 31,
+      "anilistId": 18097,
+      "tmdbId": 42912,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven Go: Galaxy",
+      "rating": 6.85
+    },
+    {
+      "rank": 32,
+      "anilistId": 17725,
+      "tmdbId": 56351,
+      "mediaType": "tv",
+      "title": "Magical☆Star Kanon 100%",
+      "rating": 6.75
+    },
+    {
+      "rank": 33,
+      "anilistId": 16512,
+      "tmdbId": 54933,
+      "mediaType": "tv",
+      "title": "Devil Survivor 2 The Animation",
+      "rating": 6.72
+    },
+    {
+      "rank": 34,
+      "anilistId": 15377,
+      "tmdbId": 46440,
+      "mediaType": "tv",
+      "title": "Hyakka Ryouran: Samurai Bride",
+      "rating": 6.69
+    },
+    {
+      "rank": 35,
+      "anilistId": 17082,
+      "tmdbId": 50076,
+      "mediaType": "tv",
+      "title": "Aiura",
+      "rating": 6.69
+    },
+    {
+      "rank": 36,
+      "anilistId": 16355,
+      "tmdbId": 52850,
+      "mediaType": "tv",
+      "title": "Dansai Bunri no Crime Edge",
+      "rating": 6.61
+    },
+    {
+      "rank": 37,
+      "anilistId": 17873,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Best Wishes! Season 2: Decolora Adventure",
+      "rating": 6.6
+    },
+    {
+      "rank": 38,
+      "anilistId": 14921,
+      "tmdbId": 57778,
+      "mediaType": "tv",
+      "title": "RDG: Red Data Girl",
+      "rating": 6.56
+    },
+    {
+      "rank": 39,
+      "anilistId": 17637,
+      "tmdbId": 51550,
+      "mediaType": "tv",
+      "title": "Miyakawa-ke no Kuufuku",
+      "rating": 6.54
+    },
+    {
+      "rank": 40,
+      "anilistId": 16518,
+      "tmdbId": 50093,
+      "mediaType": "tv",
+      "title": "Arata Kangatari",
+      "rating": 6.53
+    },
+    {
+      "rank": 41,
+      "anilistId": 16149,
+      "tmdbId": 165718,
+      "mediaType": "movie",
+      "title": "Kick-Heart",
+      "rating": 6.42
+    },
+    {
+      "rank": 42,
+      "anilistId": 197976,
+      "tmdbId": 56402,
+      "mediaType": "tv",
+      "title": "Monsuno: Combat Chaos",
+      "rating": 6.34
+    },
+    {
+      "rank": 43,
+      "anilistId": 17681,
+      "tmdbId": 51476,
+      "mediaType": "tv",
+      "title": "Zettai Bouei Leviathan",
+      "rating": 6.26
+    },
+    {
+      "rank": 44,
+      "anilistId": 17731,
+      "tmdbId": 49248,
+      "mediaType": "tv",
+      "title": "Ketsuekigata-kun!",
+      "rating": 6.13
+    },
+    {
+      "rank": 45,
+      "anilistId": 16397,
+      "tmdbId": 56081,
+      "mediaType": "tv",
+      "title": "Photokano",
+      "rating": 6.1
+    },
+    {
+      "rank": 46,
+      "anilistId": 17703,
+      "tmdbId": 129124,
+      "mediaType": "tv",
+      "title": "Danchi Tomoo",
+      "rating": 6.04
+    },
+    {
+      "rank": 47,
+      "anilistId": 17705,
+      "tmdbId": 130728,
+      "mediaType": "tv",
+      "title": "DD Hokuto no Ken (2013)",
+      "rating": 6.01
+    },
+    {
+      "rank": 48,
+      "anilistId": 15847,
+      "tmdbId": 45418,
+      "mediaType": "tv",
+      "title": "Iron Man: Rise of Technovore",
+      "rating": 6.0
+    },
+    {
+      "rank": 49,
+      "anilistId": 17727,
+      "tmdbId": 79030,
+      "mediaType": "tv",
+      "title": "Haitai Nanafa 2nd Season",
+      "rating": 5.86
+    },
+    {
+      "rank": 50,
+      "anilistId": 17849,
+      "tmdbId": 53035,
+      "mediaType": "tv",
+      "title": "Sparrow's Hotel",
+      "rating": 5.52
+    },
+    {
+      "rank": 51,
+      "anilistId": 17969,
+      "tmdbId": 90356,
+      "mediaType": "tv",
+      "title": "Tanken Driland: 1000-nen no Mahou",
+      "rating": 5.51
+    },
+    {
+      "rank": 52,
+      "anilistId": 18205,
+      "tmdbId": 77239,
+      "mediaType": "tv",
+      "title": "World Fool News",
+      "rating": 5.44
+    },
+    {
+      "rank": 53,
+      "anilistId": 21022,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters Victory V3",
+      "rating": 4.9
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

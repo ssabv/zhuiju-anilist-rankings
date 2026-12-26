@@ -1,0 +1,83 @@
+{
+  "year": 1980,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3213,
+      "tmdbId": 43223,
+      "mediaType": "tv",
+      "title": "Ganbare Genki",
+      "rating": 7.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 3069,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Yamato yo Towa ni",
+      "rating": 6.7
+    },
+    {
+      "rank": 3,
+      "anilistId": 1737,
+      "tmdbId": 19645,
+      "mediaType": "tv",
+      "title": "Uchuu Senshi Baldios",
+      "rating": 6.26
+    },
+    {
+      "rank": 4,
+      "anilistId": 5862,
+      "tmdbId": 121647,
+      "mediaType": "movie",
+      "title": "Fumoon",
+      "rating": 6.11
+    },
+    {
+      "rank": 5,
+      "anilistId": 6071,
+      "tmdbId": 600796,
+      "mediaType": "movie",
+      "title": "11-piki no Neko",
+      "rating": 5.89
+    },
+    {
+      "rank": 6,
+      "anilistId": 7807,
+      "tmdbId": 43549,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Lalabel: Umi ga Yobu Natsuyasumi",
+      "rating": 5.61
+    },
+    {
+      "rank": 7,
+      "anilistId": 8150,
+      "tmdbId": 501753,
+      "mediaType": "movie",
+      "title": "Gegege no Kitarou: Chisougan",
+      "rating": 5.61
+    },
+    {
+      "rank": 8,
+      "anilistId": 8372,
+      "tmdbId": 455695,
+      "mediaType": "movie",
+      "title": "Makoto-chan",
+      "rating": 5.03
+    },
+    {
+      "rank": 9,
+      "anilistId": 3801,
+      "tmdbId": 90450,
+      "mediaType": "movie",
+      "title": "Yami no Teio: Kyuuketsuki Dracula",
+      "rating": 4.0
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

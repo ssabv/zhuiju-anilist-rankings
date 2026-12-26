@@ -1,0 +1,139 @@
+{
+  "year": 1995,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2559,
+      "tmdbId": 35832,
+      "mediaType": "tv",
+      "title": "Romeo no Aoi Sora",
+      "rating": 8.01
+    },
+    {
+      "rank": 2,
+      "anilistId": 2498,
+      "tmdbId": 338382,
+      "mediaType": "movie",
+      "title": "Slam Dunk: Shouhoku Saidai no Kiki! Moero Sakuragi Hanamichi",
+      "rating": 7.41
+    },
+    {
+      "rank": 3,
+      "anilistId": 905,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 12: Fukkatsu no Fusion!! Gokuu to Vegeta",
+      "rating": 7.39
+    },
+    {
+      "rank": 4,
+      "anilistId": 2648,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon: 2112-nen Doraemon Tanjou",
+      "rating": 7.13
+    },
+    {
+      "rank": 5,
+      "anilistId": 1079,
+      "tmdbId": 69980,
+      "mediaType": "tv",
+      "title": "Armitage III",
+      "rating": 7.12
+    },
+    {
+      "rank": 6,
+      "anilistId": 1116,
+      "tmdbId": 25079,
+      "mediaType": "movie",
+      "title": "Junkers Come Here",
+      "rating": 7.11
+    },
+    {
+      "rank": 7,
+      "anilistId": 6149,
+      "tmdbId": 57775,
+      "mediaType": "tv",
+      "title": "Chibi Maruko-chan (1995)",
+      "rating": 7.07
+    },
+    {
+      "rank": 8,
+      "anilistId": 520,
+      "tmdbId": 35507,
+      "mediaType": "tv",
+      "title": "Marmalade Boy Movie",
+      "rating": 7.03
+    },
+    {
+      "rank": 9,
+      "anilistId": 2674,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 16: Nobita no Sousei Nikki",
+      "rating": 6.94
+    },
+    {
+      "rank": 10,
+      "anilistId": 912,
+      "tmdbId": 90121,
+      "mediaType": "tv",
+      "title": "Ninkuu",
+      "rating": 6.88
+    },
+    {
+      "rank": 11,
+      "anilistId": 1187,
+      "tmdbId": 43384,
+      "mediaType": "tv",
+      "title": "DNA² OVA",
+      "rating": 6.62
+    },
+    {
+      "rank": 12,
+      "anilistId": 1573,
+      "tmdbId": 34663,
+      "mediaType": "tv",
+      "title": "Kishin Douji Zenki",
+      "rating": 6.53
+    },
+    {
+      "rank": 13,
+      "anilistId": 2714,
+      "tmdbId": 116087,
+      "mediaType": "tv",
+      "title": "Sotsugyou: Graduation",
+      "rating": 5.93
+    },
+    {
+      "rank": 14,
+      "anilistId": 17379,
+      "tmdbId": 31713,
+      "mediaType": "tv",
+      "title": "Street Fighter II: Yomigaeru Fujiwara-Kyou - Toki wo Kaketa Fighter-tachi",
+      "rating": 5.86
+    },
+    {
+      "rank": 15,
+      "anilistId": 1831,
+      "tmdbId": 116354,
+      "mediaType": "tv",
+      "title": "Iczer-Girl Iczelion",
+      "rating": 5.59
+    },
+    {
+      "rank": 16,
+      "anilistId": 7811,
+      "tmdbId": 385806,
+      "mediaType": "movie",
+      "title": "Yoru no Okite",
+      "rating": 3.69
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

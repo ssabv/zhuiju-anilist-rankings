@@ -1,0 +1,107 @@
+{
+  "year": 1979,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 338,
+      "tmdbId": 32676,
+      "mediaType": "tv",
+      "title": "Versailles no Bara",
+      "rating": 8.04
+    },
+    {
+      "rank": 2,
+      "anilistId": 1430,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Cagliostro no Shiro",
+      "rating": 7.98
+    },
+    {
+      "rank": 3,
+      "anilistId": 6733,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999: Kimi wa Senshi no You ni Ikirareru ka?",
+      "rating": 6.48
+    },
+    {
+      "rank": 4,
+      "anilistId": 3877,
+      "tmdbId": 26399,
+      "mediaType": "tv",
+      "title": "Sasurai no Shoujo Nell",
+      "rating": 6.36
+    },
+    {
+      "rank": 5,
+      "anilistId": 5091,
+      "tmdbId": 45087,
+      "mediaType": "tv",
+      "title": "Manga Sarutobi Sasuke",
+      "rating": 6.33
+    },
+    {
+      "rank": 6,
+      "anilistId": 6375,
+      "tmdbId": 13549,
+      "mediaType": "tv",
+      "title": "Kagaku Ninja-tai Gatchaman F",
+      "rating": 6.28
+    },
+    {
+      "rank": 7,
+      "anilistId": 4199,
+      "tmdbId": 22002,
+      "mediaType": "tv",
+      "title": "Entaku no Kishi Monogatari: Moero Arthur",
+      "rating": 6.24
+    },
+    {
+      "rank": 8,
+      "anilistId": 7170,
+      "tmdbId": 150458,
+      "mediaType": "movie",
+      "title": "Kataku",
+      "rating": 5.88
+    },
+    {
+      "rank": 9,
+      "anilistId": 5022,
+      "tmdbId": 75078,
+      "mediaType": "tv",
+      "title": "Toushi Gordian",
+      "rating": 5.79
+    },
+    {
+      "rank": 10,
+      "anilistId": 20466,
+      "tmdbId": 654552,
+      "mediaType": "movie",
+      "title": "Ashinaga Ojisan",
+      "rating": 5.4
+    },
+    {
+      "rank": 11,
+      "anilistId": 6261,
+      "tmdbId": 69241,
+      "mediaType": "tv",
+      "title": "Koguma no Misha",
+      "rating": 5.39
+    },
+    {
+      "rank": 12,
+      "anilistId": 2876,
+      "tmdbId": 84493,
+      "mediaType": "movie",
+      "title": "Hoshi no Orpheus",
+      "rating": 4.87
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

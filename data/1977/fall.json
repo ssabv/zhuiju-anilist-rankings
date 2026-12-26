@@ -1,0 +1,91 @@
+{
+  "year": 1977,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2828,
+      "tmdbId": 44725,
+      "mediaType": "tv",
+      "title": "Ie Naki Ko",
+      "rating": 7.65
+    },
+    {
+      "rank": 2,
+      "anilistId": 1425,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Part II",
+      "rating": 7.58
+    },
+    {
+      "rank": 3,
+      "anilistId": 3800,
+      "tmdbId": 44465,
+      "mediaType": "tv",
+      "title": "Arrow Emblem Grand Prix no Taka",
+      "rating": 6.59
+    },
+    {
+      "rank": 4,
+      "anilistId": 3196,
+      "tmdbId": 23591,
+      "mediaType": "tv",
+      "title": "Wakakusa no Charlotte",
+      "rating": 6.54
+    },
+    {
+      "rank": 5,
+      "anilistId": 2200,
+      "tmdbId": 45095,
+      "mediaType": "tv",
+      "title": "Muteki Choujin Zambot 3",
+      "rating": 6.52
+    },
+    {
+      "rank": 6,
+      "anilistId": 4073,
+      "tmdbId": 20870,
+      "mediaType": "tv",
+      "title": "Kyouryuu Daisensou Izenborg",
+      "rating": 6.5
+    },
+    {
+      "rank": 7,
+      "anilistId": 15875,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Shin Kyojin no Hoshi",
+      "rating": 6.38
+    },
+    {
+      "rank": 8,
+      "anilistId": 3827,
+      "tmdbId": 23696,
+      "mediaType": "tv",
+      "title": "Ore wa Teppei",
+      "rating": 5.95
+    },
+    {
+      "rank": 9,
+      "anilistId": 9881,
+      "tmdbId": 81117,
+      "mediaType": "tv",
+      "title": "Chou Supercar Gattiger",
+      "rating": 5.47
+    },
+    {
+      "rank": 10,
+      "anilistId": 16399,
+      "tmdbId": 1010680,
+      "mediaType": "movie",
+      "title": "Jeonja Ingan 337",
+      "rating": 5.0
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

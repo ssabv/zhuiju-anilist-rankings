@@ -1,0 +1,35 @@
+{
+  "year": 1963,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2747,
+      "tmdbId": 10826,
+      "mediaType": "tv",
+      "title": "Tetsuwan Atom",
+      "rating": 6.72
+    },
+    {
+      "rank": 2,
+      "anilistId": 3905,
+      "tmdbId": 84480,
+      "mediaType": "movie",
+      "title": "Wanpaku Ouji no Orochi Taiji",
+      "rating": 6.45
+    },
+    {
+      "rank": 3,
+      "anilistId": 6535,
+      "tmdbId": 147566,
+      "mediaType": "movie",
+      "title": "Ai",
+      "rating": 4.13
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

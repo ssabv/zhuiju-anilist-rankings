@@ -1,0 +1,163 @@
+{
+  "year": 1991,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1473,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter '91",
+      "rating": 7.68
+    },
+    {
+      "rank": 2,
+      "anilistId": 84,
+      "tmdbId": 72677,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam 0083: Stardust Memory",
+      "rating": 7.2
+    },
+    {
+      "rank": 3,
+      "anilistId": 1391,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula",
+      "rating": 7.16
+    },
+    {
+      "rank": 4,
+      "anilistId": 2459,
+      "tmdbId": 482810,
+      "mediaType": "movie",
+      "title": "Maison Ikkoku: Bangai-hen - Ikkokujima Nanpa Shimatsuki",
+      "rating": 6.68
+    },
+    {
+      "rank": 5,
+      "anilistId": 2180,
+      "tmdbId": 105700,
+      "mediaType": "tv",
+      "title": "Slow Step",
+      "rating": 6.57
+    },
+    {
+      "rank": 6,
+      "anilistId": 1348,
+      "tmdbId": 42882,
+      "mediaType": "tv",
+      "title": "Bubblegum Crash",
+      "rating": 6.54
+    },
+    {
+      "rank": 7,
+      "anilistId": 2726,
+      "tmdbId": 115907,
+      "mediaType": "tv",
+      "title": "Sukeban Deka",
+      "rating": 6.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 2050,
+      "tmdbId": 67358,
+      "mediaType": "tv",
+      "title": "Honoo no Tenkousei",
+      "rating": 6.43
+    },
+    {
+      "rank": 9,
+      "anilistId": 1742,
+      "tmdbId": 46253,
+      "mediaType": "tv",
+      "title": "Souryuuden",
+      "rating": 6.38
+    },
+    {
+      "rank": 10,
+      "anilistId": 1897,
+      "tmdbId": 87166,
+      "mediaType": "tv",
+      "title": "Zettai Muteki Raijin-Oh",
+      "rating": 6.38
+    },
+    {
+      "rank": 11,
+      "anilistId": 2314,
+      "tmdbId": 172377,
+      "mediaType": "movie",
+      "title": "Tobe! Kujira no Peek",
+      "rating": 6.21
+    },
+    {
+      "rank": 12,
+      "anilistId": 13047,
+      "tmdbId": 8853,
+      "mediaType": "tv",
+      "title": "Anime Koukyoushi: Jungle Taitei",
+      "rating": 6.09
+    },
+    {
+      "rank": 13,
+      "anilistId": 3315,
+      "tmdbId": 125898,
+      "mediaType": "tv",
+      "title": "Kikou Keisatsu Metal Jack",
+      "rating": 5.92
+    },
+    {
+      "rank": 14,
+      "anilistId": 439,
+      "tmdbId": 67041,
+      "mediaType": "tv",
+      "title": "RG Veda",
+      "rating": 5.86
+    },
+    {
+      "rank": 15,
+      "anilistId": 2053,
+      "tmdbId": 336041,
+      "mediaType": "movie",
+      "title": "Capricorn",
+      "rating": 5.61
+    },
+    {
+      "rank": 16,
+      "anilistId": 1252,
+      "tmdbId": 24710,
+      "mediaType": "tv",
+      "title": "Fushigi no Umi no Nadia: Original Movie",
+      "rating": 5.4
+    },
+    {
+      "rank": 17,
+      "anilistId": 305,
+      "tmdbId": 122517,
+      "mediaType": "tv",
+      "title": "Abashiri Ikka",
+      "rating": 5.35
+    },
+    {
+      "rank": 18,
+      "anilistId": 1340,
+      "tmdbId": 51096,
+      "mediaType": "movie",
+      "title": "Yami no Shihoukan Judge",
+      "rating": 5.34
+    },
+    {
+      "rank": 19,
+      "anilistId": 110276,
+      "tmdbId": 746255,
+      "mediaType": "movie",
+      "title": "Sweet Spot",
+      "rating": 4.94
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,603 @@
+{
+  "year": 2018,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 21127,
+      "tmdbId": 78102,
+      "mediaType": "tv",
+      "title": "Steins;Gate 0",
+      "rating": 8.36
+    },
+    {
+      "rank": 2,
+      "anilistId": 100166,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia 3rd Season",
+      "rating": 8.24
+    },
+    {
+      "rank": 3,
+      "anilistId": 100178,
+      "tmdbId": 62564,
+      "mediaType": "tv",
+      "title": "Liz to Aoi Tori",
+      "rating": 8.11
+    },
+    {
+      "rank": 4,
+      "anilistId": 101410,
+      "tmdbId": 71194,
+      "mediaType": "tv",
+      "title": "Quanzhi Gaoshou Specials",
+      "rating": 8.11
+    },
+    {
+      "rank": 5,
+      "anilistId": 100077,
+      "tmdbId": 76758,
+      "mediaType": "tv",
+      "title": "Hinamatsuri",
+      "rating": 8.09
+    },
+    {
+      "rank": 6,
+      "anilistId": 100773,
+      "tmdbId": 62273,
+      "mediaType": "tv",
+      "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen",
+      "rating": 8.06
+    },
+    {
+      "rank": 7,
+      "anilistId": 100957,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Part 5",
+      "rating": 8.01
+    },
+    {
+      "rank": 8,
+      "anilistId": 99578,
+      "tmdbId": 78457,
+      "mediaType": "tv",
+      "title": "Wotaku ni Koi wa Muzukashii",
+      "rating": 7.93
+    },
+    {
+      "rank": 9,
+      "anilistId": 99699,
+      "tmdbId": 76757,
+      "mediaType": "tv",
+      "title": "Golden Kamuy",
+      "rating": 7.89
+    },
+    {
+      "rank": 10,
+      "anilistId": 100852,
+      "tmdbId": 61529,
+      "mediaType": "tv",
+      "title": "Hoozuki no Reitetsu 2nd Season: Sono Ni",
+      "rating": 7.87
+    },
+    {
+      "rank": 11,
+      "anilistId": 100298,
+      "tmdbId": 77939,
+      "mediaType": "tv",
+      "title": "Megalo Box",
+      "rating": 7.84
+    },
+    {
+      "rank": 12,
+      "anilistId": 107912,
+      "tmdbId": 79141,
+      "mediaType": "tv",
+      "title": "Cike Wu Liuqi",
+      "rating": 7.81
+    },
+    {
+      "rank": 13,
+      "anilistId": 20628,
+      "tmdbId": 74018,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu: Die Neue These - Kaikou",
+      "rating": 7.77
+    },
+    {
+      "rank": 14,
+      "anilistId": 100653,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 22: Zero no Shikkounin",
+      "rating": 7.74
+    },
+    {
+      "rank": 15,
+      "anilistId": 101571,
+      "tmdbId": 78941,
+      "mediaType": "tv",
+      "title": "Aggressive Retsuko (ONA)",
+      "rating": 7.67
+    },
+    {
+      "rank": 16,
+      "anilistId": 99916,
+      "tmdbId": 515295,
+      "mediaType": "movie",
+      "title": "Asagao to Kase-san.",
+      "rating": 7.65
+    },
+    {
+      "rank": 17,
+      "anilistId": 21451,
+      "tmdbId": 39379,
+      "mediaType": "tv",
+      "title": "Full Metal Panic! Invisible Victory",
+      "rating": 7.64
+    },
+    {
+      "rank": 18,
+      "anilistId": 100500,
+      "tmdbId": 78483,
+      "mediaType": "tv",
+      "title": "Kakuriyo no Yadomeshi",
+      "rating": 7.51
+    },
+    {
+      "rank": 19,
+      "anilistId": 100179,
+      "tmdbId": 75975,
+      "mediaType": "tv",
+      "title": "Tada-kun wa Koi wo Shinai",
+      "rating": 7.47
+    },
+    {
+      "rank": 20,
+      "anilistId": 100727,
+      "tmdbId": 77415,
+      "mediaType": "tv",
+      "title": "Rokuhou-dou Yotsuiro Biyori",
+      "rating": 7.46
+    },
+    {
+      "rank": 21,
+      "anilistId": 100306,
+      "tmdbId": 78476,
+      "mediaType": "tv",
+      "title": "Major 2nd",
+      "rating": 7.43
+    },
+    {
+      "rank": 22,
+      "anilistId": 97767,
+      "tmdbId": 45950,
+      "mediaType": "tv",
+      "title": "High School DxD Hero",
+      "rating": 7.4
+    },
+    {
+      "rank": 23,
+      "anilistId": 98514,
+      "tmdbId": 77694,
+      "mediaType": "tv",
+      "title": "Uma Musume: Pretty Derby",
+      "rating": 7.37
+    },
+    {
+      "rank": 24,
+      "anilistId": 99131,
+      "tmdbId": 77698,
+      "mediaType": "tv",
+      "title": "Comic Girls",
+      "rating": 7.36
+    },
+    {
+      "rank": 25,
+      "anilistId": 100401,
+      "tmdbId": 78471,
+      "mediaType": "tv",
+      "title": "Piano no Mori (TV)",
+      "rating": 7.36
+    },
+    {
+      "rank": 26,
+      "anilistId": 100673,
+      "tmdbId": 78473,
+      "mediaType": "tv",
+      "title": "Hisone to Maso-tan",
+      "rating": 7.35
+    },
+    {
+      "rank": 27,
+      "anilistId": 101097,
+      "tmdbId": 78482,
+      "mediaType": "tv",
+      "title": "Kiratto Pri☆chan",
+      "rating": 7.33
+    },
+    {
+      "rank": 28,
+      "anilistId": 97873,
+      "tmdbId": 78485,
+      "mediaType": "tv",
+      "title": "Isekai Izakaya: Koto Aitheria no Izakaya Nobu",
+      "rating": 7.32
+    },
+    {
+      "rank": 29,
+      "anilistId": 100183,
+      "tmdbId": 78204,
+      "mediaType": "tv",
+      "title": "Sword Art Online Alternative: Gun Gale Online",
+      "rating": 7.29
+    },
+    {
+      "rank": 30,
+      "anilistId": 97888,
+      "tmdbId": 80623,
+      "mediaType": "tv",
+      "title": "Baki",
+      "rating": 7.25
+    },
+    {
+      "rank": 31,
+      "anilistId": 100745,
+      "tmdbId": 77240,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa (2018)",
+      "rating": 7.24
+    },
+    {
+      "rank": 32,
+      "anilistId": 101043,
+      "tmdbId": 79024,
+      "mediaType": "tv",
+      "title": "Aikatsu Friends!",
+      "rating": 7.24
+    },
+    {
+      "rank": 33,
+      "anilistId": 100532,
+      "tmdbId": 67346,
+      "mediaType": "tv",
+      "title": "Amanchu! Advance",
+      "rating": 7.23
+    },
+    {
+      "rank": 34,
+      "anilistId": 100966,
+      "tmdbId": 68146,
+      "mediaType": "tv",
+      "title": "Nobunaga no Shinobi: Anegawa Ishiyama-hen",
+      "rating": 7.08
+    },
+    {
+      "rank": 35,
+      "anilistId": 100978,
+      "tmdbId": 76759,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou (2018)",
+      "rating": 7.07
+    },
+    {
+      "rank": 36,
+      "anilistId": 100526,
+      "tmdbId": 77721,
+      "mediaType": "tv",
+      "title": "3D Kanojo: Real Girl",
+      "rating": 7.02
+    },
+    {
+      "rank": 37,
+      "anilistId": 98073,
+      "tmdbId": 78375,
+      "mediaType": "tv",
+      "title": "Lost Song",
+      "rating": 7.01
+    },
+    {
+      "rank": 38,
+      "anilistId": 100785,
+      "tmdbId": 78479,
+      "mediaType": "tv",
+      "title": "Layton Mystery Tanteisha: Katri no Nazotoki File",
+      "rating": 6.98
+    },
+    {
+      "rank": 39,
+      "anilistId": 103690,
+      "tmdbId": 507562,
+      "mediaType": "movie",
+      "title": "Crayon Shin-chan Movie 26: Bakumori! Kung Fu Boys - Ramen Tairan",
+      "rating": 6.98
+    },
+    {
+      "rank": 40,
+      "anilistId": 21879,
+      "tmdbId": 78484,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven: Ares no Tenbin",
+      "rating": 6.97
+    },
+    {
+      "rank": 41,
+      "anilistId": 102573,
+      "tmdbId": 46412,
+      "mediaType": "tv",
+      "title": "Utawarerumono: Tusukuru-koujo no Karei Naru Hibi",
+      "rating": 6.94
+    },
+    {
+      "rank": 42,
+      "anilistId": 98473,
+      "tmdbId": 68285,
+      "mediaType": "tv",
+      "title": "Lostorage Conflated WIXOSS",
+      "rating": 6.86
+    },
+    {
+      "rank": 43,
+      "anilistId": 99531,
+      "tmdbId": 78462,
+      "mediaType": "tv",
+      "title": "Devils Line",
+      "rating": 6.86
+    },
+    {
+      "rank": 44,
+      "anilistId": 101115,
+      "tmdbId": 67667,
+      "mediaType": "tv",
+      "title": "Beyblade Burst Chouzetsu",
+      "rating": 6.83
+    },
+    {
+      "rank": 45,
+      "anilistId": 101277,
+      "tmdbId": 78459,
+      "mediaType": "tv",
+      "title": "Wakaokami wa Shougakusei!",
+      "rating": 6.79
+    },
+    {
+      "rank": 46,
+      "anilistId": 101594,
+      "tmdbId": 35442,
+      "mediaType": "tv",
+      "title": "Cardfight!! Vanguard (2018)",
+      "rating": 6.78
+    },
+    {
+      "rank": 47,
+      "anilistId": 101555,
+      "tmdbId": 66562,
+      "mediaType": "tv",
+      "title": "Youkai Watch: Shadow Side",
+      "rating": 6.76
+    },
+    {
+      "rank": 48,
+      "anilistId": 100240,
+      "tmdbId": 61374,
+      "mediaType": "tv",
+      "title": "Tokyo Ghoul:re",
+      "rating": 6.75
+    },
+    {
+      "rank": 49,
+      "anilistId": 100645,
+      "tmdbId": 77723,
+      "mediaType": "tv",
+      "title": "Akkun to Kanojo",
+      "rating": 6.71
+    },
+    {
+      "rank": 50,
+      "anilistId": 99693,
+      "tmdbId": 77701,
+      "mediaType": "tv",
+      "title": "Persona 5 the Animation",
+      "rating": 6.69
+    },
+    {
+      "rank": 51,
+      "anilistId": 99568,
+      "tmdbId": 72035,
+      "mediaType": "tv",
+      "title": "Vatican Kiseki Chousakan: Majo no Soup",
+      "rating": 6.54
+    },
+    {
+      "rank": 52,
+      "anilistId": 101036,
+      "tmdbId": 76821,
+      "mediaType": "tv",
+      "title": "Gundam Build Divers",
+      "rating": 6.52
+    },
+    {
+      "rank": 53,
+      "anilistId": 100715,
+      "tmdbId": 76142,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Ore",
+      "rating": 6.51
+    },
+    {
+      "rank": 54,
+      "anilistId": 100010,
+      "tmdbId": 77702,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Site",
+      "rating": 6.48
+    },
+    {
+      "rank": 55,
+      "anilistId": 99963,
+      "tmdbId": 78475,
+      "mediaType": "tv",
+      "title": "Nil Admirari no Tenbin",
+      "rating": 6.42
+    },
+    {
+      "rank": 56,
+      "anilistId": 101002,
+      "tmdbId": 78467,
+      "mediaType": "tv",
+      "title": "Fumikiri Jikan",
+      "rating": 6.38
+    },
+    {
+      "rank": 57,
+      "anilistId": 98477,
+      "tmdbId": 78521,
+      "mediaType": "tv",
+      "title": "Shiyan Pin Jiating",
+      "rating": 6.37
+    },
+    {
+      "rank": 58,
+      "anilistId": 119548,
+      "tmdbId": 526094,
+      "mediaType": "movie",
+      "title": "Seikaisuru Kado: Beyond Information",
+      "rating": 6.37
+    },
+    {
+      "rank": 59,
+      "anilistId": 100341,
+      "tmdbId": 78434,
+      "mediaType": "tv",
+      "title": "Juushinki Pandora",
+      "rating": 6.29
+    },
+    {
+      "rank": 60,
+      "anilistId": 100009,
+      "tmdbId": 78461,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Tiramisù",
+      "rating": 6.25
+    },
+    {
+      "rank": 61,
+      "anilistId": 100248,
+      "tmdbId": 485942,
+      "mediaType": "movie",
+      "title": "Ninja Batman",
+      "rating": 6.25
+    },
+    {
+      "rank": 62,
+      "anilistId": 101044,
+      "tmdbId": 78481,
+      "mediaType": "tv",
+      "title": "Last Period: Owarinaki Rasen no Monogatari",
+      "rating": 6.22
+    },
+    {
+      "rank": 63,
+      "anilistId": 98479,
+      "tmdbId": 78470,
+      "mediaType": "tv",
+      "title": "Gurazeni",
+      "rating": 6.21
+    },
+    {
+      "rank": 64,
+      "anilistId": 101424,
+      "tmdbId": 80559,
+      "mediaType": "tv",
+      "title": "Puzzle & Dragon",
+      "rating": 6.15
+    },
+    {
+      "rank": 65,
+      "anilistId": 100251,
+      "tmdbId": 78464,
+      "mediaType": "tv",
+      "title": "Dorei-ku The Animation",
+      "rating": 5.96
+    },
+    {
+      "rank": 66,
+      "anilistId": 100569,
+      "tmdbId": 77722,
+      "mediaType": "tv",
+      "title": "Caligula",
+      "rating": 5.91
+    },
+    {
+      "rank": 67,
+      "anilistId": 87504,
+      "tmdbId": 78469,
+      "mediaType": "tv",
+      "title": "Saredo Tsumibito wa Ryuu to Odoru",
+      "rating": 5.79
+    },
+    {
+      "rank": 68,
+      "anilistId": 100762,
+      "tmdbId": 77724,
+      "mediaType": "tv",
+      "title": "Tachibanakan Triangle",
+      "rating": 5.76
+    },
+    {
+      "rank": 69,
+      "anilistId": 100408,
+      "tmdbId": 68203,
+      "mediaType": "tv",
+      "title": "Souten no Ken: Regenesis",
+      "rating": 5.6
+    },
+    {
+      "rank": 70,
+      "anilistId": 100814,
+      "tmdbId": 77729,
+      "mediaType": "tv",
+      "title": "Cutie Honey Universe",
+      "rating": 5.58
+    },
+    {
+      "rank": 71,
+      "anilistId": 100083,
+      "tmdbId": 78458,
+      "mediaType": "tv",
+      "title": "Butlers: Chitose Momotose Monogatari",
+      "rating": 5.55
+    },
+    {
+      "rank": 72,
+      "anilistId": 101498,
+      "tmdbId": 66999,
+      "mediaType": "tv",
+      "title": "Shounen Ashibe: Go! Go! Goma-chan 3",
+      "rating": 5.45
+    },
+    {
+      "rank": 73,
+      "anilistId": 99638,
+      "tmdbId": 78456,
+      "mediaType": "tv",
+      "title": "Alice or Alice",
+      "rating": 5.4
+    },
+    {
+      "rank": 74,
+      "anilistId": 101042,
+      "tmdbId": 78474,
+      "mediaType": "tv",
+      "title": "Omae wa Mada Gunma wo Shiranai",
+      "rating": 5.34
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "year": 1933,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5874,
+      "tmdbId": 319144,
+      "mediaType": "movie",
+      "title": "Sankou to Tako: Hyakumanryou Chinsoudou",
+      "rating": 5.04
+    },
+    {
+      "rank": 2,
+      "anilistId": 5870,
+      "tmdbId": 319140,
+      "mediaType": "movie",
+      "title": "Hibari no Yadogae",
+      "rating": 4.6
+    },
+    {
+      "rank": 3,
+      "anilistId": 6850,
+      "tmdbId": 380624,
+      "mediaType": "movie",
+      "title": "Norakuro Shoui: Nichiyoubi no Kaijiken",
+      "rating": 4.54
+    },
+    {
+      "rank": 4,
+      "anilistId": 109346,
+      "tmdbId": 403200,
+      "mediaType": "movie",
+      "title": "Kaeru San Yuushi",
+      "rating": 4.5
+    },
+    {
+      "rank": 5,
+      "anilistId": 7071,
+      "tmdbId": 319187,
+      "mediaType": "movie",
+      "title": "Shoujouji no Tanuki-bayashi",
+      "rating": 4.22
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

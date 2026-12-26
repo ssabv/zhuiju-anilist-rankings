@@ -1,0 +1,475 @@
+{
+  "year": 2011,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 11061,
+      "tmdbId": 46298,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter (2011)",
+      "rating": 8.82
+    },
+    {
+      "rank": 2,
+      "anilistId": 9617,
+      "tmdbId": 42253,
+      "mediaType": "tv",
+      "title": "K-On! Movie",
+      "rating": 8.33
+    },
+    {
+      "rank": 3,
+      "anilistId": 10030,
+      "tmdbId": 36041,
+      "mediaType": "tv",
+      "title": "Bakuman. 2nd Season",
+      "rating": 8.32
+    },
+    {
+      "rank": 4,
+      "anilistId": 10087,
+      "tmdbId": 45845,
+      "mediaType": "tv",
+      "title": "Fate/Zero",
+      "rating": 8.26
+    },
+    {
+      "rank": 5,
+      "anilistId": 11917,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major: World Series",
+      "rating": 8.14
+    },
+    {
+      "rank": 6,
+      "anilistId": 10800,
+      "tmdbId": 45247,
+      "mediaType": "tv",
+      "title": "Chihayafuru",
+      "rating": 8.12
+    },
+    {
+      "rank": 7,
+      "anilistId": 11123,
+      "tmdbId": 42554,
+      "mediaType": "tv",
+      "title": "Sekaiichi Hatsukoi 2",
+      "rating": 7.93
+    },
+    {
+      "rank": 8,
+      "anilistId": 10521,
+      "tmdbId": 46153,
+      "mediaType": "tv",
+      "title": "Working'!!",
+      "rating": 7.86
+    },
+    {
+      "rank": 9,
+      "anilistId": 11237,
+      "tmdbId": 45893,
+      "mediaType": "tv",
+      "title": "Hidamari Sketch x SP",
+      "rating": 7.76
+    },
+    {
+      "rank": 10,
+      "anilistId": 9000,
+      "tmdbId": 77437,
+      "mediaType": "tv",
+      "title": "Toaru Hikuushi e no Tsuioku",
+      "rating": 7.64
+    },
+    {
+      "rank": 11,
+      "anilistId": 10378,
+      "tmdbId": 35447,
+      "mediaType": "tv",
+      "title": "Shinryaku!? Ika Musume",
+      "rating": 7.58
+    },
+    {
+      "rank": 12,
+      "anilistId": 6773,
+      "tmdbId": 22634,
+      "mediaType": "tv",
+      "title": "Shakugan no Shana III (Final)",
+      "rating": 7.52
+    },
+    {
+      "rank": 13,
+      "anilistId": 10620,
+      "tmdbId": 46671,
+      "mediaType": "tv",
+      "title": "Mirai Nikki (TV)",
+      "rating": 7.51
+    },
+    {
+      "rank": 14,
+      "anilistId": 10460,
+      "tmdbId": 45195,
+      "mediaType": "tv",
+      "title": "Kimi to Boku.",
+      "rating": 7.46
+    },
+    {
+      "rank": 15,
+      "anilistId": 10588,
+      "tmdbId": 46388,
+      "mediaType": "tv",
+      "title": "Persona 4 the Animation",
+      "rating": 7.44
+    },
+    {
+      "rank": 16,
+      "anilistId": 8995,
+      "tmdbId": 68007,
+      "mediaType": "tv",
+      "title": "Tales of Symphonia The Animation: Sekai Tougou-hen",
+      "rating": 7.4
+    },
+    {
+      "rank": 17,
+      "anilistId": 11531,
+      "tmdbId": 42142,
+      "mediaType": "tv",
+      "title": "Un-Go: Inga-ron",
+      "rating": 7.39
+    },
+    {
+      "rank": 18,
+      "anilistId": 10793,
+      "tmdbId": 43125,
+      "mediaType": "tv",
+      "title": "Guilty Crown",
+      "rating": 7.36
+    },
+    {
+      "rank": 19,
+      "anilistId": 12187,
+      "tmdbId": 43295,
+      "mediaType": "tv",
+      "title": "Carnival Phantasm EX Season",
+      "rating": 7.33
+    },
+    {
+      "rank": 20,
+      "anilistId": 10719,
+      "tmdbId": 60730,
+      "mediaType": "tv",
+      "title": "Boku wa Tomodachi ga Sukunai",
+      "rating": 7.31
+    },
+    {
+      "rank": 21,
+      "anilistId": 10999,
+      "tmdbId": 42912,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven Go: Kyuukyoku no Kizuna Gryphon",
+      "rating": 7.29
+    },
+    {
+      "rank": 22,
+      "anilistId": 10232,
+      "tmdbId": 45088,
+      "mediaType": "tv",
+      "title": "Tamayura: Hitotose",
+      "rating": 7.24
+    },
+    {
+      "rank": 23,
+      "anilistId": 10396,
+      "tmdbId": 61970,
+      "mediaType": "tv",
+      "title": "Ben-To",
+      "rating": 7.23
+    },
+    {
+      "rank": 24,
+      "anilistId": 10798,
+      "tmdbId": 42142,
+      "mediaType": "tv",
+      "title": "Un-Go",
+      "rating": 7.23
+    },
+    {
+      "rank": 25,
+      "anilistId": 10336,
+      "tmdbId": 31679,
+      "mediaType": "tv",
+      "title": "Last Exile: Ginyoku no Fam",
+      "rating": 7.21
+    },
+    {
+      "rank": 26,
+      "anilistId": 11777,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Chi no Kokuin - Eien no Mermaid",
+      "rating": 7.2
+    },
+    {
+      "rank": 27,
+      "anilistId": 11441,
+      "tmdbId": 145675,
+      "mediaType": "movie",
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Shin Kyoto-hen",
+      "rating": 7.09
+    },
+    {
+      "rank": 28,
+      "anilistId": 12231,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball: Episode of Bardock",
+      "rating": 7.06
+    },
+    {
+      "rank": 29,
+      "anilistId": 10397,
+      "tmdbId": 53726,
+      "mediaType": "tv",
+      "title": "Mashiro-iro Symphony: The Color of Lovers",
+      "rating": 7.05
+    },
+    {
+      "rank": 30,
+      "anilistId": 9981,
+      "tmdbId": 42555,
+      "mediaType": "tv",
+      "title": "Phi Brain: Kami no Puzzle",
+      "rating": 6.92
+    },
+    {
+      "rank": 31,
+      "anilistId": 10821,
+      "tmdbId": 43055,
+      "mediaType": "tv",
+      "title": "Suite Precure♪ Movie: Torimodose! Kokoro ga Tsunagu Kiseki no Melody♪",
+      "rating": 6.92
+    },
+    {
+      "rank": 32,
+      "anilistId": 10893,
+      "tmdbId": 85065,
+      "mediaType": "tv",
+      "title": "Kyousou Giga",
+      "rating": 6.92
+    },
+    {
+      "rank": 33,
+      "anilistId": 10418,
+      "tmdbId": 42503,
+      "mediaType": "tv",
+      "title": "Deadman Wonderland: Akai Knife Tsukai",
+      "rating": 6.87
+    },
+    {
+      "rank": 34,
+      "anilistId": 10794,
+      "tmdbId": 46025,
+      "mediaType": "tv",
+      "title": "IS: Infinite Stratos Encore - Koi ni Kogareru Rokujuusou",
+      "rating": 6.87
+    },
+    {
+      "rank": 35,
+      "anilistId": 10456,
+      "tmdbId": 57528,
+      "mediaType": "tv",
+      "title": "Kyoukaisenjou no Horizon",
+      "rating": 6.85
+    },
+    {
+      "rank": 36,
+      "anilistId": 10934,
+      "tmdbId": 45203,
+      "mediaType": "tv",
+      "title": "Itsuka Tenma no Kuro Usagi: Kokoro Utsuri no Toukoubi - School Attendance Day",
+      "rating": 6.77
+    },
+    {
+      "rank": 37,
+      "anilistId": 12035,
+      "tmdbId": 91088,
+      "mediaType": "movie",
+      "title": "Dwaeji-ui Wang",
+      "rating": 6.77
+    },
+    {
+      "rank": 38,
+      "anilistId": 11569,
+      "tmdbId": 205609,
+      "mediaType": "movie",
+      "title": "Precure All Stars DX the Dance Live♥: Miracle Dance Stage e Youkoso",
+      "rating": 6.68
+    },
+    {
+      "rank": 39,
+      "anilistId": 10213,
+      "tmdbId": 45281,
+      "mediaType": "tv",
+      "title": "Maji de Watashi ni Koi Shinasai!",
+      "rating": 6.66
+    },
+    {
+      "rank": 40,
+      "anilistId": 11457,
+      "tmdbId": 108866,
+      "mediaType": "tv",
+      "title": "Chibi☆Devi!",
+      "rating": 6.66
+    },
+    {
+      "rank": 41,
+      "anilistId": 11255,
+      "tmdbId": 37584,
+      "mediaType": "tv",
+      "title": "Ikkitousen: Shuugaku Toushi Keppuuroku",
+      "rating": 6.65
+    },
+    {
+      "rank": 42,
+      "anilistId": 11615,
+      "tmdbId": 44680,
+      "mediaType": "tv",
+      "title": "Morita-san wa Mukuchi. 2",
+      "rating": 6.65
+    },
+    {
+      "rank": 43,
+      "anilistId": 10115,
+      "tmdbId": 180272,
+      "mediaType": "movie",
+      "title": "Friends: Mononoke Shima no Naki",
+      "rating": 6.61
+    },
+    {
+      "rank": 44,
+      "anilistId": 12001,
+      "tmdbId": 462387,
+      "mediaType": "movie",
+      "title": "One Piece 3D: Gekisou! Trap Coaster",
+      "rating": 6.59
+    },
+    {
+      "rank": 45,
+      "anilistId": 10578,
+      "tmdbId": 45954,
+      "mediaType": "tv",
+      "title": "C³",
+      "rating": 6.57
+    },
+    {
+      "rank": 46,
+      "anilistId": 10933,
+      "tmdbId": 42510,
+      "mediaType": "tv",
+      "title": "R-15: R15 Shounen Hyouryuuki",
+      "rating": 6.57
+    },
+    {
+      "rank": 47,
+      "anilistId": 10260,
+      "tmdbId": 85778,
+      "mediaType": "tv",
+      "title": "Eiyuu Densetsu: Sora no Kiseki The Animation",
+      "rating": 6.52
+    },
+    {
+      "rank": 48,
+      "anilistId": 11385,
+      "tmdbId": 37851,
+      "mediaType": "tv",
+      "title": "Digimon Xros Wars: Toki wo Kakeru Shounen Hunter-tachi",
+      "rating": 6.46
+    },
+    {
+      "rank": 49,
+      "anilistId": 11809,
+      "tmdbId": 42140,
+      "mediaType": "tv",
+      "title": "gdgd Fairies",
+      "rating": 6.46
+    },
+    {
+      "rank": 50,
+      "anilistId": 11177,
+      "tmdbId": 45241,
+      "mediaType": "tv",
+      "title": "Cross Fight B-Daman",
+      "rating": 6.42
+    },
+    {
+      "rank": 51,
+      "anilistId": 10808,
+      "tmdbId": 45835,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam AGE",
+      "rating": 6.35
+    },
+    {
+      "rank": 52,
+      "anilistId": 9936,
+      "tmdbId": 60732,
+      "mediaType": "tv",
+      "title": "Maken-Ki!",
+      "rating": 6.34
+    },
+    {
+      "rank": 53,
+      "anilistId": 11673,
+      "tmdbId": 933915,
+      "mediaType": "movie",
+      "title": "Hal no Fue",
+      "rating": 6.32
+    },
+    {
+      "rank": 54,
+      "anilistId": 10924,
+      "tmdbId": 45502,
+      "mediaType": "tv",
+      "title": "Queen's Blade OVA",
+      "rating": 6.19
+    },
+    {
+      "rank": 55,
+      "anilistId": 119355,
+      "tmdbId": 538346,
+      "mediaType": "movie",
+      "title": "Harbor Tale",
+      "rating": 5.77
+    },
+    {
+      "rank": 56,
+      "anilistId": 12157,
+      "tmdbId": 121917,
+      "mediaType": "tv",
+      "title": "Busou Chuugakusei: Basket Army",
+      "rating": 5.64
+    },
+    {
+      "rank": 57,
+      "anilistId": 10417,
+      "tmdbId": 94684,
+      "mediaType": "movie",
+      "title": "Gyo",
+      "rating": 5.38
+    },
+    {
+      "rank": 58,
+      "anilistId": 10958,
+      "tmdbId": 79033,
+      "mediaType": "tv",
+      "title": "High Score",
+      "rating": 5.15
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "year": 1954,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7530,
+      "tmdbId": 481037,
+      "mediaType": "movie",
+      "title": "Hana to Chou",
+      "rating": 4.96
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

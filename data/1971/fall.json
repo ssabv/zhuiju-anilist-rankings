@@ -1,0 +1,51 @@
+{
+  "year": 1971,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1412,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III",
+      "rating": 7.41
+    },
+    {
+      "rank": 2,
+      "anilistId": 6971,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou (1971)",
+      "rating": 6.26
+    },
+    {
+      "rank": 3,
+      "anilistId": 1537,
+      "tmdbId": 28037,
+      "mediaType": "tv",
+      "title": "Genshi Shounen Ryuu",
+      "rating": 6.22
+    },
+    {
+      "rank": 4,
+      "anilistId": 5476,
+      "tmdbId": 44623,
+      "mediaType": "tv",
+      "title": "Fushigi na Melmo",
+      "rating": 6.18
+    },
+    {
+      "rank": 5,
+      "anilistId": 6311,
+      "tmdbId": 37872,
+      "mediaType": "tv",
+      "title": "Sarutobi Ecchan",
+      "rating": 6.11
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

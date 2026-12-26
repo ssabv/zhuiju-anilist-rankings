@@ -1,0 +1,155 @@
+{
+  "year": 1993,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 851,
+      "tmdbId": 66041,
+      "mediaType": "tv",
+      "title": "Kyou kara Ore wa!!",
+      "rating": 7.79
+    },
+    {
+      "rank": 2,
+      "anilistId": 617,
+      "tmdbId": 27117,
+      "mediaType": "tv",
+      "title": "Juubee Ninpuuchou",
+      "rating": 7.53
+    },
+    {
+      "rank": 3,
+      "anilistId": 740,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon R",
+      "rating": 7.45
+    },
+    {
+      "rank": 4,
+      "anilistId": 3462,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Minky Momo in Yume ni Kakeru Hashi",
+      "rating": 7.12
+    },
+    {
+      "rank": 5,
+      "anilistId": 1016,
+      "tmdbId": 71999,
+      "mediaType": "tv",
+      "title": "Gunnm",
+      "rating": 7.07
+    },
+    {
+      "rank": 6,
+      "anilistId": 2400,
+      "tmdbId": 46390,
+      "mediaType": "tv",
+      "title": "GS Mikami",
+      "rating": 6.95
+    },
+    {
+      "rank": 7,
+      "anilistId": 743,
+      "tmdbId": 21057,
+      "mediaType": "movie",
+      "title": "Umi ga Kikoeru",
+      "rating": 6.75
+    },
+    {
+      "rank": 8,
+      "anilistId": 2335,
+      "tmdbId": 23451,
+      "mediaType": "tv",
+      "title": "Kenyuu Densetsu Yaiba",
+      "rating": 6.75
+    },
+    {
+      "rank": 9,
+      "anilistId": 89,
+      "tmdbId": 25797,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Victory Gundam",
+      "rating": 6.7
+    },
+    {
+      "rank": 10,
+      "anilistId": 1199,
+      "tmdbId": 34860,
+      "mediaType": "tv",
+      "title": "Nintama Rantarou",
+      "rating": 6.63
+    },
+    {
+      "rank": 11,
+      "anilistId": 2086,
+      "tmdbId": 26110,
+      "mediaType": "tv",
+      "title": "NG Knight Ramune & 40 DX: Wakuwaku Jikuu - Honoo no Daisousasen",
+      "rating": 6.53
+    },
+    {
+      "rank": 12,
+      "anilistId": 2387,
+      "tmdbId": 383527,
+      "mediaType": "movie",
+      "title": "Ai Monogatari: 9 Love Stories",
+      "rating": 6.36
+    },
+    {
+      "rank": 13,
+      "anilistId": 3989,
+      "tmdbId": 284235,
+      "mediaType": "movie",
+      "title": "Suna no Bara: Yuki no Mokushiroku",
+      "rating": 6.3
+    },
+    {
+      "rank": 14,
+      "anilistId": 3518,
+      "tmdbId": 305896,
+      "mediaType": "movie",
+      "title": "Ginga no Uo Ursa Minor Blue",
+      "rating": 6.19
+    },
+    {
+      "rank": 15,
+      "anilistId": 7816,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 06: Arale-chan N-cha! Penguin Mura wa Hare Nochi Hare",
+      "rating": 6.17
+    },
+    {
+      "rank": 16,
+      "anilistId": 2091,
+      "tmdbId": 73798,
+      "mediaType": "movie",
+      "title": "Oshare Kozou wa Hanamaru",
+      "rating": 5.23
+    },
+    {
+      "rank": 17,
+      "anilistId": 2093,
+      "tmdbId": 555689,
+      "mediaType": "movie",
+      "title": "Pops",
+      "rating": 5.22
+    },
+    {
+      "rank": 18,
+      "anilistId": 2022,
+      "tmdbId": 227326,
+      "mediaType": "movie",
+      "title": "Fight!!",
+      "rating": 4.65
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,491 @@
+{
+  "year": 2015,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20981,
+      "tmdbId": 315465,
+      "mediaType": "movie",
+      "title": "Bakemono no Ko",
+      "rating": 8.16
+    },
+    {
+      "rank": 2,
+      "anilistId": 20694,
+      "tmdbId": 66875,
+      "mediaType": "tv",
+      "title": "Non Non Biyori Repeat",
+      "rating": 8.12
+    },
+    {
+      "rank": 3,
+      "anilistId": 20832,
+      "tmdbId": 64196,
+      "mediaType": "tv",
+      "title": "Overlord",
+      "rating": 7.99
+    },
+    {
+      "rank": 4,
+      "anilistId": 20819,
+      "tmdbId": 46153,
+      "mediaType": "tv",
+      "title": "Working!!!",
+      "rating": 7.98
+    },
+    {
+      "rank": 5,
+      "anilistId": 20968,
+      "tmdbId": 364111,
+      "mediaType": "movie",
+      "title": "Kokoro ga Sakebitagatterunda.",
+      "rating": 7.92
+    },
+    {
+      "rank": 6,
+      "anilistId": 21043,
+      "tmdbId": 53787,
+      "mediaType": "tv",
+      "title": "Aria the Avvenire",
+      "rating": 7.92
+    },
+    {
+      "rank": 7,
+      "anilistId": 21138,
+      "tmdbId": 61461,
+      "mediaType": "tv",
+      "title": "Akatsuki no Yona OVA",
+      "rating": 7.91
+    },
+    {
+      "rank": 8,
+      "anilistId": 20879,
+      "tmdbId": 42410,
+      "mediaType": "tv",
+      "title": "Durarara!!x2 Ten",
+      "rating": 7.9
+    },
+    {
+      "rank": 9,
+      "anilistId": 21058,
+      "tmdbId": 63087,
+      "mediaType": "tv",
+      "title": "Akagami no Shirayuki-hime",
+      "rating": 7.85
+    },
+    {
+      "rank": 10,
+      "anilistId": 20994,
+      "tmdbId": 63663,
+      "mediaType": "tv",
+      "title": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
+      "rating": 7.83
+    },
+    {
+      "rank": 11,
+      "anilistId": 20997,
+      "tmdbId": 63145,
+      "mediaType": "tv",
+      "title": "Charlotte",
+      "rating": 7.79
+    },
+    {
+      "rank": 12,
+      "anilistId": 20796,
+      "tmdbId": 37548,
+      "mediaType": "tv",
+      "title": "Junjou Romantica 3",
+      "rating": 7.72
+    },
+    {
+      "rank": 13,
+      "anilistId": 21214,
+      "tmdbId": 52891,
+      "mediaType": "tv",
+      "title": "Yuru Yuri Nachuyachumi!+",
+      "rating": 7.68
+    },
+    {
+      "rank": 14,
+      "anilistId": 20754,
+      "tmdbId": 63495,
+      "mediaType": "tv",
+      "title": "Gakkougurashi!",
+      "rating": 7.58
+    },
+    {
+      "rank": 15,
+      "anilistId": 21175,
+      "tmdbId": 62715,
+      "mediaType": "tv",
+      "title": "Dragon Ball Super",
+      "rating": 7.58
+    },
+    {
+      "rank": 16,
+      "anilistId": 21114,
+      "tmdbId": 334372,
+      "mediaType": "movie",
+      "title": "Yowamushi Pedal Movie",
+      "rating": 7.57
+    },
+    {
+      "rank": 17,
+      "anilistId": 20995,
+      "tmdbId": 34742,
+      "mediaType": "tv",
+      "title": "To LOVE-Ru Darkness 2nd",
+      "rating": 7.56
+    },
+    {
+      "rank": 18,
+      "anilistId": 20807,
+      "tmdbId": 64706,
+      "mediaType": "tv",
+      "title": "Prison School",
+      "rating": 7.55
+    },
+    {
+      "rank": 19,
+      "anilistId": 21038,
+      "tmdbId": 63085,
+      "mediaType": "tv",
+      "title": "Ushio to Tora (TV)",
+      "rating": 7.5
+    },
+    {
+      "rank": 20,
+      "anilistId": 21220,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Boruto: Naruto the Movie",
+      "rating": 7.5
+    },
+    {
+      "rank": 21,
+      "anilistId": 20773,
+      "tmdbId": 66390,
+      "mediaType": "tv",
+      "title": "Gangsta.",
+      "rating": 7.41
+    },
+    {
+      "rank": 22,
+      "anilistId": 20560,
+      "tmdbId": 63322,
+      "mediaType": "tv",
+      "title": "Senki Zesshou Symphogear GX",
+      "rating": 7.36
+    },
+    {
+      "rank": 23,
+      "anilistId": 20741,
+      "tmdbId": 46004,
+      "mediaType": "tv",
+      "title": "Date A Live Movie: Mayuri Judgment",
+      "rating": 7.34
+    },
+    {
+      "rank": 24,
+      "anilistId": 20955,
+      "tmdbId": 63146,
+      "mediaType": "tv",
+      "title": "Rokka no Yuusha",
+      "rating": 7.29
+    },
+    {
+      "rank": 25,
+      "anilistId": 20910,
+      "tmdbId": 63323,
+      "mediaType": "tv",
+      "title": "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
+      "rating": 7.28
+    },
+    {
+      "rank": 26,
+      "anilistId": 21094,
+      "tmdbId": 63406,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Cinderella Girls 2nd Season",
+      "rating": 7.27
+    },
+    {
+      "rank": 27,
+      "anilistId": 20487,
+      "tmdbId": 61527,
+      "mediaType": "tv",
+      "title": "Gatchaman Crowds Insight",
+      "rating": 7.25
+    },
+    {
+      "rank": 28,
+      "anilistId": 20849,
+      "tmdbId": 62773,
+      "mediaType": "tv",
+      "title": "God Eater",
+      "rating": 7.22
+    },
+    {
+      "rank": 29,
+      "anilistId": 20845,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya 2wei Herz!",
+      "rating": 7.21
+    },
+    {
+      "rank": 30,
+      "anilistId": 20987,
+      "tmdbId": 67126,
+      "mediaType": "tv",
+      "title": "Himouto! Umaru-chan",
+      "rating": 7.2
+    },
+    {
+      "rank": 31,
+      "anilistId": 20951,
+      "tmdbId": 66083,
+      "mediaType": "tv",
+      "title": "Joukamachi no Dandelion",
+      "rating": 7.09
+    },
+    {
+      "rank": 32,
+      "anilistId": 21093,
+      "tmdbId": 63187,
+      "mediaType": "tv",
+      "title": "Monster Musume no Iru Nichijou",
+      "rating": 7.07
+    },
+    {
+      "rank": 33,
+      "anilistId": 21078,
+      "tmdbId": 63088,
+      "mediaType": "tv",
+      "title": "Aoharu x Kikanjuu",
+      "rating": 7.04
+    },
+    {
+      "rank": 34,
+      "anilistId": 21009,
+      "tmdbId": 80878,
+      "mediaType": "tv",
+      "title": "Sore ga Seiyuu!",
+      "rating": 7.01
+    },
+    {
+      "rank": 35,
+      "anilistId": 20962,
+      "tmdbId": 35138,
+      "mediaType": "tv",
+      "title": "Hetalia: The World Twinkle",
+      "rating": 6.98
+    },
+    {
+      "rank": 36,
+      "anilistId": 20862,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya 2wei!: Mahou Shoujo in Onsen Ryokou",
+      "rating": 6.95
+    },
+    {
+      "rank": 37,
+      "anilistId": 21112,
+      "tmdbId": 63499,
+      "mediaType": "tv",
+      "title": "Classroom☆Crisis",
+      "rating": 6.95
+    },
+    {
+      "rank": 38,
+      "anilistId": 21033,
+      "tmdbId": 73093,
+      "mediaType": "tv",
+      "title": "Jitsu wa Watashi wa",
+      "rating": 6.94
+    },
+    {
+      "rank": 39,
+      "anilistId": 21108,
+      "tmdbId": 63627,
+      "mediaType": "tv",
+      "title": "Wakaba*Girl",
+      "rating": 6.84
+    },
+    {
+      "rank": 40,
+      "anilistId": 21266,
+      "tmdbId": 350499,
+      "mediaType": "movie",
+      "title": "Pokemon Movie 18: Ring no Choumajin Hoopa",
+      "rating": 6.77
+    },
+    {
+      "rank": 41,
+      "anilistId": 21119,
+      "tmdbId": 8872,
+      "mediaType": "tv",
+      "title": "Sousei no Aquarion Evol",
+      "rating": 6.68
+    },
+    {
+      "rank": 42,
+      "anilistId": 20984,
+      "tmdbId": 63330,
+      "mediaType": "tv",
+      "title": "Okusama ga Seitokaichou!",
+      "rating": 6.62
+    },
+    {
+      "rank": 43,
+      "anilistId": 21204,
+      "tmdbId": 77237,
+      "mediaType": "tv",
+      "title": "Wakako-zake",
+      "rating": 6.6
+    },
+    {
+      "rank": 44,
+      "anilistId": 21113,
+      "tmdbId": 76219,
+      "mediaType": "tv",
+      "title": "Miss Monochrome The Animation 2",
+      "rating": 6.56
+    },
+    {
+      "rank": 45,
+      "anilistId": 21059,
+      "tmdbId": 71386,
+      "mediaType": "tv",
+      "title": "Danchigai",
+      "rating": 6.51
+    },
+    {
+      "rank": 46,
+      "anilistId": 21189,
+      "tmdbId": 69891,
+      "mediaType": "tv",
+      "title": "Ranpo Kitan: Game of Laplace",
+      "rating": 6.5
+    },
+    {
+      "rank": 47,
+      "anilistId": 20774,
+      "tmdbId": 67553,
+      "mediaType": "tv",
+      "title": "Kuusen Madoushi Kouhosei no Kyoukan",
+      "rating": 6.41
+    },
+    {
+      "rank": 48,
+      "anilistId": 21642,
+      "tmdbId": 29884,
+      "mediaType": "tv",
+      "title": "Saki Biyori Animation",
+      "rating": 6.33
+    },
+    {
+      "rank": 49,
+      "anilistId": 21253,
+      "tmdbId": 64831,
+      "mediaType": "tv",
+      "title": "Isuca: Gokuraku",
+      "rating": 6.27
+    },
+    {
+      "rank": 50,
+      "anilistId": 21270,
+      "tmdbId": 389621,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu to Pokemon Ongakutai",
+      "rating": 6.14
+    },
+    {
+      "rank": 51,
+      "anilistId": 20999,
+      "tmdbId": 52889,
+      "mediaType": "tv",
+      "title": "Wooser no Sono Higurashi: Mugen-hen",
+      "rating": 6.12
+    },
+    {
+      "rank": 52,
+      "anilistId": 99658,
+      "tmdbId": 63631,
+      "mediaType": "tv",
+      "title": "Chu Feng: B.E.E",
+      "rating": 6.02
+    },
+    {
+      "rank": 53,
+      "anilistId": 21115,
+      "tmdbId": 8872,
+      "mediaType": "tv",
+      "title": "Aquarion Logos",
+      "rating": 5.77
+    },
+    {
+      "rank": 54,
+      "anilistId": 21055,
+      "tmdbId": 63089,
+      "mediaType": "tv",
+      "title": "Chaos Dragon: Sekiryuu Seneki",
+      "rating": 5.59
+    },
+    {
+      "rank": 55,
+      "anilistId": 21192,
+      "tmdbId": 70716,
+      "mediaType": "tv",
+      "title": "Bikini Warriors",
+      "rating": 5.25
+    },
+    {
+      "rank": 56,
+      "anilistId": 21205,
+      "tmdbId": 64059,
+      "mediaType": "tv",
+      "title": "Suzakinishi The Animation",
+      "rating": 5.13
+    },
+    {
+      "rank": 57,
+      "anilistId": 21086,
+      "tmdbId": 77293,
+      "mediaType": "tv",
+      "title": "Venus Project: Climax",
+      "rating": 5.09
+    },
+    {
+      "rank": 58,
+      "anilistId": 21044,
+      "tmdbId": 74822,
+      "mediaType": "tv",
+      "title": "Million Doll",
+      "rating": 5.0
+    },
+    {
+      "rank": 59,
+      "anilistId": 21200,
+      "tmdbId": 200948,
+      "mediaType": "tv",
+      "title": "Kaijuu Sakaba Kanpai!",
+      "rating": 4.89
+    },
+    {
+      "rank": 60,
+      "anilistId": 21179,
+      "tmdbId": 66993,
+      "mediaType": "tv",
+      "title": "Makura no Danshi",
+      "rating": 4.68
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

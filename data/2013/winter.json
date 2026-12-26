@@ -1,0 +1,475 @@
+{
+  "year": 2013,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 14397,
+      "tmdbId": 45247,
+      "mediaType": "tv",
+      "title": "Chihayafuru 2",
+      "rating": 8.28
+    },
+    {
+      "rank": 2,
+      "anilistId": 14175,
+      "tmdbId": 42417,
+      "mediaType": "tv",
+      "title": "Hanasaku Iroha Movie: Home Sweet Home",
+      "rating": 7.85
+    },
+    {
+      "rank": 3,
+      "anilistId": 14349,
+      "tmdbId": 182131,
+      "mediaType": "movie",
+      "title": "Little Witch Academia",
+      "rating": 7.79
+    },
+    {
+      "rank": 4,
+      "anilistId": 14353,
+      "tmdbId": 61901,
+      "mediaType": "tv",
+      "title": "Death Billiards",
+      "rating": 7.78
+    },
+    {
+      "rank": 5,
+      "anilistId": 16395,
+      "tmdbId": 42419,
+      "mediaType": "tv",
+      "title": "SKET Dance: Imouto no Nayami ni Nayamu Ani ni Nayamu Imouto to Sono Nakama-tachi",
+      "rating": 7.72
+    },
+    {
+      "rank": 6,
+      "anilistId": 14511,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke Tadaima",
+      "rating": 7.67
+    },
+    {
+      "rank": 7,
+      "anilistId": 14941,
+      "tmdbId": 45982,
+      "mediaType": "tv",
+      "title": "AKB0048: Next Stage",
+      "rating": 7.65
+    },
+    {
+      "rank": 8,
+      "anilistId": 11743,
+      "tmdbId": 30980,
+      "mediaType": "tv",
+      "title": "Toaru Majutsu no Index Movie: Endymion no Kiseki",
+      "rating": 7.51
+    },
+    {
+      "rank": 9,
+      "anilistId": 15925,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 33: Nobita no Himitsu Dougu Museum",
+      "rating": 7.47
+    },
+    {
+      "rank": 10,
+      "anilistId": 15315,
+      "tmdbId": 56090,
+      "mediaType": "tv",
+      "title": "Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?",
+      "rating": 7.46
+    },
+    {
+      "rank": 11,
+      "anilistId": 16005,
+      "tmdbId": 55065,
+      "mediaType": "tv",
+      "title": "Zettai Karen Children: The Unlimited - Hyoubu Kyousuke",
+      "rating": 7.46
+    },
+    {
+      "rank": 12,
+      "anilistId": 14837,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 14: Kami to Kami",
+      "rating": 7.43
+    },
+    {
+      "rank": 13,
+      "anilistId": 14967,
+      "tmdbId": 60730,
+      "mediaType": "tv",
+      "title": "Boku wa Tomodachi ga Sukunai Next",
+      "rating": 7.42
+    },
+    {
+      "rank": 14,
+      "anilistId": 15051,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Love Live! School Idol Project",
+      "rating": 7.41
+    },
+    {
+      "rank": 15,
+      "anilistId": 15195,
+      "tmdbId": 35138,
+      "mediaType": "tv",
+      "title": "Hetalia: The Beautiful World",
+      "rating": 7.34
+    },
+    {
+      "rank": 16,
+      "anilistId": 17121,
+      "tmdbId": 222715,
+      "mediaType": "movie",
+      "title": "Dareka no Manazashi",
+      "rating": 7.34
+    },
+    {
+      "rank": 17,
+      "anilistId": 15591,
+      "tmdbId": 79040,
+      "mediaType": "tv",
+      "title": "Joshiraku OVA",
+      "rating": 7.33
+    },
+    {
+      "rank": 18,
+      "anilistId": 16417,
+      "tmdbId": 48561,
+      "mediaType": "tv",
+      "title": "Tamako Market",
+      "rating": 7.31
+    },
+    {
+      "rank": 19,
+      "anilistId": 14833,
+      "tmdbId": 46302,
+      "mediaType": "tv",
+      "title": "Maoyuu Maou Yuusha",
+      "rating": 7.3
+    },
+    {
+      "rank": 20,
+      "anilistId": 15613,
+      "tmdbId": 48623,
+      "mediaType": "tv",
+      "title": "Hakkenden: Touhou Hakken Ibun",
+      "rating": 7.3
+    },
+    {
+      "rank": 21,
+      "anilistId": 13271,
+      "tmdbId": 46298,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter Movie 1: Phantom Rouge",
+      "rating": 7.28
+    },
+    {
+      "rank": 22,
+      "anilistId": 14811,
+      "tmdbId": 55016,
+      "mediaType": "tv",
+      "title": "GJ-bu",
+      "rating": 7.28
+    },
+    {
+      "rank": 23,
+      "anilistId": 15379,
+      "tmdbId": 53594,
+      "mediaType": "tv",
+      "title": "Kotoura-san",
+      "rating": 7.25
+    },
+    {
+      "rank": 24,
+      "anilistId": 16442,
+      "tmdbId": 214722,
+      "mediaType": "movie",
+      "title": "Precure All Stars Movie New Stage 2: Kokoro no Tomodachi",
+      "rating": 7.16
+    },
+    {
+      "rank": 25,
+      "anilistId": 15611,
+      "tmdbId": 35442,
+      "mediaType": "tv",
+      "title": "Cardfight!! Vanguard: Link Joker-hen",
+      "rating": 7.13
+    },
+    {
+      "rank": 26,
+      "anilistId": 15751,
+      "tmdbId": 52883,
+      "mediaType": "tv",
+      "title": "Senyuu.",
+      "rating": 7.06
+    },
+    {
+      "rank": 27,
+      "anilistId": 14749,
+      "tmdbId": 53296,
+      "mediaType": "tv",
+      "title": "Ore no Kanojo to Osananajimi ga Shuraba Sugiru",
+      "rating": 7.0
+    },
+    {
+      "rank": 28,
+      "anilistId": 16419,
+      "tmdbId": 75086,
+      "mediaType": "tv",
+      "title": "Dokidoki! Precure",
+      "rating": 6.98
+    },
+    {
+      "rank": 29,
+      "anilistId": 15649,
+      "tmdbId": 53138,
+      "mediaType": "tv",
+      "title": "Puchimas!: Petit iDOLM@STER",
+      "rating": 6.92
+    },
+    {
+      "rank": 30,
+      "anilistId": 17115,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Best Wishes! Season 2: Episode N",
+      "rating": 6.86
+    },
+    {
+      "rank": 31,
+      "anilistId": 14355,
+      "tmdbId": 53918,
+      "mediaType": "tv",
+      "title": "Yama no Susume",
+      "rating": 6.83
+    },
+    {
+      "rank": 32,
+      "anilistId": 15109,
+      "tmdbId": 53085,
+      "mediaType": "tv",
+      "title": "Cuticle Tantei Inaba",
+      "rating": 6.75
+    },
+    {
+      "rank": 33,
+      "anilistId": 12857,
+      "tmdbId": 37101,
+      "mediaType": "tv",
+      "title": "Star Driver the Movie",
+      "rating": 6.71
+    },
+    {
+      "rank": 34,
+      "anilistId": 16726,
+      "tmdbId": 42140,
+      "mediaType": "tv",
+      "title": "gdgd Fairies 2",
+      "rating": 6.67
+    },
+    {
+      "rank": 35,
+      "anilistId": 14893,
+      "tmdbId": 45234,
+      "mediaType": "tv",
+      "title": "Dakara Boku wa, H ga Dekinai. Mie Sugi! Mizugi Contest",
+      "rating": 6.63
+    },
+    {
+      "rank": 36,
+      "anilistId": 14515,
+      "tmdbId": 58232,
+      "mediaType": "tv",
+      "title": "Sasami-san@Ganbaranai",
+      "rating": 6.57
+    },
+    {
+      "rank": 37,
+      "anilistId": 14827,
+      "tmdbId": 26444,
+      "mediaType": "tv",
+      "title": "D.C.III: Da Capo III",
+      "rating": 6.56
+    },
+    {
+      "rank": 38,
+      "anilistId": 14283,
+      "tmdbId": 52895,
+      "mediaType": "tv",
+      "title": "Vividred Operation",
+      "rating": 6.49
+    },
+    {
+      "rank": 39,
+      "anilistId": 18943,
+      "tmdbId": 358607,
+      "mediaType": "movie",
+      "title": "Shimajirou no Wow! Movie 1: Shimajirou to Fufu no Daibouken: Sukue! Nanairo no Hana",
+      "rating": 6.42
+    },
+    {
+      "rank": 40,
+      "anilistId": 16928,
+      "tmdbId": 45005,
+      "mediaType": "tv",
+      "title": "Hiiro no Kakera: Totsugeki! Tonari no Ikemenzu",
+      "rating": 6.41
+    },
+    {
+      "rank": 41,
+      "anilistId": 14889,
+      "tmdbId": 54928,
+      "mediaType": "tv",
+      "title": "Ebiten: Kouritsu Ebisugawa Koukou Tenmonbu OVA",
+      "rating": 6.25
+    },
+    {
+      "rank": 42,
+      "anilistId": 15119,
+      "tmdbId": 46065,
+      "mediaType": "tv",
+      "title": "Senran Kagura",
+      "rating": 6.17
+    },
+    {
+      "rank": 43,
+      "anilistId": 16906,
+      "tmdbId": 52108,
+      "mediaType": "tv",
+      "title": "Line Offline: Salaryman",
+      "rating": 6.13
+    },
+    {
+      "rank": 44,
+      "anilistId": 16363,
+      "tmdbId": 45502,
+      "mediaType": "tv",
+      "title": "Vanquished Queens",
+      "rating": 5.98
+    },
+    {
+      "rank": 45,
+      "anilistId": 17147,
+      "tmdbId": 55364,
+      "mediaType": "tv",
+      "title": "Gakkatsu! 2nd Season",
+      "rating": 5.97
+    },
+    {
+      "rank": 46,
+      "anilistId": 14045,
+      "tmdbId": 53725,
+      "mediaType": "tv",
+      "title": "Mangirl!",
+      "rating": 5.94
+    },
+    {
+      "rank": 47,
+      "anilistId": 15085,
+      "tmdbId": 50087,
+      "mediaType": "tv",
+      "title": "Amnesia",
+      "rating": 5.94
+    },
+    {
+      "rank": 48,
+      "anilistId": 16211,
+      "tmdbId": 50114,
+      "mediaType": "tv",
+      "title": "Bakumatsu Gijinden Roman",
+      "rating": 5.92
+    },
+    {
+      "rank": 49,
+      "anilistId": 17397,
+      "tmdbId": 49307,
+      "mediaType": "tv",
+      "title": "Cyclops Shoujo Saipuu",
+      "rating": 5.72
+    },
+    {
+      "rank": 50,
+      "anilistId": 16405,
+      "tmdbId": 53069,
+      "mediaType": "tv",
+      "title": "Boku no Imouto wa \"Osaka Okan\"",
+      "rating": 5.71
+    },
+    {
+      "rank": 51,
+      "anilistId": 16169,
+      "tmdbId": 50071,
+      "mediaType": "tv",
+      "title": "Choboraunyopomi Gekijou Ai Mai Mii",
+      "rating": 5.52
+    },
+    {
+      "rank": 52,
+      "anilistId": 16317,
+      "tmdbId": 53512,
+      "mediaType": "tv",
+      "title": "Ishida to Asakura",
+      "rating": 5.43
+    },
+    {
+      "rank": 53,
+      "anilistId": 16319,
+      "tmdbId": 44508,
+      "mediaType": "tv",
+      "title": "Asako Get You!!",
+      "rating": 5.41
+    },
+    {
+      "rank": 54,
+      "anilistId": 120132,
+      "tmdbId": 1463893,
+      "mediaType": "movie",
+      "title": "Mikosuri Han-Gekijou",
+      "rating": 5.28
+    },
+    {
+      "rank": 55,
+      "anilistId": 15795,
+      "tmdbId": 130794,
+      "mediaType": "tv",
+      "title": "Beast Saga",
+      "rating": 5.23
+    },
+    {
+      "rank": 56,
+      "anilistId": 17127,
+      "tmdbId": 53031,
+      "mediaType": "tv",
+      "title": "Chokkyuu Hyoudai Robot Anime: Straight Title",
+      "rating": 5.12
+    },
+    {
+      "rank": 57,
+      "anilistId": 17141,
+      "tmdbId": 65756,
+      "mediaType": "tv",
+      "title": "Kara The Animation",
+      "rating": 4.6
+    },
+    {
+      "rank": 58,
+      "anilistId": 102065,
+      "tmdbId": 434326,
+      "mediaType": "movie",
+      "title": "001",
+      "rating": 3.92
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

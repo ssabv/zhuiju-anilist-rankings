@@ -1,0 +1,195 @@
+{
+  "year": 1999,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 44,
+      "tmdbId": 28136,
+      "mediaType": "tv",
+      "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen",
+      "rating": 8.57
+    },
+    {
+      "rank": 2,
+      "anilistId": 290,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Monshou",
+      "rating": 7.76
+    },
+    {
+      "rank": 3,
+      "anilistId": 5578,
+      "tmdbId": 89579,
+      "mediaType": "tv",
+      "title": "Aoyama Goushou Tanpenshuu",
+      "rating": 7.45
+    },
+    {
+      "rank": 4,
+      "anilistId": 142,
+      "tmdbId": 34729,
+      "mediaType": "tv",
+      "title": "Kamikaze Kaitou Jeanne",
+      "rating": 7.33
+    },
+    {
+      "rank": 5,
+      "anilistId": 2961,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure Movie",
+      "rating": 7.32
+    },
+    {
+      "rank": 6,
+      "anilistId": 326,
+      "tmdbId": 45462,
+      "mediaType": "tv",
+      "title": "Petshop of Horrors",
+      "rating": 7.11
+    },
+    {
+      "rank": 7,
+      "anilistId": 2668,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 20: Nobita no Uchuu Hyouryuuki",
+      "rating": 7.09
+    },
+    {
+      "rank": 8,
+      "anilistId": 350,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Ojamajo Doremi",
+      "rating": 6.94
+    },
+    {
+      "rank": 9,
+      "anilistId": 2660,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon: Nobita's the Night Before a Wedding",
+      "rating": 6.86
+    },
+    {
+      "rank": 10,
+      "anilistId": 637,
+      "tmdbId": 44202,
+      "mediaType": "tv",
+      "title": "Iketeru Futari",
+      "rating": 6.54
+    },
+    {
+      "rank": 11,
+      "anilistId": 2006,
+      "tmdbId": 36406,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! (Movie)",
+      "rating": 6.52
+    },
+    {
+      "rank": 12,
+      "anilistId": 1645,
+      "tmdbId": 35205,
+      "mediaType": "tv",
+      "title": "Herlock Saga: Nibelung no Yubiwa",
+      "rating": 6.51
+    },
+    {
+      "rank": 13,
+      "anilistId": 2628,
+      "tmdbId": 57912,
+      "mediaType": "tv",
+      "title": "The☆Doraemons: Okashina Okashi na Okashinana?",
+      "rating": 6.5
+    },
+    {
+      "rank": 14,
+      "anilistId": 8550,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 10: Arale no Bikkuriman",
+      "rating": 6.22
+    },
+    {
+      "rank": 15,
+      "anilistId": 2699,
+      "tmdbId": 44455,
+      "mediaType": "tv",
+      "title": "Uchuu Kaizoku Mito no Daibouken",
+      "rating": 6.21
+    },
+    {
+      "rank": 16,
+      "anilistId": 2210,
+      "tmdbId": 73799,
+      "mediaType": "movie",
+      "title": "Tooi Sekai",
+      "rating": 6.09
+    },
+    {
+      "rank": 17,
+      "anilistId": 360,
+      "tmdbId": 34207,
+      "mediaType": "tv",
+      "title": "Himiko-den",
+      "rating": 6.05
+    },
+    {
+      "rank": 18,
+      "anilistId": 6511,
+      "tmdbId": 11828,
+      "mediaType": "tv",
+      "title": "Chou Seimeitai Transformers Beast Wars Neo",
+      "rating": 5.99
+    },
+    {
+      "rank": 19,
+      "anilistId": 1673,
+      "tmdbId": 16823,
+      "mediaType": "tv",
+      "title": "Bomberman B-Daman Bakugaiden Victory",
+      "rating": 5.97
+    },
+    {
+      "rank": 20,
+      "anilistId": 2731,
+      "tmdbId": 77381,
+      "mediaType": "tv",
+      "title": "Shishunki Bishoujo Gattai Robo Z-Mind",
+      "rating": 5.84
+    },
+    {
+      "rank": 21,
+      "anilistId": 6797,
+      "tmdbId": 226263,
+      "mediaType": "movie",
+      "title": "Docchi ni Suru?",
+      "rating": 5.64
+    },
+    {
+      "rank": 22,
+      "anilistId": 17131,
+      "tmdbId": 44605,
+      "mediaType": "tv",
+      "title": "Dennou Sentai Voogie's★Angel: Forever and Ever",
+      "rating": 5.56
+    },
+    {
+      "rank": 23,
+      "anilistId": 1160,
+      "tmdbId": 42073,
+      "mediaType": "movie",
+      "title": "Gundress",
+      "rating": 5.42
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

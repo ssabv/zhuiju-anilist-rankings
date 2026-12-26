@@ -1,0 +1,19 @@
+{
+  "year": 1940,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 104425,
+      "tmdbId": 388876,
+      "mediaType": "movie",
+      "title": "Ochou Fujin no Gensou",
+      "rating": 5.2
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

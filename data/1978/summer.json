@@ -1,0 +1,91 @@
+{
+  "year": 1978,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3335,
+      "tmdbId": 45229,
+      "mediaType": "tv",
+      "title": "Haikara-san ga Tooru",
+      "rating": 7.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 3067,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Saraba Uchuu Senkan Yamato: Ai no Senshi-tachi",
+      "rating": 6.94
+    },
+    {
+      "rank": 3,
+      "anilistId": 3305,
+      "tmdbId": 71922,
+      "mediaType": "tv",
+      "title": "Muteki Koujin Daitarn 3",
+      "rating": 6.77
+    },
+    {
+      "rank": 4,
+      "anilistId": 2470,
+      "tmdbId": 394253,
+      "mediaType": "movie",
+      "title": "Uchuu Kaizoku Captain Herlock: Arcadia-gou no Nazo",
+      "rating": 6.57
+    },
+    {
+      "rank": 5,
+      "anilistId": 3811,
+      "tmdbId": 27436,
+      "mediaType": "tv",
+      "title": "Hoshi no Oujisama Petit Prince",
+      "rating": 6.54
+    },
+    {
+      "rank": 6,
+      "anilistId": 6202,
+      "tmdbId": 763006,
+      "mediaType": "movie",
+      "title": "Daisetsusan no Yuusha Kibaou",
+      "rating": 6.36
+    },
+    {
+      "rank": 7,
+      "anilistId": 2802,
+      "tmdbId": 9160,
+      "mediaType": "tv",
+      "title": "Candy Candy: Candy no Natsu Yasumi",
+      "rating": 6.16
+    },
+    {
+      "rank": 8,
+      "anilistId": 5133,
+      "tmdbId": 83212,
+      "mediaType": "movie",
+      "title": "100-man-nen Chikyuu no Tabi: Bander Book",
+      "rating": 5.96
+    },
+    {
+      "rank": 9,
+      "anilistId": 3153,
+      "tmdbId": 13549,
+      "mediaType": "tv",
+      "title": "Kagaku Ninja-tai Gatchaman (Movie)",
+      "rating": 5.79
+    },
+    {
+      "rank": 10,
+      "anilistId": 10224,
+      "tmdbId": 94236,
+      "mediaType": "tv",
+      "title": "Uchuu Majin Daikengou",
+      "rating": 5.55
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

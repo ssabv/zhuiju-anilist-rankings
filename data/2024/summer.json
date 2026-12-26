@@ -1,0 +1,523 @@
+{
+  "year": 2024,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 166531,
+      "tmdbId": 203737,
+      "mediaType": "tv",
+      "title": "[Oshi no Ko] 2nd Season",
+      "rating": 8.54
+    },
+    {
+      "rank": 2,
+      "anilistId": 173533,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Monogatari Series: Off & Monster Season",
+      "rating": 8.35
+    },
+    {
+      "rank": 3,
+      "anilistId": 168872,
+      "tmdbId": 68854,
+      "mediaType": "tv",
+      "title": "Kimi ni Todoke 3rd Season",
+      "rating": 8.34
+    },
+    {
+      "rank": 4,
+      "anilistId": 171457,
+      "tmdbId": 241535,
+      "mediaType": "tv",
+      "title": "Make Heroine ga Oosugiru!",
+      "rating": 8.01
+    },
+    {
+      "rank": 5,
+      "anilistId": 167420,
+      "tmdbId": 158373,
+      "mediaType": "tv",
+      "title": "NieR:Automata Ver1.1a Part 2",
+      "rating": 7.92
+    },
+    {
+      "rank": 6,
+      "anilistId": 151117,
+      "tmdbId": 989730,
+      "mediaType": "movie",
+      "title": "Mononoke Movie 1: Karakasa",
+      "rating": 7.88
+    },
+    {
+      "rank": 7,
+      "anilistId": 184560,
+      "tmdbId": 241138,
+      "mediaType": "tv",
+      "title": "Rising Impact Season 2",
+      "rating": 7.87
+    },
+    {
+      "rank": 8,
+      "anilistId": 174576,
+      "tmdbId": 245842,
+      "mediaType": "tv",
+      "title": "Tsue to Tsurugi no Wistoria",
+      "rating": 7.85
+    },
+    {
+      "rank": 9,
+      "anilistId": 133845,
+      "tmdbId": 1014505,
+      "mediaType": "movie",
+      "title": "Overlord Movie 3: Sei Oukoku-hen",
+      "rating": 7.8
+    },
+    {
+      "rank": 10,
+      "anilistId": 163623,
+      "tmdbId": 224753,
+      "mediaType": "tv",
+      "title": "Giji Harem",
+      "rating": 7.71
+    },
+    {
+      "rank": 11,
+      "anilistId": 139095,
+      "tmdbId": 248947,
+      "mediaType": "tv",
+      "title": "Fairy Tail: 100-nen Quest",
+      "rating": 7.69
+    },
+    {
+      "rank": 12,
+      "anilistId": 158166,
+      "tmdbId": 1056444,
+      "mediaType": "movie",
+      "title": "Kimi no Iro",
+      "rating": 7.69
+    },
+    {
+      "rank": 13,
+      "anilistId": 162896,
+      "tmdbId": 222623,
+      "mediaType": "tv",
+      "title": "Nige Jouzu no Wakagimi",
+      "rating": 7.68
+    },
+    {
+      "rank": 14,
+      "anilistId": 162804,
+      "tmdbId": 235758,
+      "mediaType": "tv",
+      "title": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
+      "rating": 7.64
+    },
+    {
+      "rank": 15,
+      "anilistId": 168013,
+      "tmdbId": 1159311,
+      "mediaType": "movie",
+      "title": "Boku no Hero Academia the Movie 4: You're Next",
+      "rating": 7.51
+    },
+    {
+      "rank": 16,
+      "anilistId": 170938,
+      "tmdbId": 239764,
+      "mediaType": "tv",
+      "title": "Katsute Mahou Shoujo to Aku wa Tekitai shiteita.",
+      "rating": 7.45
+    },
+    {
+      "rank": 17,
+      "anilistId": 176660,
+      "tmdbId": 234995,
+      "mediaType": "tv",
+      "title": "Sengoku Youko: Senma Konton-hen",
+      "rating": 7.44
+    },
+    {
+      "rank": 18,
+      "anilistId": 152681,
+      "tmdbId": 206629,
+      "mediaType": "tv",
+      "title": "Gimai Seikatsu",
+      "rating": 7.42
+    },
+    {
+      "rank": 19,
+      "anilistId": 166477,
+      "tmdbId": 209707,
+      "mediaType": "tv",
+      "title": "Megami no Café Terrace 2nd Season",
+      "rating": 7.42
+    },
+    {
+      "rank": 20,
+      "anilistId": 163292,
+      "tmdbId": 250598,
+      "mediaType": "tv",
+      "title": "Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",
+      "rating": 7.38
+    },
+    {
+      "rank": 21,
+      "anilistId": 179839,
+      "tmdbId": 105075,
+      "mediaType": "tv",
+      "title": "Feng Ling Yu Xiu 2nd Season Special",
+      "rating": 7.36
+    },
+    {
+      "rank": 22,
+      "anilistId": 158559,
+      "tmdbId": 216074,
+      "mediaType": "tv",
+      "title": "2.5-jigen no Ririsa",
+      "rating": 7.34
+    },
+    {
+      "rank": 23,
+      "anilistId": 173295,
+      "tmdbId": 243501,
+      "mediaType": "tv",
+      "title": "Shoushimin Series",
+      "rating": 7.33
+    },
+    {
+      "rank": 24,
+      "anilistId": 166700,
+      "tmdbId": 249409,
+      "mediaType": "tv",
+      "title": "Tasogare Out Focus",
+      "rating": 7.29
+    },
+    {
+      "rank": 25,
+      "anilistId": 174044,
+      "tmdbId": 244617,
+      "mediaType": "tv",
+      "title": "Mayonaka Punch",
+      "rating": 7.29
+    },
+    {
+      "rank": 26,
+      "anilistId": 163133,
+      "tmdbId": 239761,
+      "mediaType": "tv",
+      "title": "Senpai wa Otokonoko",
+      "rating": 7.24
+    },
+    {
+      "rank": 27,
+      "anilistId": 150930,
+      "tmdbId": 204098,
+      "mediaType": "tv",
+      "title": "Murai no Koi",
+      "rating": 7.22
+    },
+    {
+      "rank": 28,
+      "anilistId": 154963,
+      "tmdbId": 210875,
+      "mediaType": "tv",
+      "title": "Atri: My Dear Moments",
+      "rating": 7.2
+    },
+    {
+      "rank": 29,
+      "anilistId": 152137,
+      "tmdbId": 205743,
+      "mediaType": "tv",
+      "title": "Isekai Shikkaku",
+      "rating": 7.18
+    },
+    {
+      "rank": 30,
+      "anilistId": 171145,
+      "tmdbId": 1221404,
+      "mediaType": "movie",
+      "title": "Crayon Shin-chan Movie 32: Ora-tachi no Kyouryuu Nikki",
+      "rating": 7.16
+    },
+    {
+      "rank": 31,
+      "anilistId": 170998,
+      "tmdbId": 241628,
+      "mediaType": "tv",
+      "title": "Ramen Akaneko",
+      "rating": 7.09
+    },
+    {
+      "rank": 32,
+      "anilistId": 177814,
+      "tmdbId": 239287,
+      "mediaType": "tv",
+      "title": "Terminator 0",
+      "rating": 7.09
+    },
+    {
+      "rank": 33,
+      "anilistId": 168345,
+      "tmdbId": 250597,
+      "mediaType": "tv",
+      "title": "Dungeon no Naka no Hito",
+      "rating": 7.06
+    },
+    {
+      "rank": 34,
+      "anilistId": 170695,
+      "tmdbId": 238892,
+      "mediaType": "tv",
+      "title": "Ore wa Subete wo \"Parry\" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",
+      "rating": 7.06
+    },
+    {
+      "rank": 35,
+      "anilistId": 171748,
+      "tmdbId": 211709,
+      "mediaType": "tv",
+      "title": "Shy 2nd Season",
+      "rating": 7.01
+    },
+    {
+      "rank": 36,
+      "anilistId": 139825,
+      "tmdbId": 101972,
+      "mediaType": "tv",
+      "title": "Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",
+      "rating": 6.98
+    },
+    {
+      "rank": 37,
+      "anilistId": 151017,
+      "tmdbId": 970522,
+      "mediaType": "movie",
+      "title": "Garden of Remembrance",
+      "rating": 6.96
+    },
+    {
+      "rank": 38,
+      "anilistId": 158641,
+      "tmdbId": 1030588,
+      "mediaType": "movie",
+      "title": "Bakeneko Anzu-chan",
+      "rating": 6.96
+    },
+    {
+      "rank": 39,
+      "anilistId": 153406,
+      "tmdbId": 97860,
+      "mediaType": "tv",
+      "title": "Tower of God 2nd Season",
+      "rating": 6.93
+    },
+    {
+      "rank": 40,
+      "anilistId": 169403,
+      "tmdbId": 1266540,
+      "mediaType": "movie",
+      "title": "Wonderful Precure! Movie: Dokidoki Game no Sekai de Daibouken!",
+      "rating": 6.92
+    },
+    {
+      "rank": 41,
+      "anilistId": 168623,
+      "tmdbId": 233523,
+      "mediaType": "tv",
+      "title": "Madougushi Dahliya wa Utsumukanai",
+      "rating": 6.89
+    },
+    {
+      "rank": 42,
+      "anilistId": 160488,
+      "tmdbId": 229743,
+      "mediaType": "tv",
+      "title": "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+      "rating": 6.86
+    },
+    {
+      "rank": 43,
+      "anilistId": 168998,
+      "tmdbId": 1266528,
+      "mediaType": "movie",
+      "title": "Zegapain: STA",
+      "rating": 6.78
+    },
+    {
+      "rank": 44,
+      "anilistId": 173694,
+      "tmdbId": 245285,
+      "mediaType": "tv",
+      "title": "Hazurewaku no \"Joutai Ijou Skill\" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",
+      "rating": 6.74
+    },
+    {
+      "rank": 45,
+      "anilistId": 175977,
+      "tmdbId": 248866,
+      "mediaType": "tv",
+      "title": "Shikanoko Nokonoko Koshitantan",
+      "rating": 6.74
+    },
+    {
+      "rank": 46,
+      "anilistId": 171031,
+      "tmdbId": 240633,
+      "mediaType": "tv",
+      "title": "Isekai Yururi Kikou: Kosodate shinagara Boukensha shimasu",
+      "rating": 6.73
+    },
+    {
+      "rank": 47,
+      "anilistId": 175450,
+      "tmdbId": 250596,
+      "mediaType": "tv",
+      "title": "Boku no Tsuma wa Kanjou ga Nai",
+      "rating": 6.73
+    },
+    {
+      "rank": 48,
+      "anilistId": 175868,
+      "tmdbId": 255492,
+      "mediaType": "tv",
+      "title": "Tensui no Sakuna-hime",
+      "rating": 6.72
+    },
+    {
+      "rank": 49,
+      "anilistId": 162796,
+      "tmdbId": 236000,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Kanpeki Choujin Shiso-hen",
+      "rating": 6.67
+    },
+    {
+      "rank": 50,
+      "anilistId": 176319,
+      "tmdbId": 1266536,
+      "mediaType": "movie",
+      "title": "SutoPuri Movie: Hajimari no Monogatari - Strawberry School Festival!!!",
+      "rating": 6.65
+    },
+    {
+      "rank": 51,
+      "anilistId": 166710,
+      "tmdbId": 229926,
+      "mediaType": "tv",
+      "title": "Isekai Suicide Squad",
+      "rating": 6.62
+    },
+    {
+      "rank": 52,
+      "anilistId": 167991,
+      "tmdbId": 232252,
+      "mediaType": "tv",
+      "title": "Delico's Nursery",
+      "rating": 6.59
+    },
+    {
+      "rank": 53,
+      "anilistId": 163077,
+      "tmdbId": 222925,
+      "mediaType": "tv",
+      "title": "Kono Sekai wa Fukanzen Sugiru",
+      "rating": 6.53
+    },
+    {
+      "rank": 54,
+      "anilistId": 173584,
+      "tmdbId": 248951,
+      "mediaType": "tv",
+      "title": "Maougun Saikyou no Majutsushi wa Ningen datta",
+      "rating": 6.5
+    },
+    {
+      "rank": 55,
+      "anilistId": 167144,
+      "tmdbId": 230697,
+      "mediaType": "tv",
+      "title": "Koi wa Futago de Warikirenai",
+      "rating": 6.46
+    },
+    {
+      "rank": 56,
+      "anilistId": 170891,
+      "tmdbId": 239158,
+      "mediaType": "tv",
+      "title": "Na Nare Hana Nare",
+      "rating": 6.45
+    },
+    {
+      "rank": 57,
+      "anilistId": 167419,
+      "tmdbId": 244672,
+      "mediaType": "tv",
+      "title": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
+      "rating": 6.35
+    },
+    {
+      "rank": 58,
+      "anilistId": 157371,
+      "tmdbId": 214587,
+      "mediaType": "tv",
+      "title": "Bye Bye, Earth",
+      "rating": 6.09
+    },
+    {
+      "rank": 59,
+      "anilistId": 172416,
+      "tmdbId": 244620,
+      "mediaType": "tv",
+      "title": "Mob kara Hajimaru Tansaku Eiyuutan",
+      "rating": 6.05
+    },
+    {
+      "rank": 60,
+      "anilistId": 177922,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 13",
+      "rating": 6.05
+    },
+    {
+      "rank": 61,
+      "anilistId": 154195,
+      "tmdbId": 232022,
+      "mediaType": "tv",
+      "title": "Grendizer U",
+      "rating": 6.03
+    },
+    {
+      "rank": 62,
+      "anilistId": 173388,
+      "tmdbId": 243743,
+      "mediaType": "tv",
+      "title": "Elf-san wa Yaserarenai.",
+      "rating": 5.63
+    },
+    {
+      "rank": 63,
+      "anilistId": 174070,
+      "tmdbId": 244652,
+      "mediaType": "tv",
+      "title": "Tasuuketsu",
+      "rating": 5.24
+    },
+    {
+      "rank": 64,
+      "anilistId": 150103,
+      "tmdbId": 202282,
+      "mediaType": "tv",
+      "title": "Rick and Morty: The Anime",
+      "rating": 5.15
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

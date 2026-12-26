@@ -1,0 +1,603 @@
+{
+  "year": 2017,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 21745,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Owarimonogatari 2nd Season",
+      "rating": 8.65
+    },
+    {
+      "rank": 2,
+      "anilistId": 97986,
+      "tmdbId": 72636,
+      "mediaType": "tv",
+      "title": "Made in Abyss",
+      "rating": 8.56
+    },
+    {
+      "rank": 3,
+      "anilistId": 21875,
+      "tmdbId": 60808,
+      "mediaType": "tv",
+      "title": "No Game No Life: Zero",
+      "rating": 8.19
+    },
+    {
+      "rank": 4,
+      "anilistId": 98005,
+      "tmdbId": 72362,
+      "mediaType": "tv",
+      "title": "Ballroom e Youkoso",
+      "rating": 8.01
+    },
+    {
+      "rank": 5,
+      "anilistId": 97996,
+      "tmdbId": 65844,
+      "mediaType": "tv",
+      "title": "Kono Subarashii Sekai ni Shukufuku wo! 2: Kono Subarashii Geijutsu ni Shukufuku wo!",
+      "rating": 7.99
+    },
+    {
+      "rank": 6,
+      "anilistId": 98659,
+      "tmdbId": 72517,
+      "mediaType": "tv",
+      "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+      "rating": 7.83
+    },
+    {
+      "rank": 7,
+      "anilistId": 98292,
+      "tmdbId": 67012,
+      "mediaType": "tv",
+      "title": "New Game!!",
+      "rating": 7.81
+    },
+    {
+      "rank": 8,
+      "anilistId": 97757,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya Movie: Sekka no Chikai",
+      "rating": 7.76
+    },
+    {
+      "rank": 9,
+      "anilistId": 98240,
+      "tmdbId": 36697,
+      "mediaType": "tv",
+      "title": "Seitokai Yakuindomo Movie",
+      "rating": 7.75
+    },
+    {
+      "rank": 10,
+      "anilistId": 98876,
+      "tmdbId": 62564,
+      "mediaType": "tv",
+      "title": "Hibike! Euphonium Movie 2: Todoketai Melody",
+      "rating": 7.74
+    },
+    {
+      "rank": 11,
+      "anilistId": 98554,
+      "tmdbId": 35790,
+      "mediaType": "tv",
+      "title": "Cardcaptor Sakura: Clear Card-hen Prologue - Sakura to Futatsu no Kuma",
+      "rating": 7.71
+    },
+    {
+      "rank": 12,
+      "anilistId": 21791,
+      "tmdbId": 65931,
+      "mediaType": "tv",
+      "title": "Bungou Stray Dogs: Hitori Ayumu",
+      "rating": 7.65
+    },
+    {
+      "rank": 13,
+      "anilistId": 98505,
+      "tmdbId": 72515,
+      "mediaType": "tv",
+      "title": "Princess Principal",
+      "rating": 7.65
+    },
+    {
+      "rank": 14,
+      "anilistId": 98291,
+      "tmdbId": 72509,
+      "mediaType": "tv",
+      "title": "Tsurezure Children",
+      "rating": 7.63
+    },
+    {
+      "rank": 15,
+      "anilistId": 21778,
+      "tmdbId": 45790,
+      "mediaType": "tv",
+      "title": "Kishibe Rohan wa Ugokanai",
+      "rating": 7.59
+    },
+    {
+      "rank": 16,
+      "anilistId": 98144,
+      "tmdbId": 72788,
+      "mediaType": "tv",
+      "title": "Mahoujin Guruguru (2017)",
+      "rating": 7.55
+    },
+    {
+      "rank": 17,
+      "anilistId": 107351,
+      "tmdbId": 60863,
+      "mediaType": "tv",
+      "title": "Haikyuu!! Tokushuu! Haru-kou Volley ni Kaketa Seishun",
+      "rating": 7.55
+    },
+    {
+      "rank": 18,
+      "anilistId": 17947,
+      "tmdbId": 432057,
+      "mediaType": "movie",
+      "title": "Mahou Shoujo Lyrical Nanoha: Reflection",
+      "rating": 7.52
+    },
+    {
+      "rank": 19,
+      "anilistId": 21672,
+      "tmdbId": 63322,
+      "mediaType": "tv",
+      "title": "Senki Zesshou Symphogear AXZ",
+      "rating": 7.49
+    },
+    {
+      "rank": 20,
+      "anilistId": 97617,
+      "tmdbId": 72425,
+      "mediaType": "tv",
+      "title": "Isekai Shokudou",
+      "rating": 7.41
+    },
+    {
+      "rank": 21,
+      "anilistId": 97981,
+      "tmdbId": 430447,
+      "mediaType": "movie",
+      "title": "Mary to Majo no Hana",
+      "rating": 7.39
+    },
+    {
+      "rank": 22,
+      "anilistId": 98314,
+      "tmdbId": 72305,
+      "mediaType": "tv",
+      "title": "Kakegurui",
+      "rating": 7.35
+    },
+    {
+      "rank": 23,
+      "anilistId": 87494,
+      "tmdbId": 72526,
+      "mediaType": "tv",
+      "title": "Hitorijime My Hero",
+      "rating": 7.29
+    },
+    {
+      "rank": 24,
+      "anilistId": 97663,
+      "tmdbId": 72635,
+      "mediaType": "tv",
+      "title": "Knight's & Magic",
+      "rating": 7.24
+    },
+    {
+      "rank": 25,
+      "anilistId": 97984,
+      "tmdbId": 72519,
+      "mediaType": "tv",
+      "title": "Shoukoku no Altair",
+      "rating": 7.24
+    },
+    {
+      "rank": 26,
+      "anilistId": 98035,
+      "tmdbId": 72304,
+      "mediaType": "tv",
+      "title": "Fate/Apocrypha",
+      "rating": 7.24
+    },
+    {
+      "rank": 27,
+      "anilistId": 98298,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 20: Kimi ni Kimeta!",
+      "rating": 7.24
+    },
+    {
+      "rank": 28,
+      "anilistId": 98511,
+      "tmdbId": 511008,
+      "mediaType": "movie",
+      "title": "Kimi no Hikari: Asagao to Kase-san.",
+      "rating": 7.23
+    },
+    {
+      "rank": 29,
+      "anilistId": 98999,
+      "tmdbId": 74189,
+      "mediaType": "tv",
+      "title": "UQ Holder! Mahou Sensei Negima! 2 OVA",
+      "rating": 7.18
+    },
+    {
+      "rank": 30,
+      "anilistId": 98501,
+      "tmdbId": 72514,
+      "mediaType": "tv",
+      "title": "Youkai Apartment no Yuuga na Nichijou",
+      "rating": 7.12
+    },
+    {
+      "rank": 31,
+      "anilistId": 21683,
+      "tmdbId": 461078,
+      "mediaType": "movie",
+      "title": "Kimi no Koe wo Todoketai",
+      "rating": 7.08
+    },
+    {
+      "rank": 32,
+      "anilistId": 87498,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Saiyuuki Reload Blast",
+      "rating": 7.08
+    },
+    {
+      "rank": 33,
+      "anilistId": 97766,
+      "tmdbId": 72426,
+      "mediaType": "tv",
+      "title": "Gamers!",
+      "rating": 6.97
+    },
+    {
+      "rank": 34,
+      "anilistId": 100168,
+      "tmdbId": 475946,
+      "mediaType": "movie",
+      "title": "Blade Runner: Black Out 2022",
+      "rating": 6.93
+    },
+    {
+      "rank": 35,
+      "anilistId": 100294,
+      "tmdbId": 70311,
+      "mediaType": "tv",
+      "title": "Quanzhi Fashi II",
+      "rating": 6.93
+    },
+    {
+      "rank": 36,
+      "anilistId": 98205,
+      "tmdbId": 72507,
+      "mediaType": "tv",
+      "title": "Keppeki Danshi! Aoyama-kun",
+      "rating": 6.92
+    },
+    {
+      "rank": 37,
+      "anilistId": 99732,
+      "tmdbId": 60667,
+      "mediaType": "tv",
+      "title": "Gundam Build Fighters: GM no Gyakushuu",
+      "rating": 6.88
+    },
+    {
+      "rank": 38,
+      "anilistId": 103353,
+      "tmdbId": 466980,
+      "mediaType": "movie",
+      "title": "Dahufa",
+      "rating": 6.88
+    },
+    {
+      "rank": 39,
+      "anilistId": 98251,
+      "tmdbId": 72502,
+      "mediaType": "tv",
+      "title": "Aho Girl",
+      "rating": 6.83
+    },
+    {
+      "rank": 40,
+      "anilistId": 97937,
+      "tmdbId": 68173,
+      "mediaType": "tv",
+      "title": "Dream Festival! R",
+      "rating": 6.76
+    },
+    {
+      "rank": 41,
+      "anilistId": 97979,
+      "tmdbId": 72511,
+      "mediaType": "tv",
+      "title": "Nana Maru San Batsu",
+      "rating": 6.7
+    },
+    {
+      "rank": 42,
+      "anilistId": 97683,
+      "tmdbId": 72523,
+      "mediaType": "tv",
+      "title": "Tenshi no 3P!",
+      "rating": 6.69
+    },
+    {
+      "rank": 43,
+      "anilistId": 98379,
+      "tmdbId": 8974,
+      "mediaType": "tv",
+      "title": "Jigoku Shoujo: Yoi no Togi",
+      "rating": 6.68
+    },
+    {
+      "rank": 44,
+      "anilistId": 98976,
+      "tmdbId": 72632,
+      "mediaType": "tv",
+      "title": "Enmusubi no Youko-chan",
+      "rating": 6.67
+    },
+    {
+      "rank": 45,
+      "anilistId": 98599,
+      "tmdbId": 61930,
+      "mediaType": "tv",
+      "title": "Binan Koukou Chikyuu Bouei-bu Love! Love! Love!",
+      "rating": 6.66
+    },
+    {
+      "rank": 46,
+      "anilistId": 98320,
+      "tmdbId": 72026,
+      "mediaType": "tv",
+      "title": "Koi to Uso",
+      "rating": 6.65
+    },
+    {
+      "rank": 47,
+      "anilistId": 98566,
+      "tmdbId": 53020,
+      "mediaType": "tv",
+      "title": "Teekyuu 9",
+      "rating": 6.63
+    },
+    {
+      "rank": 48,
+      "anilistId": 99731,
+      "tmdbId": 60667,
+      "mediaType": "tv",
+      "title": "Gundam Build Fighters: Battlogue",
+      "rating": 6.63
+    },
+    {
+      "rank": 49,
+      "anilistId": 21742,
+      "tmdbId": 72028,
+      "mediaType": "tv",
+      "title": "Katsugeki/Touken Ranbu",
+      "rating": 6.6
+    },
+    {
+      "rank": 50,
+      "anilistId": 21738,
+      "tmdbId": 72300,
+      "mediaType": "tv",
+      "title": "Hina Logi: From Luck & Logic",
+      "rating": 6.55
+    },
+    {
+      "rank": 51,
+      "anilistId": 98491,
+      "tmdbId": 72505,
+      "mediaType": "tv",
+      "title": "Isekai wa Smartphone to Tomo ni.",
+      "rating": 6.54
+    },
+    {
+      "rank": 52,
+      "anilistId": 100296,
+      "tmdbId": 75081,
+      "mediaType": "tv",
+      "title": "Wo de Tian Jie Nu You",
+      "rating": 6.54
+    },
+    {
+      "rank": 53,
+      "anilistId": 98519,
+      "tmdbId": 72506,
+      "mediaType": "tv",
+      "title": "Centaur no Nayami",
+      "rating": 6.52
+    },
+    {
+      "rank": 54,
+      "anilistId": 98149,
+      "tmdbId": 72500,
+      "mediaType": "tv",
+      "title": "Action Heroine Cheer Fruits",
+      "rating": 6.49
+    },
+    {
+      "rank": 55,
+      "anilistId": 97863,
+      "tmdbId": 72296,
+      "mediaType": "tv",
+      "title": "Hajimete no Gal",
+      "rating": 6.43
+    },
+    {
+      "rank": 56,
+      "anilistId": 97908,
+      "tmdbId": 431819,
+      "mediaType": "movie",
+      "title": "Uchiage Hanabi, Shita kara Miru ka? Yoko kara Miru ka?",
+      "rating": 6.4
+    },
+    {
+      "rank": 57,
+      "anilistId": 99934,
+      "tmdbId": 73321,
+      "mediaType": "tv",
+      "title": "The King of Fighters: Destiny",
+      "rating": 6.38
+    },
+    {
+      "rank": 58,
+      "anilistId": 98978,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 5",
+      "rating": 6.31
+    },
+    {
+      "rank": 59,
+      "anilistId": 98631,
+      "tmdbId": 72508,
+      "mediaType": "tv",
+      "title": "Konbini Kareshi",
+      "rating": 6.26
+    },
+    {
+      "rank": 60,
+      "anilistId": 97921,
+      "tmdbId": 72503,
+      "mediaType": "tv",
+      "title": "Dive!!",
+      "rating": 6.21
+    },
+    {
+      "rank": 61,
+      "anilistId": 97939,
+      "tmdbId": 72528,
+      "mediaType": "tv",
+      "title": "Jikan no Shihaisha",
+      "rating": 6.12
+    },
+    {
+      "rank": 62,
+      "anilistId": 97855,
+      "tmdbId": 72035,
+      "mediaType": "tv",
+      "title": "Vatican Kiseki Chousakan",
+      "rating": 6.08
+    },
+    {
+      "rank": 63,
+      "anilistId": 98512,
+      "tmdbId": 72737,
+      "mediaType": "tv",
+      "title": "18if",
+      "rating": 6.04
+    },
+    {
+      "rank": 64,
+      "anilistId": 99790,
+      "tmdbId": 69288,
+      "mediaType": "tv",
+      "title": "Uma no Friends",
+      "rating": 6.02
+    },
+    {
+      "rank": 65,
+      "anilistId": 98872,
+      "tmdbId": 91278,
+      "mediaType": "tv",
+      "title": "Marvel Future Avengers",
+      "rating": 5.67
+    },
+    {
+      "rank": 66,
+      "anilistId": 21787,
+      "tmdbId": 72504,
+      "mediaType": "tv",
+      "title": "Battle Girl High School",
+      "rating": 5.63
+    },
+    {
+      "rank": 67,
+      "anilistId": 97833,
+      "tmdbId": 72510,
+      "mediaType": "tv",
+      "title": "Netsuzou TRap",
+      "rating": 5.53
+    },
+    {
+      "rank": 68,
+      "anilistId": 98475,
+      "tmdbId": 72501,
+      "mediaType": "tv",
+      "title": "Clione no Akari",
+      "rating": 5.45
+    },
+    {
+      "rank": 69,
+      "anilistId": 21568,
+      "tmdbId": 72513,
+      "mediaType": "tv",
+      "title": "Nora to Oujo to Noraneko Heart",
+      "rating": 5.42
+    },
+    {
+      "rank": 70,
+      "anilistId": 98655,
+      "tmdbId": 80870,
+      "mediaType": "tv",
+      "title": "Karadasagashi",
+      "rating": 5.39
+    },
+    {
+      "rank": 71,
+      "anilistId": 99945,
+      "tmdbId": 69288,
+      "mediaType": "tv",
+      "title": "Anisama",
+      "rating": 5.37
+    },
+    {
+      "rank": 72,
+      "anilistId": 98715,
+      "tmdbId": 72524,
+      "mediaType": "tv",
+      "title": "Ikemen Sengoku: Toki wo Kakeru ga Koi wa Hajimaranai",
+      "rating": 5.32
+    },
+    {
+      "rank": 73,
+      "anilistId": 21461,
+      "tmdbId": 72525,
+      "mediaType": "tv",
+      "title": "The Reflection",
+      "rating": 5.05
+    },
+    {
+      "rank": 74,
+      "anilistId": 99055,
+      "tmdbId": 72817,
+      "mediaType": "tv",
+      "title": "Musekinin Galaxy☆Tylor",
+      "rating": 3.87
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

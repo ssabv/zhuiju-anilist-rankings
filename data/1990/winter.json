@@ -1,0 +1,195 @@
+{
+  "year": 1990,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1375,
+      "tmdbId": 8727,
+      "mediaType": "tv",
+      "title": "Watashi no Ashinaga Ojisan",
+      "rating": 7.32
+    },
+    {
+      "rank": 2,
+      "anilistId": 951,
+      "tmdbId": 57775,
+      "mediaType": "tv",
+      "title": "Chibi Maruko-chan",
+      "rating": 7.04
+    },
+    {
+      "rank": 3,
+      "anilistId": 2677,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 11: Nobita to Animal Planet",
+      "rating": 7.03
+    },
+    {
+      "rank": 4,
+      "anilistId": 2355,
+      "tmdbId": 68586,
+      "mediaType": "tv",
+      "title": "Devilman: Youchou Sirene-hen",
+      "rating": 6.97
+    },
+    {
+      "rank": 5,
+      "anilistId": 1795,
+      "tmdbId": 68367,
+      "mediaType": "movie",
+      "title": "Dirty Pair: Bouryaku no 005-bin",
+      "rating": 6.83
+    },
+    {
+      "rank": 6,
+      "anilistId": 2819,
+      "tmdbId": 38324,
+      "mediaType": "tv",
+      "title": "Dragon Quest: Yuusha Abel Densetsu",
+      "rating": 6.82
+    },
+    {
+      "rank": 7,
+      "anilistId": 1032,
+      "tmdbId": 35589,
+      "mediaType": "movie",
+      "title": "Kumo no You ni Kaze no You ni",
+      "rating": 6.74
+    },
+    {
+      "rank": 8,
+      "anilistId": 5895,
+      "tmdbId": 137894,
+      "mediaType": "movie",
+      "title": "Tistou Midori no Oyayubi",
+      "rating": 6.74
+    },
+    {
+      "rank": 9,
+      "anilistId": 1261,
+      "tmdbId": 10797,
+      "mediaType": "tv",
+      "title": "Kyattou Ninden Teyandee",
+      "rating": 6.71
+    },
+    {
+      "rank": 10,
+      "anilistId": 3325,
+      "tmdbId": 17016,
+      "mediaType": "tv",
+      "title": "Yuusha Exkaiser",
+      "rating": 6.6
+    },
+    {
+      "rank": 11,
+      "anilistId": 895,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 02: Kono Yo de Ichiban Tsuyoi Yatsu",
+      "rating": 6.5
+    },
+    {
+      "rank": 12,
+      "anilistId": 4640,
+      "tmdbId": 113157,
+      "mediaType": "tv",
+      "title": "Maroko",
+      "rating": 6.37
+    },
+    {
+      "rank": 13,
+      "anilistId": 1443,
+      "tmdbId": 43846,
+      "mediaType": "tv",
+      "title": "Sol Bianca",
+      "rating": 6.25
+    },
+    {
+      "rank": 14,
+      "anilistId": 7169,
+      "tmdbId": 171245,
+      "mediaType": "movie",
+      "title": "Ibarahime Mata wa Nemurihime",
+      "rating": 6.06
+    },
+    {
+      "rank": 15,
+      "anilistId": 6276,
+      "tmdbId": 172133,
+      "mediaType": "movie",
+      "title": "Umezu Kazuo no Noroi",
+      "rating": 6.02
+    },
+    {
+      "rank": 16,
+      "anilistId": 17719,
+      "tmdbId": 36450,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Sally (Movie)",
+      "rating": 5.81
+    },
+    {
+      "rank": 17,
+      "anilistId": 1244,
+      "tmdbId": 44608,
+      "mediaType": "tv",
+      "title": "Ankoku Shindenshou Takegami",
+      "rating": 5.67
+    },
+    {
+      "rank": 18,
+      "anilistId": 16247,
+      "tmdbId": 421930,
+      "mediaType": "movie",
+      "title": "Satsujin Kippu wa Heart-iro",
+      "rating": 5.6
+    },
+    {
+      "rank": 19,
+      "anilistId": 2305,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Kidou Senshi SD Gundam Mk-III",
+      "rating": 5.58
+    },
+    {
+      "rank": 20,
+      "anilistId": 105196,
+      "tmdbId": 1031947,
+      "mediaType": "movie",
+      "title": "Kimama ni Idol",
+      "rating": 5.13
+    },
+    {
+      "rank": 21,
+      "anilistId": 2730,
+      "tmdbId": 44230,
+      "mediaType": "tv",
+      "title": "1+2=Paradise",
+      "rating": 4.78
+    },
+    {
+      "rank": 22,
+      "anilistId": 5554,
+      "tmdbId": 673325,
+      "mediaType": "movie",
+      "title": "Eguchi Hisashi no Nantoka Narudesho!",
+      "rating": 4.69
+    },
+    {
+      "rank": 23,
+      "anilistId": 1966,
+      "tmdbId": 132253,
+      "mediaType": "tv",
+      "title": "Ankoku Shinwa",
+      "rating": 4.68
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

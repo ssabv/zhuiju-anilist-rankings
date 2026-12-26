@@ -1,0 +1,19 @@
+{
+  "year": 1972,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2718,
+      "tmdbId": 13411,
+      "mediaType": "tv",
+      "title": "Umi no Triton",
+      "rating": 5.9
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

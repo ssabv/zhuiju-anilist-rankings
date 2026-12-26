@@ -1,0 +1,155 @@
+{
+  "year": 1989,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 813,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z",
+      "rating": 7.96
+    },
+    {
+      "rank": 2,
+      "anilistId": 210,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma 1/2",
+      "rating": 7.71
+    },
+    {
+      "rank": 3,
+      "anilistId": 1474,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter: Ai to Shukumei no Magnum",
+      "rating": 7.41
+    },
+    {
+      "rank": 4,
+      "anilistId": 2813,
+      "tmdbId": 1887,
+      "mediaType": "tv",
+      "title": "Chiisana Ahiru no Ooki na Ai no Monogatari: Ahiru no Kwak",
+      "rating": 6.93
+    },
+    {
+      "rank": 5,
+      "anilistId": 2113,
+      "tmdbId": 72871,
+      "mediaType": "tv",
+      "title": "Tenkuu Senki Shurato",
+      "rating": 6.79
+    },
+    {
+      "rank": 6,
+      "anilistId": 2938,
+      "tmdbId": 44647,
+      "mediaType": "tv",
+      "title": "Idol Densetsu Eriko",
+      "rating": 6.77
+    },
+    {
+      "rank": 7,
+      "anilistId": 1415,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Bye Bye Liberty - Kiki Ippatsu!",
+      "rating": 6.75
+    },
+    {
+      "rank": 8,
+      "anilistId": 2818,
+      "tmdbId": 34766,
+      "mediaType": "tv",
+      "title": "Madou King Granzort",
+      "rating": 6.73
+    },
+    {
+      "rank": 9,
+      "anilistId": 926,
+      "tmdbId": 19553,
+      "mediaType": "tv",
+      "title": "Tatakae! Chou Robot Seimeitai Transformers Victory",
+      "rating": 6.38
+    },
+    {
+      "rank": 10,
+      "anilistId": 1265,
+      "tmdbId": 35993,
+      "mediaType": "tv",
+      "title": "Yoroiden Samurai Troopers Gaiden",
+      "rating": 6.33
+    },
+    {
+      "rank": 11,
+      "anilistId": 5273,
+      "tmdbId": 13435,
+      "mediaType": "tv",
+      "title": "Miracle Giants Doumu-kun",
+      "rating": 6.29
+    },
+    {
+      "rank": 12,
+      "anilistId": 2754,
+      "tmdbId": 105072,
+      "mediaType": "tv",
+      "title": "Cleopatra D.C.",
+      "rating": 6.13
+    },
+    {
+      "rank": 13,
+      "anilistId": 5927,
+      "tmdbId": 113153,
+      "mediaType": "tv",
+      "title": "Hoshi Neko Fullhouse",
+      "rating": 6.02
+    },
+    {
+      "rank": 14,
+      "anilistId": 1484,
+      "tmdbId": 116269,
+      "mediaType": "tv",
+      "title": "Youma",
+      "rating": 5.88
+    },
+    {
+      "rank": 15,
+      "anilistId": 2303,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Kidou Senshi SD Gundam Mk-II",
+      "rating": 5.84
+    },
+    {
+      "rank": 16,
+      "anilistId": 1378,
+      "tmdbId": 136039,
+      "mediaType": "tv",
+      "title": "Sengoku Kitan Youtouden Movie",
+      "rating": 5.76
+    },
+    {
+      "rank": 17,
+      "anilistId": 8194,
+      "tmdbId": 227269,
+      "mediaType": "tv",
+      "title": "Akuma-kun",
+      "rating": 5.55
+    },
+    {
+      "rank": 18,
+      "anilistId": 4252,
+      "tmdbId": 61578,
+      "mediaType": "tv",
+      "title": "Explorer Woman Ray",
+      "rating": 5.48
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,587 @@
+{
+  "year": 2011,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 9253,
+      "tmdbId": 42509,
+      "mediaType": "tv",
+      "title": "Steins;Gate",
+      "rating": 8.9
+    },
+    {
+      "rank": 2,
+      "anilistId": 9969,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama'",
+      "rating": 8.74
+    },
+    {
+      "rank": 3,
+      "anilistId": 9989,
+      "tmdbId": 39434,
+      "mediaType": "tv",
+      "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.",
+      "rating": 8.35
+    },
+    {
+      "rank": 4,
+      "anilistId": 10165,
+      "tmdbId": 44684,
+      "mediaType": "tv",
+      "title": "Nichijou",
+      "rating": 8.25
+    },
+    {
+      "rank": 5,
+      "anilistId": 10271,
+      "tmdbId": 42951,
+      "mediaType": "tv",
+      "title": "Gyakkyou Burai Kaiji: Hakairoku-hen",
+      "rating": 8.09
+    },
+    {
+      "rank": 6,
+      "anilistId": 9289,
+      "tmdbId": 42417,
+      "mediaType": "tv",
+      "title": "Hanasaku Iroha",
+      "rating": 7.95
+    },
+    {
+      "rank": 7,
+      "anilistId": 9963,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 15: Chinmoku no Quarter",
+      "rating": 7.9
+    },
+    {
+      "rank": 8,
+      "anilistId": 10080,
+      "tmdbId": 56351,
+      "mediaType": "tv",
+      "title": "Kami nomi zo Shiru Sekai II",
+      "rating": 7.89
+    },
+    {
+      "rank": 9,
+      "anilistId": 9941,
+      "tmdbId": 39659,
+      "mediaType": "tv",
+      "title": "Tiger & Bunny",
+      "rating": 7.82
+    },
+    {
+      "rank": 10,
+      "anilistId": 9863,
+      "tmdbId": 42419,
+      "mediaType": "tv",
+      "title": "SKET Dance",
+      "rating": 7.81
+    },
+    {
+      "rank": 11,
+      "anilistId": 10119,
+      "tmdbId": 36697,
+      "mediaType": "tv",
+      "title": "Seitokai Yakuindomo OVA",
+      "rating": 7.77
+    },
+    {
+      "rank": 12,
+      "anilistId": 9926,
+      "tmdbId": 42554,
+      "mediaType": "tv",
+      "title": "Sekaiichi Hatsukoi",
+      "rating": 7.74
+    },
+    {
+      "rank": 13,
+      "anilistId": 9919,
+      "tmdbId": 38464,
+      "mediaType": "tv",
+      "title": "Ao no Exorcist",
+      "rating": 7.63
+    },
+    {
+      "rank": 14,
+      "anilistId": 9760,
+      "tmdbId": 79707,
+      "mediaType": "movie",
+      "title": "Hoshi wo Ou Kodomo",
+      "rating": 7.56
+    },
+    {
+      "rank": 15,
+      "anilistId": 9996,
+      "tmdbId": 77401,
+      "mediaType": "tv",
+      "title": "Hyouge Mono",
+      "rating": 7.5
+    },
+    {
+      "rank": 16,
+      "anilistId": 9982,
+      "tmdbId": 46261,
+      "mediaType": "tv",
+      "title": "Fairy Tail OVA",
+      "rating": 7.44
+    },
+    {
+      "rank": 17,
+      "anilistId": 10209,
+      "tmdbId": 38420,
+      "mediaType": "tv",
+      "title": "Kore wa Zombie desu ka? OVA",
+      "rating": 7.44
+    },
+    {
+      "rank": 18,
+      "anilistId": 9790,
+      "tmdbId": 37437,
+      "mediaType": "tv",
+      "title": "Sora no Otoshimono: Tokeijikake no Angeloid",
+      "rating": 7.4
+    },
+    {
+      "rank": 19,
+      "anilistId": 10216,
+      "tmdbId": 49294,
+      "mediaType": "tv",
+      "title": "Yondemasu yo, Azazel-san. (TV)",
+      "rating": 7.32
+    },
+    {
+      "rank": 20,
+      "anilistId": 9793,
+      "tmdbId": 24392,
+      "mediaType": "tv",
+      "title": "Senjou no Valkyria 3: Tagatame no Juusou",
+      "rating": 7.31
+    },
+    {
+      "rank": 21,
+      "anilistId": 10033,
+      "tmdbId": 38251,
+      "mediaType": "tv",
+      "title": "Toriko",
+      "rating": 7.3
+    },
+    {
+      "rank": 22,
+      "anilistId": 9745,
+      "tmdbId": 25492,
+      "mediaType": "tv",
+      "title": "Sengoku Basara Movie: The Last Party",
+      "rating": 7.28
+    },
+    {
+      "rank": 23,
+      "anilistId": 10703,
+      "tmdbId": 1041790,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 11: London kara no Maru Hi Shirei",
+      "rating": 7.24
+    },
+    {
+      "rank": 24,
+      "anilistId": 9379,
+      "tmdbId": 65356,
+      "mediaType": "tv",
+      "title": "Denpa Onna to Seishun Otoko",
+      "rating": 7.23
+    },
+    {
+      "rank": 25,
+      "anilistId": 6880,
+      "tmdbId": 42503,
+      "mediaType": "tv",
+      "title": "Deadman Wonderland",
+      "rating": 7.21
+    },
+    {
+      "rank": 26,
+      "anilistId": 10163,
+      "tmdbId": 39435,
+      "mediaType": "tv",
+      "title": "C: The Money of Soul and Possibility Control",
+      "rating": 7.18
+    },
+    {
+      "rank": 27,
+      "anilistId": 10257,
+      "tmdbId": 108906,
+      "mediaType": "tv",
+      "title": "Pretty Rhythm: Aurora Dream",
+      "rating": 7.18
+    },
+    {
+      "rank": 28,
+      "anilistId": 10531,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Magic File 5: Niigata - Tokyo Omiyage Capriccio",
+      "rating": 7.11
+    },
+    {
+      "rank": 29,
+      "anilistId": 10629,
+      "tmdbId": 80079,
+      "mediaType": "movie",
+      "title": "Tibet Inu Monogatari",
+      "rating": 7.06
+    },
+    {
+      "rank": 30,
+      "anilistId": 10711,
+      "tmdbId": 54310,
+      "mediaType": "tv",
+      "title": "Plastic Neesan",
+      "rating": 7.04
+    },
+    {
+      "rank": 31,
+      "anilistId": 10116,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 19: Arashi wo Yobu Ougon no Spy Daisakusen",
+      "rating": 7.0
+    },
+    {
+      "rank": 32,
+      "anilistId": 10444,
+      "tmdbId": 37851,
+      "mediaType": "tv",
+      "title": "Digimon Xros Wars: Aku no Death General to Nanatsu no Oukoku",
+      "rating": 6.99
+    },
+    {
+      "rank": 33,
+      "anilistId": 10507,
+      "tmdbId": 42912,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven Go",
+      "rating": 6.97
+    },
+    {
+      "rank": 34,
+      "anilistId": 10370,
+      "tmdbId": 37807,
+      "mediaType": "tv",
+      "title": "Metal Fight Beyblade 4D",
+      "rating": 6.96
+    },
+    {
+      "rank": 35,
+      "anilistId": 9776,
+      "tmdbId": 69189,
+      "mediaType": "tv",
+      "title": "A-Channel",
+      "rating": 6.95
+    },
+    {
+      "rank": 36,
+      "anilistId": 9693,
+      "tmdbId": 38639,
+      "mediaType": "tv",
+      "title": "Moshidora",
+      "rating": 6.93
+    },
+    {
+      "rank": 37,
+      "anilistId": 7081,
+      "tmdbId": 38812,
+      "mediaType": "tv",
+      "title": "Danball Senki",
+      "rating": 6.92
+    },
+    {
+      "rank": 38,
+      "anilistId": 9712,
+      "tmdbId": 34667,
+      "mediaType": "tv",
+      "title": "Maria†Holic Alive",
+      "rating": 6.92
+    },
+    {
+      "rank": 39,
+      "anilistId": 10155,
+      "tmdbId": 44314,
+      "mediaType": "tv",
+      "title": "Dog Days",
+      "rating": 6.91
+    },
+    {
+      "rank": 40,
+      "anilistId": 8630,
+      "tmdbId": 46439,
+      "mediaType": "tv",
+      "title": "Hidan no Aria",
+      "rating": 6.81
+    },
+    {
+      "rank": 41,
+      "anilistId": 9618,
+      "tmdbId": 37806,
+      "mediaType": "tv",
+      "title": "Asobi ni Iku yo!: Asobi ni Oide",
+      "rating": 6.8
+    },
+    {
+      "rank": 42,
+      "anilistId": 10079,
+      "tmdbId": 44300,
+      "mediaType": "tv",
+      "title": "Hoshizora e Kakaru Hashi",
+      "rating": 6.79
+    },
+    {
+      "rank": 43,
+      "anilistId": 10014,
+      "tmdbId": 44577,
+      "mediaType": "tv",
+      "title": "Shouwa Monogatari",
+      "rating": 6.7
+    },
+    {
+      "rank": 44,
+      "anilistId": 10191,
+      "tmdbId": 43256,
+      "mediaType": "tv",
+      "title": "Katte ni Kaizou",
+      "rating": 6.66
+    },
+    {
+      "rank": 45,
+      "anilistId": 9515,
+      "tmdbId": 56998,
+      "mediaType": "tv",
+      "title": "Highschool of the Dead: Drifters of the Dead",
+      "rating": 6.56
+    },
+    {
+      "rank": 46,
+      "anilistId": 9736,
+      "tmdbId": 42508,
+      "mediaType": "tv",
+      "title": "Astarotte no Omocha!",
+      "rating": 6.56
+    },
+    {
+      "rank": 47,
+      "anilistId": 10348,
+      "tmdbId": 21326,
+      "mediaType": "tv",
+      "title": "Fireball Charming",
+      "rating": 6.55
+    },
+    {
+      "rank": 48,
+      "anilistId": 10346,
+      "tmdbId": 35876,
+      "mediaType": "tv",
+      "title": "Ring ni Kakero 1: Sekai Taikai-hen",
+      "rating": 6.53
+    },
+    {
+      "rank": 49,
+      "anilistId": 10308,
+      "tmdbId": 38313,
+      "mediaType": "tv",
+      "title": "Sengoku Otome: Momoiro Paradox",
+      "rating": 6.52
+    },
+    {
+      "rank": 50,
+      "anilistId": 10109,
+      "tmdbId": 46037,
+      "mediaType": "tv",
+      "title": "Softenni",
+      "rating": 6.48
+    },
+    {
+      "rank": 51,
+      "anilistId": 9922,
+      "tmdbId": 45235,
+      "mediaType": "tv",
+      "title": "Oretachi ni Tsubasa wa Nai: Under the Innocent Sky.",
+      "rating": 6.45
+    },
+    {
+      "rank": 52,
+      "anilistId": 8487,
+      "tmdbId": 74842,
+      "mediaType": "movie",
+      "title": "Onigamiden",
+      "rating": 6.42
+    },
+    {
+      "rank": 53,
+      "anilistId": 9624,
+      "tmdbId": 67922,
+      "mediaType": "tv",
+      "title": "30-sai no Hoken Taiiku",
+      "rating": 6.42
+    },
+    {
+      "rank": 54,
+      "anilistId": 10723,
+      "tmdbId": 127189,
+      "mediaType": "movie",
+      "title": "Sojunghan Nal-ui Kkum",
+      "rating": 6.42
+    },
+    {
+      "rank": 55,
+      "anilistId": 10187,
+      "tmdbId": 74411,
+      "mediaType": "tv",
+      "title": "HenSemi (TV)",
+      "rating": 6.36
+    },
+    {
+      "rank": 56,
+      "anilistId": 10073,
+      "tmdbId": 38112,
+      "mediaType": "tv",
+      "title": "Seikon no Qwaser II",
+      "rating": 6.34
+    },
+    {
+      "rank": 57,
+      "anilistId": 6919,
+      "tmdbId": 43146,
+      "mediaType": "tv",
+      "title": "X-Men",
+      "rating": 6.33
+    },
+    {
+      "rank": 58,
+      "anilistId": 9493,
+      "tmdbId": 55013,
+      "mediaType": "tv",
+      "title": "Dororon Enma-kun Meeramera",
+      "rating": 6.3
+    },
+    {
+      "rank": 59,
+      "anilistId": 10547,
+      "tmdbId": 45235,
+      "mediaType": "tv",
+      "title": "Oretachi ni Tsubasa wa Nai: Hadairo Ritsu Kyuuwari Zou!?",
+      "rating": 6.26
+    },
+    {
+      "rank": 60,
+      "anilistId": 10688,
+      "tmdbId": 255510,
+      "mediaType": "movie",
+      "title": "Muybridge no Ito",
+      "rating": 6.25
+    },
+    {
+      "rank": 61,
+      "anilistId": 7334,
+      "tmdbId": 34109,
+      "mediaType": "tv",
+      "title": "Bakugan Battle Brawlers: Gundalian Invaders",
+      "rating": 6.2
+    },
+    {
+      "rank": 62,
+      "anilistId": 10015,
+      "tmdbId": 45854,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh! Zexal",
+      "rating": 6.2
+    },
+    {
+      "rank": 63,
+      "anilistId": 10324,
+      "tmdbId": 36729,
+      "mediaType": "tv",
+      "title": "Tono to Issho: Gantai no Yabou",
+      "rating": 6.14
+    },
+    {
+      "rank": 64,
+      "anilistId": 11699,
+      "tmdbId": 45306,
+      "mediaType": "tv",
+      "title": "Yurumates wa?",
+      "rating": 6.14
+    },
+    {
+      "rank": 65,
+      "anilistId": 10338,
+      "tmdbId": 57127,
+      "mediaType": "tv",
+      "title": "Honto ni Atta! Reibai Sensei",
+      "rating": 6.13
+    },
+    {
+      "rank": 66,
+      "anilistId": 9737,
+      "tmdbId": 45348,
+      "mediaType": "tv",
+      "title": "Appleseed XIII",
+      "rating": 6.01
+    },
+    {
+      "rank": 67,
+      "anilistId": 10766,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan vs. Wooo",
+      "rating": 6.01
+    },
+    {
+      "rank": 68,
+      "anilistId": 10261,
+      "tmdbId": 380883,
+      "mediaType": "movie",
+      "title": "Toufu Kozou",
+      "rating": 5.97
+    },
+    {
+      "rank": 69,
+      "anilistId": 104156,
+      "tmdbId": 83122,
+      "mediaType": "tv",
+      "title": "Kemurikusa",
+      "rating": 5.72
+    },
+    {
+      "rank": 70,
+      "anilistId": 10856,
+      "tmdbId": 104398,
+      "mediaType": "tv",
+      "title": "Penguin no Mondai DX?",
+      "rating": 5.66
+    },
+    {
+      "rank": 71,
+      "anilistId": 10524,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters Victory",
+      "rating": 5.24
+    },
+    {
+      "rank": 72,
+      "anilistId": 10347,
+      "tmdbId": 44552,
+      "mediaType": "tv",
+      "title": "Happy Kappy",
+      "rating": 5.0
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

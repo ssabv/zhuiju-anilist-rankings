@@ -1,0 +1,275 @@
+{
+  "year": 2002,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1033,
+      "tmdbId": 33320,
+      "mediaType": "movie",
+      "title": "Sennen Joyuu",
+      "rating": 8.12
+    },
+    {
+      "rank": 2,
+      "anilistId": 721,
+      "tmdbId": 34132,
+      "mediaType": "tv",
+      "title": "Princess Tutu",
+      "rating": 8.0
+    },
+    {
+      "rank": 3,
+      "anilistId": 254,
+      "tmdbId": 34812,
+      "mediaType": "tv",
+      "title": "Jungle wa Itsumo Hare nochi Guu Deluxe",
+      "rating": 7.79
+    },
+    {
+      "rank": 4,
+      "anilistId": 597,
+      "tmdbId": 15370,
+      "mediaType": "movie",
+      "title": "Neko no Ongaeshi",
+      "rating": 7.69
+    },
+    {
+      "rank": 5,
+      "anilistId": 1418,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Episode 0 \"First Contact\"",
+      "rating": 7.55
+    },
+    {
+      "rank": 6,
+      "anilistId": 529,
+      "tmdbId": 34771,
+      "mediaType": "tv",
+      "title": "Saishuu Heiki Kanojo",
+      "rating": 7.25
+    },
+    {
+      "rank": 7,
+      "anilistId": 7,
+      "tmdbId": 1098,
+      "mediaType": "tv",
+      "title": "Witch Hunter Robin",
+      "rating": 7.23
+    },
+    {
+      "rank": 8,
+      "anilistId": 1080,
+      "tmdbId": 69797,
+      "mediaType": "tv",
+      "title": "Sentou Yousei Yukikaze",
+      "rating": 6.99
+    },
+    {
+      "rank": 9,
+      "anilistId": 1120,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 05: Mizu no Miyako no Mamorigami Latias to Latios",
+      "rating": 6.99
+    },
+    {
+      "rank": 10,
+      "anilistId": 419,
+      "tmdbId": 34814,
+      "mediaType": "tv",
+      "title": "Samurai Deeper Kyou",
+      "rating": 6.96
+    },
+    {
+      "rank": 11,
+      "anilistId": 296,
+      "tmdbId": 34789,
+      "mediaType": "tv",
+      "title": "Dragon Drive",
+      "rating": 6.7
+    },
+    {
+      "rank": 12,
+      "anilistId": 1127,
+      "tmdbId": 34149,
+      "mediaType": "tv",
+      "title": "UFO Princess Valkyrie",
+      "rating": 6.65
+    },
+    {
+      "rank": 13,
+      "anilistId": 3031,
+      "tmdbId": 8991,
+      "mediaType": "tv",
+      "title": "Digimon Frontier: Ornismon Fukkatsu!!",
+      "rating": 6.65
+    },
+    {
+      "rank": 14,
+      "anilistId": 615,
+      "tmdbId": 35976,
+      "mediaType": "tv",
+      "title": "Nurse Witch Komugi-chan Magikarte",
+      "rating": 6.59
+    },
+    {
+      "rank": 15,
+      "anilistId": 179,
+      "tmdbId": 38061,
+      "mediaType": "tv",
+      "title": "Ultra Maniac OVA",
+      "rating": 6.52
+    },
+    {
+      "rank": 16,
+      "anilistId": 4476,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Gensoumaden Saiyuuki: Kibou no Zaika",
+      "rating": 6.4
+    },
+    {
+      "rank": 17,
+      "anilistId": 12279,
+      "tmdbId": 9550,
+      "mediaType": "tv",
+      "title": "Kinnikuman II Sei: Muscle Ninjin Soudatsu sen! Choujin Daisensou",
+      "rating": 6.37
+    },
+    {
+      "rank": 18,
+      "anilistId": 8403,
+      "tmdbId": 66569,
+      "mediaType": "tv",
+      "title": "Bonobono: Kumomo no Ki no Koto",
+      "rating": 6.34
+    },
+    {
+      "rank": 19,
+      "anilistId": 1670,
+      "tmdbId": 54728,
+      "mediaType": "tv",
+      "title": "Bakuten Shoot Beyblade the Movie: Gekitou!! Takao vs. Daichi",
+      "rating": 6.28
+    },
+    {
+      "rank": 20,
+      "anilistId": 4795,
+      "tmdbId": 211814,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikapika Hoshizora Camp",
+      "rating": 6.24
+    },
+    {
+      "rank": 21,
+      "anilistId": 19271,
+      "tmdbId": 45004,
+      "mediaType": "tv",
+      "title": "Gekitou! Crush Gear Turbo: Kaizabaan no Chousen",
+      "rating": 6.19
+    },
+    {
+      "rank": 22,
+      "anilistId": 1854,
+      "tmdbId": 77405,
+      "mediaType": "tv",
+      "title": "Rockman Hoshi ni Negai wo",
+      "rating": 6.16
+    },
+    {
+      "rank": 23,
+      "anilistId": 231,
+      "tmdbId": 34113,
+      "mediaType": "tv",
+      "title": "Asagiri no Miko",
+      "rating": 6.11
+    },
+    {
+      "rank": 24,
+      "anilistId": 980,
+      "tmdbId": 29788,
+      "mediaType": "tv",
+      "title": "Rikujou Bouei-tai Mao-chan",
+      "rating": 6.04
+    },
+    {
+      "rank": 25,
+      "anilistId": 1623,
+      "tmdbId": 34764,
+      "mediaType": "tv",
+      "title": "G-On Riders",
+      "rating": 5.75
+    },
+    {
+      "rank": 26,
+      "anilistId": 1628,
+      "tmdbId": 34060,
+      "mediaType": "tv",
+      "title": "Maou Dante",
+      "rating": 5.75
+    },
+    {
+      "rank": 27,
+      "anilistId": 20225,
+      "tmdbId": 745183,
+      "mediaType": "movie",
+      "title": "Umigame to Shounen",
+      "rating": 5.61
+    },
+    {
+      "rank": 28,
+      "anilistId": 2346,
+      "tmdbId": 87069,
+      "mediaType": "movie",
+      "title": "Koroshiya 1 The Animation: Episode 0",
+      "rating": 5.58
+    },
+    {
+      "rank": 29,
+      "anilistId": 17219,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Roll to Laura Ukigumojou no Himitsu",
+      "rating": 5.52
+    },
+    {
+      "rank": 30,
+      "anilistId": 5051,
+      "tmdbId": 21734,
+      "mediaType": "tv",
+      "title": "Macross XX",
+      "rating": 5.12
+    },
+    {
+      "rank": 31,
+      "anilistId": 12799,
+      "tmdbId": 565360,
+      "mediaType": "movie",
+      "title": "Xevious",
+      "rating": 5.09
+    },
+    {
+      "rank": 32,
+      "anilistId": 20113,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Tekka no Maki-chan to Kin no Kamameshidon",
+      "rating": 4.37
+    },
+    {
+      "rank": 33,
+      "anilistId": 4934,
+      "tmdbId": 99658,
+      "mediaType": "movie",
+      "title": "A.F",
+      "rating": 4.18
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

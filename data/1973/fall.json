@@ -1,0 +1,43 @@
+{
+  "year": 1973,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 311,
+      "tmdbId": 46419,
+      "mediaType": "tv",
+      "title": "Ace wo Nerae!",
+      "rating": 6.92
+    },
+    {
+      "rank": 2,
+      "anilistId": 1661,
+      "tmdbId": 68411,
+      "mediaType": "tv",
+      "title": "Cutie Honey",
+      "rating": 6.19
+    },
+    {
+      "rank": 3,
+      "anilistId": 1337,
+      "tmdbId": 55013,
+      "mediaType": "tv",
+      "title": "Dororon Enma-kun",
+      "rating": 6.14
+    },
+    {
+      "rank": 4,
+      "anilistId": 3630,
+      "tmdbId": 30224,
+      "mediaType": "tv",
+      "title": "Miracle Shoujo Limit-chan",
+      "rating": 5.24
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

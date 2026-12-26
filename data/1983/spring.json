@@ -1,0 +1,115 @@
+{
+  "year": 1983,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2582,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms",
+      "rating": 7.45
+    },
+    {
+      "rank": 2,
+      "anilistId": 2542,
+      "tmdbId": 36664,
+      "mediaType": "tv",
+      "title": "Lady Georgie",
+      "rating": 7.11
+    },
+    {
+      "rank": 3,
+      "anilistId": 3332,
+      "tmdbId": 95560,
+      "mediaType": "tv",
+      "title": "Stop!! Hibari-kun!",
+      "rating": 7.11
+    },
+    {
+      "rank": 4,
+      "anilistId": 2231,
+      "tmdbId": 71842,
+      "mediaType": "tv",
+      "title": "Miyuki",
+      "rating": 6.82
+    },
+    {
+      "rank": 5,
+      "anilistId": 2221,
+      "tmdbId": 19837,
+      "mediaType": "tv",
+      "title": "Aishite Knight",
+      "rating": 6.78
+    },
+    {
+      "rank": 6,
+      "anilistId": 3272,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman",
+      "rating": 6.76
+    },
+    {
+      "rank": 7,
+      "anilistId": 1760,
+      "tmdbId": 42395,
+      "mediaType": "tv",
+      "title": "Golgo 13",
+      "rating": 6.67
+    },
+    {
+      "rank": 8,
+      "anilistId": 3619,
+      "tmdbId": 34168,
+      "mediaType": "tv",
+      "title": "Nanako SOS",
+      "rating": 6.53
+    },
+    {
+      "rank": 9,
+      "anilistId": 2612,
+      "tmdbId": 37798,
+      "mediaType": "tv",
+      "title": "Spoon Obasan",
+      "rating": 6.39
+    },
+    {
+      "rank": 10,
+      "anilistId": 5891,
+      "tmdbId": 19412,
+      "mediaType": "tv",
+      "title": "Kousoku Denjin Albegus",
+      "rating": 6.38
+    },
+    {
+      "rank": 11,
+      "anilistId": 4244,
+      "tmdbId": 19415,
+      "mediaType": "tv",
+      "title": "Ginga Shippuu Sasuraiger",
+      "rating": 6.04
+    },
+    {
+      "rank": 12,
+      "anilistId": 3936,
+      "tmdbId": 21269,
+      "mediaType": "tv",
+      "title": "Personal Computer Travel Tanteidan",
+      "rating": 5.79
+    },
+    {
+      "rank": 13,
+      "anilistId": 9303,
+      "tmdbId": 471485,
+      "mediaType": "movie",
+      "title": "Noel no Fushigi na Bouken",
+      "rating": 4.62
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

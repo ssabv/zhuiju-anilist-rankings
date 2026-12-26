@@ -1,0 +1,307 @@
+{
+  "year": 1998,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1,
+      "tmdbId": 30991,
+      "mediaType": "tv",
+      "title": "Cowboy Bebop",
+      "rating": 8.59
+    },
+    {
+      "rank": 2,
+      "anilistId": 185,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D First Stage",
+      "rating": 8.2
+    },
+    {
+      "rank": 3,
+      "anilistId": 6,
+      "tmdbId": 26453,
+      "mediaType": "tv",
+      "title": "Trigun",
+      "rating": 8.14
+    },
+    {
+      "rank": 4,
+      "anilistId": 232,
+      "tmdbId": 35790,
+      "mediaType": "tv",
+      "title": "Cardcaptor Sakura",
+      "rating": 7.92
+    },
+    {
+      "rank": 5,
+      "anilistId": 780,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 02: 14-banme no Target",
+      "rating": 7.81
+    },
+    {
+      "rank": 6,
+      "anilistId": 975,
+      "tmdbId": 79287,
+      "mediaType": "tv",
+      "title": "Yokohama Kaidashi Kikou",
+      "rating": 7.31
+    },
+    {
+      "rank": 7,
+      "anilistId": 604,
+      "tmdbId": 9428,
+      "mediaType": "tv",
+      "title": "Mahou no Stage Fancy Lala",
+      "rating": 7.16
+    },
+    {
+      "rank": 8,
+      "anilistId": 1846,
+      "tmdbId": 34757,
+      "mediaType": "tv",
+      "title": "Princess Nine: Kisaragi Joshikou Yakyuubu",
+      "rating": 7.15
+    },
+    {
+      "rank": 9,
+      "anilistId": 206,
+      "tmdbId": 42713,
+      "mediaType": "tv",
+      "title": "Lodoss-tou Senki: Eiyuu Kishi Den",
+      "rating": 7.1
+    },
+    {
+      "rank": 10,
+      "anilistId": 633,
+      "tmdbId": 25534,
+      "mediaType": "tv",
+      "title": "Legend of Basara",
+      "rating": 7.1
+    },
+    {
+      "rank": 11,
+      "anilistId": 8360,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 06: Dengeki! Buta no Hizume Daisakusen",
+      "rating": 6.87
+    },
+    {
+      "rank": 12,
+      "anilistId": 1553,
+      "tmdbId": 82182,
+      "mediaType": "tv",
+      "title": "Queen Emeraldas",
+      "rating": 6.85
+    },
+    {
+      "rank": 13,
+      "anilistId": 1892,
+      "tmdbId": 116747,
+      "mediaType": "tv",
+      "title": "YAT Anshin! Uchuu Ryokou 2",
+      "rating": 6.84
+    },
+    {
+      "rank": 14,
+      "anilistId": 550,
+      "tmdbId": 36406,
+      "mediaType": "tv",
+      "title": "Yu☆Gi☆Oh!",
+      "rating": 6.76
+    },
+    {
+      "rank": 15,
+      "anilistId": 1184,
+      "tmdbId": 36449,
+      "mediaType": "tv",
+      "title": "Lost Universe",
+      "rating": 6.76
+    },
+    {
+      "rank": 16,
+      "anilistId": 1517,
+      "tmdbId": 46338,
+      "mediaType": "tv",
+      "title": "Silent Möbius",
+      "rating": 6.7
+    },
+    {
+      "rank": 17,
+      "anilistId": 303,
+      "tmdbId": 36446,
+      "mediaType": "tv",
+      "title": "Aa! Megami-sama!: Chicchai tte Koto wa Benri da ne",
+      "rating": 6.66
+    },
+    {
+      "rank": 18,
+      "anilistId": 365,
+      "tmdbId": 30620,
+      "mediaType": "movie",
+      "title": "Fake",
+      "rating": 6.46
+    },
+    {
+      "rank": 19,
+      "anilistId": 447,
+      "tmdbId": 34165,
+      "mediaType": "tv",
+      "title": "Weiß Kreuz",
+      "rating": 6.46
+    },
+    {
+      "rank": 20,
+      "anilistId": 677,
+      "tmdbId": 25004,
+      "mediaType": "tv",
+      "title": "Sentimental Journey",
+      "rating": 6.43
+    },
+    {
+      "rank": 21,
+      "anilistId": 10149,
+      "tmdbId": 232468,
+      "mediaType": "movie",
+      "title": "Mofa Ya Ma",
+      "rating": 6.36
+    },
+    {
+      "rank": 22,
+      "anilistId": 715,
+      "tmdbId": 22824,
+      "mediaType": "tv",
+      "title": "Yume de Aetara",
+      "rating": 6.33
+    },
+    {
+      "rank": 23,
+      "anilistId": 1163,
+      "tmdbId": 8922,
+      "mediaType": "tv",
+      "title": "Neo Ranga",
+      "rating": 6.33
+    },
+    {
+      "rank": 24,
+      "anilistId": 1314,
+      "tmdbId": 45151,
+      "mediaType": "tv",
+      "title": "DT Eightron",
+      "rating": 6.32
+    },
+    {
+      "rank": 25,
+      "anilistId": 810,
+      "tmdbId": 29716,
+      "mediaType": "tv",
+      "title": "Android Ana Maico 2010",
+      "rating": 6.3
+    },
+    {
+      "rank": 26,
+      "anilistId": 1761,
+      "tmdbId": 42395,
+      "mediaType": "tv",
+      "title": "Golgo 13: Queen Bee",
+      "rating": 6.3
+    },
+    {
+      "rank": 27,
+      "anilistId": 1158,
+      "tmdbId": 99659,
+      "mediaType": "tv",
+      "title": "Geobreeders: File-X Chibi Neko Dakkan",
+      "rating": 6.25
+    },
+    {
+      "rank": 28,
+      "anilistId": 2288,
+      "tmdbId": 19697,
+      "mediaType": "tv",
+      "title": "Akihabara Dennou-gumi",
+      "rating": 6.2
+    },
+    {
+      "rank": 29,
+      "anilistId": 2840,
+      "tmdbId": 42713,
+      "mediaType": "tv",
+      "title": "Youkoso Lodoss-tou e!",
+      "rating": 6.13
+    },
+    {
+      "rank": 30,
+      "anilistId": 5070,
+      "tmdbId": 31098,
+      "mediaType": "tv",
+      "title": "Beast Wars Second Chou Seimeitai Transformers",
+      "rating": 6.07
+    },
+    {
+      "rank": 31,
+      "anilistId": 1542,
+      "tmdbId": 20112,
+      "mediaType": "tv",
+      "title": "Brain Powerd",
+      "rating": 5.98
+    },
+    {
+      "rank": 32,
+      "anilistId": 8765,
+      "tmdbId": 84259,
+      "mediaType": "tv",
+      "title": "Futarigurashi",
+      "rating": 5.8
+    },
+    {
+      "rank": 33,
+      "anilistId": 8442,
+      "tmdbId": 9642,
+      "mediaType": "tv",
+      "title": "Maze☆Bakunetsu Jikuu: Tenpen Kyoui no Giant",
+      "rating": 5.73
+    },
+    {
+      "rank": 34,
+      "anilistId": 1775,
+      "tmdbId": 34170,
+      "mediaType": "tv",
+      "title": "Jikuu Tenshou Nazca",
+      "rating": 5.55
+    },
+    {
+      "rank": 35,
+      "anilistId": 1271,
+      "tmdbId": 138724,
+      "mediaType": "tv",
+      "title": "Kyoukasho ni Nai!",
+      "rating": 5.48
+    },
+    {
+      "rank": 36,
+      "anilistId": 1027,
+      "tmdbId": 126107,
+      "mediaType": "tv",
+      "title": "Psychic Force",
+      "rating": 5.29
+    },
+    {
+      "rank": 37,
+      "anilistId": 1772,
+      "tmdbId": 98639,
+      "mediaType": "tv",
+      "title": "Seishoujo Kantai Virgin Fleet",
+      "rating": 5.19
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

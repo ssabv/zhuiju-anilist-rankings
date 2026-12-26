@@ -1,0 +1,27 @@
+{
+  "year": 1962,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1497,
+      "tmdbId": 85802,
+      "mediaType": "movie",
+      "title": "Aru Machi Kado no Monogatari",
+      "rating": 6.6
+    },
+    {
+      "rank": 2,
+      "anilistId": 1982,
+      "tmdbId": 85794,
+      "mediaType": "movie",
+      "title": "Osu",
+      "rating": 5.14
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,515 @@
+{
+  "year": 2023,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 150672,
+      "tmdbId": 203737,
+      "mediaType": "tv",
+      "title": "[Oshi no Ko]",
+      "rating": 8.46
+    },
+    {
+      "rank": 2,
+      "anilistId": 145139,
+      "tmdbId": 85937,
+      "mediaType": "tv",
+      "title": "Kimetsu no Yaiba: Katanakaji no Sato-hen",
+      "rating": 8.34
+    },
+    {
+      "rank": 3,
+      "anilistId": 153152,
+      "tmdbId": 207250,
+      "mediaType": "tv",
+      "title": "Boku no Kokoro no Yabai Yatsu",
+      "rating": 8.18
+    },
+    {
+      "rank": 4,
+      "anilistId": 155783,
+      "tmdbId": 208891,
+      "mediaType": "tv",
+      "title": "Tengoku Daimakyou",
+      "rating": 8.16
+    },
+    {
+      "rank": 5,
+      "anilistId": 131518,
+      "tmdbId": 86031,
+      "mediaType": "tv",
+      "title": "Dr. Stone: New World",
+      "rating": 8.13
+    },
+    {
+      "rank": 6,
+      "anilistId": 156841,
+      "tmdbId": 1047041,
+      "mediaType": "movie",
+      "title": "Meitantei Conan Movie 26: Kurogane no Submarine",
+      "rating": 8.12
+    },
+    {
+      "rank": 7,
+      "anilistId": 128893,
+      "tmdbId": 117465,
+      "mediaType": "tv",
+      "title": "Jigokuraku",
+      "rating": 8.1
+    },
+    {
+      "rank": 8,
+      "anilistId": 143653,
+      "tmdbId": 155440,
+      "mediaType": "tv",
+      "title": "Kimi wa Houkago Insomnia",
+      "rating": 8.06
+    },
+    {
+      "rank": 9,
+      "anilistId": 141911,
+      "tmdbId": 139130,
+      "mediaType": "tv",
+      "title": "Skip to Loafer",
+      "rating": 8.02
+    },
+    {
+      "rank": 10,
+      "anilistId": 154364,
+      "tmdbId": 73833,
+      "mediaType": "tv",
+      "title": "Mahoutsukai no Yome Season 2",
+      "rating": 7.86
+    },
+    {
+      "rank": 11,
+      "anilistId": 154967,
+      "tmdbId": 1056803,
+      "mediaType": "movie",
+      "title": "Seishun Buta Yarou wa Odekake Sister no Yume wo Minai",
+      "rating": 7.86
+    },
+    {
+      "rank": 12,
+      "anilistId": 131680,
+      "tmdbId": 812225,
+      "mediaType": "movie",
+      "title": "Black Clover: Mahou Tei no Ken",
+      "rating": 7.85
+    },
+    {
+      "rank": 13,
+      "anilistId": 154965,
+      "tmdbId": 208067,
+      "mediaType": "tv",
+      "title": "Yamada-kun to Lv999 no Koi wo Suru",
+      "rating": 7.85
+    },
+    {
+      "rank": 14,
+      "anilistId": 128715,
+      "tmdbId": 117024,
+      "mediaType": "tv",
+      "title": "Niehime to Kemono no Ou",
+      "rating": 7.84
+    },
+    {
+      "rank": 15,
+      "anilistId": 128643,
+      "tmdbId": 65676,
+      "mediaType": "tv",
+      "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.",
+      "rating": 7.78
+    },
+    {
+      "rank": 16,
+      "anilistId": 155158,
+      "tmdbId": 196400,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: Suisei no Majo Season 2",
+      "rating": 7.77
+    },
+    {
+      "rank": 17,
+      "anilistId": 141208,
+      "tmdbId": 100049,
+      "mediaType": "tv",
+      "title": "Tonikaku Kawaii 2nd Season",
+      "rating": 7.75
+    },
+    {
+      "rank": 18,
+      "anilistId": 156111,
+      "tmdbId": 223515,
+      "mediaType": "tv",
+      "title": "Aishang Ta de Liyou",
+      "rating": 7.73
+    },
+    {
+      "rank": 19,
+      "anilistId": 148370,
+      "tmdbId": 77694,
+      "mediaType": "tv",
+      "title": "Uma Musume: Pretty Derby - Road to the Top",
+      "rating": 7.68
+    },
+    {
+      "rank": 20,
+      "anilistId": 151801,
+      "tmdbId": 204832,
+      "mediaType": "tv",
+      "title": "Mashle",
+      "rating": 7.68
+    },
+    {
+      "rank": 21,
+      "anilistId": 153687,
+      "tmdbId": 1012652,
+      "mediaType": "movie",
+      "title": "Psycho-Pass Movie 2: Providence",
+      "rating": 7.67
+    },
+    {
+      "rank": 22,
+      "anilistId": 151606,
+      "tmdbId": 137390,
+      "mediaType": "tv",
+      "title": "Birdie Wing: Golf Girls' Story Season 2",
+      "rating": 7.64
+    },
+    {
+      "rank": 23,
+      "anilistId": 151847,
+      "tmdbId": 205366,
+      "mediaType": "tv",
+      "title": "Kanojo ga Koushaku-tei ni Itta Riyuu",
+      "rating": 7.59
+    },
+    {
+      "rank": 24,
+      "anilistId": 146975,
+      "tmdbId": 216391,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Cinderella Girls: U149",
+      "rating": 7.54
+    },
+    {
+      "rank": 25,
+      "anilistId": 157295,
+      "tmdbId": 214547,
+      "mediaType": "tv",
+      "title": "Jijou wo Shiranai Tenkousei ga Guigui Kuru.",
+      "rating": 7.51
+    },
+    {
+      "rank": 26,
+      "anilistId": 150075,
+      "tmdbId": 203040,
+      "mediaType": "tv",
+      "title": "Kono Subarashii Sekai ni Bakuen wo!",
+      "rating": 7.48
+    },
+    {
+      "rank": 27,
+      "anilistId": 158871,
+      "tmdbId": 220150,
+      "mediaType": "tv",
+      "title": "Pokemon (2023)",
+      "rating": 7.48
+    },
+    {
+      "rank": 28,
+      "anilistId": 127550,
+      "tmdbId": 97782,
+      "mediaType": "tv",
+      "title": "Kuma Kuma Kuma Bear Punch!",
+      "rating": 7.4
+    },
+    {
+      "rank": 29,
+      "anilistId": 137726,
+      "tmdbId": 70311,
+      "mediaType": "tv",
+      "title": "Quanzhi Fashi VI",
+      "rating": 7.37
+    },
+    {
+      "rank": 30,
+      "anilistId": 157198,
+      "tmdbId": 214540,
+      "mediaType": "tv",
+      "title": "Dead Mount Death Play",
+      "rating": 7.36
+    },
+    {
+      "rank": 31,
+      "anilistId": 144932,
+      "tmdbId": 104711,
+      "mediaType": "tv",
+      "title": "Edens Zero 2nd Season",
+      "rating": 7.35
+    },
+    {
+      "rank": 32,
+      "anilistId": 153452,
+      "tmdbId": 207743,
+      "mediaType": "tv",
+      "title": "Ousama Ranking: Yuuki no Takarabako",
+      "rating": 7.35
+    },
+    {
+      "rank": 33,
+      "anilistId": 157765,
+      "tmdbId": 215198,
+      "mediaType": "tv",
+      "title": "World Dai Star",
+      "rating": 7.26
+    },
+    {
+      "rank": 34,
+      "anilistId": 157654,
+      "tmdbId": 103511,
+      "mediaType": "tv",
+      "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Next Sky",
+      "rating": 7.25
+    },
+    {
+      "rank": 35,
+      "anilistId": 161440,
+      "tmdbId": 1108298,
+      "mediaType": "movie",
+      "title": "IDOLiSH7: Live 4bit - Beyond the Period DAY 1",
+      "rating": 7.21
+    },
+    {
+      "rank": 36,
+      "anilistId": 154412,
+      "tmdbId": 209707,
+      "mediaType": "tv",
+      "title": "Megami no Café Terrace",
+      "rating": 7.19
+    },
+    {
+      "rank": 37,
+      "anilistId": 141855,
+      "tmdbId": 139182,
+      "mediaType": "tv",
+      "title": "Aiyou de Mishi",
+      "rating": 7.17
+    },
+    {
+      "rank": 38,
+      "anilistId": 147369,
+      "tmdbId": 197368,
+      "mediaType": "tv",
+      "title": "Ao no Orchestra",
+      "rating": 7.15
+    },
+    {
+      "rank": 39,
+      "anilistId": 148098,
+      "tmdbId": 200732,
+      "mediaType": "tv",
+      "title": "Otonari ni Ginga",
+      "rating": 7.15
+    },
+    {
+      "rank": 40,
+      "anilistId": 150957,
+      "tmdbId": 204112,
+      "mediaType": "tv",
+      "title": "Edomae Elf",
+      "rating": 7.15
+    },
+    {
+      "rank": 41,
+      "anilistId": 151189,
+      "tmdbId": 204412,
+      "mediaType": "tv",
+      "title": "My Home Hero",
+      "rating": 7.13
+    },
+    {
+      "rank": 42,
+      "anilistId": 153344,
+      "tmdbId": 87456,
+      "mediaType": "tv",
+      "title": "Mix: Meisei Story 2nd Season - Nidome no Natsu, Sora no Mukou e",
+      "rating": 7.13
+    },
+    {
+      "rank": 43,
+      "anilistId": 147729,
+      "tmdbId": 80795,
+      "mediaType": "tv",
+      "title": "Ultraman Final",
+      "rating": 6.98
+    },
+    {
+      "rank": 44,
+      "anilistId": 154876,
+      "tmdbId": 118017,
+      "mediaType": "tv",
+      "title": "Tokyo Mew Mew New ♡ 2nd Season",
+      "rating": 6.95
+    },
+    {
+      "rank": 45,
+      "anilistId": 153332,
+      "tmdbId": 207493,
+      "mediaType": "tv",
+      "title": "Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito",
+      "rating": 6.91
+    },
+    {
+      "rank": 46,
+      "anilistId": 149028,
+      "tmdbId": 201949,
+      "mediaType": "tv",
+      "title": "Watashi no Yuri wa Oshigoto desu!",
+      "rating": 6.83
+    },
+    {
+      "rank": 47,
+      "anilistId": 155070,
+      "tmdbId": 211034,
+      "mediaType": "tv",
+      "title": "Kawaisugi Crisis",
+      "rating": 6.77
+    },
+    {
+      "rank": 48,
+      "anilistId": 153845,
+      "tmdbId": 208493,
+      "mediaType": "tv",
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+      "rating": 6.73
+    },
+    {
+      "rank": 49,
+      "anilistId": 148048,
+      "tmdbId": 199920,
+      "mediaType": "tv",
+      "title": "Kaminaki Sekai no Kamisama Katsudou",
+      "rating": 6.69
+    },
+    {
+      "rank": 50,
+      "anilistId": 147571,
+      "tmdbId": 72505,
+      "mediaType": "tv",
+      "title": "Isekai wa Smartphone to Tomo ni. 2",
+      "rating": 6.63
+    },
+    {
+      "rank": 51,
+      "anilistId": 148109,
+      "tmdbId": 200750,
+      "mediaType": "tv",
+      "title": "Yuusha ga Shinda!",
+      "rating": 6.53
+    },
+    {
+      "rank": 52,
+      "anilistId": 163417,
+      "tmdbId": 91764,
+      "mediaType": "tv",
+      "title": "Majutsushi Orphen Hagure Tabi: Seiiki-hen",
+      "rating": 6.45
+    },
+    {
+      "rank": 53,
+      "anilistId": 160442,
+      "tmdbId": 218563,
+      "mediaType": "tv",
+      "title": "Rokudou no Onna-tachi",
+      "rating": 6.42
+    },
+    {
+      "rank": 54,
+      "anilistId": 165749,
+      "tmdbId": 216890,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! GXP: Paradise Shidou-hen",
+      "rating": 6.39
+    },
+    {
+      "rank": 55,
+      "anilistId": 146234,
+      "tmdbId": 194829,
+      "mediaType": "tv",
+      "title": "Isekai One Turn Kill Neesan: Ane Douhan no Isekai Seikatsu Hajimemashita",
+      "rating": 6.31
+    },
+    {
+      "rank": 56,
+      "anilistId": 134131,
+      "tmdbId": 133282,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Magical Destroyers",
+      "rating": 6.17
+    },
+    {
+      "rank": 57,
+      "anilistId": 140754,
+      "tmdbId": 137391,
+      "mediaType": "tv",
+      "title": "Isekai Shoukan wa Nidome desu",
+      "rating": 5.87
+    },
+    {
+      "rank": 58,
+      "anilistId": 144188,
+      "tmdbId": 156098,
+      "mediaType": "tv",
+      "title": "Alice Gear Aegis Expansion",
+      "rating": 5.76
+    },
+    {
+      "rank": 59,
+      "anilistId": 146678,
+      "tmdbId": 196042,
+      "mediaType": "tv",
+      "title": "Opus.COLORs",
+      "rating": 5.67
+    },
+    {
+      "rank": 60,
+      "anilistId": 156896,
+      "tmdbId": 214264,
+      "mediaType": "tv",
+      "title": "Kizuna no Allele",
+      "rating": 5.65
+    },
+    {
+      "rank": 61,
+      "anilistId": 156854,
+      "tmdbId": 214211,
+      "mediaType": "tv",
+      "title": "The Marginal Service",
+      "rating": 5.55
+    },
+    {
+      "rank": 62,
+      "anilistId": 114606,
+      "tmdbId": 725064,
+      "mediaType": "movie",
+      "title": "Amrita no Kyouen",
+      "rating": 5.22
+    },
+    {
+      "rank": 63,
+      "anilistId": 175152,
+      "tmdbId": 1142115,
+      "mediaType": "movie",
+      "title": "Sore Ike! Anpanman Movie: Roboly to Pokapoka Present",
+      "rating": 5.0
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

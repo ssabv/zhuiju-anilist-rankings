@@ -1,0 +1,403 @@
+{
+  "year": 2003,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 121,
+      "tmdbId": 37863,
+      "mediaType": "tv",
+      "title": "Fullmetal Alchemist",
+      "rating": 8.32
+    },
+    {
+      "rank": 2,
+      "anilistId": 759,
+      "tmdbId": 13398,
+      "mediaType": "movie",
+      "title": "Tokyo Godfathers",
+      "rating": 8.16
+    },
+    {
+      "rank": 3,
+      "anilistId": 329,
+      "tmdbId": 34102,
+      "mediaType": "tv",
+      "title": "Planetes",
+      "rating": 8.14
+    },
+    {
+      "rank": 4,
+      "anilistId": 731,
+      "tmdbId": 11049,
+      "mediaType": "movie",
+      "title": "Interstella5555: The 5tory of The 5ecret 5tar 5ystem",
+      "rating": 7.88
+    },
+    {
+      "rank": 5,
+      "anilistId": 267,
+      "tmdbId": 5894,
+      "mediaType": "tv",
+      "title": "Gungrave",
+      "rating": 7.86
+    },
+    {
+      "rank": 6,
+      "anilistId": 209,
+      "tmdbId": 27647,
+      "mediaType": "tv",
+      "title": "R.O.D: The TV",
+      "rating": 7.73
+    },
+    {
+      "rank": 7,
+      "anilistId": 451,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha Movie 3: Tenka Hadou no Ken",
+      "rating": 7.72
+    },
+    {
+      "rank": 8,
+      "anilistId": 709,
+      "tmdbId": 43242,
+      "mediaType": "tv",
+      "title": "Mujin Wakusei Survive",
+      "rating": 7.69
+    },
+    {
+      "rank": 9,
+      "anilistId": 114,
+      "tmdbId": 12260,
+      "mediaType": "tv",
+      "title": "Sakigake!! Cromartie Koukou",
+      "rating": 7.58
+    },
+    {
+      "rank": 10,
+      "anilistId": 255,
+      "tmdbId": 34812,
+      "mediaType": "tv",
+      "title": "Jungle wa Itsumo Hare nochi Guu Final",
+      "rating": 7.58
+    },
+    {
+      "rank": 11,
+      "anilistId": 60,
+      "tmdbId": 34061,
+      "mediaType": "tv",
+      "title": "Chrno Crusade",
+      "rating": 7.55
+    },
+    {
+      "rank": 12,
+      "anilistId": 134,
+      "tmdbId": 31731,
+      "mediaType": "tv",
+      "title": "Gunslinger Girl",
+      "rating": 7.47
+    },
+    {
+      "rank": 13,
+      "anilistId": 147,
+      "tmdbId": 42855,
+      "mediaType": "tv",
+      "title": "Kimi ga Nozomu Eien",
+      "rating": 7.47
+    },
+    {
+      "rank": 14,
+      "anilistId": 344,
+      "tmdbId": 19803,
+      "mediaType": "tv",
+      "title": "Futatsu no Spica",
+      "rating": 7.27
+    },
+    {
+      "rank": 15,
+      "anilistId": 394,
+      "tmdbId": 42567,
+      "mediaType": "tv",
+      "title": "Ai Yori Aoshi: Enishi",
+      "rating": 7.22
+    },
+    {
+      "rank": 16,
+      "anilistId": 161,
+      "tmdbId": 21788,
+      "mediaType": "tv",
+      "title": "Peace Maker Kurogane",
+      "rating": 7.2
+    },
+    {
+      "rank": 17,
+      "anilistId": 130,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Saiyuuki Reload",
+      "rating": 7.19
+    },
+    {
+      "rank": 18,
+      "anilistId": 169,
+      "tmdbId": 13915,
+      "mediaType": "tv",
+      "title": "Shingetsutan Tsukihime",
+      "rating": 7.16
+    },
+    {
+      "rank": 19,
+      "anilistId": 279,
+      "tmdbId": 34709,
+      "mediaType": "tv",
+      "title": "Kyougoku Natsuhiko: Kousetsu Hyaku Monogatari",
+      "rating": 7.03
+    },
+    {
+      "rank": 20,
+      "anilistId": 1490,
+      "tmdbId": 8915,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou Monogatari",
+      "rating": 6.96
+    },
+    {
+      "rank": 21,
+      "anilistId": 620,
+      "tmdbId": 78617,
+      "mediaType": "tv",
+      "title": "Takahashi Rumiko Gekijou Ningyo no Mori",
+      "rating": 6.94
+    },
+    {
+      "rank": 22,
+      "anilistId": 579,
+      "tmdbId": 9284,
+      "mediaType": "tv",
+      "title": "Battle Programmer Shirase",
+      "rating": 6.93
+    },
+    {
+      "rank": 23,
+      "anilistId": 2108,
+      "tmdbId": 5653,
+      "mediaType": "tv",
+      "title": "Rockman.EXE Axess",
+      "rating": 6.83
+    },
+    {
+      "rank": 24,
+      "anilistId": 1128,
+      "tmdbId": 34149,
+      "mediaType": "tv",
+      "title": "UFO Princess Valkyrie 2: Juunigatsu no Yasoukyoku",
+      "rating": 6.79
+    },
+    {
+      "rank": 25,
+      "anilistId": 193,
+      "tmdbId": 42442,
+      "mediaType": "tv",
+      "title": "Maburaho",
+      "rating": 6.78
+    },
+    {
+      "rank": 26,
+      "anilistId": 1050,
+      "tmdbId": 35236,
+      "mediaType": "tv",
+      "title": "Bobobo-bo Bo-bobo",
+      "rating": 6.63
+    },
+    {
+      "rank": 27,
+      "anilistId": 497,
+      "tmdbId": 26843,
+      "mediaType": "tv",
+      "title": "Yami to Boushi to Hon no Tabibito",
+      "rating": 6.47
+    },
+    {
+      "rank": 28,
+      "anilistId": 3547,
+      "tmdbId": 56426,
+      "mediaType": "tv",
+      "title": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo The Movie 2: UFO Shuurai! Tornado Daisakusen!!",
+      "rating": 6.47
+    },
+    {
+      "rank": 29,
+      "anilistId": 5147,
+      "tmdbId": 25099,
+      "mediaType": "tv",
+      "title": "Comic Party Revolution OVA",
+      "rating": 6.46
+    },
+    {
+      "rank": 30,
+      "anilistId": 385,
+      "tmdbId": 26107,
+      "mediaType": "tv",
+      "title": "Gilgamesh",
+      "rating": 6.4
+    },
+    {
+      "rank": 31,
+      "anilistId": 592,
+      "tmdbId": 23791,
+      "mediaType": "tv",
+      "title": "PopoloCrois",
+      "rating": 6.39
+    },
+    {
+      "rank": 32,
+      "anilistId": 1103,
+      "tmdbId": 31711,
+      "mediaType": "tv",
+      "title": "Shinkon Gattai Godannar!!",
+      "rating": 6.38
+    },
+    {
+      "rank": 33,
+      "anilistId": 348,
+      "tmdbId": 12423,
+      "mediaType": "tv",
+      "title": "Binzume Yousei",
+      "rating": 6.3
+    },
+    {
+      "rank": 34,
+      "anilistId": 9795,
+      "tmdbId": 9537,
+      "mediaType": "tv",
+      "title": "Atashinchi Movie",
+      "rating": 6.2
+    },
+    {
+      "rank": 35,
+      "anilistId": 454,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//Gift",
+      "rating": 6.06
+    },
+    {
+      "rank": 36,
+      "anilistId": 3215,
+      "tmdbId": 69484,
+      "mediaType": "movie",
+      "title": "Fuyu no Hi",
+      "rating": 6.05
+    },
+    {
+      "rank": 37,
+      "anilistId": 2233,
+      "tmdbId": 36364,
+      "mediaType": "tv",
+      "title": "Ocha-ken: Chokotto Monogatari",
+      "rating": 6.03
+    },
+    {
+      "rank": 38,
+      "anilistId": 2501,
+      "tmdbId": 56748,
+      "mediaType": "tv",
+      "title": "Papuwa",
+      "rating": 5.98
+    },
+    {
+      "rank": 39,
+      "anilistId": 119134,
+      "tmdbId": 806075,
+      "mediaType": "movie",
+      "title": "Heart Cocktail Again",
+      "rating": 5.96
+    },
+    {
+      "rank": 40,
+      "anilistId": 1055,
+      "tmdbId": 94936,
+      "mediaType": "tv",
+      "title": "Blame!",
+      "rating": 5.91
+    },
+    {
+      "rank": 41,
+      "anilistId": 8108,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou Movie 3: Ham Ham Grand Prix Aurora Tani no Kiseki - Ribon-chan Kiki Ippatsu!",
+      "rating": 5.88
+    },
+    {
+      "rank": 42,
+      "anilistId": 3101,
+      "tmdbId": 25408,
+      "mediaType": "tv",
+      "title": "F-Zero: Falcon Densetsu",
+      "rating": 5.81
+    },
+    {
+      "rank": 43,
+      "anilistId": 56,
+      "tmdbId": 21277,
+      "mediaType": "tv",
+      "title": "Avenger",
+      "rating": 5.76
+    },
+    {
+      "rank": 44,
+      "anilistId": 1268,
+      "tmdbId": 9113,
+      "mediaType": "tv",
+      "title": "Aquarian Age: Saga II - Don't Forget Me...",
+      "rating": 5.65
+    },
+    {
+      "rank": 45,
+      "anilistId": 1058,
+      "tmdbId": 43290,
+      "mediaType": "tv",
+      "title": "Kidou Shinsengumi Moeyo Ken",
+      "rating": 5.33
+    },
+    {
+      "rank": 46,
+      "anilistId": 625,
+      "tmdbId": 91161,
+      "mediaType": "tv",
+      "title": "Moekan The Animation",
+      "rating": 5.3
+    },
+    {
+      "rank": 47,
+      "anilistId": 6523,
+      "tmdbId": 19845,
+      "mediaType": "tv",
+      "title": "Porong Porong Pororo",
+      "rating": 5.26
+    },
+    {
+      "rank": 48,
+      "anilistId": 3496,
+      "tmdbId": 439096,
+      "mediaType": "movie",
+      "title": "Ougon no Hou: El Cantare no Rekishikan",
+      "rating": 5.03
+    },
+    {
+      "rank": 49,
+      "anilistId": 3267,
+      "tmdbId": 271472,
+      "mediaType": "tv",
+      "title": "Kingdom of Chaos: Born to Kill",
+      "rating": 4.57
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

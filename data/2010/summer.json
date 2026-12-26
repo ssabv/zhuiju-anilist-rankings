@@ -1,0 +1,403 @@
+{
+  "year": 2010,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7711,
+      "tmdbId": 51739,
+      "mediaType": "movie",
+      "title": "Karigurashi no Arrietty",
+      "rating": 7.98
+    },
+    {
+      "rank": 2,
+      "anilistId": 8142,
+      "tmdbId": 64246,
+      "mediaType": "movie",
+      "title": "Colorful (Movie)",
+      "rating": 7.73
+    },
+    {
+      "rank": 3,
+      "anilistId": 7724,
+      "tmdbId": 36581,
+      "mediaType": "tv",
+      "title": "Shiki",
+      "rating": 7.68
+    },
+    {
+      "rank": 4,
+      "anilistId": 7592,
+      "tmdbId": 37471,
+      "mediaType": "tv",
+      "title": "Nurarihyon no Mago",
+      "rating": 7.59
+    },
+    {
+      "rank": 5,
+      "anilistId": 8675,
+      "tmdbId": 36697,
+      "mediaType": "tv",
+      "title": "Seitokai Yakuindomo",
+      "rating": 7.56
+    },
+    {
+      "rank": 6,
+      "anilistId": 9047,
+      "tmdbId": 30977,
+      "mediaType": "tv",
+      "title": "Toaru Kagaku no Railgun: Misaka-san wa Ima Chuumoku no Mato desu kara",
+      "rating": 7.5
+    },
+    {
+      "rank": 7,
+      "anilistId": 8086,
+      "tmdbId": 36089,
+      "mediaType": "tv",
+      "title": "Densetsu no Yuusha no Densetsu",
+      "rating": 7.45
+    },
+    {
+      "rank": 8,
+      "anilistId": 7627,
+      "tmdbId": 35532,
+      "mediaType": "tv",
+      "title": "Mitsudomoe",
+      "rating": 7.44
+    },
+    {
+      "rank": 9,
+      "anilistId": 5277,
+      "tmdbId": 34805,
+      "mediaType": "tv",
+      "title": "Sekirei: Pure Engagement",
+      "rating": 7.41
+    },
+    {
+      "rank": 10,
+      "anilistId": 6381,
+      "tmdbId": 35464,
+      "mediaType": "tv",
+      "title": "Strike Witches 2",
+      "rating": 7.38
+    },
+    {
+      "rank": 11,
+      "anilistId": 8676,
+      "tmdbId": 52083,
+      "mediaType": "tv",
+      "title": "Amagami SS",
+      "rating": 7.37
+    },
+    {
+      "rank": 12,
+      "anilistId": 6288,
+      "tmdbId": 21732,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam 00 Movie: A Wakening of the Trailblazer",
+      "rating": 7.33
+    },
+    {
+      "rank": 13,
+      "anilistId": 8246,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden Movie 4 - The Lost Tower",
+      "rating": 7.32
+    },
+    {
+      "rank": 14,
+      "anilistId": 7858,
+      "tmdbId": 37437,
+      "mediaType": "tv",
+      "title": "Sora no Otoshimono: Project Pink",
+      "rating": 7.29
+    },
+    {
+      "rank": 15,
+      "anilistId": 8074,
+      "tmdbId": 56998,
+      "mediaType": "tv",
+      "title": "Highschool of the Dead",
+      "rating": 7.29
+    },
+    {
+      "rank": 16,
+      "anilistId": 6634,
+      "tmdbId": 25492,
+      "mediaType": "tv",
+      "title": "Sengoku Basara Ni",
+      "rating": 7.21
+    },
+    {
+      "rank": 17,
+      "anilistId": 6707,
+      "tmdbId": 50712,
+      "mediaType": "tv",
+      "title": "Kuroshitsuji II",
+      "rating": 7.2
+    },
+    {
+      "rank": 18,
+      "anilistId": 9055,
+      "tmdbId": 45088,
+      "mediaType": "tv",
+      "title": "Tamayura",
+      "rating": 7.19
+    },
+    {
+      "rank": 19,
+      "anilistId": 7769,
+      "tmdbId": 68637,
+      "mediaType": "tv",
+      "title": "Ookami-san to Shichinin no Nakama-tachi",
+      "rating": 7.14
+    },
+    {
+      "rank": 20,
+      "anilistId": 6974,
+      "tmdbId": 37575,
+      "mediaType": "tv",
+      "title": "Seikimatsu Occult Gakuin",
+      "rating": 7.04
+    },
+    {
+      "rank": 21,
+      "anilistId": 7059,
+      "tmdbId": 58107,
+      "mediaType": "movie",
+      "title": "Black★Rock Shooter (OVA)",
+      "rating": 7.01
+    },
+    {
+      "rank": 22,
+      "anilistId": 7745,
+      "tmdbId": 42926,
+      "mediaType": "tv",
+      "title": "Zettai Karen Children OVA: Aitazousei! Ubawareta Mirai?",
+      "rating": 6.97
+    },
+    {
+      "rank": 23,
+      "anilistId": 6280,
+      "tmdbId": 62368,
+      "mediaType": "movie",
+      "title": "Cat Shit One",
+      "rating": 6.89
+    },
+    {
+      "rank": 24,
+      "anilistId": 7695,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 13: Genei no Hasha Zoroark",
+      "rating": 6.88
+    },
+    {
+      "rank": 25,
+      "anilistId": 8950,
+      "tmdbId": 373394,
+      "mediaType": "movie",
+      "title": "Akage no Anne: Green Gables e no Michi",
+      "rating": 6.83
+    },
+    {
+      "rank": 26,
+      "anilistId": 6166,
+      "tmdbId": 37806,
+      "mediaType": "tv",
+      "title": "Asobi ni Iku yo!",
+      "rating": 6.82
+    },
+    {
+      "rank": 27,
+      "anilistId": 9063,
+      "tmdbId": 30977,
+      "mediaType": "tv",
+      "title": "Toaru Kagaku no Railgun: Entenka no Satsuei Model mo Raku Ja Arimasen wa ne.",
+      "rating": 6.79
+    },
+    {
+      "rank": 28,
+      "anilistId": 8078,
+      "tmdbId": 35989,
+      "mediaType": "tv",
+      "title": "Kure-nai OVA",
+      "rating": 6.78
+    },
+    {
+      "rank": 29,
+      "anilistId": 10659,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto Soyokazeden Movie: Naruto to Mashin to Mitsu no Onegai Dattebayo!!",
+      "rating": 6.74
+    },
+    {
+      "rank": 30,
+      "anilistId": 9005,
+      "tmdbId": 27438,
+      "mediaType": "tv",
+      "title": "To Heart 2 Adnext",
+      "rating": 6.73
+    },
+    {
+      "rank": 31,
+      "anilistId": 9907,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Bokura no Live Kimi to no Life",
+      "rating": 6.65
+    },
+    {
+      "rank": 32,
+      "anilistId": 8894,
+      "tmdbId": 45999,
+      "mediaType": "tv",
+      "title": "Yume-iro Pâtissière: Mune Kyun Tropical Island!",
+      "rating": 6.63
+    },
+    {
+      "rank": 33,
+      "anilistId": 8624,
+      "tmdbId": 37851,
+      "mediaType": "tv",
+      "title": "Digimon Xros Wars",
+      "rating": 6.54
+    },
+    {
+      "rank": 34,
+      "anilistId": 8456,
+      "tmdbId": 45502,
+      "mediaType": "tv",
+      "title": "Queen's Blade: Utsukushiki Toushi-tachi",
+      "rating": 6.48
+    },
+    {
+      "rank": 35,
+      "anilistId": 8101,
+      "tmdbId": 74411,
+      "mediaType": "tv",
+      "title": "HenSemi",
+      "rating": 6.42
+    },
+    {
+      "rank": 36,
+      "anilistId": 7598,
+      "tmdbId": 56362,
+      "mediaType": "movie",
+      "title": "Loups=Garous",
+      "rating": 6.35
+    },
+    {
+      "rank": 37,
+      "anilistId": 9040,
+      "tmdbId": 45148,
+      "mediaType": "tv",
+      "title": "Mokei Senshi Gunpla Builders Beginning G",
+      "rating": 6.33
+    },
+    {
+      "rank": 38,
+      "anilistId": 6979,
+      "tmdbId": 93845,
+      "mediaType": "tv",
+      "title": "Shukufuku no Campanella",
+      "rating": 6.2
+    },
+    {
+      "rank": 39,
+      "anilistId": 9014,
+      "tmdbId": 44595,
+      "mediaType": "tv",
+      "title": "Kuttsukiboshi",
+      "rating": 6.18
+    },
+    {
+      "rank": 40,
+      "anilistId": 9558,
+      "tmdbId": 46711,
+      "mediaType": "movie",
+      "title": "Changjiang 7 Hao Ai Diqiu",
+      "rating": 6.09
+    },
+    {
+      "rank": 41,
+      "anilistId": 11069,
+      "tmdbId": 665583,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu no Fushigi na Fushigi na Daibouken",
+      "rating": 6.09
+    },
+    {
+      "rank": 42,
+      "anilistId": 8141,
+      "tmdbId": 20494,
+      "mediaType": "tv",
+      "title": "Konchuu Monogatari Mitsubachi Hutch: Yuuki no Melody",
+      "rating": 5.92
+    },
+    {
+      "rank": 43,
+      "anilistId": 10869,
+      "tmdbId": 76533,
+      "mediaType": "tv",
+      "title": "Scan2Go",
+      "rating": 5.91
+    },
+    {
+      "rank": 44,
+      "anilistId": 8964,
+      "tmdbId": 20757,
+      "mediaType": "tv",
+      "title": "Stitch!: Zutto Saikou no Tomodachi",
+      "rating": 5.81
+    },
+    {
+      "rank": 45,
+      "anilistId": 8961,
+      "tmdbId": 36729,
+      "mediaType": "tv",
+      "title": "Tono to Issho: Ippunkan Gekijou",
+      "rating": 5.67
+    },
+    {
+      "rank": 46,
+      "anilistId": 9205,
+      "tmdbId": 114157,
+      "mediaType": "tv",
+      "title": "Kaichuu!",
+      "rating": 5.59
+    },
+    {
+      "rank": 47,
+      "anilistId": 9794,
+      "tmdbId": 36729,
+      "mediaType": "tv",
+      "title": "Tono to Issho 1.5",
+      "rating": 5.36
+    },
+    {
+      "rank": 48,
+      "anilistId": 9007,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Black Nose to Mahou no Uta",
+      "rating": 5.08
+    },
+    {
+      "rank": 49,
+      "anilistId": 9506,
+      "tmdbId": 959964,
+      "mediaType": "movie",
+      "title": "Prism Magical: Prism Generations!",
+      "rating": 4.84
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

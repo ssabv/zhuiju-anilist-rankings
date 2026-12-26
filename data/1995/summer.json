@@ -1,0 +1,179 @@
+{
+  "year": 1995,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 585,
+      "tmdbId": 37797,
+      "mediaType": "movie",
+      "title": "Mimi wo Sumaseba",
+      "rating": 8.19
+    },
+    {
+      "rank": 2,
+      "anilistId": 1011,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½ Super",
+      "rating": 7.55
+    },
+    {
+      "rank": 3,
+      "anilistId": 2499,
+      "tmdbId": 338383,
+      "mediaType": "movie",
+      "title": "Slam Dunk: Hoero Basketman-damashii! Hanamichi to Rukawa no Atsuki Natsu",
+      "rating": 7.5
+    },
+    {
+      "rank": 4,
+      "anilistId": 536,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers: The Motion Picture",
+      "rating": 7.23
+    },
+    {
+      "rank": 5,
+      "anilistId": 906,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 13: Ryuuken Bakuhatsu!! Gokuu ga Yaraneba Dare ga Yaru",
+      "rating": 7.23
+    },
+    {
+      "rank": 6,
+      "anilistId": 386,
+      "tmdbId": 34785,
+      "mediaType": "tv",
+      "title": "H2",
+      "rating": 7.14
+    },
+    {
+      "rank": 7,
+      "anilistId": 1225,
+      "tmdbId": 62913,
+      "mediaType": "tv",
+      "title": "3x3 Eyes: Seima Densetsu",
+      "rating": 7.09
+    },
+    {
+      "rank": 8,
+      "anilistId": 1434,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Harimao no Zaihou wo Oe!!",
+      "rating": 7.01
+    },
+    {
+      "rank": 9,
+      "anilistId": 616,
+      "tmdbId": 34199,
+      "mediaType": "tv",
+      "title": "Nurse Angel Ririka SOS",
+      "rating": 6.99
+    },
+    {
+      "rank": 10,
+      "anilistId": 3829,
+      "tmdbId": 128396,
+      "mediaType": "movie",
+      "title": "Anne no Nikki",
+      "rating": 6.86
+    },
+    {
+      "rank": 11,
+      "anilistId": 1400,
+      "tmdbId": 21735,
+      "mediaType": "tv",
+      "title": "Macross 7 Movie: Ginga ga Ore wo Yondeiru!",
+      "rating": 6.61
+    },
+    {
+      "rank": 12,
+      "anilistId": 1918,
+      "tmdbId": 34689,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Pretty Sammy",
+      "rating": 6.16
+    },
+    {
+      "rank": 13,
+      "anilistId": 10058,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Yuurei Sen wo Yattsukero!!",
+      "rating": 6.13
+    },
+    {
+      "rank": 14,
+      "anilistId": 2473,
+      "tmdbId": 44272,
+      "mediaType": "tv",
+      "title": "Ginga Ojousama Densetsu Yuna: Kanashimi no Siren",
+      "rating": 6.07
+    },
+    {
+      "rank": 15,
+      "anilistId": 515,
+      "tmdbId": 101220,
+      "mediaType": "tv",
+      "title": "Hajimari no Boukensha-tachi: Legend of Crystania",
+      "rating": 5.91
+    },
+    {
+      "rank": 16,
+      "anilistId": 2851,
+      "tmdbId": 90121,
+      "mediaType": "tv",
+      "title": "Ninkuu (Movie)",
+      "rating": 5.85
+    },
+    {
+      "rank": 17,
+      "anilistId": 1776,
+      "tmdbId": 82586,
+      "mediaType": "movie",
+      "title": "Bulg-eunmae",
+      "rating": 5.81
+    },
+    {
+      "rank": 18,
+      "anilistId": 2522,
+      "tmdbId": 44428,
+      "mediaType": "tv",
+      "title": "Rakushou! Hyper Doll",
+      "rating": 5.76
+    },
+    {
+      "rank": 19,
+      "anilistId": 2072,
+      "tmdbId": 9492,
+      "mediaType": "tv",
+      "title": "Idol Project",
+      "rating": 5.74
+    },
+    {
+      "rank": 20,
+      "anilistId": 1528,
+      "tmdbId": 96292,
+      "mediaType": "tv",
+      "title": "Bishoujo Yuugekitai Battle Skipper",
+      "rating": 5.33
+    },
+    {
+      "rank": 21,
+      "anilistId": 121825,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Anpanman to Happy Otanjoubi",
+      "rating": 5.09
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

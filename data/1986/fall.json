@@ -1,0 +1,163 @@
+{
+  "year": 1986,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1254,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya",
+      "rating": 7.42
+    },
+    {
+      "rank": 2,
+      "anilistId": 3624,
+      "tmdbId": 2632,
+      "mediaType": "tv",
+      "title": "Seimei no Kagaku: Micro Patrol",
+      "rating": 7.22
+    },
+    {
+      "rank": 3,
+      "anilistId": 1901,
+      "tmdbId": 28214,
+      "mediaType": "movie",
+      "title": "11-nin Iru!",
+      "rating": 7.2
+    },
+    {
+      "rank": 4,
+      "anilistId": 3460,
+      "tmdbId": 151,
+      "mediaType": "tv",
+      "title": "Bosco Adventure",
+      "rating": 6.95
+    },
+    {
+      "rank": 5,
+      "anilistId": 2997,
+      "tmdbId": 23674,
+      "mediaType": "tv",
+      "title": "Hi no Tori: Houou-hen",
+      "rating": 6.79
+    },
+    {
+      "rank": 6,
+      "anilistId": 3053,
+      "tmdbId": 64049,
+      "mediaType": "tv",
+      "title": "Ganbare! Kickers",
+      "rating": 6.69
+    },
+    {
+      "rank": 7,
+      "anilistId": 3279,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Seigi Choujin vs. Senshi Choujin",
+      "rating": 6.61
+    },
+    {
+      "rank": 8,
+      "anilistId": 2492,
+      "tmdbId": 444936,
+      "mediaType": "movie",
+      "title": "Touch 2: Sayonara no Okurimono",
+      "rating": 6.6
+    },
+    {
+      "rank": 9,
+      "anilistId": 502,
+      "tmdbId": 12609,
+      "mediaType": "tv",
+      "title": "Dragon Ball Movie 1: Shen Long no Densetsu",
+      "rating": 6.59
+    },
+    {
+      "rank": 10,
+      "anilistId": 2826,
+      "tmdbId": 66081,
+      "mediaType": "tv",
+      "title": "Oz no Mahoutsukai (TV)",
+      "rating": 6.29
+    },
+    {
+      "rank": 11,
+      "anilistId": 3115,
+      "tmdbId": 112157,
+      "mediaType": "movie",
+      "title": "Toki no Tabibito: Time Stranger",
+      "rating": 6.22
+    },
+    {
+      "rank": 12,
+      "anilistId": 2293,
+      "tmdbId": 45264,
+      "mediaType": "tv",
+      "title": "Kyoushoku Soukou Guyver",
+      "rating": 6.15
+    },
+    {
+      "rank": 13,
+      "anilistId": 2690,
+      "tmdbId": 148923,
+      "mediaType": "movie",
+      "title": "Urban Square: Kohaku no Tsuigeki",
+      "rating": 6.1
+    },
+    {
+      "rank": 14,
+      "anilistId": 2423,
+      "tmdbId": 179985,
+      "mediaType": "movie",
+      "title": "Grey: Digital Target",
+      "rating": 6.08
+    },
+    {
+      "rank": 15,
+      "anilistId": 103376,
+      "tmdbId": 222377,
+      "mediaType": "tv",
+      "title": "Heart Cocktail",
+      "rating": 6.04
+    },
+    {
+      "rank": 16,
+      "anilistId": 1940,
+      "tmdbId": 68828,
+      "mediaType": "movie",
+      "title": "Outlanders",
+      "rating": 5.93
+    },
+    {
+      "rank": 17,
+      "anilistId": 3192,
+      "tmdbId": 106335,
+      "mediaType": "movie",
+      "title": "Tobira wo Akete",
+      "rating": 5.82
+    },
+    {
+      "rank": 18,
+      "anilistId": 2599,
+      "tmdbId": 9429,
+      "mediaType": "tv",
+      "title": "Juusenki L-Gaim I: Pentagona Window + Lady Gavlet",
+      "rating": 5.7
+    },
+    {
+      "rank": 19,
+      "anilistId": 4176,
+      "tmdbId": 334724,
+      "mediaType": "movie",
+      "title": "Wanna-Be's",
+      "rating": 5.24
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

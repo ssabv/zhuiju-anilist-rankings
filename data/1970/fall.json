@@ -1,0 +1,35 @@
+{
+  "year": 1970,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 4113,
+      "tmdbId": 22517,
+      "mediaType": "tv",
+      "title": "Mahou no Mako-chan",
+      "rating": 6.47
+    },
+    {
+      "rank": 2,
+      "anilistId": 9166,
+      "tmdbId": 46348,
+      "mediaType": "tv",
+      "title": "Attack No.1: Namida no Sekai Senshuken",
+      "rating": 5.95
+    },
+    {
+      "rank": 3,
+      "anilistId": 3870,
+      "tmdbId": 204128,
+      "mediaType": "tv",
+      "title": "Kick no Oni",
+      "rating": 4.78
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

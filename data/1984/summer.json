@@ -1,0 +1,83 @@
+{
+  "year": 1984,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1089,
+      "tmdbId": 21734,
+      "mediaType": "tv",
+      "title": "Macross: Do You Remember Love?",
+      "rating": 7.79
+    },
+    {
+      "rank": 2,
+      "anilistId": 2039,
+      "tmdbId": 35678,
+      "mediaType": "tv",
+      "title": "Mahou no Yousei Persia",
+      "rating": 6.86
+    },
+    {
+      "rank": 3,
+      "anilistId": 3273,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman (Movie)",
+      "rating": 6.46
+    },
+    {
+      "rank": 4,
+      "anilistId": 2312,
+      "tmdbId": 34577,
+      "mediaType": "movie",
+      "title": "Daishizen no Majuu: Bagi",
+      "rating": 6.14
+    },
+    {
+      "rank": 5,
+      "anilistId": 2770,
+      "tmdbId": 25525,
+      "mediaType": "movie",
+      "title": "SF Shinseiki Lensman",
+      "rating": 6.07
+    },
+    {
+      "rank": 6,
+      "anilistId": 1333,
+      "tmdbId": 3149,
+      "mediaType": "tv",
+      "title": "Fushigi na Koala Blinky",
+      "rating": 5.9
+    },
+    {
+      "rank": 7,
+      "anilistId": 9244,
+      "tmdbId": 701881,
+      "mediaType": "movie",
+      "title": "Nine: Kanketsu-hen",
+      "rating": 5.9
+    },
+    {
+      "rank": 8,
+      "anilistId": 2607,
+      "tmdbId": 56069,
+      "mediaType": "movie",
+      "title": "Birth",
+      "rating": 5.83
+    },
+    {
+      "rank": 9,
+      "anilistId": 182144,
+      "tmdbId": 1448790,
+      "mediaType": "movie",
+      "title": "Kakkun Cafe",
+      "rating": 5.44
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

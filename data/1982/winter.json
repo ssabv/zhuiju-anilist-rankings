@@ -1,0 +1,83 @@
+{
+  "year": 1982,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1092,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam III: Meguriai Sora-hen",
+      "rating": 7.52
+    },
+    {
+      "rank": 2,
+      "anilistId": 2671,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 03: Nobita no Daimakyou",
+      "rating": 7.03
+    },
+    {
+      "rank": 3,
+      "anilistId": 2254,
+      "tmdbId": 19524,
+      "mediaType": "tv",
+      "title": "Sentou Mecha Xabungle",
+      "rating": 6.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 1049,
+      "tmdbId": 41017,
+      "mediaType": "movie",
+      "title": "Cello Hiki no Gauche (1982)",
+      "rating": 6.93
+    },
+    {
+      "rank": 5,
+      "anilistId": 2573,
+      "tmdbId": 19656,
+      "mediaType": "tv",
+      "title": "Minami no Niji no Lucy",
+      "rating": 6.88
+    },
+    {
+      "rank": 6,
+      "anilistId": 1549,
+      "tmdbId": 34839,
+      "mediaType": "tv",
+      "title": "1000-nen Joou: Queen Millennia",
+      "rating": 6.83
+    },
+    {
+      "rank": 7,
+      "anilistId": 177143,
+      "tmdbId": 80885,
+      "mediaType": "tv",
+      "title": "Ninja Hattori-kun: Nin Nin Ninpo Enikki no Maki",
+      "rating": 6.01
+    },
+    {
+      "rank": 8,
+      "anilistId": 132655,
+      "tmdbId": 66251,
+      "mediaType": "tv",
+      "title": "Kaibutsu-kun: Demon no Ken",
+      "rating": 5.85
+    },
+    {
+      "rank": 9,
+      "anilistId": 8011,
+      "tmdbId": 68607,
+      "mediaType": "tv",
+      "title": "Time Bokan Series: Gyakuten Ippatsuman",
+      "rating": 5.38
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

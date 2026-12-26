@@ -1,0 +1,507 @@
+{
+  "year": 2009,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5114,
+      "tmdbId": 31911,
+      "mediaType": "tv",
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "rating": 8.99
+    },
+    {
+      "rank": 2,
+      "anilistId": 4565,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann Movie 2: Lagann-hen",
+      "rating": 8.39
+    },
+    {
+      "rank": 3,
+      "anilistId": 3784,
+      "tmdbId": 890,
+      "mediaType": "tv",
+      "title": "Evangelion Movie 2: Ha",
+      "rating": 8.36
+    },
+    {
+      "rank": 4,
+      "anilistId": 5941,
+      "tmdbId": 46337,
+      "mediaType": "tv",
+      "title": "Cross Game",
+      "rating": 8.35
+    },
+    {
+      "rank": 5,
+      "anilistId": 5460,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 13: Shikkoku no Chaser",
+      "rating": 8.06
+    },
+    {
+      "rank": 6,
+      "anilistId": 5680,
+      "tmdbId": 42253,
+      "mediaType": "tv",
+      "title": "K-On!",
+      "rating": 7.9
+    },
+    {
+      "rank": 7,
+      "anilistId": 6007,
+      "tmdbId": 26707,
+      "mediaType": "tv",
+      "title": "Ookami to Koushinryou II: Ookami to Kohakuiro no Yuuutsu",
+      "rating": 7.9
+    },
+    {
+      "rank": 8,
+      "anilistId": 5630,
+      "tmdbId": 21750,
+      "mediaType": "tv",
+      "title": "Higashi no Eden",
+      "rating": 7.87
+    },
+    {
+      "rank": 9,
+      "anilistId": 5781,
+      "tmdbId": 68639,
+      "mediaType": "tv",
+      "title": "Isekai no Seikishi Monogatari",
+      "rating": 7.83
+    },
+    {
+      "rank": 10,
+      "anilistId": 5682,
+      "tmdbId": 22254,
+      "mediaType": "tv",
+      "title": "Phantom: Requiem for the Phantom",
+      "rating": 7.81
+    },
+    {
+      "rank": 11,
+      "anilistId": 4192,
+      "tmdbId": 56355,
+      "mediaType": "tv",
+      "title": "Hayate no Gotoku!!",
+      "rating": 7.76
+    },
+    {
+      "rank": 12,
+      "anilistId": 6024,
+      "tmdbId": 34186,
+      "mediaType": "tv",
+      "title": "Chi's Sweet Home: Atarashii Ouchi",
+      "rating": 7.72
+    },
+    {
+      "rank": 13,
+      "anilistId": 6033,
+      "tmdbId": 61709,
+      "mediaType": "tv",
+      "title": "Dragon Ball Kai",
+      "rating": 7.71
+    },
+    {
+      "rank": 14,
+      "anilistId": 5507,
+      "tmdbId": 24392,
+      "mediaType": "tv",
+      "title": "Senjou no Valkyria",
+      "rating": 7.63
+    },
+    {
+      "rank": 15,
+      "anilistId": 6438,
+      "tmdbId": 1221954,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 09: 10-nengo no Stranger",
+      "rating": 7.62
+    },
+    {
+      "rank": 16,
+      "anilistId": 5530,
+      "tmdbId": 35971,
+      "mediaType": "tv",
+      "title": "Pandora Hearts",
+      "rating": 7.59
+    },
+    {
+      "rank": 17,
+      "anilistId": 6171,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: The Lost Canvas - Meiou Shinwa",
+      "rating": 7.58
+    },
+    {
+      "rank": 18,
+      "anilistId": 5835,
+      "tmdbId": 42406,
+      "mediaType": "tv",
+      "title": "Hanasakeru Seishounen",
+      "rating": 7.57
+    },
+    {
+      "rank": 19,
+      "anilistId": 5713,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke Betsubara",
+      "rating": 7.44
+    },
+    {
+      "rank": 20,
+      "anilistId": 5671,
+      "tmdbId": 29884,
+      "mediaType": "tv",
+      "title": "Saki",
+      "rating": 7.37
+    },
+    {
+      "rank": 21,
+      "anilistId": 5150,
+      "tmdbId": 34744,
+      "mediaType": "tv",
+      "title": "Hatsukoi Limited.",
+      "rating": 7.36
+    },
+    {
+      "rank": 22,
+      "anilistId": 5494,
+      "tmdbId": 26815,
+      "mediaType": "tv",
+      "title": "Konnichiwa Anne: Before Green Gables",
+      "rating": 7.32
+    },
+    {
+      "rank": 23,
+      "anilistId": 5751,
+      "tmdbId": 27845,
+      "mediaType": "tv",
+      "title": "Tennis no Oujisama: Another Story - Kako to Mirai no Message",
+      "rating": 7.3
+    },
+    {
+      "rank": 24,
+      "anilistId": 5984,
+      "tmdbId": 34855,
+      "mediaType": "tv",
+      "title": "Ristorante Paradiso",
+      "rating": 7.3
+    },
+    {
+      "rank": 25,
+      "anilistId": 5667,
+      "tmdbId": 34742,
+      "mediaType": "tv",
+      "title": "To LOVE-Ru OVA",
+      "rating": 7.26
+    },
+    {
+      "rank": 26,
+      "anilistId": 6231,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Magic File 3: Shinichi to Ran Mahjong Pai to Tanabata no Omoide",
+      "rating": 7.25
+    },
+    {
+      "rank": 27,
+      "anilistId": 5485,
+      "tmdbId": 36249,
+      "mediaType": "tv",
+      "title": "Shin Mazinger Shougeki! Z-hen",
+      "rating": 7.2
+    },
+    {
+      "rank": 28,
+      "anilistId": 5504,
+      "tmdbId": 34069,
+      "mediaType": "tv",
+      "title": "Shinkyoku Soukai Polyphonica Crimson S",
+      "rating": 7.19
+    },
+    {
+      "rank": 29,
+      "anilistId": 4382,
+      "tmdbId": 42511,
+      "mediaType": "tv",
+      "title": "The Melancholy of Haruhi Suzumiya (2009)",
+      "rating": 7.18
+    },
+    {
+      "rank": 30,
+      "anilistId": 5675,
+      "tmdbId": 34678,
+      "mediaType": "tv",
+      "title": "Basquash!",
+      "rating": 7.17
+    },
+    {
+      "rank": 31,
+      "anilistId": 5525,
+      "tmdbId": 21855,
+      "mediaType": "tv",
+      "title": "07-Ghost",
+      "rating": 7.12
+    },
+    {
+      "rank": 32,
+      "anilistId": 5593,
+      "tmdbId": 82180,
+      "mediaType": "tv",
+      "title": "Dogs: Bullets & Carnage",
+      "rating": 7.12
+    },
+    {
+      "rank": 33,
+      "anilistId": 4246,
+      "tmdbId": 889,
+      "mediaType": "tv",
+      "title": "Koukyoushihen Eureka Seven: Pocket ga Niji de Ippai",
+      "rating": 7.11
+    },
+    {
+      "rank": 34,
+      "anilistId": 3593,
+      "tmdbId": 46412,
+      "mediaType": "tv",
+      "title": "Utawarerumono OVA",
+      "rating": 7.1
+    },
+    {
+      "rank": 35,
+      "anilistId": 3594,
+      "tmdbId": 36084,
+      "mediaType": "tv",
+      "title": "Tears to Tiara",
+      "rating": 7.09
+    },
+    {
+      "rank": 36,
+      "anilistId": 5041,
+      "tmdbId": 55018,
+      "mediaType": "tv",
+      "title": "Guin Saga",
+      "rating": 7.09
+    },
+    {
+      "rank": 37,
+      "anilistId": 5597,
+      "tmdbId": 44687,
+      "mediaType": "tv",
+      "title": "Natsu no Arashi!",
+      "rating": 7.08
+    },
+    {
+      "rank": 38,
+      "anilistId": 5355,
+      "tmdbId": 25492,
+      "mediaType": "tv",
+      "title": "Sengoku Basara",
+      "rating": 7.07
+    },
+    {
+      "rank": 39,
+      "anilistId": 5342,
+      "tmdbId": 42425,
+      "mediaType": "tv",
+      "title": "Asura Cryin'",
+      "rating": 6.93
+    },
+    {
+      "rank": 40,
+      "anilistId": 5220,
+      "tmdbId": 27008,
+      "mediaType": "tv",
+      "title": "Shangri-La",
+      "rating": 6.89
+    },
+    {
+      "rank": 41,
+      "anilistId": 6548,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann: Kirameki★Yoko Box - Pieces of Sweet Stars",
+      "rating": 6.89
+    },
+    {
+      "rank": 42,
+      "anilistId": 5031,
+      "tmdbId": 35460,
+      "mediaType": "tv",
+      "title": "Cobra The Animation: Time Drive",
+      "rating": 6.86
+    },
+    {
+      "rank": 43,
+      "anilistId": 6169,
+      "tmdbId": 109291,
+      "mediaType": "tv",
+      "title": "Tenjoubito to Akutobito Saigo no Tatakai",
+      "rating": 6.83
+    },
+    {
+      "rank": 44,
+      "anilistId": 5226,
+      "tmdbId": 34828,
+      "mediaType": "tv",
+      "title": "Souten Kouro",
+      "rating": 6.82
+    },
+    {
+      "rank": 45,
+      "anilistId": 5983,
+      "tmdbId": 43229,
+      "mediaType": "tv",
+      "title": "Higepiyo",
+      "rating": 6.76
+    },
+    {
+      "rank": 46,
+      "anilistId": 5734,
+      "tmdbId": 34721,
+      "mediaType": "tv",
+      "title": "Tayutama: Kiss on My Deity",
+      "rating": 6.71
+    },
+    {
+      "rank": 47,
+      "anilistId": 5962,
+      "tmdbId": 37807,
+      "mediaType": "tv",
+      "title": "Metal Fight Beyblade",
+      "rating": 6.7
+    },
+    {
+      "rank": 48,
+      "anilistId": 6554,
+      "tmdbId": 60707,
+      "mediaType": "movie",
+      "title": "Kawa no Hikari",
+      "rating": 6.7
+    },
+    {
+      "rank": 49,
+      "anilistId": 4804,
+      "tmdbId": 27438,
+      "mediaType": "tv",
+      "title": "To Heart 2 AD Plus",
+      "rating": 6.68
+    },
+    {
+      "rank": 50,
+      "anilistId": 8368,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 17: Otakebe! Kasukabe Yasei Oukoku",
+      "rating": 6.61
+    },
+    {
+      "rank": 51,
+      "anilistId": 6116,
+      "tmdbId": 44520,
+      "mediaType": "tv",
+      "title": "Mainichi Kaasan",
+      "rating": 6.55
+    },
+    {
+      "rank": 52,
+      "anilistId": 4657,
+      "tmdbId": 24104,
+      "mediaType": "tv",
+      "title": "Arad Senki: Slap Up Party",
+      "rating": 6.45
+    },
+    {
+      "rank": 53,
+      "anilistId": 6148,
+      "tmdbId": 45306,
+      "mediaType": "tv",
+      "title": "Yurumates",
+      "rating": 6.22
+    },
+    {
+      "rank": 54,
+      "anilistId": 5178,
+      "tmdbId": 23527,
+      "mediaType": "movie",
+      "title": "First Squad: The Moment of Truth",
+      "rating": 6.15
+    },
+    {
+      "rank": 55,
+      "anilistId": 6130,
+      "tmdbId": 25395,
+      "mediaType": "tv",
+      "title": "Marie & Gali",
+      "rating": 6.08
+    },
+    {
+      "rank": 56,
+      "anilistId": 4719,
+      "tmdbId": 45502,
+      "mediaType": "tv",
+      "title": "Queen's Blade: Rurou no Senshi",
+      "rating": 6.06
+    },
+    {
+      "rank": 57,
+      "anilistId": 5386,
+      "tmdbId": 53012,
+      "mediaType": "movie",
+      "title": "Miyamoto Musashi: Souken ni Haseru Yume",
+      "rating": 5.97
+    },
+    {
+      "rank": 58,
+      "anilistId": 6616,
+      "tmdbId": 85842,
+      "mediaType": "movie",
+      "title": "Coffee Samurai",
+      "rating": 5.87
+    },
+    {
+      "rank": 59,
+      "anilistId": 6513,
+      "tmdbId": 400161,
+      "mediaType": "movie",
+      "title": "Ravex in Tezuka World",
+      "rating": 5.59
+    },
+    {
+      "rank": 60,
+      "anilistId": 6189,
+      "tmdbId": 41444,
+      "mediaType": "movie",
+      "title": "Baton",
+      "rating": 5.35
+    },
+    {
+      "rank": 61,
+      "anilistId": 6131,
+      "tmdbId": 132641,
+      "mediaType": "tv",
+      "title": "Charady no Joke na Mainichi",
+      "rating": 4.94
+    },
+    {
+      "rank": 62,
+      "anilistId": 6392,
+      "tmdbId": 471279,
+      "mediaType": "movie",
+      "title": "Issho ni Training: Training with Hinako",
+      "rating": 4.77
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

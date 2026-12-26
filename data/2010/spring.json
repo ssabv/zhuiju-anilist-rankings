@@ -1,0 +1,403 @@
+{
+  "year": 2010,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7472,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama Movie 1: Shinyaku Benizakura-hen",
+      "rating": 8.28
+    },
+    {
+      "rank": 2,
+      "anilistId": 6114,
+      "tmdbId": 65447,
+      "mediaType": "tv",
+      "title": "Rainbow: Nisha Rokubou no Shichinin",
+      "rating": 8.24
+    },
+    {
+      "rank": 3,
+      "anilistId": 7785,
+      "tmdbId": 36243,
+      "mediaType": "tv",
+      "title": "Yojouhan Shinwa Taikei",
+      "rating": 8.23
+    },
+    {
+      "rank": 4,
+      "anilistId": 7655,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major S6",
+      "rating": 8.21
+    },
+    {
+      "rank": 5,
+      "anilistId": 6547,
+      "tmdbId": 42942,
+      "mediaType": "tv",
+      "title": "Angel Beats!",
+      "rating": 8.13
+    },
+    {
+      "rank": 6,
+      "anilistId": 6864,
+      "tmdbId": 36250,
+      "mediaType": "tv",
+      "title": "xxxHOLiC Rou",
+      "rating": 8.09
+    },
+    {
+      "rank": 7,
+      "anilistId": 7791,
+      "tmdbId": 42253,
+      "mediaType": "tv",
+      "title": "K-On!!",
+      "rating": 8.09
+    },
+    {
+      "rank": 8,
+      "anilistId": 4901,
+      "tmdbId": 12598,
+      "mediaType": "tv",
+      "title": "Black Lagoon: Roberta's Blood Trail",
+      "rating": 8.06
+    },
+    {
+      "rank": 9,
+      "anilistId": 6467,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 14: Tenkuu no Lost Ship",
+      "rating": 8.01
+    },
+    {
+      "rank": 10,
+      "anilistId": 7054,
+      "tmdbId": 65648,
+      "mediaType": "tv",
+      "title": "Kaichou wa Maid-sama!",
+      "rating": 8.0
+    },
+    {
+      "rank": 11,
+      "anilistId": 4106,
+      "tmdbId": 26453,
+      "mediaType": "tv",
+      "title": "Trigun: Badlands Rumble",
+      "rating": 7.94
+    },
+    {
+      "rank": 12,
+      "anilistId": 7720,
+      "tmdbId": 45532,
+      "mediaType": "tv",
+      "title": "Ookiku Furikabutte: Natsu no Taikai-hen",
+      "rating": 7.86
+    },
+    {
+      "rank": 13,
+      "anilistId": 8740,
+      "tmdbId": 270413,
+      "mediaType": "movie",
+      "title": "One Piece Film: Strong World Episode 0",
+      "rating": 7.78
+    },
+    {
+      "rank": 14,
+      "anilistId": 7588,
+      "tmdbId": 53352,
+      "mediaType": "tv",
+      "title": "Saraiya Goyou",
+      "rating": 7.72
+    },
+    {
+      "rank": 15,
+      "anilistId": 6956,
+      "tmdbId": 46153,
+      "mediaType": "tv",
+      "title": "Working!!",
+      "rating": 7.68
+    },
+    {
+      "rank": 16,
+      "anilistId": 8310,
+      "tmdbId": 44578,
+      "mediaType": "tv",
+      "title": "Magic Kaito",
+      "rating": 7.66
+    },
+    {
+      "rank": 17,
+      "anilistId": 8609,
+      "tmdbId": 960611,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 10: Kid in Trap Island",
+      "rating": 7.58
+    },
+    {
+      "rank": 18,
+      "anilistId": 7661,
+      "tmdbId": 46668,
+      "mediaType": "tv",
+      "title": "Giant Killing",
+      "rating": 7.56
+    },
+    {
+      "rank": 19,
+      "anilistId": 7647,
+      "tmdbId": 35423,
+      "mediaType": "tv",
+      "title": "Arakawa Under the Bridge",
+      "rating": 7.44
+    },
+    {
+      "rank": 20,
+      "anilistId": 6408,
+      "tmdbId": 96737,
+      "mediaType": "tv",
+      "title": "\"Bungaku Shoujo\" Movie",
+      "rating": 7.4
+    },
+    {
+      "rank": 21,
+      "anilistId": 7972,
+      "tmdbId": 34186,
+      "mediaType": "tv",
+      "title": "Chi's Sweet Home: Chi to Kocchi, Deau.",
+      "rating": 7.3
+    },
+    {
+      "rank": 22,
+      "anilistId": 8331,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Magic File 4: Osaka Okonomiyaki Odyssey",
+      "rating": 7.3
+    },
+    {
+      "rank": 23,
+      "anilistId": 8369,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 18: Chou Jikuu! Arashi wo Yobu Ora no Hanayome",
+      "rating": 7.3
+    },
+    {
+      "rank": 24,
+      "anilistId": 8481,
+      "tmdbId": 96737,
+      "mediaType": "tv",
+      "title": "\"Bungaku Shoujo\" Memoire",
+      "rating": 7.22
+    },
+    {
+      "rank": 25,
+      "anilistId": 7058,
+      "tmdbId": 42411,
+      "mediaType": "tv",
+      "title": "Uragiri wa Boku no Namae wo Shitteiru",
+      "rating": 7.19
+    },
+    {
+      "rank": 26,
+      "anilistId": 6895,
+      "tmdbId": 44318,
+      "mediaType": "tv",
+      "title": "Hakuouki",
+      "rating": 7.04
+    },
+    {
+      "rank": 27,
+      "anilistId": 7337,
+      "tmdbId": 35138,
+      "mediaType": "tv",
+      "title": "Hetalia Axis Powers Movie: Paint it, White",
+      "rating": 7.01
+    },
+    {
+      "rank": 28,
+      "anilistId": 7817,
+      "tmdbId": 45967,
+      "mediaType": "tv",
+      "title": "B-gata H-kei",
+      "rating": 7.0
+    },
+    {
+      "rank": 29,
+      "anilistId": 8410,
+      "tmdbId": 37807,
+      "mediaType": "tv",
+      "title": "Metal Fight Beyblade: Baku",
+      "rating": 6.98
+    },
+    {
+      "rank": 30,
+      "anilistId": 8057,
+      "tmdbId": 42917,
+      "mediaType": "tv",
+      "title": "Shin Koihime†Musou: Otome Tairan",
+      "rating": 6.97
+    },
+    {
+      "rank": 31,
+      "anilistId": 7088,
+      "tmdbId": 42413,
+      "mediaType": "tv",
+      "title": "Ichiban Ushiro no Daimaou",
+      "rating": 6.91
+    },
+    {
+      "rank": 32,
+      "anilistId": 9865,
+      "tmdbId": 35138,
+      "mediaType": "tv",
+      "title": "Hetalia Axis Powers Fan Disc",
+      "rating": 6.8
+    },
+    {
+      "rank": 33,
+      "anilistId": 7580,
+      "tmdbId": 37584,
+      "mediaType": "tv",
+      "title": "Ikkitousen: Xtreme Xecutor",
+      "rating": 6.77
+    },
+    {
+      "rank": 34,
+      "anilistId": 7593,
+      "tmdbId": 45998,
+      "mediaType": "tv",
+      "title": "Kiss x Sis (TV)",
+      "rating": 6.73
+    },
+    {
+      "rank": 35,
+      "anilistId": 6973,
+      "tmdbId": 44316,
+      "mediaType": "tv",
+      "title": "Senkou no Night Raid",
+      "rating": 6.72
+    },
+    {
+      "rank": 36,
+      "anilistId": 8206,
+      "tmdbId": 45207,
+      "mediaType": "tv",
+      "title": "Hime Chen! Otogi Chikku Idol Lilpri",
+      "rating": 6.68
+    },
+    {
+      "rank": 37,
+      "anilistId": 7793,
+      "tmdbId": 35876,
+      "mediaType": "tv",
+      "title": "Ring ni Kakero 1: Shadow-hen",
+      "rating": 6.64
+    },
+    {
+      "rank": 38,
+      "anilistId": 8348,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann: Parallel Works 2",
+      "rating": 6.64
+    },
+    {
+      "rank": 39,
+      "anilistId": 4334,
+      "tmdbId": 42412,
+      "mediaType": "tv",
+      "title": "Heroman",
+      "rating": 6.6
+    },
+    {
+      "rank": 40,
+      "anilistId": 7590,
+      "tmdbId": 46000,
+      "mediaType": "tv",
+      "title": "Mayoi Neko Overrun!",
+      "rating": 6.5
+    },
+    {
+      "rank": 41,
+      "anilistId": 5337,
+      "tmdbId": 34109,
+      "mediaType": "tv",
+      "title": "Bakugan Battle Brawlers: New Vestroia",
+      "rating": 6.34
+    },
+    {
+      "rank": 42,
+      "anilistId": 8026,
+      "tmdbId": 74616,
+      "mediaType": "movie",
+      "title": "Super Street Fighter IV",
+      "rating": 6.25
+    },
+    {
+      "rank": 43,
+      "anilistId": 104106,
+      "tmdbId": 4258,
+      "mediaType": "tv",
+      "title": "Choegang Habche: Mix Master",
+      "rating": 6.17
+    },
+    {
+      "rank": 44,
+      "anilistId": 8287,
+      "tmdbId": 45403,
+      "mediaType": "tv",
+      "title": "SD Gundam Sangokuden Brave Battle Warriors",
+      "rating": 5.81
+    },
+    {
+      "rank": 45,
+      "anilistId": 102384,
+      "tmdbId": 273557,
+      "mediaType": "movie",
+      "title": "Youtai Nuhai Zai Shanghai",
+      "rating": 5.64
+    },
+    {
+      "rank": 46,
+      "anilistId": 10528,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters Cross Shock",
+      "rating": 5.45
+    },
+    {
+      "rank": 47,
+      "anilistId": 8409,
+      "tmdbId": 25395,
+      "mediaType": "tv",
+      "title": "Marie & Gali ver. 2.0",
+      "rating": 5.27
+    },
+    {
+      "rank": 48,
+      "anilistId": 8297,
+      "tmdbId": 46249,
+      "mediaType": "movie",
+      "title": "Planzet",
+      "rating": 5.26
+    },
+    {
+      "rank": 49,
+      "anilistId": 10855,
+      "tmdbId": 104398,
+      "mediaType": "tv",
+      "title": "Penguin no Mondai Max",
+      "rating": 4.99
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

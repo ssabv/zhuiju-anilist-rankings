@@ -1,0 +1,259 @@
+{
+  "year": 1998,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1483,
+      "tmdbId": 34674,
+      "mediaType": "tv",
+      "title": "Master Keaton",
+      "rating": 7.63
+    },
+    {
+      "rank": 2,
+      "anilistId": 145,
+      "tmdbId": 36837,
+      "mediaType": "tv",
+      "title": "Kareshi Kanojo no Jijou",
+      "rating": 7.62
+    },
+    {
+      "rank": 3,
+      "anilistId": 1395,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula Sin",
+      "rating": 7.33
+    },
+    {
+      "rank": 4,
+      "anilistId": 1171,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Excellent",
+      "rating": 7.26
+    },
+    {
+      "rank": 5,
+      "anilistId": 1231,
+      "tmdbId": 25850,
+      "mediaType": "tv",
+      "title": "Saber Marionette J to X",
+      "rating": 7.12
+    },
+    {
+      "rank": 6,
+      "anilistId": 568,
+      "tmdbId": 9542,
+      "mediaType": "tv",
+      "title": "Bubblegum Crisis Tokyo 2040",
+      "rating": 7.04
+    },
+    {
+      "rank": 7,
+      "anilistId": 1017,
+      "tmdbId": 61337,
+      "mediaType": "tv",
+      "title": "Majutsushi Orphen",
+      "rating": 7.02
+    },
+    {
+      "rank": 8,
+      "anilistId": 4191,
+      "tmdbId": 23791,
+      "mediaType": "tv",
+      "title": "Popolocrois Monogatari",
+      "rating": 6.94
+    },
+    {
+      "rank": 9,
+      "anilistId": 1051,
+      "tmdbId": 30431,
+      "mediaType": "tv",
+      "title": "Ao no 6-gou",
+      "rating": 6.89
+    },
+    {
+      "rank": 10,
+      "anilistId": 3734,
+      "tmdbId": 76472,
+      "mediaType": "tv",
+      "title": "Glass no Kamen: Sen no Kamen wo Motsu Shoujo",
+      "rating": 6.83
+    },
+    {
+      "rank": 11,
+      "anilistId": 1540,
+      "tmdbId": 266116,
+      "mediaType": "movie",
+      "title": "Touch: Miss Lonely Yesterday - Are kara, Kimi wa...",
+      "rating": 6.73
+    },
+    {
+      "rank": 12,
+      "anilistId": 1629,
+      "tmdbId": 45610,
+      "mediaType": "tv",
+      "title": "Devilman Lady",
+      "rating": 6.7
+    },
+    {
+      "rank": 13,
+      "anilistId": 1022,
+      "tmdbId": 34083,
+      "mediaType": "tv",
+      "title": "Generator Gawl",
+      "rating": 6.64
+    },
+    {
+      "rank": 14,
+      "anilistId": 782,
+      "tmdbId": 34782,
+      "mediaType": "tv",
+      "title": "Gasaraki",
+      "rating": 6.63
+    },
+    {
+      "rank": 15,
+      "anilistId": 1660,
+      "tmdbId": 34675,
+      "mediaType": "tv",
+      "title": "Kurogane Communication",
+      "rating": 6.61
+    },
+    {
+      "rank": 16,
+      "anilistId": 1599,
+      "tmdbId": 34209,
+      "mediaType": "tv",
+      "title": "Eat-Man '98",
+      "rating": 6.55
+    },
+    {
+      "rank": 17,
+      "anilistId": 626,
+      "tmdbId": 24019,
+      "mediaType": "tv",
+      "title": "Mamotte Shugogetten!",
+      "rating": 6.49
+    },
+    {
+      "rank": 18,
+      "anilistId": 1204,
+      "tmdbId": 72696,
+      "mediaType": "movie",
+      "title": "Kujira no Chouyaku",
+      "rating": 6.41
+    },
+    {
+      "rank": 19,
+      "anilistId": 2704,
+      "tmdbId": 20796,
+      "mediaType": "tv",
+      "title": "Kaiketsu Jouki Tanteidan",
+      "rating": 6.39
+    },
+    {
+      "rank": 20,
+      "anilistId": 4874,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu no Fuyuyasumi",
+      "rating": 6.35
+    },
+    {
+      "rank": 21,
+      "anilistId": 718,
+      "tmdbId": 22824,
+      "mediaType": "tv",
+      "title": "Yume de Aetara (TV)",
+      "rating": 6.22
+    },
+    {
+      "rank": 22,
+      "anilistId": 4591,
+      "tmdbId": 34694,
+      "mediaType": "tv",
+      "title": "Yoiko",
+      "rating": 6.07
+    },
+    {
+      "rank": 23,
+      "anilistId": 21486,
+      "tmdbId": 201793,
+      "mediaType": "tv",
+      "title": "Let's Nupu Nupu",
+      "rating": 6.05
+    },
+    {
+      "rank": 24,
+      "anilistId": 2019,
+      "tmdbId": 132515,
+      "mediaType": "movie",
+      "title": "DNA Sights 999.9",
+      "rating": 5.96
+    },
+    {
+      "rank": 25,
+      "anilistId": 2766,
+      "tmdbId": 21268,
+      "mediaType": "tv",
+      "title": "Super Doll Licca-chan",
+      "rating": 5.85
+    },
+    {
+      "rank": 26,
+      "anilistId": 2781,
+      "tmdbId": 30606,
+      "mediaType": "tv",
+      "title": "Saint Luminous Jogakuin",
+      "rating": 5.85
+    },
+    {
+      "rank": 27,
+      "anilistId": 5289,
+      "tmdbId": 31098,
+      "mediaType": "tv",
+      "title": "Beast Wars Second Chou Seimeitai Transformers: Lio Convoy Kiki Ippatsu! Movie",
+      "rating": 5.79
+    },
+    {
+      "rank": 28,
+      "anilistId": 2281,
+      "tmdbId": 8908,
+      "mediaType": "tv",
+      "title": "Jikuu Tantei Genshi-kun",
+      "rating": 5.63
+    },
+    {
+      "rank": 29,
+      "anilistId": 1139,
+      "tmdbId": 8883,
+      "mediaType": "tv",
+      "title": "Monkey Magic",
+      "rating": 5.31
+    },
+    {
+      "rank": 30,
+      "anilistId": 1585,
+      "tmdbId": 99093,
+      "mediaType": "tv",
+      "title": "Spectral Force",
+      "rating": 3.62
+    },
+    {
+      "rank": 31,
+      "anilistId": 18627,
+      "tmdbId": 744756,
+      "mediaType": "movie",
+      "title": "Visitor",
+      "rating": 3.35
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

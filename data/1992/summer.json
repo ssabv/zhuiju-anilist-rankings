@@ -1,0 +1,235 @@
+{
+  "year": 1992,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 416,
+      "tmdbId": 11621,
+      "mediaType": "movie",
+      "title": "Kurenai no Buta",
+      "rating": 7.88
+    },
+    {
+      "rank": 2,
+      "anilistId": 539,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! Ryououki",
+      "rating": 7.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 2321,
+      "tmdbId": 69212,
+      "mediaType": "tv",
+      "title": "Giant Robo the Animation: Chikyuu ga Seishi Suru Hi",
+      "rating": 7.62
+    },
+    {
+      "rank": 4,
+      "anilistId": 792,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½: Kessen Tougenkyou! Hanayome wo Torimodose!",
+      "rating": 7.35
+    },
+    {
+      "rank": 5,
+      "anilistId": 842,
+      "tmdbId": 63084,
+      "mediaType": "tv",
+      "title": "Ushio to Tora",
+      "rating": 7.13
+    },
+    {
+      "rank": 6,
+      "anilistId": 2313,
+      "tmdbId": 67575,
+      "mediaType": "tv",
+      "title": "Muumindani no Suisei",
+      "rating": 7.04
+    },
+    {
+      "rank": 7,
+      "anilistId": 1420,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Russia yori Ai wo Komete",
+      "rating": 6.75
+    },
+    {
+      "rank": 8,
+      "anilistId": 404,
+      "tmdbId": 43798,
+      "mediaType": "tv",
+      "title": "Bastard!! Ankoku no Hakaishin",
+      "rating": 6.74
+    },
+    {
+      "rank": 9,
+      "anilistId": 900,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 07: Kyokugen Battle!! Sandai Super Saiyajin",
+      "rating": 6.73
+    },
+    {
+      "rank": 10,
+      "anilistId": 4756,
+      "tmdbId": 131378,
+      "mediaType": "movie",
+      "title": "Hello Harinezumi: Satsui no Ryoubun",
+      "rating": 6.61
+    },
+    {
+      "rank": 11,
+      "anilistId": 2695,
+      "tmdbId": 72677,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam 0083: Zeon no Zankou",
+      "rating": 6.48
+    },
+    {
+      "rank": 12,
+      "anilistId": 7364,
+      "tmdbId": 38324,
+      "mediaType": "tv",
+      "title": "Dragon Quest: Dai no Daibouken Buchiyabure!! Shinsei 6 Daishougun",
+      "rating": 6.46
+    },
+    {
+      "rank": 13,
+      "anilistId": 2100,
+      "tmdbId": 46338,
+      "mediaType": "tv",
+      "title": "Silent Möbius 2",
+      "rating": 6.32
+    },
+    {
+      "rank": 14,
+      "anilistId": 5353,
+      "tmdbId": 202646,
+      "mediaType": "tv",
+      "title": "Chameleon (OVA)",
+      "rating": 6.31
+    },
+    {
+      "rank": 15,
+      "anilistId": 2008,
+      "tmdbId": 30395,
+      "mediaType": "tv",
+      "title": "Yawara! Sore Yuke Koshinuke Kids!!",
+      "rating": 6.23
+    },
+    {
+      "rank": 16,
+      "anilistId": 1041,
+      "tmdbId": 456994,
+      "mediaType": "movie",
+      "title": "Zetsuai 1989",
+      "rating": 6.2
+    },
+    {
+      "rank": 17,
+      "anilistId": 1777,
+      "tmdbId": 39690,
+      "mediaType": "movie",
+      "title": "Kaze no Tairiku",
+      "rating": 6.17
+    },
+    {
+      "rank": 18,
+      "anilistId": 121052,
+      "tmdbId": 620293,
+      "mediaType": "movie",
+      "title": "Shin Dousei Jidai: Hawaiian Breeze",
+      "rating": 6.14
+    },
+    {
+      "rank": 19,
+      "anilistId": 9759,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula Graffiti",
+      "rating": 6.06
+    },
+    {
+      "rank": 20,
+      "anilistId": 2028,
+      "tmdbId": 87166,
+      "mediaType": "tv",
+      "title": "Zettai Muteki Raijin-Oh (1992)",
+      "rating": 5.97
+    },
+    {
+      "rank": 21,
+      "anilistId": 19167,
+      "tmdbId": 598104,
+      "mediaType": "movie",
+      "title": "Senbon Matsubara",
+      "rating": 5.93
+    },
+    {
+      "rank": 22,
+      "anilistId": 3726,
+      "tmdbId": 83539,
+      "mediaType": "tv",
+      "title": "Karasu Tengu Kabuto: Ougon no Me no Kemono",
+      "rating": 5.76
+    },
+    {
+      "rank": 23,
+      "anilistId": 13299,
+      "tmdbId": 700512,
+      "mediaType": "movie",
+      "title": "Houkago no Tinker Bell",
+      "rating": 5.65
+    },
+    {
+      "rank": 24,
+      "anilistId": 3605,
+      "tmdbId": 138197,
+      "mediaType": "tv",
+      "title": "Princess Army: Wedding★Combat",
+      "rating": 5.35
+    },
+    {
+      "rank": 25,
+      "anilistId": 2790,
+      "tmdbId": 324568,
+      "mediaType": "movie",
+      "title": "Oira Sukeban",
+      "rating": 5.29
+    },
+    {
+      "rank": 26,
+      "anilistId": 11095,
+      "tmdbId": 598107,
+      "mediaType": "movie",
+      "title": "Zouressha ga Yatte Kita",
+      "rating": 5.07
+    },
+    {
+      "rank": 27,
+      "anilistId": 18703,
+      "tmdbId": 1023603,
+      "mediaType": "movie",
+      "title": "Star Dust",
+      "rating": 4.76
+    },
+    {
+      "rank": 28,
+      "anilistId": 1641,
+      "tmdbId": 391443,
+      "mediaType": "movie",
+      "title": "Iron Virgin Jun",
+      "rating": 4.62
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

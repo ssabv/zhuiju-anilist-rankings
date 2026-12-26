@@ -1,0 +1,363 @@
+{
+  "year": 2002,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 467,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: Stand Alone Complex",
+      "rating": 8.32
+    },
+    {
+      "rank": 2,
+      "anilistId": 387,
+      "tmdbId": 34164,
+      "mediaType": "tv",
+      "title": "Haibane Renmei",
+      "rating": 7.99
+    },
+    {
+      "rank": 3,
+      "anilistId": 20,
+      "tmdbId": 46260,
+      "mediaType": "tv",
+      "title": "Naruto",
+      "rating": 7.91
+    },
+    {
+      "rank": 4,
+      "anilistId": 1257,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Meiou Hades Juuni Kyuu-hen",
+      "rating": 7.9
+    },
+    {
+      "rank": 5,
+      "anilistId": 2004,
+      "tmdbId": 43228,
+      "mediaType": "tv",
+      "title": "Hanada Shounen-shi",
+      "rating": 7.89
+    },
+    {
+      "rank": 6,
+      "anilistId": 93,
+      "tmdbId": 20111,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam SEED",
+      "rating": 7.87
+    },
+    {
+      "rank": 7,
+      "anilistId": 194,
+      "tmdbId": 60682,
+      "mediaType": "tv",
+      "title": "Macross Zero",
+      "rating": 7.62
+    },
+    {
+      "rank": 8,
+      "anilistId": 17,
+      "tmdbId": 90451,
+      "mediaType": "tv",
+      "title": "Hungry Heart: Wild Striker",
+      "rating": 7.57
+    },
+    {
+      "rank": 9,
+      "anilistId": 450,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha Movie 2: Kagami no Naka no Mugenjou",
+      "rating": 7.54
+    },
+    {
+      "rank": 10,
+      "anilistId": 132,
+      "tmdbId": 62883,
+      "mediaType": "tv",
+      "title": "GetBackers",
+      "rating": 7.46
+    },
+    {
+      "rank": 11,
+      "anilistId": 327,
+      "tmdbId": 34106,
+      "mediaType": "tv",
+      "title": "Puchi Pri*Yucie",
+      "rating": 7.28
+    },
+    {
+      "rank": 12,
+      "anilistId": 1081,
+      "tmdbId": 61155,
+      "mediaType": "tv",
+      "title": "Space Pirate Captain Herlock: Outside Legend - The Endless Odyssey",
+      "rating": 7.26
+    },
+    {
+      "rank": 13,
+      "anilistId": 2488,
+      "tmdbId": 158483,
+      "mediaType": "movie",
+      "title": "Mei to Koneko Bus",
+      "rating": 7.25
+    },
+    {
+      "rank": 14,
+      "anilistId": 277,
+      "tmdbId": 42722,
+      "mediaType": "tv",
+      "title": "Mahoromatic: Motto Utsukushii Mono",
+      "rating": 7.23
+    },
+    {
+      "rank": 15,
+      "anilistId": 976,
+      "tmdbId": 79287,
+      "mediaType": "tv",
+      "title": "Yokohama Kaidashi Kikou: Quiet Country Cafe",
+      "rating": 7.15
+    },
+    {
+      "rank": 16,
+      "anilistId": 274,
+      "tmdbId": 9319,
+      "mediaType": "tv",
+      "title": "Kiddy Grade",
+      "rating": 7.13
+    },
+    {
+      "rank": 17,
+      "anilistId": 653,
+      "tmdbId": 42858,
+      "mediaType": "tv",
+      "title": "Galaxy Angel 3",
+      "rating": 7.06
+    },
+    {
+      "rank": 18,
+      "anilistId": 958,
+      "tmdbId": 42731,
+      "mediaType": "tv",
+      "title": "Heat Guy J",
+      "rating": 6.99
+    },
+    {
+      "rank": 19,
+      "anilistId": 1792,
+      "tmdbId": 34784,
+      "mediaType": "tv",
+      "title": "Overman King Gainer",
+      "rating": 6.92
+    },
+    {
+      "rank": 20,
+      "anilistId": 2235,
+      "tmdbId": 62447,
+      "mediaType": "movie",
+      "title": "Mizu no Kotoba",
+      "rating": 6.7
+    },
+    {
+      "rank": 21,
+      "anilistId": 1564,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Advanced Generation",
+      "rating": 6.65
+    },
+    {
+      "rank": 22,
+      "anilistId": 1111,
+      "tmdbId": 8863,
+      "mediaType": "tv",
+      "title": "Vandread: Gekitou-hen",
+      "rating": 6.63
+    },
+    {
+      "rank": 23,
+      "anilistId": 751,
+      "tmdbId": 9112,
+      "mediaType": "tv",
+      "title": "Bomberman Jetters",
+      "rating": 6.46
+    },
+    {
+      "rank": 24,
+      "anilistId": 446,
+      "tmdbId": 34165,
+      "mediaType": "tv",
+      "title": "Weiß Kreuz Glühen",
+      "rating": 6.43
+    },
+    {
+      "rank": 25,
+      "anilistId": 833,
+      "tmdbId": 12333,
+      "mediaType": "tv",
+      "title": "Choujuushin Gravion",
+      "rating": 6.24
+    },
+    {
+      "rank": 26,
+      "anilistId": 1999,
+      "tmdbId": 74944,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Kanzaki Sumire Intai Kinen - Su Mi Re",
+      "rating": 6.14
+    },
+    {
+      "rank": 27,
+      "anilistId": 328,
+      "tmdbId": 25297,
+      "mediaType": "tv",
+      "title": "Piano",
+      "rating": 6.13
+    },
+    {
+      "rank": 28,
+      "anilistId": 359,
+      "tmdbId": 37554,
+      "mediaType": "tv",
+      "title": "I'll/CKBC",
+      "rating": 6.11
+    },
+    {
+      "rank": 29,
+      "anilistId": 835,
+      "tmdbId": 38107,
+      "mediaType": "tv",
+      "title": "Sister Princess: Re Pure",
+      "rating": 6.09
+    },
+    {
+      "rank": 30,
+      "anilistId": 2399,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou OVA 1: Hamtaro no Otanjoubi - Mama wo Tasunete Sanzen Techi Techi",
+      "rating": 6.08
+    },
+    {
+      "rank": 31,
+      "anilistId": 3193,
+      "tmdbId": 107838,
+      "mediaType": "tv",
+      "title": "Asobot Senki Gokuu",
+      "rating": 6.07
+    },
+    {
+      "rank": 32,
+      "anilistId": 1380,
+      "tmdbId": 19855,
+      "mediaType": "tv",
+      "title": "Blue Gender: The Warrior",
+      "rating": 6.05
+    },
+    {
+      "rank": 33,
+      "anilistId": 2015,
+      "tmdbId": 27816,
+      "mediaType": "tv",
+      "title": "Wind: A Breath of Heart",
+      "rating": 6.05
+    },
+    {
+      "rank": 34,
+      "anilistId": 7330,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess",
+      "rating": 5.99
+    },
+    {
+      "rank": 35,
+      "anilistId": 319,
+      "tmdbId": 105870,
+      "mediaType": "tv",
+      "title": "Happy World!",
+      "rating": 5.89
+    },
+    {
+      "rank": 36,
+      "anilistId": 881,
+      "tmdbId": 21897,
+      "mediaType": "tv",
+      "title": "Green Green OVA",
+      "rating": 5.85
+    },
+    {
+      "rank": 37,
+      "anilistId": 2033,
+      "tmdbId": 39962,
+      "mediaType": "movie",
+      "title": "Tamala 2010: A Punk Cat in Space",
+      "rating": 5.75
+    },
+    {
+      "rank": 38,
+      "anilistId": 216,
+      "tmdbId": 225806,
+      "mediaType": "tv",
+      "title": "Pia Carrot e Youkoso!!: Sayaka no Koi Monogatari",
+      "rating": 5.74
+    },
+    {
+      "rank": 39,
+      "anilistId": 1084,
+      "tmdbId": 43180,
+      "mediaType": "tv",
+      "title": "I''s",
+      "rating": 5.72
+    },
+    {
+      "rank": 40,
+      "anilistId": 1947,
+      "tmdbId": 23122,
+      "mediaType": "tv",
+      "title": "Kikou Sennyo Rouran",
+      "rating": 5.69
+    },
+    {
+      "rank": 41,
+      "anilistId": 611,
+      "tmdbId": 23305,
+      "mediaType": "tv",
+      "title": "Platonic Chain",
+      "rating": 5.36
+    },
+    {
+      "rank": 42,
+      "anilistId": 1685,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Duel Masters",
+      "rating": 5.32
+    },
+    {
+      "rank": 43,
+      "anilistId": 1712,
+      "tmdbId": 28765,
+      "mediaType": "tv",
+      "title": "Shinseikiden Mars",
+      "rating": 5.26
+    },
+    {
+      "rank": 44,
+      "anilistId": 12359,
+      "tmdbId": 11041,
+      "mediaType": "tv",
+      "title": "Pecola",
+      "rating": 5.22
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

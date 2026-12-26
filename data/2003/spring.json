@@ -1,0 +1,371 @@
+{
+  "year": 2003,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 264,
+      "tmdbId": 42705,
+      "mediaType": "tv",
+      "title": "Hajime no Ippo: Champion Road",
+      "rating": 8.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 486,
+      "tmdbId": 34166,
+      "mediaType": "tv",
+      "title": "Kino no Tabi: The Beautiful World",
+      "rating": 8.22
+    },
+    {
+      "rank": 3,
+      "anilistId": 427,
+      "tmdbId": 12501,
+      "mediaType": "tv",
+      "title": "Kaleido Star",
+      "rating": 7.95
+    },
+    {
+      "rank": 4,
+      "anilistId": 97,
+      "tmdbId": 31679,
+      "mediaType": "tv",
+      "title": "Last Exile",
+      "rating": 7.83
+    },
+    {
+      "rank": 5,
+      "anilistId": 1366,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 07: Meikyuu no Crossroad",
+      "rating": 7.73
+    },
+    {
+      "rank": 6,
+      "anilistId": 407,
+      "tmdbId": 24912,
+      "mediaType": "tv",
+      "title": "Tantei Gakuen Q",
+      "rating": 7.56
+    },
+    {
+      "rank": 7,
+      "anilistId": 6505,
+      "tmdbId": 32260,
+      "mediaType": "tv",
+      "title": "Tteotda Keunyeo!!",
+      "rating": 7.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 167,
+      "tmdbId": 45544,
+      "mediaType": "tv",
+      "title": "Scrapped Princess",
+      "rating": 7.53
+    },
+    {
+      "rank": 9,
+      "anilistId": 26,
+      "tmdbId": 8838,
+      "mediaType": "tv",
+      "title": "Texhnolyze",
+      "rating": 7.52
+    },
+    {
+      "rank": 10,
+      "anilistId": 113,
+      "tmdbId": 34767,
+      "mediaType": "tv",
+      "title": "Uchuu no Stellvia",
+      "rating": 7.47
+    },
+    {
+      "rank": 11,
+      "anilistId": 250,
+      "tmdbId": 35894,
+      "mediaType": "tv",
+      "title": "Konjiki no Gash Bell!!",
+      "rating": 7.37
+    },
+    {
+      "rank": 12,
+      "anilistId": 61,
+      "tmdbId": 25676,
+      "mediaType": "tv",
+      "title": "D.N.Angel",
+      "rating": 7.18
+    },
+    {
+      "rank": 13,
+      "anilistId": 8363,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 11: Arashi wo Yobu Eikou no Yakiniku Road",
+      "rating": 7.16
+    },
+    {
+      "rank": 14,
+      "anilistId": 178,
+      "tmdbId": 38061,
+      "mediaType": "tv",
+      "title": "Ultra Maniac",
+      "rating": 7.12
+    },
+    {
+      "rank": 15,
+      "anilistId": 335,
+      "tmdbId": 28511,
+      "mediaType": "tv",
+      "title": "Matantei Loki Ragnarok",
+      "rating": 7.12
+    },
+    {
+      "rank": 16,
+      "anilistId": 1303,
+      "tmdbId": 252317,
+      "mediaType": "tv",
+      "title": "The Animatrix",
+      "rating": 7.12
+    },
+    {
+      "rank": 17,
+      "anilistId": 2141,
+      "tmdbId": 38562,
+      "mediaType": "movie",
+      "title": "Oseam",
+      "rating": 7.1
+    },
+    {
+      "rank": 18,
+      "anilistId": 521,
+      "tmdbId": 42862,
+      "mediaType": "tv",
+      "title": "Mermaid Melody Pichi Pichi Pitch",
+      "rating": 7.05
+    },
+    {
+      "rank": 19,
+      "anilistId": 758,
+      "tmdbId": 13375,
+      "mediaType": "tv",
+      "title": "RahXephon: Tagen Hensoukyoku",
+      "rating": 6.88
+    },
+    {
+      "rank": 20,
+      "anilistId": 230,
+      "tmdbId": 34698,
+      "mediaType": "tv",
+      "title": "Air Master",
+      "rating": 6.82
+    },
+    {
+      "rank": 21,
+      "anilistId": 292,
+      "tmdbId": 24304,
+      "mediaType": "tv",
+      "title": "Dear Boys",
+      "rating": 6.73
+    },
+    {
+      "rank": 22,
+      "anilistId": 971,
+      "tmdbId": 12050,
+      "mediaType": "tv",
+      "title": "Astro Boy: Tetsuwan Atom",
+      "rating": 6.72
+    },
+    {
+      "rank": 23,
+      "anilistId": 618,
+      "tmdbId": 27117,
+      "mediaType": "tv",
+      "title": "Juubee Ninpuuchou: Ryuuhougyoku-hen",
+      "rating": 6.66
+    },
+    {
+      "rank": 24,
+      "anilistId": 840,
+      "tmdbId": 34068,
+      "mediaType": "tv",
+      "title": "Narue no Sekai",
+      "rating": 6.66
+    },
+    {
+      "rank": 25,
+      "anilistId": 271,
+      "tmdbId": 31666,
+      "mediaType": "tv",
+      "title": "Gad Guard",
+      "rating": 6.6
+    },
+    {
+      "rank": 26,
+      "anilistId": 1683,
+      "tmdbId": 9639,
+      "mediaType": "tv",
+      "title": "Di Gi Charat Nyo",
+      "rating": 6.54
+    },
+    {
+      "rank": 27,
+      "anilistId": 236,
+      "tmdbId": 12341,
+      "mediaType": "tv",
+      "title": "E's Otherwise",
+      "rating": 6.53
+    },
+    {
+      "rank": 28,
+      "anilistId": 2738,
+      "tmdbId": 28855,
+      "mediaType": "tv",
+      "title": "Kasumin 3rd Season",
+      "rating": 6.51
+    },
+    {
+      "rank": 29,
+      "anilistId": 1350,
+      "tmdbId": 42507,
+      "mediaType": "tv",
+      "title": "Parasite Dolls",
+      "rating": 6.47
+    },
+    {
+      "rank": 30,
+      "anilistId": 1039,
+      "tmdbId": 202299,
+      "mediaType": "tv",
+      "title": "Mizuiro (2003)",
+      "rating": 6.46
+    },
+    {
+      "rank": 31,
+      "anilistId": 1713,
+      "tmdbId": 36201,
+      "mediaType": "tv",
+      "title": "Submarine Super 99",
+      "rating": 6.39
+    },
+    {
+      "rank": 32,
+      "anilistId": 3637,
+      "tmdbId": 44709,
+      "mediaType": "tv",
+      "title": "Bouken Yuuki Pluster World",
+      "rating": 6.39
+    },
+    {
+      "rank": 33,
+      "anilistId": 5071,
+      "tmdbId": 43046,
+      "mediaType": "tv",
+      "title": "Croket!",
+      "rating": 6.36
+    },
+    {
+      "rank": 34,
+      "anilistId": 684,
+      "tmdbId": 34859,
+      "mediaType": "tv",
+      "title": "Tenshi no Shippo Chu!",
+      "rating": 6.35
+    },
+    {
+      "rank": 35,
+      "anilistId": 1083,
+      "tmdbId": 26361,
+      "mediaType": "tv",
+      "title": "Ningen Kousaten",
+      "rating": 6.35
+    },
+    {
+      "rank": 36,
+      "anilistId": 1816,
+      "tmdbId": 10926,
+      "mediaType": "tv",
+      "title": "Sonic X",
+      "rating": 6.28
+    },
+    {
+      "rank": 37,
+      "anilistId": 258,
+      "tmdbId": 44971,
+      "mediaType": "tv",
+      "title": "Hitsuji no Uta",
+      "rating": 6.22
+    },
+    {
+      "rank": 38,
+      "anilistId": 17959,
+      "tmdbId": 12050,
+      "mediaType": "tv",
+      "title": "Tetsuwan Atom: Atom Tanjou no Himitsu",
+      "rating": 5.97
+    },
+    {
+      "rank": 39,
+      "anilistId": 5129,
+      "tmdbId": 6339,
+      "mediaType": "tv",
+      "title": "Jikuu Boukenki Zentrix",
+      "rating": 5.93
+    },
+    {
+      "rank": 40,
+      "anilistId": 545,
+      "tmdbId": 34073,
+      "mediaType": "tv",
+      "title": "Mousou Kagaku Series: Wandaba Style",
+      "rating": 5.84
+    },
+    {
+      "rank": 41,
+      "anilistId": 1037,
+      "tmdbId": 117595,
+      "mediaType": "tv",
+      "title": "Saint Beast: Seijuu Kourin-hen",
+      "rating": 5.79
+    },
+    {
+      "rank": 42,
+      "anilistId": 4298,
+      "tmdbId": 43545,
+      "mediaType": "tv",
+      "title": "Futari no Joe",
+      "rating": 5.72
+    },
+    {
+      "rank": 43,
+      "anilistId": 824,
+      "tmdbId": 45491,
+      "mediaType": "tv",
+      "title": "Guardian Hearts",
+      "rating": 5.55
+    },
+    {
+      "rank": 44,
+      "anilistId": 788,
+      "tmdbId": 34840,
+      "mediaType": "tv",
+      "title": "Eiken: Eikenbu yori Ai wo Komete",
+      "rating": 4.57
+    },
+    {
+      "rank": 45,
+      "anilistId": 2382,
+      "tmdbId": 26016,
+      "mediaType": "tv",
+      "title": "Firestorm",
+      "rating": 4.16
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

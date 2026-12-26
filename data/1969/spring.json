@@ -1,0 +1,27 @@
+{
+  "year": 1969,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5760,
+      "tmdbId": 21298,
+      "mediaType": "tv",
+      "title": "Dororo to Hyakkimaru",
+      "rating": 7.15
+    },
+    {
+      "rank": 2,
+      "anilistId": 4439,
+      "tmdbId": 43903,
+      "mediaType": "tv",
+      "title": "Kurenai Sanshirou",
+      "rating": 6.19
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

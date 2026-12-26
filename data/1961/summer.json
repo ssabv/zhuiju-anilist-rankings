@@ -1,0 +1,19 @@
+{
+  "year": 1961,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7610,
+      "tmdbId": 109715,
+      "mediaType": "movie",
+      "title": "Anju to Zushioumaru",
+      "rating": 6.2
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

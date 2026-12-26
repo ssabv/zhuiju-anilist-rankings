@@ -1,0 +1,35 @@
+{
+  "year": 1930,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 4391,
+      "tmdbId": 234001,
+      "mediaType": "movie",
+      "title": "Saru Masamune",
+      "rating": 5.32
+    },
+    {
+      "rank": 2,
+      "anilistId": 5826,
+      "tmdbId": 234006,
+      "mediaType": "movie",
+      "title": "Oira no Yakyuu",
+      "rating": 5.3
+    },
+    {
+      "rank": 3,
+      "anilistId": 104186,
+      "tmdbId": 403202,
+      "mediaType": "movie",
+      "title": "Oira no Ski",
+      "rating": 5.07
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

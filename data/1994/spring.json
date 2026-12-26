@@ -1,0 +1,195 @@
+{
+  "year": 1994,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 532,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon S",
+      "rating": 7.64
+    },
+    {
+      "rank": 2,
+      "anilistId": 334,
+      "tmdbId": 35507,
+      "mediaType": "tv",
+      "title": "Marmalade Boy",
+      "rating": 7.37
+    },
+    {
+      "rank": 3,
+      "anilistId": 3907,
+      "tmdbId": 23488,
+      "mediaType": "tv",
+      "title": "Ginga Sengoku Gunyuuden Rai",
+      "rating": 7.32
+    },
+    {
+      "rank": 4,
+      "anilistId": 1030,
+      "tmdbId": 15283,
+      "mediaType": "movie",
+      "title": "Heisei Tanuki Gassen Ponpoko",
+      "rating": 7.28
+    },
+    {
+      "rank": 5,
+      "anilistId": 1393,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula Zero",
+      "rating": 7.27
+    },
+    {
+      "rank": 6,
+      "anilistId": 96,
+      "tmdbId": 30093,
+      "mediaType": "tv",
+      "title": "Kidou Butouden G Gundam",
+      "rating": 7.25
+    },
+    {
+      "rank": 7,
+      "anilistId": 883,
+      "tmdbId": 30669,
+      "mediaType": "tv",
+      "title": "Yuu☆Yuu☆Hakusho: Meikai Shitou-hen - Honoo no Kizuna",
+      "rating": 7.05
+    },
+    {
+      "rank": 8,
+      "anilistId": 432,
+      "tmdbId": 43341,
+      "mediaType": "tv",
+      "title": "Iria: Zeiram The Animation",
+      "rating": 7.01
+    },
+    {
+      "rank": 9,
+      "anilistId": 3745,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 02: Buriburi Oukoku no Hihou",
+      "rating": 6.95
+    },
+    {
+      "rank": 10,
+      "anilistId": 6492,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Minky Momo in Tabidachi no Eki",
+      "rating": 6.75
+    },
+    {
+      "rank": 11,
+      "anilistId": 2497,
+      "tmdbId": 23313,
+      "mediaType": "tv",
+      "title": "Shin Cutie Honey",
+      "rating": 6.66
+    },
+    {
+      "rank": 12,
+      "anilistId": 1848,
+      "tmdbId": 104283,
+      "mediaType": "tv",
+      "title": "Haou Taikei Ryuu Knight",
+      "rating": 6.57
+    },
+    {
+      "rank": 13,
+      "anilistId": 2283,
+      "tmdbId": 34090,
+      "mediaType": "tv",
+      "title": "Red Baron",
+      "rating": 6.56
+    },
+    {
+      "rank": 14,
+      "anilistId": 3313,
+      "tmdbId": 19613,
+      "mediaType": "tv",
+      "title": "Montana Jones",
+      "rating": 6.49
+    },
+    {
+      "rank": 15,
+      "anilistId": 7698,
+      "tmdbId": 473204,
+      "mediaType": "movie",
+      "title": "Sangokushi: Dai San Bu - Harukanaru Taichi",
+      "rating": 6.43
+    },
+    {
+      "rank": 16,
+      "anilistId": 4773,
+      "tmdbId": 22519,
+      "mediaType": "tv",
+      "title": "Yamato Takeru",
+      "rating": 6.25
+    },
+    {
+      "rank": 17,
+      "anilistId": 2023,
+      "tmdbId": 45508,
+      "mediaType": "tv",
+      "title": "Bakuen Campus Guardress",
+      "rating": 6.18
+    },
+    {
+      "rank": 18,
+      "anilistId": 2771,
+      "tmdbId": 235799,
+      "mediaType": "tv",
+      "title": "Chou Kuse ni Narisou",
+      "rating": 6.16
+    },
+    {
+      "rank": 19,
+      "anilistId": 4617,
+      "tmdbId": 53205,
+      "mediaType": "tv",
+      "title": "Nana Toshi Monogatari: Hokkyokukai Sensen",
+      "rating": 6.1
+    },
+    {
+      "rank": 20,
+      "anilistId": 2775,
+      "tmdbId": 80237,
+      "mediaType": "tv",
+      "title": "Genocyber",
+      "rating": 5.88
+    },
+    {
+      "rank": 21,
+      "anilistId": 3599,
+      "tmdbId": 138688,
+      "mediaType": "tv",
+      "title": "Shin Kujakuou",
+      "rating": 5.85
+    },
+    {
+      "rank": 22,
+      "anilistId": 730,
+      "tmdbId": 132251,
+      "mediaType": "tv",
+      "title": "Houkago no Shokuinshitsu",
+      "rating": 4.65
+    },
+    {
+      "rank": 23,
+      "anilistId": 181828,
+      "tmdbId": 1695359,
+      "mediaType": "movie",
+      "title": "J League wo 100-bai Tanoshiku Miru Houhou!!",
+      "rating": 4.53
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

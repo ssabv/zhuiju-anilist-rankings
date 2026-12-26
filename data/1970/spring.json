@@ -1,0 +1,35 @@
+{
+  "year": 1970,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2402,
+      "tmdbId": 25117,
+      "mediaType": "tv",
+      "title": "Ashita no Joe",
+      "rating": 7.87
+    },
+    {
+      "rank": 2,
+      "anilistId": 3858,
+      "tmdbId": 20494,
+      "mediaType": "tv",
+      "title": "Konchuu Monogatari Minashigo Hutch",
+      "rating": 5.9
+    },
+    {
+      "rank": 3,
+      "anilistId": 2316,
+      "tmdbId": 78511,
+      "mediaType": "tv",
+      "title": "Akakichi no Eleven",
+      "rating": 5.85
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

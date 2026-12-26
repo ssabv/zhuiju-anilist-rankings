@@ -1,0 +1,483 @@
+{
+  "year": 2022,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 142329,
+      "tmdbId": 85937,
+      "mediaType": "tv",
+      "title": "Kimetsu no Yaiba: Yuukaku-hen",
+      "rating": 8.67
+    },
+    {
+      "rank": 2,
+      "anilistId": 131681,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin: The Final Season Part 2",
+      "rating": 8.58
+    },
+    {
+      "rank": 3,
+      "anilistId": 132405,
+      "tmdbId": 123249,
+      "mediaType": "tv",
+      "title": "Sono Bisque Doll wa Koi wo Suru",
+      "rating": 8.27
+    },
+    {
+      "rank": 4,
+      "anilistId": 136192,
+      "tmdbId": 896499,
+      "mediaType": "movie",
+      "title": "Fruits Basket: Prelude",
+      "rating": 8.26
+    },
+    {
+      "rank": 5,
+      "anilistId": 138424,
+      "tmdbId": 75865,
+      "mediaType": "tv",
+      "title": "Karakai Jouzu no Takagi-san 3",
+      "rating": 8.26
+    },
+    {
+      "rank": 6,
+      "anilistId": 137337,
+      "tmdbId": 66875,
+      "mediaType": "tv",
+      "title": "Non Non Biyori Nonstop: Bukatsu wo Ganbatta",
+      "rating": 8.03
+    },
+    {
+      "rank": 7,
+      "anilistId": 139589,
+      "tmdbId": 134581,
+      "mediaType": "tv",
+      "title": "Kotarou wa Hitorigurashi",
+      "rating": 8.03
+    },
+    {
+      "rank": 8,
+      "anilistId": 135136,
+      "tmdbId": 121964,
+      "mediaType": "tv",
+      "title": "Vanitas no Karte Part 2",
+      "rating": 8.02
+    },
+    {
+      "rank": 9,
+      "anilistId": 126288,
+      "tmdbId": 127549,
+      "mediaType": "tv",
+      "title": "Sasaki to Miyano",
+      "rating": 7.99
+    },
+    {
+      "rank": 10,
+      "anilistId": 137740,
+      "tmdbId": 106402,
+      "mediaType": "tv",
+      "title": "Wan Sheng Jie 3",
+      "rating": 7.83
+    },
+    {
+      "rank": 11,
+      "anilistId": 138714,
+      "tmdbId": 132664,
+      "mediaType": "tv",
+      "title": "Heike Monogatari",
+      "rating": 7.77
+    },
+    {
+      "rank": 12,
+      "anilistId": 117765,
+      "tmdbId": 922495,
+      "mediaType": "movie",
+      "title": "BanG Dream! Movie: Poppin' Dream!",
+      "rating": 7.75
+    },
+    {
+      "rank": 13,
+      "anilistId": 131548,
+      "tmdbId": 121792,
+      "mediaType": "tv",
+      "title": "Akebi-chan no Sailor-fuku",
+      "rating": 7.67
+    },
+    {
+      "rank": 14,
+      "anilistId": 122808,
+      "tmdbId": 99084,
+      "mediaType": "tv",
+      "title": "Princess Connect! Re:Dive Season 2",
+      "rating": 7.62
+    },
+    {
+      "rank": 15,
+      "anilistId": 130550,
+      "tmdbId": 802699,
+      "mediaType": "movie",
+      "title": "Totsukuni no Shoujo (2022)",
+      "rating": 7.58
+    },
+    {
+      "rank": 16,
+      "anilistId": 139648,
+      "tmdbId": 102088,
+      "mediaType": "tv",
+      "title": "Genjitsu Shugi Yuusha no Oukoku Saikenki Part 2",
+      "rating": 7.54
+    },
+    {
+      "rank": 17,
+      "anilistId": 146140,
+      "tmdbId": 69236,
+      "mediaType": "tv",
+      "title": "BanG Dream! 5th Anniversary Animation: CiRCLE Thanks Party!",
+      "rating": 7.53
+    },
+    {
+      "rank": 18,
+      "anilistId": 136302,
+      "tmdbId": 846993,
+      "mediaType": "movie",
+      "title": "Goodbye, Don Glees!",
+      "rating": 7.45
+    },
+    {
+      "rank": 19,
+      "anilistId": 129190,
+      "tmdbId": 117880,
+      "mediaType": "tv",
+      "title": "Tensai Ouji no Akaji Kokka Saisei Jutsu",
+      "rating": 7.44
+    },
+    {
+      "rank": 20,
+      "anilistId": 112323,
+      "tmdbId": 86034,
+      "mediaType": "tv",
+      "title": "Arifureta Shokugyou de Sekai Saikyou 2nd Season",
+      "rating": 7.37
+    },
+    {
+      "rank": 21,
+      "anilistId": 127549,
+      "tmdbId": 115112,
+      "mediaType": "tv",
+      "title": "Slow Loop",
+      "rating": 7.33
+    },
+    {
+      "rank": 22,
+      "anilistId": 140502,
+      "tmdbId": 136841,
+      "mediaType": "tv",
+      "title": "Ryman's Club",
+      "rating": 7.31
+    },
+    {
+      "rank": 23,
+      "anilistId": 126783,
+      "tmdbId": 782054,
+      "mediaType": "movie",
+      "title": "Doraemon Movie 41: Nobita no Little Star Wars",
+      "rating": 7.25
+    },
+    {
+      "rank": 24,
+      "anilistId": 130591,
+      "tmdbId": 120142,
+      "mediaType": "tv",
+      "title": "Sabikui Bisco",
+      "rating": 7.23
+    },
+    {
+      "rank": 25,
+      "anilistId": 102891,
+      "tmdbId": 633844,
+      "mediaType": "movie",
+      "title": "Shika no Ou: Yuna to Yakusoku no Tabi",
+      "rating": 7.21
+    },
+    {
+      "rank": 26,
+      "anilistId": 130166,
+      "tmdbId": 119335,
+      "mediaType": "tv",
+      "title": "Leadale no Daichi nite",
+      "rating": 7.19
+    },
+    {
+      "rank": 27,
+      "anilistId": 134252,
+      "tmdbId": 125712,
+      "mediaType": "tv",
+      "title": "Fantasy Bishoujo Juniku Ojisan to",
+      "rating": 7.19
+    },
+    {
+      "rank": 28,
+      "anilistId": 138379,
+      "tmdbId": 865767,
+      "mediaType": "movie",
+      "title": "Blue Thermal",
+      "rating": 7.15
+    },
+    {
+      "rank": 29,
+      "anilistId": 137312,
+      "tmdbId": 130266,
+      "mediaType": "tv",
+      "title": "Hakozume: Kouban Joshi no Gyakushuu",
+      "rating": 7.14
+    },
+    {
+      "rank": 30,
+      "anilistId": 101705,
+      "tmdbId": 138190,
+      "mediaType": "tv",
+      "title": "Chikyuugai Shounen Shoujo",
+      "rating": 7.09
+    },
+    {
+      "rank": 31,
+      "anilistId": 136226,
+      "tmdbId": 61440,
+      "mediaType": "tv",
+      "title": "Strike the Blood Final",
+      "rating": 7.08
+    },
+    {
+      "rank": 32,
+      "anilistId": 125447,
+      "tmdbId": 112169,
+      "mediaType": "tv",
+      "title": "Thermae Romae Novae",
+      "rating": 7.05
+    },
+    {
+      "rank": 33,
+      "anilistId": 145608,
+      "tmdbId": 77694,
+      "mediaType": "tv",
+      "title": "Uma Musume: Pretty Derby - 1st Anniversary Special Animation",
+      "rating": 6.97
+    },
+    {
+      "rank": 34,
+      "anilistId": 142080,
+      "tmdbId": 156197,
+      "mediaType": "tv",
+      "title": "Delicious Party♡Precure",
+      "rating": 6.96
+    },
+    {
+      "rank": 35,
+      "anilistId": 127050,
+      "tmdbId": 114396,
+      "mediaType": "tv",
+      "title": "Koroshi Ai",
+      "rating": 6.85
+    },
+    {
+      "rank": 36,
+      "anilistId": 142794,
+      "tmdbId": 207567,
+      "mediaType": "tv",
+      "title": "Pokemon (2019): Kami to Yobareshi Arceus",
+      "rating": 6.8
+    },
+    {
+      "rank": 37,
+      "anilistId": 125682,
+      "tmdbId": 112463,
+      "mediaType": "tv",
+      "title": "Cue!",
+      "rating": 6.78
+    },
+    {
+      "rank": 38,
+      "anilistId": 128400,
+      "tmdbId": 156793,
+      "mediaType": "tv",
+      "title": "Saiyuuki Reload: Zeroin",
+      "rating": 6.67
+    },
+    {
+      "rank": 39,
+      "anilistId": 136428,
+      "tmdbId": 128826,
+      "mediaType": "tv",
+      "title": "Kaijin Kaihatsu-bu no Kuroitsu-san",
+      "rating": 6.66
+    },
+    {
+      "rank": 40,
+      "anilistId": 113345,
+      "tmdbId": 648457,
+      "mediaType": "movie",
+      "title": "Deemo Movie: Sakura no Oto - Anata no Kanadeta Oto ga, Ima mo Hibiku",
+      "rating": 6.59
+    },
+    {
+      "rank": 41,
+      "anilistId": 123752,
+      "tmdbId": 108891,
+      "mediaType": "tv",
+      "title": "Shenmue the Animation",
+      "rating": 6.57
+    },
+    {
+      "rank": 42,
+      "anilistId": 139675,
+      "tmdbId": 135149,
+      "mediaType": "tv",
+      "title": "Petit Seka",
+      "rating": 6.53
+    },
+    {
+      "rank": 43,
+      "anilistId": 128034,
+      "tmdbId": 115911,
+      "mediaType": "tv",
+      "title": "Orient",
+      "rating": 6.42
+    },
+    {
+      "rank": 44,
+      "anilistId": 129191,
+      "tmdbId": 117884,
+      "mediaType": "tv",
+      "title": "Shikkakumon no Saikyou Kenja",
+      "rating": 6.42
+    },
+    {
+      "rank": 45,
+      "anilistId": 119056,
+      "tmdbId": 104032,
+      "mediaType": "tv",
+      "title": "Kenja no Deshi wo Nanoru Kenja",
+      "rating": 6.41
+    },
+    {
+      "rank": 46,
+      "anilistId": 139592,
+      "tmdbId": 156269,
+      "mediaType": "tv",
+      "title": "Tales of Luminaria: The Fateful Crossroad",
+      "rating": 6.34
+    },
+    {
+      "rank": 47,
+      "anilistId": 140643,
+      "tmdbId": 137045,
+      "mediaType": "tv",
+      "title": "Tokyo 24-ku",
+      "rating": 6.32
+    },
+    {
+      "rank": 48,
+      "anilistId": 124060,
+      "tmdbId": 109934,
+      "mediaType": "tv",
+      "title": "Baraou no Souretsu",
+      "rating": 6.26
+    },
+    {
+      "rank": 49,
+      "anilistId": 142826,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 10",
+      "rating": 6.23
+    },
+    {
+      "rank": 50,
+      "anilistId": 140950,
+      "tmdbId": 137643,
+      "mediaType": "tv",
+      "title": "Irodorimidori",
+      "rating": 5.95
+    },
+    {
+      "rank": 51,
+      "anilistId": 128828,
+      "tmdbId": 117310,
+      "mediaType": "tv",
+      "title": "Dolls' Frontline",
+      "rating": 5.93
+    },
+    {
+      "rank": 52,
+      "anilistId": 139804,
+      "tmdbId": 135292,
+      "mediaType": "tv",
+      "title": "Tribe Nine",
+      "rating": 5.9
+    },
+    {
+      "rank": 53,
+      "anilistId": 138912,
+      "tmdbId": 133387,
+      "mediaType": "tv",
+      "title": "Atasha Kawashiri Kodama da yo: Dangerous Lifehacker no Tadareta Seikatsu",
+      "rating": 5.75
+    },
+    {
+      "rank": 54,
+      "anilistId": 112719,
+      "tmdbId": 94295,
+      "mediaType": "tv",
+      "title": "Futsal Boys!!!!!",
+      "rating": 5.54
+    },
+    {
+      "rank": 55,
+      "anilistId": 138717,
+      "tmdbId": 81426,
+      "mediaType": "tv",
+      "title": "Otome wa Boku ni Koishiteru: Trinkle Stars The Animation",
+      "rating": 5.45
+    },
+    {
+      "rank": 56,
+      "anilistId": 142274,
+      "tmdbId": 152271,
+      "mediaType": "tv",
+      "title": "Ninjala (TV)",
+      "rating": 5.37
+    },
+    {
+      "rank": 57,
+      "anilistId": 137247,
+      "tmdbId": 130206,
+      "mediaType": "tv",
+      "title": "Gensou Sangokushi: Tengen Reishinki",
+      "rating": 5.35
+    },
+    {
+      "rank": 58,
+      "anilistId": 142806,
+      "tmdbId": 952083,
+      "mediaType": "movie",
+      "title": "Oshiri Tantei Movie 4: Shiriarty",
+      "rating": 4.18
+    },
+    {
+      "rank": 59,
+      "anilistId": 109820,
+      "tmdbId": 131083,
+      "mediaType": "tv",
+      "title": "Sabiiro no Armor: Reimei",
+      "rating": 4.11
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

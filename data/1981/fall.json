@@ -1,0 +1,131 @@
+{
+  "year": 1981,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1293,
+      "tmdbId": 34163,
+      "mediaType": "tv",
+      "title": "Urusei Yatsura",
+      "rating": 7.47
+    },
+    {
+      "rank": 2,
+      "anilistId": 2257,
+      "tmdbId": 8909,
+      "mediaType": "tv",
+      "title": "Taiyou no Kiba Dougram",
+      "rating": 7.1
+    },
+    {
+      "rank": 3,
+      "anilistId": 2748,
+      "tmdbId": 37468,
+      "mediaType": "tv",
+      "title": "Dash! Kappei",
+      "rating": 6.99
+    },
+    {
+      "rank": 4,
+      "anilistId": 2331,
+      "tmdbId": 4025,
+      "mediaType": "tv",
+      "title": "Uchuu Densetsu Ulysses 31",
+      "rating": 6.91
+    },
+    {
+      "rank": 5,
+      "anilistId": 4936,
+      "tmdbId": 80885,
+      "mediaType": "tv",
+      "title": "Ninja Hattori-kun",
+      "rating": 6.8
+    },
+    {
+      "rank": 6,
+      "anilistId": 4240,
+      "tmdbId": 19411,
+      "mediaType": "tv",
+      "title": "Ginga Senpuu Braiger",
+      "rating": 6.48
+    },
+    {
+      "rank": 7,
+      "anilistId": 3761,
+      "tmdbId": 5341,
+      "mediaType": "tv",
+      "title": "Wanwan Sanjuushi",
+      "rating": 6.47
+    },
+    {
+      "rank": 8,
+      "anilistId": 4371,
+      "tmdbId": 19645,
+      "mediaType": "tv",
+      "title": "Uchuu Senshi Baldios (Movie)",
+      "rating": 6.36
+    },
+    {
+      "rank": 9,
+      "anilistId": 102460,
+      "tmdbId": 20514,
+      "mediaType": "tv",
+      "title": "Xiongmao Monogatari TaoTao",
+      "rating": 6.23
+    },
+    {
+      "rank": 10,
+      "anilistId": 3391,
+      "tmdbId": 44650,
+      "mediaType": "tv",
+      "title": "Maicching Machiko-sensei",
+      "rating": 6.2
+    },
+    {
+      "rank": 11,
+      "anilistId": 3399,
+      "tmdbId": 22310,
+      "mediaType": "tv",
+      "title": "Rokushin Gattai GodMars",
+      "rating": 6.12
+    },
+    {
+      "rank": 12,
+      "anilistId": 11829,
+      "tmdbId": 71134,
+      "mediaType": "tv",
+      "title": "Manga Mitokoumon",
+      "rating": 5.85
+    },
+    {
+      "rank": 13,
+      "anilistId": 2882,
+      "tmdbId": 21269,
+      "mediaType": "tv",
+      "title": "Anime Oyako Gekijou",
+      "rating": 5.8
+    },
+    {
+      "rank": 14,
+      "anilistId": 3873,
+      "tmdbId": 45219,
+      "mediaType": "tv",
+      "title": "Honey Honey no Suteki na Bouken",
+      "rating": 5.74
+    },
+    {
+      "rank": 15,
+      "anilistId": 7473,
+      "tmdbId": 365079,
+      "mediaType": "movie",
+      "title": "Rennyo to Sono Haha",
+      "rating": 4.73
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

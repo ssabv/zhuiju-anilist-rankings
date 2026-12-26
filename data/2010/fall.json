@@ -1,0 +1,459 @@
+{
+  "year": 2010,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 7674,
+      "tmdbId": 36041,
+      "mediaType": "tv",
+      "title": "Bakuman.",
+      "rating": 8.14
+    },
+    {
+      "rank": 2,
+      "anilistId": 9890,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major: Message",
+      "rating": 7.97
+    },
+    {
+      "rank": 3,
+      "anilistId": 8129,
+      "tmdbId": 37580,
+      "mediaType": "tv",
+      "title": "Kuragehime",
+      "rating": 7.94
+    },
+    {
+      "rank": 4,
+      "anilistId": 9204,
+      "tmdbId": 89825,
+      "mediaType": "movie",
+      "title": "Omae Umasou da na",
+      "rating": 7.84
+    },
+    {
+      "rank": 5,
+      "anilistId": 8311,
+      "tmdbId": 36629,
+      "mediaType": "tv",
+      "title": "Tegamibachi Reverse",
+      "rating": 7.65
+    },
+    {
+      "rank": 6,
+      "anilistId": 8525,
+      "tmdbId": 56351,
+      "mediaType": "tv",
+      "title": "Kami nomi zo Shiru Sekai",
+      "rating": 7.65
+    },
+    {
+      "rank": 7,
+      "anilistId": 9074,
+      "tmdbId": 35423,
+      "mediaType": "tv",
+      "title": "Arakawa Under the Bridge x Bridge",
+      "rating": 7.62
+    },
+    {
+      "rank": 8,
+      "anilistId": 8247,
+      "tmdbId": 73245,
+      "mediaType": "movie",
+      "title": "Bleach Movie 4: Jigoku-hen",
+      "rating": 7.6
+    },
+    {
+      "rank": 9,
+      "anilistId": 8937,
+      "tmdbId": 30980,
+      "mediaType": "tv",
+      "title": "Toaru Majutsu no Index II",
+      "rating": 7.58
+    },
+    {
+      "rank": 10,
+      "anilistId": 8795,
+      "tmdbId": 42421,
+      "mediaType": "tv",
+      "title": "Panty & Stocking with Garterbelt",
+      "rating": 7.57
+    },
+    {
+      "rank": 11,
+      "anilistId": 8557,
+      "tmdbId": 35447,
+      "mediaType": "tv",
+      "title": "Shinryaku! Ika Musume",
+      "rating": 7.53
+    },
+    {
+      "rank": 12,
+      "anilistId": 9288,
+      "tmdbId": 42981,
+      "mediaType": "tv",
+      "title": "Heartcatch Precure! Movie: Hana no Miyako de Fashion Show... desu ka!?",
+      "rating": 7.53
+    },
+    {
+      "rank": 13,
+      "anilistId": 8407,
+      "tmdbId": 37437,
+      "mediaType": "tv",
+      "title": "Sora no Otoshimono Forte",
+      "rating": 7.49
+    },
+    {
+      "rank": 14,
+      "anilistId": 9065,
+      "tmdbId": 44318,
+      "mediaType": "tv",
+      "title": "Hakuouki: Hekketsuroku",
+      "rating": 7.49
+    },
+    {
+      "rank": 15,
+      "anilistId": 9441,
+      "tmdbId": 45999,
+      "mediaType": "tv",
+      "title": "Yume-iro Pâtissière SP Professional",
+      "rating": 7.48
+    },
+    {
+      "rank": 16,
+      "anilistId": 8476,
+      "tmdbId": 36836,
+      "mediaType": "tv",
+      "title": "Otome Youkai Zakuro",
+      "rating": 7.46
+    },
+    {
+      "rank": 17,
+      "anilistId": 8726,
+      "tmdbId": 37102,
+      "mediaType": "tv",
+      "title": "Soredemo Machi wa Mawatteiru",
+      "rating": 7.42
+    },
+    {
+      "rank": 18,
+      "anilistId": 9201,
+      "tmdbId": 31670,
+      "mediaType": "tv",
+      "title": "Air Gear: Kuro no Hane to Nemuri no Mori - Break on the Sky",
+      "rating": 7.39
+    },
+    {
+      "rank": 19,
+      "anilistId": 9181,
+      "tmdbId": 34742,
+      "mediaType": "tv",
+      "title": "Motto To LOVE-Ru",
+      "rating": 7.38
+    },
+    {
+      "rank": 20,
+      "anilistId": 8098,
+      "tmdbId": 137502,
+      "mediaType": "movie",
+      "title": "Soukyuu no Fafner: Dead Aggressor - Heaven and Earth",
+      "rating": 7.33
+    },
+    {
+      "rank": 21,
+      "anilistId": 8457,
+      "tmdbId": 80500,
+      "mediaType": "tv",
+      "title": "Yozakura Quartet: Hoshi no Umi",
+      "rating": 7.3
+    },
+    {
+      "rank": 22,
+      "anilistId": 7662,
+      "tmdbId": 45438,
+      "mediaType": "tv",
+      "title": "Shinrei Tantei Yakumo",
+      "rating": 7.24
+    },
+    {
+      "rank": 23,
+      "anilistId": 9032,
+      "tmdbId": 42912,
+      "mediaType": "tv",
+      "title": "Inazuma Eleven: Saikyou Gundan Ogre Shuurai",
+      "rating": 7.23
+    },
+    {
+      "rank": 24,
+      "anilistId": 9930,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Snow Halation",
+      "rating": 7.19
+    },
+    {
+      "rank": 25,
+      "anilistId": 9120,
+      "tmdbId": 38603,
+      "mediaType": "tv",
+      "title": "Beelzebub: Hirotta Akachan wa Daimaou!?",
+      "rating": 7.17
+    },
+    {
+      "rank": 26,
+      "anilistId": 8769,
+      "tmdbId": 56353,
+      "mediaType": "tv",
+      "title": "Ore no Imouto ga Konnani Kawaii Wake ga Nai",
+      "rating": 7.13
+    },
+    {
+      "rank": 27,
+      "anilistId": 8424,
+      "tmdbId": 38084,
+      "mediaType": "tv",
+      "title": "MM!",
+      "rating": 7.06
+    },
+    {
+      "rank": 28,
+      "anilistId": 8934,
+      "tmdbId": 37101,
+      "mediaType": "tv",
+      "title": "Star Driver: Kagayaki no Takuto",
+      "rating": 7.06
+    },
+    {
+      "rank": 29,
+      "anilistId": 10050,
+      "tmdbId": 5857,
+      "mediaType": "tv",
+      "title": "Macross F Music Clip Shuu: Nyankuri",
+      "rating": 7.04
+    },
+    {
+      "rank": 30,
+      "anilistId": 9159,
+      "tmdbId": 34836,
+      "mediaType": "tv",
+      "title": "Kaibutsu Oujo (OVA)",
+      "rating": 6.98
+    },
+    {
+      "rank": 31,
+      "anilistId": 9798,
+      "tmdbId": 214676,
+      "mediaType": "movie",
+      "title": "Pandane to Tamago-hime",
+      "rating": 6.96
+    },
+    {
+      "rank": 32,
+      "anilistId": 8666,
+      "tmdbId": 53728,
+      "mediaType": "tv",
+      "title": "Mazinkaiser SKL",
+      "rating": 6.95
+    },
+    {
+      "rank": 33,
+      "anilistId": 8876,
+      "tmdbId": 38605,
+      "mediaType": "tv",
+      "title": "Koe de Oshigoto! The Animation",
+      "rating": 6.87
+    },
+    {
+      "rank": 34,
+      "anilistId": 8460,
+      "tmdbId": 46671,
+      "mediaType": "tv",
+      "title": "Mirai Nikki",
+      "rating": 6.85
+    },
+    {
+      "rank": 35,
+      "anilistId": 7768,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Tantei Opera Milky Holmes",
+      "rating": 6.81
+    },
+    {
+      "rank": 36,
+      "anilistId": 8277,
+      "tmdbId": 46440,
+      "mediaType": "tv",
+      "title": "Hyakka Ryouran: Samurai Girls",
+      "rating": 6.79
+    },
+    {
+      "rank": 37,
+      "anilistId": 11787,
+      "tmdbId": 38251,
+      "mediaType": "tv",
+      "title": "Toriko: Barbarian Ivy wo Hokaku Seyo!",
+      "rating": 6.78
+    },
+    {
+      "rank": 38,
+      "anilistId": 9241,
+      "tmdbId": 45214,
+      "mediaType": "tv",
+      "title": "Super Robot Taisen OG: The Inspector",
+      "rating": 6.74
+    },
+    {
+      "rank": 39,
+      "anilistId": 8536,
+      "tmdbId": 36873,
+      "mediaType": "tv",
+      "title": "Fortune Arterial: Akai Yakusoku",
+      "rating": 6.73
+    },
+    {
+      "rank": 40,
+      "anilistId": 9335,
+      "tmdbId": 92220,
+      "mediaType": "tv",
+      "title": "Megane na Kanojo",
+      "rating": 6.73
+    },
+    {
+      "rank": 41,
+      "anilistId": 10017,
+      "tmdbId": 12609,
+      "mediaType": "tv",
+      "title": "Dragon Ball: Super Saiya-jin Zetsumetsu Keikaku",
+      "rating": 6.66
+    },
+    {
+      "rank": 42,
+      "anilistId": 9107,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Best Wishes!",
+      "rating": 6.55
+    },
+    {
+      "rank": 43,
+      "anilistId": 8248,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Case;Irvine",
+      "rating": 6.46
+    },
+    {
+      "rank": 44,
+      "anilistId": 9353,
+      "tmdbId": 26444,
+      "mediaType": "tv",
+      "title": "D.C. I&II P.S.P. Re-Animated",
+      "rating": 6.45
+    },
+    {
+      "rank": 45,
+      "anilistId": 9340,
+      "tmdbId": 38513,
+      "mediaType": "tv",
+      "title": "Cheburashka",
+      "rating": 6.39
+    },
+    {
+      "rank": 46,
+      "anilistId": 9333,
+      "tmdbId": 118026,
+      "mediaType": "movie",
+      "title": "Koi☆Sento",
+      "rating": 6.29
+    },
+    {
+      "rank": 47,
+      "anilistId": 10886,
+      "tmdbId": 37471,
+      "mediaType": "tv",
+      "title": "Nurarihyon no Mago: Gekitou Dai Futsal Taikai! Nuragumi W Cup!!",
+      "rating": 6.28
+    },
+    {
+      "rank": 48,
+      "anilistId": 9202,
+      "tmdbId": 38112,
+      "mediaType": "tv",
+      "title": "Seikon no Qwaser: Jotei no Shouzou",
+      "rating": 6.25
+    },
+    {
+      "rank": 49,
+      "anilistId": 8249,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Votoms Finder",
+      "rating": 6.11
+    },
+    {
+      "rank": 50,
+      "anilistId": 6875,
+      "tmdbId": 45418,
+      "mediaType": "tv",
+      "title": "Iron Man",
+      "rating": 6.07
+    },
+    {
+      "rank": 51,
+      "anilistId": 8449,
+      "tmdbId": 38057,
+      "mediaType": "tv",
+      "title": "Togainu no Chi",
+      "rating": 5.99
+    },
+    {
+      "rank": 52,
+      "anilistId": 9796,
+      "tmdbId": 9537,
+      "mediaType": "tv",
+      "title": "Atashin'chi 3D Movie: Jounetsu no Chou Chounouryoku Haha Dai Bousou",
+      "rating": 5.9
+    },
+    {
+      "rank": 53,
+      "anilistId": 9608,
+      "tmdbId": 358689,
+      "mediaType": "movie",
+      "title": "Yuri Seijin Naoko-san",
+      "rating": 5.79
+    },
+    {
+      "rank": 54,
+      "anilistId": 9395,
+      "tmdbId": 125245,
+      "mediaType": "tv",
+      "title": "Miyanishi Tatsuya Gekijou: Omae Umasou da na",
+      "rating": 5.73
+    },
+    {
+      "rank": 55,
+      "anilistId": 7705,
+      "tmdbId": 38303,
+      "mediaType": "tv",
+      "title": "Starry☆Sky",
+      "rating": 5.51
+    },
+    {
+      "rank": 56,
+      "anilistId": 9744,
+      "tmdbId": 837351,
+      "mediaType": "movie",
+      "title": "Issho ni Training Ofuro: Bathtime with Hinako & Hiyoko",
+      "rating": 4.87
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

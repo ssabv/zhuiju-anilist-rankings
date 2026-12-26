@@ -1,0 +1,515 @@
+{
+  "year": 2009,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6045,
+      "tmdbId": 68854,
+      "mediaType": "tv",
+      "title": "Kimi ni Todoke",
+      "rating": 8.13
+    },
+    {
+      "rank": 2,
+      "anilistId": 6811,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha: Kanketsu-hen",
+      "rating": 8.13
+    },
+    {
+      "rank": 3,
+      "anilistId": 4155,
+      "tmdbId": 41498,
+      "mediaType": "movie",
+      "title": "One Piece Film: Strong World",
+      "rating": 8.1
+    },
+    {
+      "rank": 4,
+      "anilistId": 5678,
+      "tmdbId": 46344,
+      "mediaType": "tv",
+      "title": "Kobato.",
+      "rating": 7.8
+    },
+    {
+      "rank": 5,
+      "anilistId": 7044,
+      "tmdbId": 42887,
+      "mediaType": "tv",
+      "title": "Zan Sayonara Zetsubou Sensei Bangaichi",
+      "rating": 7.78
+    },
+    {
+      "rank": 6,
+      "anilistId": 5310,
+      "tmdbId": 5857,
+      "mediaType": "tv",
+      "title": "Macross F Movie 1: Itsuwari no Utahime",
+      "rating": 7.76
+    },
+    {
+      "rank": 7,
+      "anilistId": 6702,
+      "tmdbId": 46261,
+      "mediaType": "tv",
+      "title": "Fairy Tail",
+      "rating": 7.76
+    },
+    {
+      "rank": 8,
+      "anilistId": 6586,
+      "tmdbId": 45999,
+      "mediaType": "tv",
+      "title": "Yume-iro Pâtissière",
+      "rating": 7.74
+    },
+    {
+      "rank": 9,
+      "anilistId": 6213,
+      "tmdbId": 30977,
+      "mediaType": "tv",
+      "title": "Toaru Kagaku no Railgun",
+      "rating": 7.71
+    },
+    {
+      "rank": 10,
+      "anilistId": 6774,
+      "tmdbId": 42954,
+      "mediaType": "tv",
+      "title": "Kuuchuu Buranko",
+      "rating": 7.63
+    },
+    {
+      "rank": 11,
+      "anilistId": 6582,
+      "tmdbId": 34755,
+      "mediaType": "tv",
+      "title": "Tentai Senshi Sunred 2nd Season",
+      "rating": 7.62
+    },
+    {
+      "rank": 12,
+      "anilistId": 7193,
+      "tmdbId": 61289,
+      "mediaType": "tv",
+      "title": "Aoi Bungaku Series",
+      "rating": 7.62
+    },
+    {
+      "rank": 13,
+      "anilistId": 6372,
+      "tmdbId": 21750,
+      "mediaType": "tv",
+      "title": "Higashi no Eden Movie I: The King of Eden",
+      "rating": 7.58
+    },
+    {
+      "rank": 14,
+      "anilistId": 6573,
+      "tmdbId": 31718,
+      "mediaType": "tv",
+      "title": "Darker than Black: Ryuusei no Gemini",
+      "rating": 7.58
+    },
+    {
+      "rank": 15,
+      "anilistId": 7651,
+      "tmdbId": 61289,
+      "mediaType": "tv",
+      "title": "Ningen Shikkaku: Director's Cut-ban",
+      "rating": 7.58
+    },
+    {
+      "rank": 16,
+      "anilistId": 6046,
+      "tmdbId": 39319,
+      "mediaType": "movie",
+      "title": "Tales of Vesperia: The First Strike",
+      "rating": 7.54
+    },
+    {
+      "rank": 17,
+      "anilistId": 6444,
+      "tmdbId": 36629,
+      "mediaType": "tv",
+      "title": "Tegamibachi",
+      "rating": 7.49
+    },
+    {
+      "rank": 18,
+      "anilistId": 6172,
+      "tmdbId": 41066,
+      "mediaType": "movie",
+      "title": "Layton Kyouju to Eien no Utahime",
+      "rating": 7.47
+    },
+    {
+      "rank": 19,
+      "anilistId": 6572,
+      "tmdbId": 22634,
+      "mediaType": "tv",
+      "title": "Shakugan no Shana S",
+      "rating": 7.4
+    },
+    {
+      "rank": 20,
+      "anilistId": 6676,
+      "tmdbId": 42425,
+      "mediaType": "tv",
+      "title": "Asura Cryin' 2",
+      "rating": 7.33
+    },
+    {
+      "rank": 21,
+      "anilistId": 5909,
+      "tmdbId": 56783,
+      "mediaType": "tv",
+      "title": "Seitokai no Ichizon",
+      "rating": 7.28
+    },
+    {
+      "rank": 22,
+      "anilistId": 5958,
+      "tmdbId": 37437,
+      "mediaType": "tv",
+      "title": "Sora no Otoshimono",
+      "rating": 7.28
+    },
+    {
+      "rank": 23,
+      "anilistId": 6712,
+      "tmdbId": 44687,
+      "mediaType": "tv",
+      "title": "Natsu no Arashi! Akinaichuu",
+      "rating": 7.28
+    },
+    {
+      "rank": 24,
+      "anilistId": 6512,
+      "tmdbId": 37522,
+      "mediaType": "tv",
+      "title": "Nyan Koi!",
+      "rating": 7.24
+    },
+    {
+      "rank": 25,
+      "anilistId": 6023,
+      "tmdbId": 36067,
+      "mediaType": "tv",
+      "title": "Nogizaka Haruka no Himitsu Purezza ♪",
+      "rating": 7.18
+    },
+    {
+      "rank": 26,
+      "anilistId": 6203,
+      "tmdbId": 42407,
+      "mediaType": "tv",
+      "title": "Sasameki Koto",
+      "rating": 7.14
+    },
+    {
+      "rank": 27,
+      "anilistId": 6610,
+      "tmdbId": 50388,
+      "mediaType": "movie",
+      "title": "Ibara no Ou",
+      "rating": 7.07
+    },
+    {
+      "rank": 28,
+      "anilistId": 6379,
+      "tmdbId": 67256,
+      "mediaType": "tv",
+      "title": "Kyou no 5 no 2 (TV): Takarabako",
+      "rating": 7.02
+    },
+    {
+      "rank": 29,
+      "anilistId": 7066,
+      "tmdbId": 42722,
+      "mediaType": "tv",
+      "title": "Mahoromatic: Tadaima Okaeri",
+      "rating": 7.01
+    },
+    {
+      "rank": 30,
+      "anilistId": 5774,
+      "tmdbId": 83770,
+      "mediaType": "tv",
+      "title": "Seitokaichou ni Chuukoku",
+      "rating": 6.99
+    },
+    {
+      "rank": 31,
+      "anilistId": 7144,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato: Fukkatsu-hen",
+      "rating": 6.98
+    },
+    {
+      "rank": 32,
+      "anilistId": 7152,
+      "tmdbId": 42569,
+      "mediaType": "tv",
+      "title": "Anyamal Tantei Kiruminzoo",
+      "rating": 6.98
+    },
+    {
+      "rank": 33,
+      "anilistId": 6758,
+      "tmdbId": 46036,
+      "mediaType": "tv",
+      "title": "Tatakau Shisho: The Book of Bantorra",
+      "rating": 6.95
+    },
+    {
+      "rank": 34,
+      "anilistId": 6867,
+      "tmdbId": 60879,
+      "mediaType": "tv",
+      "title": "Halo Legends",
+      "rating": 6.93
+    },
+    {
+      "rank": 35,
+      "anilistId": 4189,
+      "tmdbId": 79025,
+      "mediaType": "tv",
+      "title": "Fuyu no Sonata",
+      "rating": 6.88
+    },
+    {
+      "rank": 36,
+      "anilistId": 6165,
+      "tmdbId": 28502,
+      "mediaType": "tv",
+      "title": "White Album 2nd Season",
+      "rating": 6.85
+    },
+    {
+      "rank": 37,
+      "anilistId": 6112,
+      "tmdbId": 42917,
+      "mediaType": "tv",
+      "title": "Shin Koihime†Musou",
+      "rating": 6.82
+    },
+    {
+      "rank": 38,
+      "anilistId": 7669,
+      "tmdbId": 96737,
+      "mediaType": "tv",
+      "title": "\"Bungaku Shoujo\" Kyou no Oyatsu: Hatsukoi",
+      "rating": 6.82
+    },
+    {
+      "rank": 39,
+      "anilistId": 6980,
+      "tmdbId": 109186,
+      "mediaType": "tv",
+      "title": "Kaidan Restaurant",
+      "rating": 6.77
+    },
+    {
+      "rank": 40,
+      "anilistId": 5940,
+      "tmdbId": 36134,
+      "mediaType": "tv",
+      "title": "Seiken no Blacksmith",
+      "rating": 6.76
+    },
+    {
+      "rank": 41,
+      "anilistId": 6941,
+      "tmdbId": 38251,
+      "mediaType": "tv",
+      "title": "Toriko: Jump Super Anime Tour 2009 Special",
+      "rating": 6.7
+    },
+    {
+      "rank": 42,
+      "anilistId": 7367,
+      "tmdbId": 46260,
+      "mediaType": "tv",
+      "title": "Naruto: The Cross Roads",
+      "rating": 6.67
+    },
+    {
+      "rank": 43,
+      "anilistId": 6162,
+      "tmdbId": 60705,
+      "mediaType": "movie",
+      "title": "Tailenders",
+      "rating": 6.65
+    },
+    {
+      "rank": 44,
+      "anilistId": 6527,
+      "tmdbId": 46128,
+      "mediaType": "tv",
+      "title": "Fresh Precure! Movie: Omocha no Kuni wa Himitsu ga Ippai!?",
+      "rating": 6.64
+    },
+    {
+      "rank": 45,
+      "anilistId": 6958,
+      "tmdbId": 34058,
+      "mediaType": "tv",
+      "title": "Hyakko Extra",
+      "rating": 6.6
+    },
+    {
+      "rank": 46,
+      "anilistId": 3349,
+      "tmdbId": 42418,
+      "mediaType": "tv",
+      "title": "Kiddy GiRL-AND",
+      "rating": 6.56
+    },
+    {
+      "rank": 47,
+      "anilistId": 8187,
+      "tmdbId": 73786,
+      "mediaType": "movie",
+      "title": "Fumiko no Kokuhaku",
+      "rating": 6.55
+    },
+    {
+      "rank": 48,
+      "anilistId": 6633,
+      "tmdbId": 45502,
+      "mediaType": "tv",
+      "title": "Queen's Blade: Gyokuza wo Tsugu Mono",
+      "rating": 6.51
+    },
+    {
+      "rank": 49,
+      "anilistId": 6791,
+      "tmdbId": 46414,
+      "mediaType": "tv",
+      "title": "Kanokon: Manatsu no Dai Shanikusai",
+      "rating": 6.46
+    },
+    {
+      "rank": 50,
+      "anilistId": 7082,
+      "tmdbId": 14451,
+      "mediaType": "tv",
+      "title": "Shugo Chara! Party!",
+      "rating": 6.46
+    },
+    {
+      "rank": 51,
+      "anilistId": 6205,
+      "tmdbId": 36025,
+      "mediaType": "tv",
+      "title": "Kämpfer",
+      "rating": 6.37
+    },
+    {
+      "rank": 52,
+      "anilistId": 6682,
+      "tmdbId": 44310,
+      "mediaType": "tv",
+      "title": "11eyes",
+      "rating": 6.21
+    },
+    {
+      "rank": 53,
+      "anilistId": 6287,
+      "tmdbId": 43634,
+      "mediaType": "tv",
+      "title": "Akikan!: Kan Ippatsu!? Onsen Panic",
+      "rating": 6.18
+    },
+    {
+      "rank": 54,
+      "anilistId": 7279,
+      "tmdbId": 43589,
+      "mediaType": "tv",
+      "title": "TO",
+      "rating": 6.17
+    },
+    {
+      "rank": 55,
+      "anilistId": 7176,
+      "tmdbId": 38513,
+      "mediaType": "tv",
+      "title": "Cheburashka Arere?",
+      "rating": 6.09
+    },
+    {
+      "rank": 56,
+      "anilistId": 7103,
+      "tmdbId": 45276,
+      "mediaType": "tv",
+      "title": "Miracle☆Train: Oedo-sen e Youkoso",
+      "rating": 6.08
+    },
+    {
+      "rank": 57,
+      "anilistId": 7461,
+      "tmdbId": 84507,
+      "mediaType": "movie",
+      "title": "Komaneko no Christmas: Maigo ni Natta Present",
+      "rating": 6.07
+    },
+    {
+      "rank": 58,
+      "anilistId": 7770,
+      "tmdbId": 67171,
+      "mediaType": "tv",
+      "title": "Yutori-chan",
+      "rating": 6.04
+    },
+    {
+      "rank": 59,
+      "anilistId": 6899,
+      "tmdbId": 20757,
+      "mediaType": "tv",
+      "title": "Stitch! Itazura Alien no Daibouken",
+      "rating": 5.97
+    },
+    {
+      "rank": 60,
+      "anilistId": 7723,
+      "tmdbId": 85910,
+      "mediaType": "tv",
+      "title": "Hipira-kun",
+      "rating": 5.93
+    },
+    {
+      "rank": 61,
+      "anilistId": 7691,
+      "tmdbId": 42872,
+      "mediaType": "tv",
+      "title": "Tokimeki Memorial 4: Original Animation - Hajimari no Finder",
+      "rating": 5.79
+    },
+    {
+      "rank": 62,
+      "anilistId": 6932,
+      "tmdbId": 63233,
+      "mediaType": "movie",
+      "title": "Kemono to Chat",
+      "rating": 5.76
+    },
+    {
+      "rank": 63,
+      "anilistId": 6985,
+      "tmdbId": 60132,
+      "mediaType": "movie",
+      "title": "Buddha Saitan",
+      "rating": 5.5
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

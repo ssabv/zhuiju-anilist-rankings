@@ -1,0 +1,43 @@
+{
+  "year": 1967,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3024,
+      "tmdbId": 34864,
+      "mediaType": "tv",
+      "title": "Ribbon no Kishi",
+      "rating": 6.37
+    },
+    {
+      "rank": 2,
+      "anilistId": 1445,
+      "tmdbId": 30986,
+      "mediaType": "tv",
+      "title": "Mach GoGoGo",
+      "rating": 6.19
+    },
+    {
+      "rank": 3,
+      "anilistId": 3900,
+      "tmdbId": 25013,
+      "mediaType": "tv",
+      "title": "Ougon Bat",
+      "rating": 5.66
+    },
+    {
+      "rank": 4,
+      "anilistId": 19995,
+      "tmdbId": 15126,
+      "mediaType": "tv",
+      "title": "King Kong: 001/7 Tom Thumb",
+      "rating": 3.91
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,163 @@
+{
+  "year": 1989,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 512,
+      "tmdbId": 16859,
+      "mediaType": "movie",
+      "title": "Majo no Takkyuubin",
+      "rating": 8.16
+    },
+    {
+      "rank": 2,
+      "anilistId": 1095,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "Kidou Keisatsu Patlabor the Movie",
+      "rating": 7.51
+    },
+    {
+      "rank": 3,
+      "anilistId": 2117,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Shin Captain Tsubasa",
+      "rating": 7.07
+    },
+    {
+      "rank": 4,
+      "anilistId": 4639,
+      "tmdbId": 113157,
+      "mediaType": "tv",
+      "title": "Gosenzo-sama Banbanzai!",
+      "rating": 7.03
+    },
+    {
+      "rank": 5,
+      "anilistId": 2286,
+      "tmdbId": 22611,
+      "mediaType": "movie",
+      "title": "Little Nemo",
+      "rating": 6.96
+    },
+    {
+      "rank": 6,
+      "anilistId": 6016,
+      "tmdbId": 45264,
+      "mediaType": "tv",
+      "title": "Kyoushoku Soukou Guyver (1989)",
+      "rating": 6.92
+    },
+    {
+      "rank": 7,
+      "anilistId": 894,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 01: Ora no Gohan wo Kaese!!",
+      "rating": 6.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 9531,
+      "tmdbId": 236876,
+      "mediaType": "movie",
+      "title": "Tezuka Osamu Monogatari: Boku wa Son Gokuu",
+      "rating": 6.36
+    },
+    {
+      "rank": 9,
+      "anilistId": 129591,
+      "tmdbId": 119590,
+      "mediaType": "tv",
+      "title": "Megazone 23 Part III",
+      "rating": 6.33
+    },
+    {
+      "rank": 10,
+      "anilistId": 1468,
+      "tmdbId": 62736,
+      "mediaType": "movie",
+      "title": "Baoh Raihousha",
+      "rating": 6.19
+    },
+    {
+      "rank": 11,
+      "anilistId": 9403,
+      "tmdbId": 19612,
+      "mediaType": "tv",
+      "title": "Shin Mashin Eiyuuden Wataru Majinzan",
+      "rating": 6.19
+    },
+    {
+      "rank": 12,
+      "anilistId": 1351,
+      "tmdbId": 65965,
+      "mediaType": "tv",
+      "title": "Angel Cop",
+      "rating": 6.18
+    },
+    {
+      "rank": 13,
+      "anilistId": 2051,
+      "tmdbId": 44147,
+      "mediaType": "tv",
+      "title": "Akai Kiba: Blue Sonnet",
+      "rating": 6.18
+    },
+    {
+      "rank": 14,
+      "anilistId": 2697,
+      "tmdbId": 116750,
+      "mediaType": "tv",
+      "title": "Hi-Speed Jecy",
+      "rating": 6.04
+    },
+    {
+      "rank": 15,
+      "anilistId": 1324,
+      "tmdbId": 44275,
+      "mediaType": "tv",
+      "title": "Earthian",
+      "rating": 5.75
+    },
+    {
+      "rank": 16,
+      "anilistId": 434,
+      "tmdbId": 53034,
+      "mediaType": "movie",
+      "title": "Legend of Lemnear: Kyokuguro no Tsubasa Valkisas",
+      "rating": 5.47
+    },
+    {
+      "rank": 17,
+      "anilistId": 11959,
+      "tmdbId": 108970,
+      "mediaType": "tv",
+      "title": "Moeru! Oniisan (OVA)",
+      "rating": 5.37
+    },
+    {
+      "rank": 18,
+      "anilistId": 6419,
+      "tmdbId": 927665,
+      "mediaType": "movie",
+      "title": "Cinderella Express",
+      "rating": 5.21
+    },
+    {
+      "rank": 19,
+      "anilistId": 4389,
+      "tmdbId": 51486,
+      "mediaType": "tv",
+      "title": "Amada Anime Series: Super Mario Brothers",
+      "rating": 4.73
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

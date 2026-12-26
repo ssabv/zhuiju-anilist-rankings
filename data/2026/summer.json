@@ -1,0 +1,517 @@
+{
+  "year": 2026,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 198946,
+      "tmdbId": 258348,
+      "mediaType": "tv",
+      "title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+      "rating": 10.0
+    },
+    {
+      "rank": 2,
+      "anilistId": 200637,
+      "tmdbId": 223564,
+      "mediaType": "tv",
+      "title": "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season",
+      "rating": 9.5
+    },
+    {
+      "rank": 3,
+      "anilistId": 185542,
+      "tmdbId": 123528,
+      "mediaType": "tv",
+      "title": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",
+      "rating": 9.3
+    },
+    {
+      "rank": 4,
+      "anilistId": 188139,
+      "tmdbId": 286345,
+      "mediaType": "tv",
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "rating": 9.3
+    },
+    {
+      "rank": 5,
+      "anilistId": 169583,
+      "tmdbId": 250008,
+      "mediaType": "tv",
+      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
+      "rating": 9.0
+    },
+    {
+      "rank": 6,
+      "anilistId": 202269,
+      "tmdbId": 309974,
+      "mediaType": "tv",
+      "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "rating": 9.0
+    },
+    {
+      "rank": 7,
+      "anilistId": 135865,
+      "tmdbId": 69346,
+      "mediaType": "tv",
+      "title": "Youjo Senki II",
+      "rating": 8.53
+    },
+    {
+      "rank": 8,
+      "anilistId": 196187,
+      "tmdbId": 296286,
+      "mediaType": "tv",
+      "title": "Super no Ura de Yani Suu Futari",
+      "rating": 8.3
+    },
+    {
+      "rank": 9,
+      "anilistId": 194829,
+      "tmdbId": 260823,
+      "mediaType": "tv",
+      "title": "Katainaka no Ossan, Kensei ni Naru II",
+      "rating": 8.26
+    },
+    {
+      "rank": 10,
+      "anilistId": 177699,
+      "tmdbId": 255358,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai (TV)",
+      "rating": 8.0
+    },
+    {
+      "rank": 11,
+      "anilistId": 159309,
+      "tmdbId": 139512,
+      "mediaType": "tv",
+      "title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu 2",
+      "rating": 7.99
+    },
+    {
+      "rank": 12,
+      "anilistId": 185874,
+      "tmdbId": 30984,
+      "mediaType": "tv",
+      "title": "Bleach: Sennen Kessen-hen - Kashin-tan",
+      "rating": 7.99
+    },
+    {
+      "rank": 13,
+      "anilistId": 187260,
+      "tmdbId": 285574,
+      "mediaType": "tv",
+      "title": "Kimi ga Shinu made Koi wo Shitai",
+      "rating": 7.83
+    },
+    {
+      "rank": 14,
+      "anilistId": 198376,
+      "tmdbId": 300112,
+      "mediaType": "tv",
+      "title": "BanG Dream! Yume∞Mita",
+      "rating": 7.6
+    },
+    {
+      "rank": 15,
+      "anilistId": 206521,
+      "tmdbId": 312020,
+      "mediaType": "tv",
+      "title": "World Is Dancing",
+      "rating": 7.55
+    },
+    {
+      "rank": 16,
+      "anilistId": 169080,
+      "tmdbId": 109805,
+      "mediaType": "tv",
+      "title": "Azur Lane: Bisoku Zenshin! Ni!!",
+      "rating": 7.5
+    },
+    {
+      "rank": 17,
+      "anilistId": 186863,
+      "tmdbId": 284029,
+      "mediaType": "tv",
+      "title": "Neko to Ryuu",
+      "rating": 7.27
+    },
+    {
+      "rank": 18,
+      "anilistId": 180136,
+      "tmdbId": 270603,
+      "mediaType": "tv",
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "rating": 6.99
+    },
+    {
+      "rank": 19,
+      "anilistId": 208044,
+      "tmdbId": 314554,
+      "mediaType": "tv",
+      "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
+      "rating": 6.84
+    },
+    {
+      "rank": 20,
+      "anilistId": 133007,
+      "tmdbId": 822653,
+      "mediaType": "movie",
+      "title": "Mahou Shoujo Madoka★Magica Movie 4: Walpurgis no Kaiten",
+      "rating": 6.8
+    },
+    {
+      "rank": 21,
+      "anilistId": 197715,
+      "tmdbId": 298994,
+      "mediaType": "tv",
+      "title": "Lv999 no Murabito",
+      "rating": 6.61
+    },
+    {
+      "rank": 22,
+      "anilistId": 192800,
+      "tmdbId": 286346,
+      "mediaType": "tv",
+      "title": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+      "rating": 6.51
+    },
+    {
+      "rank": 23,
+      "anilistId": 198409,
+      "tmdbId": 300267,
+      "mediaType": "tv",
+      "title": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+      "rating": 4.49
+    },
+    {
+      "rank": 24,
+      "anilistId": 103303,
+      "tmdbId": 153217,
+      "mediaType": "tv",
+      "title": "Sparks of Tomorrow"
+    },
+    {
+      "rank": 25,
+      "anilistId": 108992,
+      "tmdbId": 98865,
+      "mediaType": "tv",
+      "title": "Mebius Dust"
+    },
+    {
+      "rank": 26,
+      "anilistId": 128757,
+      "tmdbId": 117120,
+      "mediaType": "tv",
+      "title": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai"
+    },
+    {
+      "rank": 27,
+      "anilistId": 169582,
+      "tmdbId": 284581,
+      "mediaType": "tv",
+      "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi"
+    },
+    {
+      "rank": 28,
+      "anilistId": 177637,
+      "tmdbId": 295071,
+      "mediaType": "tv",
+      "title": "Sayonara Lara"
+    },
+    {
+      "rank": 29,
+      "anilistId": 178789,
+      "tmdbId": 94664,
+      "mediaType": "tv",
+      "title": "Mushoku Tensei III: Isekai Ittara Honki Dasu"
+    },
+    {
+      "rank": 30,
+      "anilistId": 182616,
+      "tmdbId": 222623,
+      "mediaType": "tv",
+      "title": "Nige Jouzu no Wakagimi 2nd Season"
+    },
+    {
+      "rank": 31,
+      "anilistId": 184356,
+      "tmdbId": 297826,
+      "mediaType": "tv",
+      "title": "Dogulwang"
+    },
+    {
+      "rank": 32,
+      "anilistId": 185692,
+      "tmdbId": 240576,
+      "mediaType": "tv",
+      "title": "Kabushikigaisha Magi-Lumière 2nd Season"
+    },
+    {
+      "rank": 33,
+      "anilistId": 185875,
+      "tmdbId": 287075,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance"
+    },
+    {
+      "rank": 34,
+      "anilistId": 187538,
+      "tmdbId": 285993,
+      "mediaType": "tv",
+      "title": "Black Torch"
+    },
+    {
+      "rank": 35,
+      "anilistId": 188525,
+      "tmdbId": 287028,
+      "mediaType": "tv",
+      "title": "Kore Kaite Shine"
+    },
+    {
+      "rank": 36,
+      "anilistId": 190569,
+      "tmdbId": 288971,
+      "mediaType": "tv",
+      "title": "Tenmaku no Jaadugar"
+    },
+    {
+      "rank": 37,
+      "anilistId": 191832,
+      "tmdbId": 123542,
+      "mediaType": "tv",
+      "title": "Shiguang Dailiren III"
+    },
+    {
+      "rank": 38,
+      "anilistId": 194219,
+      "tmdbId": 293489,
+      "mediaType": "tv",
+      "title": "Oni no Hanayome"
+    },
+    {
+      "rank": 39,
+      "anilistId": 195833,
+      "tmdbId": 295840,
+      "mediaType": "tv",
+      "title": "Honoo no Toukyuujo: Dodge Danko"
+    },
+    {
+      "rank": 40,
+      "anilistId": 196017,
+      "tmdbId": 296101,
+      "mediaType": "tv",
+      "title": "Grow Up Show: Himawari no Circus-dan"
+    },
+    {
+      "rank": 41,
+      "anilistId": 196218,
+      "tmdbId": 296437,
+      "mediaType": "tv",
+      "title": "Ryoumin 0-Nin Start no Henkyou Ryoushu-sama"
+    },
+    {
+      "rank": 42,
+      "anilistId": 196219,
+      "tmdbId": 296436,
+      "mediaType": "tv",
+      "title": "Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu"
+    },
+    {
+      "rank": 43,
+      "anilistId": 196356,
+      "tmdbId": 298103,
+      "mediaType": "tv",
+      "title": "Ibitte Konai Gibo to Gishi"
+    },
+    {
+      "rank": 44,
+      "anilistId": 197178,
+      "tmdbId": 1659389,
+      "mediaType": "movie",
+      "title": "One Piece: Heroines"
+    },
+    {
+      "rank": 45,
+      "anilistId": 197620,
+      "tmdbId": 298754,
+      "mediaType": "tv",
+      "title": "Sekiro: No Defeat"
+    },
+    {
+      "rank": 46,
+      "anilistId": 199066,
+      "tmdbId": 312266,
+      "mediaType": "tv",
+      "title": "Hanaori-san wa Tensei shitemo Kenka ga Shitai"
+    },
+    {
+      "rank": 47,
+      "anilistId": 199111,
+      "tmdbId": 79166,
+      "mediaType": "tv",
+      "title": "Grand Blue Season 3"
+    },
+    {
+      "rank": 48,
+      "anilistId": 199408,
+      "tmdbId": 298831,
+      "mediaType": "tv",
+      "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu"
+    },
+    {
+      "rank": 49,
+      "anilistId": 199748,
+      "tmdbId": 302051,
+      "mediaType": "tv",
+      "title": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita."
+    },
+    {
+      "rank": 50,
+      "anilistId": 200230,
+      "tmdbId": 302824,
+      "mediaType": "tv",
+      "title": "Let's Go Kaiki-gumi"
+    },
+    {
+      "rank": 51,
+      "anilistId": 201514,
+      "tmdbId": 312849,
+      "mediaType": "tv",
+      "title": "Saijo no Osewa: Takane no Hana Darake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) o Kagenagara Osewa Suru Koto ni Narimashita"
+    },
+    {
+      "rank": 52,
+      "anilistId": 201667,
+      "tmdbId": 110837,
+      "mediaType": "tv",
+      "title": "Bungou Stray Dogs Wan! 2"
+    },
+    {
+      "rank": 53,
+      "anilistId": 203490,
+      "tmdbId": 307585,
+      "mediaType": "tv",
+      "title": "Uchi no Otouto-domo ga Sumimasen"
+    },
+    {
+      "rank": 54,
+      "anilistId": 203880,
+      "tmdbId": 312507,
+      "mediaType": "tv",
+      "title": "Reiwa no Dara-san"
+    },
+    {
+      "rank": 55,
+      "anilistId": 204060,
+      "tmdbId": 308403,
+      "mediaType": "tv",
+      "title": "Tetsunabe no Jan!"
+    },
+    {
+      "rank": 56,
+      "anilistId": 204466,
+      "tmdbId": 308874,
+      "mediaType": "tv",
+      "title": "Otome Kaijuu Caraméliser"
+    },
+    {
+      "rank": 57,
+      "anilistId": 206249,
+      "tmdbId": 324335,
+      "mediaType": "tv",
+      "title": "Iwamoto-senpai no Suisen"
+    },
+    {
+      "rank": 58,
+      "anilistId": 207141,
+      "tmdbId": 312949,
+      "mediaType": "tv",
+      "title": "Yani Neko"
+    },
+    {
+      "rank": 59,
+      "anilistId": 207254,
+      "tmdbId": 326119,
+      "mediaType": "tv",
+      "title": "Thunder 3"
+    },
+    {
+      "rank": 60,
+      "anilistId": 207809,
+      "tmdbId": 314054,
+      "mediaType": "tv",
+      "title": "Sora wa Akai Kawa no Hotori"
+    },
+    {
+      "rank": 61,
+      "anilistId": 208225,
+      "tmdbId": 315054,
+      "mediaType": "tv",
+      "title": "\"Kimi wo Aisuru Ki wa Nai\" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu"
+    },
+    {
+      "rank": 62,
+      "anilistId": 209504,
+      "tmdbId": 325158,
+      "mediaType": "tv",
+      "title": "Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita"
+    },
+    {
+      "rank": 63,
+      "anilistId": 209669,
+      "tmdbId": 254492,
+      "mediaType": "tv",
+      "title": "Hanazakari no Kimitachi e 2nd Season"
+    },
+    {
+      "rank": 64,
+      "anilistId": 209800,
+      "tmdbId": 293629,
+      "mediaType": "tv",
+      "title": "Yoroi Shin Den Samurai Troopers Part 2"
+    },
+    {
+      "rank": 65,
+      "anilistId": 209961,
+      "tmdbId": 263330,
+      "mediaType": "tv",
+      "title": "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach"
+    },
+    {
+      "rank": 66,
+      "anilistId": 209983,
+      "tmdbId": 280049,
+      "mediaType": "tv",
+      "title": "Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season"
+    },
+    {
+      "rank": 67,
+      "anilistId": 210031,
+      "tmdbId": 278043,
+      "mediaType": "tv",
+      "title": "Seihantai na Kimi to Boku 2nd Season"
+    },
+    {
+      "rank": 68,
+      "anilistId": 213665,
+      "tmdbId": 326191,
+      "mediaType": "tv",
+      "title": "Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita"
+    },
+    {
+      "rank": 69,
+      "anilistId": 213847,
+      "tmdbId": 289324,
+      "mediaType": "tv",
+      "title": "Star Wars: Visions - Kyuuninme no Jedi"
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

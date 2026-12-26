@@ -1,0 +1,59 @@
+{
+  "year": 1977,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1069,
+      "tmdbId": 8655,
+      "mediaType": "tv",
+      "title": "Chou Denji Machine Voltes V",
+      "rating": 6.84
+    },
+    {
+      "rank": 2,
+      "anilistId": 711,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato (Movie)",
+      "rating": 6.65
+    },
+    {
+      "rank": 3,
+      "anilistId": 4514,
+      "tmdbId": 52270,
+      "mediaType": "tv",
+      "title": "Seton Doubutsuki: Kuma no Ko Jacky",
+      "rating": 6.36
+    },
+    {
+      "rank": 4,
+      "anilistId": 6970,
+      "tmdbId": 412382,
+      "mediaType": "movie",
+      "title": "Choujin Sentai Baratack",
+      "rating": 5.69
+    },
+    {
+      "rank": 5,
+      "anilistId": 8707,
+      "tmdbId": 9619,
+      "mediaType": "tv",
+      "title": "Wakusei Robo Danguard Ace tai Konchuu Robot Gundan",
+      "rating": 5.01
+    },
+    {
+      "rank": 6,
+      "anilistId": 16566,
+      "tmdbId": 492095,
+      "mediaType": "movie",
+      "title": "Robot Taekwon V 3tan! Sujung Teukgongdae",
+      "rating": 4.5
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

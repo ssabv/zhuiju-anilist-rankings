@@ -1,0 +1,35 @@
+{
+  "year": 1969,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3009,
+      "tmdbId": 25114,
+      "mediaType": "tv",
+      "title": "Tiger Mask",
+      "rating": 7.1
+    },
+    {
+      "rank": 2,
+      "anilistId": 8234,
+      "tmdbId": 68268,
+      "mediaType": "tv",
+      "title": "Muumin",
+      "rating": 6.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 17443,
+      "tmdbId": 118453,
+      "mediaType": "tv",
+      "title": "Kyojin no Hoshi: Ike Ike Hyuuma",
+      "rating": 5.52
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

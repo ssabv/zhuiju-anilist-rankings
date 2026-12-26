@@ -1,0 +1,227 @@
+{
+  "year": 1995,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 30,
+      "tmdbId": 890,
+      "mediaType": "tv",
+      "title": "Shinseiki Evangelion",
+      "rating": 8.26
+    },
+    {
+      "rank": 2,
+      "anilistId": 43,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai",
+      "rating": 8.21
+    },
+    {
+      "rank": 3,
+      "anilistId": 268,
+      "tmdbId": 34105,
+      "mediaType": "tv",
+      "title": "Golden Boy",
+      "rating": 7.91
+    },
+    {
+      "rank": 4,
+      "anilistId": 1211,
+      "tmdbId": 18837,
+      "mediaType": "movie",
+      "title": "Macross Plus Movie Edition",
+      "rating": 7.64
+    },
+    {
+      "rank": 5,
+      "anilistId": 1462,
+      "tmdbId": 42994,
+      "mediaType": "movie",
+      "title": "Memories",
+      "rating": 7.62
+    },
+    {
+      "rank": 6,
+      "anilistId": 1567,
+      "tmdbId": 13452,
+      "mediaType": "tv",
+      "title": "Kaitou Saint Tail",
+      "rating": 7.54
+    },
+    {
+      "rank": 7,
+      "anilistId": 650,
+      "tmdbId": 22831,
+      "mediaType": "tv",
+      "title": "Gunsmith Cats",
+      "rating": 7.38
+    },
+    {
+      "rank": 8,
+      "anilistId": 852,
+      "tmdbId": 23573,
+      "mediaType": "tv",
+      "title": "Gokinjo Monogatari",
+      "rating": 7.33
+    },
+    {
+      "rank": 9,
+      "anilistId": 1240,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon SuperS: Sailor 9 Senshi Shuuketsu! Black Dream Hole no Kiseki",
+      "rating": 7.28
+    },
+    {
+      "rank": 10,
+      "anilistId": 20539,
+      "tmdbId": 306571,
+      "mediaType": "movie",
+      "title": "Gotou ni Naritai.",
+      "rating": 7.03
+    },
+    {
+      "rank": 11,
+      "anilistId": 116,
+      "tmdbId": 22098,
+      "mediaType": "tv",
+      "title": "Shinpi no Sekai El-Hazard (TV)",
+      "rating": 6.94
+    },
+    {
+      "rank": 12,
+      "anilistId": 367,
+      "tmdbId": 34179,
+      "mediaType": "tv",
+      "title": "Akazukin Chacha OVA",
+      "rating": 6.78
+    },
+    {
+      "rank": 13,
+      "anilistId": 3421,
+      "tmdbId": 25722,
+      "mediaType": "tv",
+      "title": "Kodomo no Omocha",
+      "rating": 6.76
+    },
+    {
+      "rank": 14,
+      "anilistId": 12347,
+      "tmdbId": 97421,
+      "mediaType": "tv",
+      "title": "Dirty Pair Flash 3",
+      "rating": 6.7
+    },
+    {
+      "rank": 15,
+      "anilistId": 1399,
+      "tmdbId": 21735,
+      "mediaType": "tv",
+      "title": "Macross 7 Encore",
+      "rating": 6.69
+    },
+    {
+      "rank": 16,
+      "anilistId": 961,
+      "tmdbId": 20351,
+      "mediaType": "tv",
+      "title": "Virtua Fighter",
+      "rating": 6.67
+    },
+    {
+      "rank": 17,
+      "anilistId": 2122,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa: Saikyou no Teki! Holland Youth",
+      "rating": 6.65
+    },
+    {
+      "rank": 18,
+      "anilistId": 495,
+      "tmdbId": 34210,
+      "mediaType": "tv",
+      "title": "Bakuretsu Hunters",
+      "rating": 6.61
+    },
+    {
+      "rank": 19,
+      "anilistId": 2881,
+      "tmdbId": 35755,
+      "mediaType": "movie",
+      "title": "Chinmoku no Kantai",
+      "rating": 6.47
+    },
+    {
+      "rank": 20,
+      "anilistId": 3005,
+      "tmdbId": 42673,
+      "mediaType": "tv",
+      "title": "Shadow Skill",
+      "rating": 6.26
+    },
+    {
+      "rank": 21,
+      "anilistId": 1938,
+      "tmdbId": 118366,
+      "mediaType": "tv",
+      "title": "Shin Kaitei Gunkan",
+      "rating": 6.25
+    },
+    {
+      "rank": 22,
+      "anilistId": 9376,
+      "tmdbId": 22519,
+      "mediaType": "tv",
+      "title": "Yamato Takeru: After War",
+      "rating": 6.09
+    },
+    {
+      "rank": 23,
+      "anilistId": 1630,
+      "tmdbId": 45401,
+      "mediaType": "tv",
+      "title": "Yousei Hime Ren",
+      "rating": 6.06
+    },
+    {
+      "rank": 24,
+      "anilistId": 1850,
+      "tmdbId": 104283,
+      "mediaType": "tv",
+      "title": "Haou Taikei Ryuu Knight: Adeu Legend II",
+      "rating": 6.0
+    },
+    {
+      "rank": 25,
+      "anilistId": 103125,
+      "tmdbId": 491362,
+      "mediaType": "movie",
+      "title": "Eiyuu Banka Koushi-den",
+      "rating": 5.87
+    },
+    {
+      "rank": 26,
+      "anilistId": 1269,
+      "tmdbId": 57224,
+      "mediaType": "movie",
+      "title": "Bio Hunter",
+      "rating": 5.77
+    },
+    {
+      "rank": 27,
+      "anilistId": 20353,
+      "tmdbId": 112625,
+      "mediaType": "tv",
+      "title": "Gakkou no Yuurei",
+      "rating": 5.49
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

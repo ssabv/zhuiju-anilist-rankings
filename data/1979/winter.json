@@ -1,0 +1,67 @@
+{
+  "year": 1979,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 283,
+      "tmdbId": 16047,
+      "mediaType": "tv",
+      "title": "Akage no Anne",
+      "rating": 7.6
+    },
+    {
+      "rank": 2,
+      "anilistId": 2230,
+      "tmdbId": 68343,
+      "mediaType": "tv",
+      "title": "Hana no Ko Lunlun",
+      "rating": 6.83
+    },
+    {
+      "rank": 3,
+      "anilistId": 9547,
+      "tmdbId": 29452,
+      "mediaType": "tv",
+      "title": "Alps no Shoujo Heidi (1979)",
+      "rating": 6.79
+    },
+    {
+      "rank": 4,
+      "anilistId": 1208,
+      "tmdbId": 47486,
+      "mediaType": "movie",
+      "title": "Tatsu no Ko Tarou",
+      "rating": 6.63
+    },
+    {
+      "rank": 5,
+      "anilistId": 7376,
+      "tmdbId": 165644,
+      "mediaType": "movie",
+      "title": "Kurumiwari Ningyou",
+      "rating": 6.06
+    },
+    {
+      "rank": 6,
+      "anilistId": 17165,
+      "tmdbId": 44777,
+      "mediaType": "tv",
+      "title": "SF Saiyuuki Starzinger (Movie)",
+      "rating": 4.88
+    },
+    {
+      "rank": 7,
+      "anilistId": 6889,
+      "tmdbId": 96609,
+      "mediaType": "tv",
+      "title": "Time Bokan Series: Zenderman",
+      "rating": 4.78
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

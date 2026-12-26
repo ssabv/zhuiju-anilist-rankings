@@ -1,0 +1,291 @@
+{
+  "year": 1999,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 21,
+      "tmdbId": 37854,
+      "mediaType": "tv",
+      "title": "One Piece",
+      "rating": 8.73
+    },
+    {
+      "rank": 2,
+      "anilistId": 136,
+      "tmdbId": 45952,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter",
+      "rating": 8.39
+    },
+    {
+      "rank": 3,
+      "anilistId": 186,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D Second Stage",
+      "rating": 8.11
+    },
+    {
+      "rank": 4,
+      "anilistId": 3665,
+      "tmdbId": 68312,
+      "mediaType": "tv",
+      "title": "Ginga Eiyuu Densetsu Gaiden (1999)",
+      "rating": 7.97
+    },
+    {
+      "rank": 5,
+      "anilistId": 160,
+      "tmdbId": 26340,
+      "mediaType": "tv",
+      "title": "Ima, Soko ni Iru Boku",
+      "rating": 7.66
+    },
+    {
+      "rank": 6,
+      "anilistId": 567,
+      "tmdbId": 18241,
+      "mediaType": "tv",
+      "title": "The Big O",
+      "rating": 7.59
+    },
+    {
+      "rank": 7,
+      "anilistId": 593,
+      "tmdbId": 42982,
+      "mediaType": "tv",
+      "title": "Mugen no Ryvius",
+      "rating": 7.53
+    },
+    {
+      "rank": 8,
+      "anilistId": 379,
+      "tmdbId": 9519,
+      "mediaType": "tv",
+      "title": "Heppoko Jikken Animation Excel♥Saga",
+      "rating": 7.37
+    },
+    {
+      "rank": 9,
+      "anilistId": 2204,
+      "tmdbId": 24260,
+      "mediaType": "tv",
+      "title": "Karakuri Zoushi Ayatsuri Sakon",
+      "rating": 7.1
+    },
+    {
+      "rank": 10,
+      "anilistId": 763,
+      "tmdbId": 37419,
+      "mediaType": "tv",
+      "title": "Zoids",
+      "rating": 7.07
+    },
+    {
+      "rank": 11,
+      "anilistId": 58,
+      "tmdbId": 19855,
+      "mediaType": "tv",
+      "title": "Blue Gender",
+      "rating": 7.03
+    },
+    {
+      "rank": 12,
+      "anilistId": 2330,
+      "tmdbId": 34841,
+      "mediaType": "tv",
+      "title": "Jibaku-kun",
+      "rating": 6.97
+    },
+    {
+      "rank": 13,
+      "anilistId": 1312,
+      "tmdbId": 8664,
+      "mediaType": "tv",
+      "title": "Chikyuu Bouei Kigyou Dai-Guard",
+      "rating": 6.9
+    },
+    {
+      "rank": 14,
+      "anilistId": 2383,
+      "tmdbId": 22784,
+      "mediaType": "tv",
+      "title": "Cybersix",
+      "rating": 6.82
+    },
+    {
+      "rank": 15,
+      "anilistId": 2907,
+      "tmdbId": 86389,
+      "mediaType": "tv",
+      "title": "Cyborg Kuro-chan",
+      "rating": 6.81
+    },
+    {
+      "rank": 16,
+      "anilistId": 1024,
+      "tmdbId": 34165,
+      "mediaType": "tv",
+      "title": "Weiß Kreuz OVA",
+      "rating": 6.76
+    },
+    {
+      "rank": 17,
+      "anilistId": 554,
+      "tmdbId": 34751,
+      "mediaType": "tv",
+      "title": "Koutetsu Tenshi Kurumi",
+      "rating": 6.75
+    },
+    {
+      "rank": 18,
+      "anilistId": 2901,
+      "tmdbId": 56426,
+      "mediaType": "tv",
+      "title": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo The Movie",
+      "rating": 6.73
+    },
+    {
+      "rank": 19,
+      "anilistId": 1166,
+      "tmdbId": 74944,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Gouka Kenran",
+      "rating": 6.69
+    },
+    {
+      "rank": 20,
+      "anilistId": 1018,
+      "tmdbId": 61337,
+      "mediaType": "tv",
+      "title": "Majutsushi Orphen: Revenge",
+      "rating": 6.63
+    },
+    {
+      "rank": 21,
+      "anilistId": 293,
+      "tmdbId": 42694,
+      "mediaType": "tv",
+      "title": "Di Gi Charat",
+      "rating": 6.62
+    },
+    {
+      "rank": 22,
+      "anilistId": 2245,
+      "tmdbId": 43957,
+      "mediaType": "tv",
+      "title": "Seraphim Call",
+      "rating": 6.41
+    },
+    {
+      "rank": 23,
+      "anilistId": 1300,
+      "tmdbId": 21289,
+      "mediaType": "tv",
+      "title": "Omishi Mahou Gekijou: Risky★Safety",
+      "rating": 6.4
+    },
+    {
+      "rank": 24,
+      "anilistId": 10916,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu no Fuyuyasumi (2000)",
+      "rating": 6.34
+    },
+    {
+      "rank": 25,
+      "anilistId": 2613,
+      "tmdbId": 19239,
+      "mediaType": "tv",
+      "title": "Mirai Shounen Conan 2: Taiga Daibouken",
+      "rating": 6.31
+    },
+    {
+      "rank": 26,
+      "anilistId": 347,
+      "tmdbId": 39026,
+      "mediaType": "tv",
+      "title": "Wild Arms: Twilight Venom",
+      "rating": 6.23
+    },
+    {
+      "rank": 27,
+      "anilistId": 979,
+      "tmdbId": 31713,
+      "mediaType": "tv",
+      "title": "Street Fighter Zero The Animation",
+      "rating": 6.21
+    },
+    {
+      "rank": 28,
+      "anilistId": 215,
+      "tmdbId": 116741,
+      "mediaType": "tv",
+      "title": "Pia Carrot e Youkoso!! 2 DX",
+      "rating": 6.09
+    },
+    {
+      "rank": 29,
+      "anilistId": 744,
+      "tmdbId": 34736,
+      "mediaType": "tv",
+      "title": "Trouble Chocolate",
+      "rating": 6.09
+    },
+    {
+      "rank": 30,
+      "anilistId": 1057,
+      "tmdbId": 21985,
+      "mediaType": "tv",
+      "title": "Ippatsu Kiki Musume",
+      "rating": 5.95
+    },
+    {
+      "rank": 31,
+      "anilistId": 14249,
+      "tmdbId": 34864,
+      "mediaType": "tv",
+      "title": "Ribbon no Kishi (1999)",
+      "rating": 5.86
+    },
+    {
+      "rank": 32,
+      "anilistId": 841,
+      "tmdbId": 11147,
+      "mediaType": "tv",
+      "title": "Colorful",
+      "rating": 5.74
+    },
+    {
+      "rank": 33,
+      "anilistId": 1627,
+      "tmdbId": 53360,
+      "mediaType": "tv",
+      "title": "Choushin Hime Dangaizer 3",
+      "rating": 5.69
+    },
+    {
+      "rank": 34,
+      "anilistId": 2483,
+      "tmdbId": 116335,
+      "mediaType": "tv",
+      "title": "Kaitouranma The Animation",
+      "rating": 5.68
+    },
+    {
+      "rank": 35,
+      "anilistId": 16261,
+      "tmdbId": 755417,
+      "mediaType": "movie",
+      "title": "Arisa☆Good Luck",
+      "rating": 5.63
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

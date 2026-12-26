@@ -1,0 +1,19 @@
+{
+  "year": 1971,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3843,
+      "tmdbId": 70520,
+      "mediaType": "movie",
+      "title": "Ali Baba to 40-hiki no Touzoku",
+      "rating": 5.42
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

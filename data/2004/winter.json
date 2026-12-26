@@ -1,0 +1,347 @@
+{
+  "year": 2004,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 801,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: Stand Alone Complex 2nd GIG",
+      "rating": 8.47
+    },
+    {
+      "rank": 2,
+      "anilistId": 139,
+      "tmdbId": 45952,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter: Greed Island Final",
+      "rating": 8.26
+    },
+    {
+      "rank": 3,
+      "anilistId": 468,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Innocence",
+      "rating": 7.77
+    },
+    {
+      "rank": 4,
+      "anilistId": 323,
+      "tmdbId": 9343,
+      "mediaType": "tv",
+      "title": "Mousou Dairinin",
+      "rating": 7.58
+    },
+    {
+      "rank": 5,
+      "anilistId": 242,
+      "tmdbId": 24913,
+      "mediaType": "tv",
+      "title": "Gokusen",
+      "rating": 7.33
+    },
+    {
+      "rank": 6,
+      "anilistId": 2514,
+      "tmdbId": 1084338,
+      "mediaType": "movie",
+      "title": "Meitantei Conan OVA 04: Conan to Kid to Crystal Mother",
+      "rating": 7.31
+    },
+    {
+      "rank": 7,
+      "anilistId": 158,
+      "tmdbId": 42468,
+      "mediaType": "tv",
+      "title": "Maria-sama ga Miteru",
+      "rating": 7.3
+    },
+    {
+      "rank": 8,
+      "anilistId": 1203,
+      "tmdbId": 20062,
+      "mediaType": "movie",
+      "title": "Nitaboh",
+      "rating": 7.29
+    },
+    {
+      "rank": 9,
+      "anilistId": 463,
+      "tmdbId": 44728,
+      "mediaType": "movie",
+      "title": "One Piece Movie 05: Norowareta Seiken",
+      "rating": 7.23
+    },
+    {
+      "rank": 10,
+      "anilistId": 2656,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 25: Nobita no Wan Nyan Jikuuden",
+      "rating": 7.22
+    },
+    {
+      "rank": 11,
+      "anilistId": 1259,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Tenkai-hen Josou - Overture",
+      "rating": 7.12
+    },
+    {
+      "rank": 12,
+      "anilistId": 974,
+      "tmdbId": 15981,
+      "mediaType": "movie",
+      "title": "Dead Leaves",
+      "rating": 7.05
+    },
+    {
+      "rank": 13,
+      "anilistId": 108,
+      "tmdbId": 34820,
+      "mediaType": "tv",
+      "title": "Ou Dorobou Jing in Seventh Heaven",
+      "rating": 6.97
+    },
+    {
+      "rank": 14,
+      "anilistId": 284,
+      "tmdbId": 34823,
+      "mediaType": "tv",
+      "title": "Area 88 (TV)",
+      "rating": 6.87
+    },
+    {
+      "rank": 15,
+      "anilistId": 636,
+      "tmdbId": 34723,
+      "mediaType": "tv",
+      "title": "Juubee-chan 2: Siberia Yagyuu no Gyakushuu",
+      "rating": 6.85
+    },
+    {
+      "rank": 16,
+      "anilistId": 1246,
+      "tmdbId": 34730,
+      "mediaType": "tv",
+      "title": "Yuugo: Koushounin",
+      "rating": 6.82
+    },
+    {
+      "rank": 17,
+      "anilistId": 603,
+      "tmdbId": 37508,
+      "mediaType": "tv",
+      "title": "Futari wa Precure",
+      "rating": 6.79
+    },
+    {
+      "rank": 18,
+      "anilistId": 1082,
+      "tmdbId": 34081,
+      "mediaType": "tv",
+      "title": "Hikari to Mizu no Daphne",
+      "rating": 6.69
+    },
+    {
+      "rank": 19,
+      "anilistId": 222,
+      "tmdbId": 12174,
+      "mediaType": "tv",
+      "title": "Mezzo DSA",
+      "rating": 6.64
+    },
+    {
+      "rank": 20,
+      "anilistId": 148,
+      "tmdbId": 35869,
+      "mediaType": "tv",
+      "title": "Kita e.: Diamond Dust Drops",
+      "rating": 6.53
+    },
+    {
+      "rank": 21,
+      "anilistId": 1149,
+      "tmdbId": 12333,
+      "mediaType": "tv",
+      "title": "Choujuushin Gravion Zwei",
+      "rating": 6.5
+    },
+    {
+      "rank": 22,
+      "anilistId": 438,
+      "tmdbId": 62176,
+      "mediaType": "tv",
+      "title": "Phantom The Animation",
+      "rating": 6.45
+    },
+    {
+      "rank": 23,
+      "anilistId": 295,
+      "tmdbId": 12352,
+      "mediaType": "tv",
+      "title": "Divergence Eve 2: Misaki Chronicles",
+      "rating": 6.42
+    },
+    {
+      "rank": 24,
+      "anilistId": 3638,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Kaiketsu Zorori",
+      "rating": 6.37
+    },
+    {
+      "rank": 25,
+      "anilistId": 1085,
+      "tmdbId": 36287,
+      "mediaType": "tv",
+      "title": "Interlude",
+      "rating": 6.33
+    },
+    {
+      "rank": 26,
+      "anilistId": 2534,
+      "tmdbId": 35153,
+      "mediaType": "tv",
+      "title": "Angelique",
+      "rating": 6.19
+    },
+    {
+      "rank": 27,
+      "anilistId": 17963,
+      "tmdbId": 12050,
+      "mediaType": "tv",
+      "title": "Tetsuwan Atom: Kagayakeru Hoshi - Anata wa Aoku, Utsukushii...",
+      "rating": 6.17
+    },
+    {
+      "rank": 28,
+      "anilistId": 2740,
+      "tmdbId": 70038,
+      "mediaType": "tv",
+      "title": "Monkey Turn",
+      "rating": 6.14
+    },
+    {
+      "rank": 29,
+      "anilistId": 864,
+      "tmdbId": 20111,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam SEED MSV Astray",
+      "rating": 6.1
+    },
+    {
+      "rank": 30,
+      "anilistId": 693,
+      "tmdbId": 8907,
+      "mediaType": "tv",
+      "title": "Burn Up Scramble",
+      "rating": 6.08
+    },
+    {
+      "rank": 31,
+      "anilistId": 204,
+      "tmdbId": 37857,
+      "mediaType": "tv",
+      "title": "Yumeria",
+      "rating": 6.07
+    },
+    {
+      "rank": 32,
+      "anilistId": 8965,
+      "tmdbId": 5622,
+      "mediaType": "tv",
+      "title": "Tottoko Hamtarou OVA 3: Hamuchanzu to Niji no Kuni no Oujisama - Sekai de Ichiban no Takaramono",
+      "rating": 5.92
+    },
+    {
+      "rank": 33,
+      "anilistId": 1977,
+      "tmdbId": 218791,
+      "mediaType": "movie",
+      "title": "Hijikata Toshizou: Shiro no Kiseki",
+      "rating": 5.81
+    },
+    {
+      "rank": 34,
+      "anilistId": 5469,
+      "tmdbId": 48606,
+      "mediaType": "movie",
+      "title": "Birthday Boy",
+      "rating": 5.77
+    },
+    {
+      "rank": 35,
+      "anilistId": 7122,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Dai Yamato Zero-gou",
+      "rating": 5.76
+    },
+    {
+      "rank": 36,
+      "anilistId": 927,
+      "tmdbId": 75911,
+      "mediaType": "tv",
+      "title": "Transformers Superlink",
+      "rating": 5.73
+    },
+    {
+      "rank": 37,
+      "anilistId": 1099,
+      "tmdbId": 42673,
+      "mediaType": "tv",
+      "title": "Shadow Skill: Kurudaryuu Kousatsuhou no Himitsu",
+      "rating": 5.38
+    },
+    {
+      "rank": 38,
+      "anilistId": 2789,
+      "tmdbId": 5594,
+      "mediaType": "tv",
+      "title": "B-Legend! Battle B-Daman",
+      "rating": 5.27
+    },
+    {
+      "rank": 39,
+      "anilistId": 681,
+      "tmdbId": 634622,
+      "mediaType": "movie",
+      "title": "Tenbatsu Angel Rabbie☆",
+      "rating": 4.93
+    },
+    {
+      "rank": 40,
+      "anilistId": 1053,
+      "tmdbId": 36207,
+      "mediaType": "tv",
+      "title": "Tokyo Daigaku Monogatari",
+      "rating": 4.87
+    },
+    {
+      "rank": 41,
+      "anilistId": 112,
+      "tmdbId": 34716,
+      "mediaType": "tv",
+      "title": "Chou Henshin Cosprayers",
+      "rating": 4.57
+    },
+    {
+      "rank": 42,
+      "anilistId": 2391,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "SD Gundam Force",
+      "rating": 4.53
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

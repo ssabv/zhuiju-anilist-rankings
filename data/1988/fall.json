@@ -1,0 +1,139 @@
+{
+  "year": 1988,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 949,
+      "tmdbId": 66931,
+      "mediaType": "tv",
+      "title": "Top wo Nerae! Gunbuster",
+      "rating": 7.72
+    },
+    {
+      "rank": 2,
+      "anilistId": 2454,
+      "tmdbId": 9103,
+      "mediaType": "tv",
+      "title": "Kimagure Orange☆Road: Ano Hi ni Kaeritai",
+      "rating": 7.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 1093,
+      "tmdbId": 34800,
+      "mediaType": "tv",
+      "title": "Oishinbo",
+      "rating": 7.05
+    },
+    {
+      "rank": 4,
+      "anilistId": 4061,
+      "tmdbId": 9892,
+      "mediaType": "tv",
+      "title": "Shin Grimm Meisaku Gekijou",
+      "rating": 7.0
+    },
+    {
+      "rank": 5,
+      "anilistId": 2048,
+      "tmdbId": 44631,
+      "mediaType": "tv",
+      "title": "Kikou Ryouhei Merowlink",
+      "rating": 6.98
+    },
+    {
+      "rank": 6,
+      "anilistId": 3838,
+      "tmdbId": 102754,
+      "mediaType": "tv",
+      "title": "Himitsu no Akko-chan 2",
+      "rating": 6.84
+    },
+    {
+      "rank": 7,
+      "anilistId": 1328,
+      "tmdbId": 117853,
+      "mediaType": "movie",
+      "title": "1 Pound no Fukuin",
+      "rating": 6.45
+    },
+    {
+      "rank": 8,
+      "anilistId": 1153,
+      "tmdbId": 65959,
+      "mediaType": "tv",
+      "title": "Crying Freeman",
+      "rating": 6.4
+    },
+    {
+      "rank": 9,
+      "anilistId": 499,
+      "tmdbId": 44179,
+      "mediaType": "movie",
+      "title": "Makai Toshi Shinjuku",
+      "rating": 6.22
+    },
+    {
+      "rank": 10,
+      "anilistId": 1552,
+      "tmdbId": 99162,
+      "mediaType": "tv",
+      "title": "Hiatari Ryoukou! Yume no Naka ni Kimi ga Ita",
+      "rating": 6.22
+    },
+    {
+      "rank": 11,
+      "anilistId": 1832,
+      "tmdbId": 81014,
+      "mediaType": "tv",
+      "title": "Project Zeorymer",
+      "rating": 6.06
+    },
+    {
+      "rank": 12,
+      "anilistId": 2516,
+      "tmdbId": 79334,
+      "mediaType": "tv",
+      "title": "Uchuu no Senshi",
+      "rating": 6.05
+    },
+    {
+      "rank": 13,
+      "anilistId": 1960,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman",
+      "rating": 5.87
+    },
+    {
+      "rank": 14,
+      "anilistId": 4318,
+      "tmdbId": 44022,
+      "mediaType": "tv",
+      "title": "Ryuu Seiki",
+      "rating": 5.76
+    },
+    {
+      "rank": 15,
+      "anilistId": 7818,
+      "tmdbId": 466355,
+      "mediaType": "movie",
+      "title": "Yousei Ou",
+      "rating": 5.68
+    },
+    {
+      "rank": 16,
+      "anilistId": 18071,
+      "tmdbId": 335614,
+      "mediaType": "movie",
+      "title": "Chalk-iro no People",
+      "rating": 4.65
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

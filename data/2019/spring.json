@@ -1,0 +1,507 @@
+{
+  "year": 2019,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 104578,
+      "tmdbId": 1429,
+      "mediaType": "tv",
+      "title": "Shingeki no Kyojin Season 3 Part 2",
+      "rating": 8.88
+    },
+    {
+      "rank": 2,
+      "anilistId": 101922,
+      "tmdbId": 85937,
+      "mediaType": "tv",
+      "title": "Kimetsu no Yaiba",
+      "rating": 8.47
+    },
+    {
+      "rank": 3,
+      "anilistId": 104157,
+      "tmdbId": 82739,
+      "mediaType": "tv",
+      "title": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+      "rating": 8.44
+    },
+    {
+      "rank": 4,
+      "anilistId": 105334,
+      "tmdbId": 85991,
+      "mediaType": "tv",
+      "title": "Fruits Basket 1st Season",
+      "rating": 8.21
+    },
+    {
+      "rank": 5,
+      "anilistId": 103223,
+      "tmdbId": 65931,
+      "mediaType": "tv",
+      "title": "Bungou Stray Dogs 3rd Season",
+      "rating": 8.09
+    },
+    {
+      "rank": 6,
+      "anilistId": 105749,
+      "tmdbId": 60761,
+      "mediaType": "tv",
+      "title": "Diamond no Ace: Act II",
+      "rating": 8.07
+    },
+    {
+      "rank": 7,
+      "anilistId": 101281,
+      "tmdbId": 83962,
+      "mediaType": "tv",
+      "title": "Carole & Tuesday",
+      "rating": 7.93
+    },
+    {
+      "rank": 8,
+      "anilistId": 103302,
+      "tmdbId": 85843,
+      "mediaType": "tv",
+      "title": "Kono Oto Tomare!",
+      "rating": 7.92
+    },
+    {
+      "rank": 9,
+      "anilistId": 108039,
+      "tmdbId": 88865,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: The Origin - Zenya Akai Suisei",
+      "rating": 7.88
+    },
+    {
+      "rank": 10,
+      "anilistId": 106206,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 23: Konjou no Fist",
+      "rating": 7.81
+    },
+    {
+      "rank": 11,
+      "anilistId": 101992,
+      "tmdbId": 62564,
+      "mediaType": "tv",
+      "title": "Hibike! Euphonium Movie 3: Chikai no Finale",
+      "rating": 7.79
+    },
+    {
+      "rank": 12,
+      "anilistId": 97668,
+      "tmdbId": 63926,
+      "mediaType": "tv",
+      "title": "One Punch Man 2nd Season",
+      "rating": 7.77
+    },
+    {
+      "rank": 13,
+      "anilistId": 99425,
+      "tmdbId": 553600,
+      "mediaType": "movie",
+      "title": "Promare",
+      "rating": 7.77
+    },
+    {
+      "rank": 14,
+      "anilistId": 105200,
+      "tmdbId": 78941,
+      "mediaType": "tv",
+      "title": "Aggressive Retsuko (ONA) 2nd Season",
+      "rating": 7.75
+    },
+    {
+      "rank": 15,
+      "anilistId": 97918,
+      "tmdbId": 567006,
+      "mediaType": "movie",
+      "title": "Koutetsujou no Kabaneri Movie 3: Unato Kessen",
+      "rating": 7.66
+    },
+    {
+      "rank": 16,
+      "anilistId": 105018,
+      "tmdbId": 530079,
+      "mediaType": "movie",
+      "title": "Kimi to, Nami ni Noretara",
+      "rating": 7.63
+    },
+    {
+      "rank": 17,
+      "anilistId": 101386,
+      "tmdbId": 85990,
+      "mediaType": "tv",
+      "title": "Hitoribocchi no Marumaru Seikatsu",
+      "rating": 7.49
+    },
+    {
+      "rank": 18,
+      "anilistId": 107313,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin the IIIrd: Mine Fujiko no Uso",
+      "rating": 7.48
+    },
+    {
+      "rank": 19,
+      "anilistId": 99230,
+      "tmdbId": 84655,
+      "mediaType": "tv",
+      "title": "Rilakkuma to Kaoru-san",
+      "rating": 7.42
+    },
+    {
+      "rank": 20,
+      "anilistId": 104454,
+      "tmdbId": 87478,
+      "mediaType": "tv",
+      "title": "Isekai Quartet",
+      "rating": 7.42
+    },
+    {
+      "rank": 21,
+      "anilistId": 105914,
+      "tmdbId": 87461,
+      "mediaType": "tv",
+      "title": "Sewayaki Kitsune no Senko-san",
+      "rating": 7.4
+    },
+    {
+      "rank": 22,
+      "anilistId": 103900,
+      "tmdbId": 87432,
+      "mediaType": "tv",
+      "title": "Bokutachi wa Benkyou ga Dekinai",
+      "rating": 7.38
+    },
+    {
+      "rank": 23,
+      "anilistId": 106051,
+      "tmdbId": 87445,
+      "mediaType": "tv",
+      "title": "Senryuu Shoujo",
+      "rating": 7.34
+    },
+    {
+      "rank": 24,
+      "anilistId": 103555,
+      "tmdbId": 87456,
+      "mediaType": "tv",
+      "title": "Mix: Meisei Story",
+      "rating": 7.27
+    },
+    {
+      "rank": 25,
+      "anilistId": 104200,
+      "tmdbId": 76139,
+      "mediaType": "tv",
+      "title": "Poputepipikku TV Special",
+      "rating": 7.27
+    },
+    {
+      "rank": 26,
+      "anilistId": 101261,
+      "tmdbId": 86919,
+      "mediaType": "tv",
+      "title": "Sarazanmai",
+      "rating": 7.26
+    },
+    {
+      "rank": 27,
+      "anilistId": 9488,
+      "tmdbId": 539140,
+      "mediaType": "movie",
+      "title": "Cencoroll Connect",
+      "rating": 7.21
+    },
+    {
+      "rank": 28,
+      "anilistId": 107447,
+      "tmdbId": 79024,
+      "mediaType": "tv",
+      "title": "Aikatsu Friends!: Kagayaki no Jewel",
+      "rating": 7.13
+    },
+    {
+      "rank": 29,
+      "anilistId": 103221,
+      "tmdbId": 585077,
+      "mediaType": "movie",
+      "title": "Kaijuu no Kodomo",
+      "rating": 7.1
+    },
+    {
+      "rank": 30,
+      "anilistId": 100112,
+      "tmdbId": 85844,
+      "mediaType": "tv",
+      "title": "Kenja no Mago",
+      "rating": 6.95
+    },
+    {
+      "rank": 31,
+      "anilistId": 102939,
+      "tmdbId": 85935,
+      "mediaType": "tv",
+      "title": "Mayonaka no Occult Koumuin",
+      "rating": 6.82
+    },
+    {
+      "rank": 32,
+      "anilistId": 105989,
+      "tmdbId": 87462,
+      "mediaType": "tv",
+      "title": "Midara na Ao-chan wa Benkyou ga Dekinai",
+      "rating": 6.76
+    },
+    {
+      "rank": 33,
+      "anilistId": 98784,
+      "tmdbId": 589082,
+      "mediaType": "movie",
+      "title": "Hakubo",
+      "rating": 6.75
+    },
+    {
+      "rank": 34,
+      "anilistId": 107864,
+      "tmdbId": 597419,
+      "mediaType": "movie",
+      "title": "Ta ga Tame no Alchemist",
+      "rating": 6.71
+    },
+    {
+      "rank": 35,
+      "anilistId": 100269,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm",
+      "rating": 6.67
+    },
+    {
+      "rank": 36,
+      "anilistId": 104325,
+      "tmdbId": 86836,
+      "mediaType": "tv",
+      "title": "Nande Koko ni Sensei ga!?",
+      "rating": 6.66
+    },
+    {
+      "rank": 37,
+      "anilistId": 100663,
+      "tmdbId": 80795,
+      "mediaType": "tv",
+      "title": "Ultraman",
+      "rating": 6.63
+    },
+    {
+      "rank": 38,
+      "anilistId": 105807,
+      "tmdbId": 85940,
+      "mediaType": "tv",
+      "title": "7 Seeds",
+      "rating": 6.61
+    },
+    {
+      "rank": 39,
+      "anilistId": 108853,
+      "tmdbId": 67667,
+      "mediaType": "tv",
+      "title": "Beyblade Burst Gachi",
+      "rating": 6.57
+    },
+    {
+      "rank": 40,
+      "anilistId": 97995,
+      "tmdbId": 87142,
+      "mediaType": "tv",
+      "title": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO",
+      "rating": 6.54
+    },
+    {
+      "rank": 41,
+      "anilistId": 104071,
+      "tmdbId": 83451,
+      "mediaType": "tv",
+      "title": "Hangyakusei Million Arthur 2nd Season",
+      "rating": 6.54
+    },
+    {
+      "rank": 42,
+      "anilistId": 105928,
+      "tmdbId": 87464,
+      "mediaType": "tv",
+      "title": "RobiHachi",
+      "rating": 6.51
+    },
+    {
+      "rank": 43,
+      "anilistId": 108767,
+      "tmdbId": 66562,
+      "mediaType": "tv",
+      "title": "Youkai Watch!",
+      "rating": 6.51
+    },
+    {
+      "rank": 44,
+      "anilistId": 104378,
+      "tmdbId": 87693,
+      "mediaType": "tv",
+      "title": "Strike Witches: 501 Butai Hasshin Shimasu!",
+      "rating": 6.5
+    },
+    {
+      "rank": 45,
+      "anilistId": 105962,
+      "tmdbId": 71012,
+      "mediaType": "tv",
+      "title": "Cinderella Girls Gekijou: Climax Season",
+      "rating": 6.5
+    },
+    {
+      "rank": 46,
+      "anilistId": 106967,
+      "tmdbId": 86823,
+      "mediaType": "tv",
+      "title": "Miru Tights",
+      "rating": 6.35
+    },
+    {
+      "rank": 47,
+      "anilistId": 102064,
+      "tmdbId": 87473,
+      "mediaType": "tv",
+      "title": "Yatogame-chan Kansatsu Nikki",
+      "rating": 6.29
+    },
+    {
+      "rank": 48,
+      "anilistId": 101597,
+      "tmdbId": 85841,
+      "mediaType": "tv",
+      "title": "Gunjou no Magmell",
+      "rating": 6.27
+    },
+    {
+      "rank": 49,
+      "anilistId": 104989,
+      "tmdbId": 87465,
+      "mediaType": "tv",
+      "title": "Hachigatsu no Cinderella Nine",
+      "rating": 6.25
+    },
+    {
+      "rank": 50,
+      "anilistId": 104721,
+      "tmdbId": 572647,
+      "mediaType": "movie",
+      "title": "Laidbackers",
+      "rating": 6.21
+    },
+    {
+      "rank": 51,
+      "anilistId": 104284,
+      "tmdbId": 87692,
+      "mediaType": "tv",
+      "title": "Choukadou Girl ⅙",
+      "rating": 6.09
+    },
+    {
+      "rank": 52,
+      "anilistId": 105907,
+      "tmdbId": 575220,
+      "mediaType": "movie",
+      "title": "Frame Arms Girl Movie: Kyakkya Ufufu na Wonderland",
+      "rating": 6.05
+    },
+    {
+      "rank": 53,
+      "anilistId": 107418,
+      "tmdbId": 86835,
+      "mediaType": "tv",
+      "title": "Fairy Gone",
+      "rating": 5.97
+    },
+    {
+      "rank": 54,
+      "anilistId": 106568,
+      "tmdbId": 82846,
+      "mediaType": "tv",
+      "title": "Bakumatsu Crisis",
+      "rating": 5.94
+    },
+    {
+      "rank": 55,
+      "anilistId": 116330,
+      "tmdbId": 83454,
+      "mediaType": "tv",
+      "title": "Kouya no Kotobuki Hikoutai Gaiden: Oozora no Harukaze Hikoutai",
+      "rating": 5.94
+    },
+    {
+      "rank": 56,
+      "anilistId": 106607,
+      "tmdbId": 87480,
+      "mediaType": "tv",
+      "title": "Jimoto ga Japan",
+      "rating": 5.76
+    },
+    {
+      "rank": 57,
+      "anilistId": 104147,
+      "tmdbId": 87463,
+      "mediaType": "tv",
+      "title": "Joshikausei",
+      "rating": 5.75
+    },
+    {
+      "rank": 58,
+      "anilistId": 104212,
+      "tmdbId": 87474,
+      "mediaType": "tv",
+      "title": "Namu Amida Butsu! Rendai Utena",
+      "rating": 5.55
+    },
+    {
+      "rank": 59,
+      "anilistId": 115238,
+      "tmdbId": 69288,
+      "mediaType": "tv",
+      "title": "Chokotto Anime Kemono Friends 3",
+      "rating": 5.54
+    },
+    {
+      "rank": 60,
+      "anilistId": 106239,
+      "tmdbId": 87476,
+      "mediaType": "tv",
+      "title": "Nobunaga-sensei no Osanazuma",
+      "rating": 5.48
+    },
+    {
+      "rank": 61,
+      "anilistId": 101814,
+      "tmdbId": 87457,
+      "mediaType": "tv",
+      "title": "Shoumetsu Toshi",
+      "rating": 5.44
+    },
+    {
+      "rank": 62,
+      "anilistId": 106750,
+      "tmdbId": 576617,
+      "mediaType": "movie",
+      "title": "Kyochuu Rettou",
+      "rating": 4.75
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

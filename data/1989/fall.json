@@ -1,0 +1,227 @@
+{
+  "year": 1989,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1472,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter 3",
+      "rating": 7.74
+    },
+    {
+      "rank": 2,
+      "anilistId": 149939,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma 1/2 Nettou Hen",
+      "rating": 7.62
+    },
+    {
+      "rank": 3,
+      "anilistId": 324,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "Kidou Keisatsu Patlabor: On Television",
+      "rating": 7.55
+    },
+    {
+      "rank": 4,
+      "anilistId": 691,
+      "tmdbId": 30395,
+      "mediaType": "tv",
+      "title": "Yawara!",
+      "rating": 7.37
+    },
+    {
+      "rank": 5,
+      "anilistId": 312,
+      "tmdbId": 46419,
+      "mediaType": "tv",
+      "title": "Ace wo Nerae! Final Stage",
+      "rating": 6.99
+    },
+    {
+      "rank": 6,
+      "anilistId": 2569,
+      "tmdbId": 20214,
+      "mediaType": "tv",
+      "title": "Jungle Book Shounen Mowgli",
+      "rating": 6.78
+    },
+    {
+      "rank": 7,
+      "anilistId": 3077,
+      "tmdbId": 83862,
+      "mediaType": "tv",
+      "title": "Warau Salesman",
+      "rating": 6.68
+    },
+    {
+      "rank": 8,
+      "anilistId": 2820,
+      "tmdbId": 8721,
+      "mediaType": "tv",
+      "title": "Time Travel Tondekeman!",
+      "rating": 6.53
+    },
+    {
+      "rank": 9,
+      "anilistId": 1298,
+      "tmdbId": 87054,
+      "mediaType": "tv",
+      "title": "Project A-Ko 4: Final",
+      "rating": 6.47
+    },
+    {
+      "rank": 10,
+      "anilistId": 2556,
+      "tmdbId": 43863,
+      "mediaType": "tv",
+      "title": "Jungle Taitei (1989)",
+      "rating": 6.36
+    },
+    {
+      "rank": 11,
+      "anilistId": 1266,
+      "tmdbId": 35993,
+      "mediaType": "tv",
+      "title": "Yoroiden Samurai Troopers Kikoutei Densetsu",
+      "rating": 6.32
+    },
+    {
+      "rank": 12,
+      "anilistId": 1880,
+      "tmdbId": 45471,
+      "mediaType": "tv",
+      "title": "Midnight Eye: Gokuu II",
+      "rating": 6.25
+    },
+    {
+      "rank": 13,
+      "anilistId": 3116,
+      "tmdbId": 45037,
+      "mediaType": "tv",
+      "title": "Dash! Yonkurou",
+      "rating": 6.24
+    },
+    {
+      "rank": 14,
+      "anilistId": 2414,
+      "tmdbId": 115790,
+      "mediaType": "tv",
+      "title": "Assemble Insert",
+      "rating": 6.21
+    },
+    {
+      "rank": 15,
+      "anilistId": 1276,
+      "tmdbId": 17755,
+      "mediaType": "tv",
+      "title": "Ys",
+      "rating": 6.15
+    },
+    {
+      "rank": 16,
+      "anilistId": 2679,
+      "tmdbId": 49288,
+      "mediaType": "tv",
+      "title": "Teki wa Kaizoku: Neko-tachi no Kyouen",
+      "rating": 6.01
+    },
+    {
+      "rank": 17,
+      "anilistId": 98450,
+      "tmdbId": 25550,
+      "mediaType": "tv",
+      "title": "Komatsu Sakyou Anime Gekijou",
+      "rating": 5.9
+    },
+    {
+      "rank": 18,
+      "anilistId": 5629,
+      "tmdbId": 9478,
+      "mediaType": "tv",
+      "title": "Choujuu Kishin Dancougar: Hakunetsu no Shuushou",
+      "rating": 5.8
+    },
+    {
+      "rank": 19,
+      "anilistId": 1227,
+      "tmdbId": 114236,
+      "mediaType": "tv",
+      "title": "Shuten Douji",
+      "rating": 5.65
+    },
+    {
+      "rank": 20,
+      "anilistId": 126642,
+      "tmdbId": 598102,
+      "mediaType": "movie",
+      "title": "Isewan Taifuu Monogatari",
+      "rating": 5.49
+    },
+    {
+      "rank": 21,
+      "anilistId": 16163,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Kirakira Boshi no Namida",
+      "rating": 5.45
+    },
+    {
+      "rank": 22,
+      "anilistId": 1833,
+      "tmdbId": 411063,
+      "mediaType": "movie",
+      "title": "Hyper-Psychic Geo Garaga",
+      "rating": 5.26
+    },
+    {
+      "rank": 23,
+      "anilistId": 3882,
+      "tmdbId": 66032,
+      "mediaType": "movie",
+      "title": "Seijuuki Cyguard",
+      "rating": 5.21
+    },
+    {
+      "rank": 24,
+      "anilistId": 7475,
+      "tmdbId": 73709,
+      "mediaType": "movie",
+      "title": "Ano Ko ni 1000%",
+      "rating": 4.96
+    },
+    {
+      "rank": 25,
+      "anilistId": 6346,
+      "tmdbId": 73784,
+      "mediaType": "movie",
+      "title": "Cherry no Manma",
+      "rating": 4.79
+    },
+    {
+      "rank": 26,
+      "anilistId": 3306,
+      "tmdbId": 168861,
+      "mediaType": "movie",
+      "title": "Aoki Honoo",
+      "rating": 4.72
+    },
+    {
+      "rank": 27,
+      "anilistId": 182548,
+      "tmdbId": 45535,
+      "mediaType": "tv",
+      "title": "Kaiketsu Zorori no Dragon Taiji",
+      "rating": 4.09
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "year": 1978,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 302,
+      "tmdbId": 19239,
+      "mediaType": "tv",
+      "title": "Mirai Shounen Conan",
+      "rating": 7.98
+    },
+    {
+      "rank": 2,
+      "anilistId": 1236,
+      "tmdbId": 44777,
+      "mediaType": "tv",
+      "title": "SF Saiyuuki Starzinger",
+      "rating": 7.04
+    },
+    {
+      "rank": 3,
+      "anilistId": 2816,
+      "tmdbId": 8996,
+      "mediaType": "tv",
+      "title": "Toushou Daimos",
+      "rating": 6.88
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

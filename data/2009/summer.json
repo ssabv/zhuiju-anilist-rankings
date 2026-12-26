@@ -1,0 +1,363 @@
+{
+  "year": 2009,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5341,
+      "tmdbId": 26707,
+      "mediaType": "tv",
+      "title": "Ookami to Koushinryou II",
+      "rating": 8.34
+    },
+    {
+      "rank": 2,
+      "anilistId": 5081,
+      "tmdbId": 46195,
+      "mediaType": "tv",
+      "title": "Bakemonogatari",
+      "rating": 8.29
+    },
+    {
+      "rank": 3,
+      "anilistId": 6675,
+      "tmdbId": 71883,
+      "mediaType": "movie",
+      "title": "Redline",
+      "rating": 8.12
+    },
+    {
+      "rank": 4,
+      "anilistId": 5681,
+      "tmdbId": 28874,
+      "mediaType": "movie",
+      "title": "Summer Wars",
+      "rating": 8.09
+    },
+    {
+      "rank": 5,
+      "anilistId": 6211,
+      "tmdbId": 37866,
+      "mediaType": "tv",
+      "title": "Tokyo Magnitude 8.0",
+      "rating": 8.02
+    },
+    {
+      "rank": 6,
+      "anilistId": 6377,
+      "tmdbId": 42887,
+      "mediaType": "tv",
+      "title": "Zan Sayonara Zetsubou Sensei",
+      "rating": 7.84
+    },
+    {
+      "rank": 7,
+      "anilistId": 6050,
+      "tmdbId": 16950,
+      "mediaType": "tv",
+      "title": "Mahou Sensei Negima!: Mou Hitotsu no Sekai",
+      "rating": 7.63
+    },
+    {
+      "rank": 8,
+      "anilistId": 6927,
+      "tmdbId": 21750,
+      "mediaType": "tv",
+      "title": "Higashi no Eden: Air Communication",
+      "rating": 7.36
+    },
+    {
+      "rank": 9,
+      "anilistId": 5141,
+      "tmdbId": 25887,
+      "mediaType": "tv",
+      "title": "Taishou Yakyuu Musume.",
+      "rating": 7.34
+    },
+    {
+      "rank": 10,
+      "anilistId": 6187,
+      "tmdbId": 45527,
+      "mediaType": "tv",
+      "title": "Nodame Cantabile OVA",
+      "rating": 7.33
+    },
+    {
+      "rank": 11,
+      "anilistId": 6325,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden Movie 3 - Hi no Ishi wo Tsugu Mono",
+      "rating": 7.32
+    },
+    {
+      "rank": 12,
+      "anilistId": 5356,
+      "tmdbId": 43418,
+      "mediaType": "tv",
+      "title": "Canaan",
+      "rating": 7.31
+    },
+    {
+      "rank": 13,
+      "anilistId": 6380,
+      "tmdbId": 37264,
+      "mediaType": "tv",
+      "title": "Tetsuwan Birdy Decode: The Cipher",
+      "rating": 7.29
+    },
+    {
+      "rank": 14,
+      "anilistId": 6604,
+      "tmdbId": 112961,
+      "mediaType": "tv",
+      "title": "Kuruneko",
+      "rating": 7.24
+    },
+    {
+      "rank": 15,
+      "anilistId": 6164,
+      "tmdbId": 34838,
+      "mediaType": "tv",
+      "title": "Aoi Hana",
+      "rating": 7.21
+    },
+    {
+      "rank": 16,
+      "anilistId": 5084,
+      "tmdbId": 64809,
+      "mediaType": "movie",
+      "title": "Mai Mai Shinko to Sennen no Mahou",
+      "rating": 7.2
+    },
+    {
+      "rank": 17,
+      "anilistId": 5998,
+      "tmdbId": 39544,
+      "mediaType": "movie",
+      "title": "Hottarake no Shima: Haruka to Mahou no Kagami",
+      "rating": 7.2
+    },
+    {
+      "rank": 18,
+      "anilistId": 6030,
+      "tmdbId": 34806,
+      "mediaType": "tv",
+      "title": "Needless",
+      "rating": 7.08
+    },
+    {
+      "rank": 19,
+      "anilistId": 6098,
+      "tmdbId": 38141,
+      "mediaType": "tv",
+      "title": "Sora no Manimani",
+      "rating": 7.07
+    },
+    {
+      "rank": 20,
+      "anilistId": 5670,
+      "tmdbId": 37552,
+      "mediaType": "tv",
+      "title": "GA: Geijutsuka Art Design Class",
+      "rating": 6.96
+    },
+    {
+      "rank": 21,
+      "anilistId": 4896,
+      "tmdbId": 25499,
+      "mediaType": "tv",
+      "title": "Umineko no Naku Koro ni",
+      "rating": 6.92
+    },
+    {
+      "rank": 22,
+      "anilistId": 6178,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 12: Arceus Choukoku no Jikuu e",
+      "rating": 6.92
+    },
+    {
+      "rank": 23,
+      "anilistId": 6670,
+      "tmdbId": 309806,
+      "mediaType": "movie",
+      "title": "8-gatsu no Symphony: Shibuya 2002-2003",
+      "rating": 6.87
+    },
+    {
+      "rank": 24,
+      "anilistId": 5914,
+      "tmdbId": 73396,
+      "mediaType": "tv",
+      "title": "Kanamemo",
+      "rating": 6.84
+    },
+    {
+      "rank": 25,
+      "anilistId": 6201,
+      "tmdbId": 34188,
+      "mediaType": "tv",
+      "title": "Princess Lover!",
+      "rating": 6.69
+    },
+    {
+      "rank": 26,
+      "anilistId": 6909,
+      "tmdbId": 8853,
+      "mediaType": "tv",
+      "title": "Jungle Taitei: Yuuki ga Mirai wo Kaeru",
+      "rating": 6.68
+    },
+    {
+      "rank": 27,
+      "anilistId": 6890,
+      "tmdbId": 53353,
+      "mediaType": "tv",
+      "title": "Ontama!",
+      "rating": 6.64
+    },
+    {
+      "rank": 28,
+      "anilistId": 5973,
+      "tmdbId": 36984,
+      "mediaType": "tv",
+      "title": "Fight Ippatsu! Juuden-chan!!",
+      "rating": 6.62
+    },
+    {
+      "rank": 29,
+      "anilistId": 10470,
+      "tmdbId": 62773,
+      "mediaType": "tv",
+      "title": "God Eater Prologue",
+      "rating": 6.57
+    },
+    {
+      "rank": 30,
+      "anilistId": 5454,
+      "tmdbId": 25275,
+      "mediaType": "tv",
+      "title": "Yoku Wakaru Gendai Mahou",
+      "rating": 6.47
+    },
+    {
+      "rank": 31,
+      "anilistId": 7285,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999: Diamond Ring no Kanata e",
+      "rating": 6.38
+    },
+    {
+      "rank": 32,
+      "anilistId": 6129,
+      "tmdbId": 22974,
+      "mediaType": "tv",
+      "title": "Umi Monogatari: Anata ga Ite Kureta Koto",
+      "rating": 6.36
+    },
+    {
+      "rank": 33,
+      "anilistId": 5945,
+      "tmdbId": 81334,
+      "mediaType": "tv",
+      "title": "Element Hunters",
+      "rating": 6.06
+    },
+    {
+      "rank": 34,
+      "anilistId": 10901,
+      "tmdbId": 783187,
+      "mediaType": "movie",
+      "title": "Aoi Hitomi no Onnanoko no Ohanashi",
+      "rating": 6.02
+    },
+    {
+      "rank": 35,
+      "anilistId": 6443,
+      "tmdbId": 43249,
+      "mediaType": "tv",
+      "title": "AIKa Zero",
+      "rating": 6.01
+    },
+    {
+      "rank": 36,
+      "anilistId": 6555,
+      "tmdbId": 665581,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu no Kirakira Daisousaku!",
+      "rating": 5.94
+    },
+    {
+      "rank": 37,
+      "anilistId": 7314,
+      "tmdbId": 37425,
+      "mediaType": "movie",
+      "title": "Yona Yona Penguin",
+      "rating": 5.72
+    },
+    {
+      "rank": 38,
+      "anilistId": 6693,
+      "tmdbId": 89323,
+      "mediaType": "tv",
+      "title": "Yatterman the Movie: Shin Yattermecha Dai Shuugou! Omocha no Kuni de Dai Ketsudan da Koron",
+      "rating": 5.47
+    },
+    {
+      "rank": 39,
+      "anilistId": 169982,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Baikinman vs. Baikinman!?",
+      "rating": 5.27
+    },
+    {
+      "rank": 40,
+      "anilistId": 7060,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Ring of Gundam",
+      "rating": 5.19
+    },
+    {
+      "rank": 41,
+      "anilistId": 9819,
+      "tmdbId": 23698,
+      "mediaType": "movie",
+      "title": "McDull: Xiang Dang Dang",
+      "rating": 5.12
+    },
+    {
+      "rank": 42,
+      "anilistId": 17213,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Dadandan to Futago no Hoshi",
+      "rating": 5.01
+    },
+    {
+      "rank": 43,
+      "anilistId": 6281,
+      "tmdbId": 60131,
+      "mediaType": "movie",
+      "title": "Asylum Session",
+      "rating": 4.76
+    },
+    {
+      "rank": 44,
+      "anilistId": 6063,
+      "tmdbId": 104398,
+      "mediaType": "tv",
+      "title": "Penguin no Mondai Movie",
+      "rating": 4.29
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

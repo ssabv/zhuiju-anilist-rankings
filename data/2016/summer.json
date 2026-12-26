@@ -1,0 +1,579 @@
+{
+  "year": 2016,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20954,
+      "tmdbId": 378064,
+      "mediaType": "movie",
+      "title": "Koe no Katachi",
+      "rating": 8.82
+    },
+    {
+      "rank": 2,
+      "anilistId": 21519,
+      "tmdbId": 372058,
+      "mediaType": "movie",
+      "title": "Kimi no Na wa.",
+      "rating": 8.8
+    },
+    {
+      "rank": 3,
+      "anilistId": 21507,
+      "tmdbId": 67075,
+      "mediaType": "tv",
+      "title": "Mob Psycho 100",
+      "rating": 8.38
+    },
+    {
+      "rank": 4,
+      "anilistId": 21804,
+      "tmdbId": 67676,
+      "mediaType": "tv",
+      "title": "Saiki Kusuo no Ψ-nan",
+      "rating": 8.24
+    },
+    {
+      "rank": 5,
+      "anilistId": 21588,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama°: Aizome Kaori-hen",
+      "rating": 8.19
+    },
+    {
+      "rank": 6,
+      "anilistId": 21518,
+      "tmdbId": 62273,
+      "mediaType": "tv",
+      "title": "Shokugeki no Souma: Ni no Sara",
+      "rating": 8.18
+    },
+    {
+      "rank": 7,
+      "anilistId": 21049,
+      "tmdbId": 66941,
+      "mediaType": "tv",
+      "title": "ReLIFE",
+      "rating": 8.06
+    },
+    {
+      "rank": 8,
+      "anilistId": 21688,
+      "tmdbId": 67800,
+      "mediaType": "tv",
+      "title": "Mahoutsukai no Yome: Hoshi Matsu Hito",
+      "rating": 8.05
+    },
+    {
+      "rank": 9,
+      "anilistId": 21335,
+      "tmdbId": 374205,
+      "mediaType": "movie",
+      "title": "One Piece Film: Gold",
+      "rating": 7.89
+    },
+    {
+      "rank": 10,
+      "anilistId": 21585,
+      "tmdbId": 452617,
+      "mediaType": "movie",
+      "title": "Non Non Biyori Repeat: Hotaru ga Tanoshinda",
+      "rating": 7.83
+    },
+    {
+      "rank": 11,
+      "anilistId": 98143,
+      "tmdbId": 67345,
+      "mediaType": "tv",
+      "title": "Thunderbolt Fantasy",
+      "rating": 7.81
+    },
+    {
+      "rank": 12,
+      "anilistId": 21771,
+      "tmdbId": 67078,
+      "mediaType": "tv",
+      "title": "Planetarian: Hoshi no Hito",
+      "rating": 7.79
+    },
+    {
+      "rank": 13,
+      "anilistId": 21711,
+      "tmdbId": 67043,
+      "mediaType": "tv",
+      "title": "91 Days",
+      "rating": 7.73
+    },
+    {
+      "rank": 14,
+      "anilistId": 21410,
+      "tmdbId": 65954,
+      "mediaType": "tv",
+      "title": "Nejimaki Seirei Senki: Tenkyou no Alderamin",
+      "rating": 7.69
+    },
+    {
+      "rank": 15,
+      "anilistId": 21455,
+      "tmdbId": 67012,
+      "mediaType": "tv",
+      "title": "New Game!",
+      "rating": 7.64
+    },
+    {
+      "rank": 16,
+      "anilistId": 21558,
+      "tmdbId": 67145,
+      "mediaType": "tv",
+      "title": "D.Gray-man Hallow",
+      "rating": 7.64
+    },
+    {
+      "rank": 17,
+      "anilistId": 21647,
+      "tmdbId": 66958,
+      "mediaType": "tv",
+      "title": "Orange",
+      "rating": 7.64
+    },
+    {
+      "rank": 18,
+      "anilistId": 21732,
+      "tmdbId": 67078,
+      "mediaType": "tv",
+      "title": "Planetarian: Chiisana Hoshi no Yume",
+      "rating": 7.59
+    },
+    {
+      "rank": 19,
+      "anilistId": 21659,
+      "tmdbId": 66990,
+      "mediaType": "tv",
+      "title": "Amaama to Inazuma",
+      "rating": 7.58
+    },
+    {
+      "rank": 20,
+      "anilistId": 21424,
+      "tmdbId": 62430,
+      "mediaType": "tv",
+      "title": "Arslan Senki (TV): Fuujin Ranbu",
+      "rating": 7.54
+    },
+    {
+      "rank": 21,
+      "anilistId": 10259,
+      "tmdbId": 271706,
+      "mediaType": "movie",
+      "title": "Da Yu Hai Tang (Movie)",
+      "rating": 7.51
+    },
+    {
+      "rank": 22,
+      "anilistId": 21806,
+      "tmdbId": 403895,
+      "mediaType": "movie",
+      "title": "Yowamushi Pedal: Spare Bike",
+      "rating": 7.49
+    },
+    {
+      "rank": 23,
+      "anilistId": 21379,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya 3rei!!",
+      "rating": 7.45
+    },
+    {
+      "rank": 24,
+      "anilistId": 21643,
+      "tmdbId": 65956,
+      "mediaType": "tv",
+      "title": "Fukigen na Mononokean",
+      "rating": 7.38
+    },
+    {
+      "rank": 25,
+      "anilistId": 21584,
+      "tmdbId": 65383,
+      "mediaType": "tv",
+      "title": "Love Live! Sunshine!!",
+      "rating": 7.37
+    },
+    {
+      "rank": 26,
+      "anilistId": 21729,
+      "tmdbId": 390734,
+      "mediaType": "movie",
+      "title": "Kingsglaive: Final Fantasy XV",
+      "rating": 7.36
+    },
+    {
+      "rank": 27,
+      "anilistId": 21825,
+      "tmdbId": 67674,
+      "mediaType": "tv",
+      "title": "Danganronpa 3: The End of Kibougamine Gakuen - Zetsubou-hen",
+      "rating": 7.32
+    },
+    {
+      "rank": 28,
+      "anilistId": 21221,
+      "tmdbId": 66991,
+      "mediaType": "tv",
+      "title": "Tales of Zestiria the Cross",
+      "rating": 7.3
+    },
+    {
+      "rank": 29,
+      "anilistId": 21406,
+      "tmdbId": 67346,
+      "mediaType": "tv",
+      "title": "Amanchu!",
+      "rating": 7.29
+    },
+    {
+      "rank": 30,
+      "anilistId": 21626,
+      "tmdbId": 67052,
+      "mediaType": "tv",
+      "title": "Handa-kun",
+      "rating": 7.29
+    },
+    {
+      "rank": 31,
+      "anilistId": 97672,
+      "tmdbId": 67674,
+      "mediaType": "tv",
+      "title": "Danganronpa 3: The End of Kibougamine Gakuen - Kibou-hen",
+      "rating": 7.29
+    },
+    {
+      "rank": 32,
+      "anilistId": 99200,
+      "tmdbId": 70311,
+      "mediaType": "tv",
+      "title": "Quanzhi Fashi",
+      "rating": 7.28
+    },
+    {
+      "rank": 33,
+      "anilistId": 21385,
+      "tmdbId": 62104,
+      "mediaType": "tv",
+      "title": "Nanatsu no Taizai: Seisen no Shirushi",
+      "rating": 7.25
+    },
+    {
+      "rank": 34,
+      "anilistId": 21457,
+      "tmdbId": 65955,
+      "mediaType": "tv",
+      "title": "Kono Bijutsu-bu ni wa Mondai ga Aru!",
+      "rating": 7.24
+    },
+    {
+      "rank": 35,
+      "anilistId": 21509,
+      "tmdbId": 49471,
+      "mediaType": "tv",
+      "title": "Danganronpa 3: The End of Kibougamine Gakuen - Mirai-hen",
+      "rating": 7.23
+    },
+    {
+      "rank": 36,
+      "anilistId": 21578,
+      "tmdbId": 66979,
+      "mediaType": "tv",
+      "title": "Days",
+      "rating": 7.1
+    },
+    {
+      "rank": 37,
+      "anilistId": 21432,
+      "tmdbId": 77701,
+      "mediaType": "tv",
+      "title": "Persona 5 the Animation: The Day Breakers",
+      "rating": 7.07
+    },
+    {
+      "rank": 38,
+      "anilistId": 21293,
+      "tmdbId": 61930,
+      "mediaType": "tv",
+      "title": "Binan Koukou Chikyuu Bouei-bu Love! Love!",
+      "rating": 6.94
+    },
+    {
+      "rank": 39,
+      "anilistId": 21775,
+      "tmdbId": 71511,
+      "mediaType": "tv",
+      "title": "Nijiiro Days: Nijiiro Biyori",
+      "rating": 6.92
+    },
+    {
+      "rank": 40,
+      "anilistId": 21759,
+      "tmdbId": 71003,
+      "mediaType": "tv",
+      "title": "Starmyu OVA",
+      "rating": 6.89
+    },
+    {
+      "rank": 41,
+      "anilistId": 87489,
+      "tmdbId": 64196,
+      "mediaType": "tv",
+      "title": "Overlord: Ple Ple Pleiades - Nazarick Saidai no Kiki",
+      "rating": 6.88
+    },
+    {
+      "rank": 42,
+      "anilistId": 21814,
+      "tmdbId": 60667,
+      "mediaType": "tv",
+      "title": "Gundam Build Fighters Try: Island Wars",
+      "rating": 6.87
+    },
+    {
+      "rank": 43,
+      "anilistId": 21651,
+      "tmdbId": 382190,
+      "mediaType": "movie",
+      "title": "Pokemon Movie 19: Volcanion to Karakuri no Magearna",
+      "rating": 6.86
+    },
+    {
+      "rank": 44,
+      "anilistId": 21269,
+      "tmdbId": 67710,
+      "mediaType": "tv",
+      "title": "Servamp",
+      "rating": 6.79
+    },
+    {
+      "rank": 45,
+      "anilistId": 21713,
+      "tmdbId": 67616,
+      "mediaType": "tv",
+      "title": "Cheer Danshi!!",
+      "rating": 6.74
+    },
+    {
+      "rank": 46,
+      "anilistId": 21404,
+      "tmdbId": 43167,
+      "mediaType": "tv",
+      "title": "Accel World: Infinite∞Burst",
+      "rating": 6.71
+    },
+    {
+      "rank": 47,
+      "anilistId": 21840,
+      "tmdbId": 67063,
+      "mediaType": "tv",
+      "title": "Yi Ren Zhi Xia",
+      "rating": 6.66
+    },
+    {
+      "rank": 48,
+      "anilistId": 21382,
+      "tmdbId": 66101,
+      "mediaType": "tv",
+      "title": "Rewrite",
+      "rating": 6.63
+    },
+    {
+      "rank": 49,
+      "anilistId": 21824,
+      "tmdbId": 67677,
+      "mediaType": "tv",
+      "title": "Time Travel Shoujo: Mari Waka to 8-nin no Kagakusha-tachi",
+      "rating": 6.61
+    },
+    {
+      "rank": 50,
+      "anilistId": 87530,
+      "tmdbId": 68173,
+      "mediaType": "tv",
+      "title": "Dream Festival!",
+      "rating": 6.6
+    },
+    {
+      "rank": 51,
+      "anilistId": 21560,
+      "tmdbId": 66053,
+      "mediaType": "tv",
+      "title": "Berserk",
+      "rating": 6.52
+    },
+    {
+      "rank": 52,
+      "anilistId": 21751,
+      "tmdbId": 67628,
+      "mediaType": "tv",
+      "title": "B-Project: Kodou*Ambitious",
+      "rating": 6.51
+    },
+    {
+      "rank": 53,
+      "anilistId": 21477,
+      "tmdbId": 65036,
+      "mediaType": "tv",
+      "title": "Show By Rock!! Short!!",
+      "rating": 6.49
+    },
+    {
+      "rank": 54,
+      "anilistId": 21002,
+      "tmdbId": 291015,
+      "mediaType": "movie",
+      "title": "Under the Dog",
+      "rating": 6.47
+    },
+    {
+      "rank": 55,
+      "anilistId": 21782,
+      "tmdbId": 67013,
+      "mediaType": "tv",
+      "title": "Fudanshi Koukou Seikatsu",
+      "rating": 6.46
+    },
+    {
+      "rank": 56,
+      "anilistId": 21704,
+      "tmdbId": 67656,
+      "mediaType": "tv",
+      "title": "Bananya",
+      "rating": 6.45
+    },
+    {
+      "rank": 57,
+      "anilistId": 20950,
+      "tmdbId": 67153,
+      "mediaType": "tv",
+      "title": "Tsukiuta. The Animation",
+      "rating": 6.44
+    },
+    {
+      "rank": 58,
+      "anilistId": 21557,
+      "tmdbId": 67359,
+      "mediaType": "tv",
+      "title": "Qualidea Code",
+      "rating": 6.44
+    },
+    {
+      "rank": 59,
+      "anilistId": 21534,
+      "tmdbId": 65214,
+      "mediaType": "tv",
+      "title": "Active Raid: Kidou Kyoushuushitsu Dai Hachi Gakari 2nd",
+      "rating": 6.4
+    },
+    {
+      "rank": 60,
+      "anilistId": 105974,
+      "tmdbId": 401041,
+      "mediaType": "movie",
+      "title": "Kaze no You ni",
+      "rating": 6.39
+    },
+    {
+      "rank": 61,
+      "anilistId": 21378,
+      "tmdbId": 67011,
+      "mediaType": "tv",
+      "title": "Masou Gakuen HxH",
+      "rating": 6.23
+    },
+    {
+      "rank": 62,
+      "anilistId": 21644,
+      "tmdbId": 80573,
+      "mediaType": "tv",
+      "title": "Puzzle & Dragons Cross",
+      "rating": 6.1
+    },
+    {
+      "rank": 63,
+      "anilistId": 21439,
+      "tmdbId": 67054,
+      "mediaType": "tv",
+      "title": "Ange Vierge",
+      "rating": 5.89
+    },
+    {
+      "rank": 64,
+      "anilistId": 21760,
+      "tmdbId": 68097,
+      "mediaType": "tv",
+      "title": "Kaijuu Girls: Ultra Kaijuu Gijinka Keikaku",
+      "rating": 5.88
+    },
+    {
+      "rank": 65,
+      "anilistId": 21707,
+      "tmdbId": 67853,
+      "mediaType": "tv",
+      "title": "Regalia: The Three Sacred Stars",
+      "rating": 5.87
+    },
+    {
+      "rank": 66,
+      "anilistId": 21702,
+      "tmdbId": 65957,
+      "mediaType": "tv",
+      "title": "Battery",
+      "rating": 5.84
+    },
+    {
+      "rank": 67,
+      "anilistId": 21031,
+      "tmdbId": 66992,
+      "mediaType": "tv",
+      "title": "Taboo Tattoo",
+      "rating": 5.83
+    },
+    {
+      "rank": 68,
+      "anilistId": 21242,
+      "tmdbId": 66949,
+      "mediaType": "tv",
+      "title": "Hatsukoi Monster",
+      "rating": 5.41
+    },
+    {
+      "rank": 69,
+      "anilistId": 21641,
+      "tmdbId": 67019,
+      "mediaType": "tv",
+      "title": "Ozmafia!!",
+      "rating": 5.27
+    },
+    {
+      "rank": 70,
+      "anilistId": 21747,
+      "tmdbId": 107208,
+      "mediaType": "tv",
+      "title": "Scared Rider Xechs",
+      "rating": 5.17
+    },
+    {
+      "rank": 71,
+      "anilistId": 21835,
+      "tmdbId": 67091,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo? Naria☆Girls",
+      "rating": 3.8
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,163 @@
+{
+  "year": 1986,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 223,
+      "tmdbId": 12609,
+      "mediaType": "tv",
+      "title": "Dragon Ball",
+      "rating": 7.84
+    },
+    {
+      "rank": 2,
+      "anilistId": 2665,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 07: Nobita to Tetsujin Heidan",
+      "rating": 7.29
+    },
+    {
+      "rank": 3,
+      "anilistId": 1358,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken Movie",
+      "rating": 6.95
+    },
+    {
+      "rank": 4,
+      "anilistId": 1923,
+      "tmdbId": 150026,
+      "mediaType": "movie",
+      "title": "Urusei Yatsura Movie 4: Lum The Forever",
+      "rating": 6.84
+    },
+    {
+      "rank": 5,
+      "anilistId": 2554,
+      "tmdbId": 22835,
+      "mediaType": "tv",
+      "title": "Ai Shoujo Pollyanna Story",
+      "rating": 6.77
+    },
+    {
+      "rank": 6,
+      "anilistId": 3278,
+      "tmdbId": 43231,
+      "mediaType": "tv",
+      "title": "Kinnikuman: New York Kiki Ippatsu!",
+      "rating": 6.65
+    },
+    {
+      "rank": 7,
+      "anilistId": 2120,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa: Asu ni Mukatte Hashire!",
+      "rating": 6.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 11101,
+      "tmdbId": 13685,
+      "mediaType": "tv",
+      "title": "Honoo no Alpenrose",
+      "rating": 6.48
+    },
+    {
+      "rank": 9,
+      "anilistId": 2422,
+      "tmdbId": 247415,
+      "mediaType": "movie",
+      "title": "Kenritsu Chikyuu Boueigun",
+      "rating": 6.32
+    },
+    {
+      "rank": 10,
+      "anilistId": 4129,
+      "tmdbId": 35529,
+      "mediaType": "tv",
+      "title": "Mahou no Tenshi Creamy Mami: Curtain Call",
+      "rating": 6.31
+    },
+    {
+      "rank": 11,
+      "anilistId": 791,
+      "tmdbId": 22679,
+      "mediaType": "movie",
+      "title": "Arion",
+      "rating": 6.21
+    },
+    {
+      "rank": 12,
+      "anilistId": 10751,
+      "tmdbId": 90414,
+      "mediaType": "tv",
+      "title": "Kikou Kai Galient OVA",
+      "rating": 6.13
+    },
+    {
+      "rank": 13,
+      "anilistId": 3317,
+      "tmdbId": 44371,
+      "mediaType": "tv",
+      "title": "Uchuusen Sagittarius",
+      "rating": 6.1
+    },
+    {
+      "rank": 14,
+      "anilistId": 8153,
+      "tmdbId": 622488,
+      "mediaType": "movie",
+      "title": "Gegege no Kitarou: Youkai Daisensou",
+      "rating": 5.98
+    },
+    {
+      "rank": 15,
+      "anilistId": 19279,
+      "tmdbId": 35529,
+      "mediaType": "tv",
+      "title": "Pony Metal U-GAIM Promotion Film",
+      "rating": 5.69
+    },
+    {
+      "rank": 16,
+      "anilistId": 5246,
+      "tmdbId": 35529,
+      "mediaType": "tv",
+      "title": "Adesugata Mahou no Sannin Musume",
+      "rating": 5.23
+    },
+    {
+      "rank": 17,
+      "anilistId": 2974,
+      "tmdbId": 131589,
+      "mediaType": "movie",
+      "title": "The Humanoid: Ai no Wakusei Lezeria",
+      "rating": 5.01
+    },
+    {
+      "rank": 18,
+      "anilistId": 113137,
+      "tmdbId": 1087014,
+      "mediaType": "movie",
+      "title": "Geba Geba Shou Time!",
+      "rating": 5.01
+    },
+    {
+      "rank": 19,
+      "anilistId": 9356,
+      "tmdbId": 603694,
+      "mediaType": "movie",
+      "title": "Cool Cool Bye",
+      "rating": 4.95
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

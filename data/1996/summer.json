@@ -1,0 +1,219 @@
+{
+  "year": 1996,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1485,
+      "tmdbId": 22077,
+      "mediaType": "tv",
+      "title": "Akachan to Boku",
+      "rating": 7.61
+    },
+    {
+      "rank": 2,
+      "anilistId": 869,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Return",
+      "rating": 7.33
+    },
+    {
+      "rank": 3,
+      "anilistId": 1170,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Specials",
+      "rating": 7.3
+    },
+    {
+      "rank": 4,
+      "anilistId": 1394,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula Saga",
+      "rating": 7.26
+    },
+    {
+      "rank": 5,
+      "anilistId": 3545,
+      "tmdbId": 56426,
+      "mediaType": "tv",
+      "title": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+      "rating": 7.2
+    },
+    {
+      "rank": 6,
+      "anilistId": 2009,
+      "tmdbId": 30395,
+      "mediaType": "tv",
+      "title": "Yawara!: Zutto Kimi no Koto ga...",
+      "rating": 7.16
+    },
+    {
+      "rank": 7,
+      "anilistId": 566,
+      "tmdbId": 95916,
+      "mediaType": "tv",
+      "title": "Tetsuwan Birdy",
+      "rating": 7.11
+    },
+    {
+      "rank": 8,
+      "anilistId": 3568,
+      "tmdbId": 45052,
+      "mediaType": "tv",
+      "title": "Ganbarist! Shun",
+      "rating": 6.94
+    },
+    {
+      "rank": 9,
+      "anilistId": 1436,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Twilight Gemini no Himitsu",
+      "rating": 6.9
+    },
+    {
+      "rank": 10,
+      "anilistId": 9549,
+      "tmdbId": 29452,
+      "mediaType": "tv",
+      "title": "Alps no Shoujo Heidi: Heidi to Clara-hen",
+      "rating": 6.73
+    },
+    {
+      "rank": 11,
+      "anilistId": 9548,
+      "tmdbId": 29452,
+      "mediaType": "tv",
+      "title": "Alps no Shoujo Heidi: Alm no Yama-hen",
+      "rating": 6.7
+    },
+    {
+      "rank": 12,
+      "anilistId": 8208,
+      "tmdbId": 23787,
+      "mediaType": "tv",
+      "title": "Jigoku Sensei Nube (Movie)",
+      "rating": 6.67
+    },
+    {
+      "rank": 13,
+      "anilistId": 155,
+      "tmdbId": 44587,
+      "mediaType": "movie",
+      "title": "X/1999",
+      "rating": 6.41
+    },
+    {
+      "rank": 14,
+      "anilistId": 999,
+      "tmdbId": 12634,
+      "mediaType": "tv",
+      "title": "Blue Seed 2",
+      "rating": 6.39
+    },
+    {
+      "rank": 15,
+      "anilistId": 8146,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou: Daikaijuu",
+      "rating": 6.36
+    },
+    {
+      "rank": 16,
+      "anilistId": 679,
+      "tmdbId": 42673,
+      "mediaType": "tv",
+      "title": "Shadow Skill (1996)",
+      "rating": 6.27
+    },
+    {
+      "rank": 17,
+      "anilistId": 1900,
+      "tmdbId": 101271,
+      "mediaType": "tv",
+      "title": "Twin Signal: Family Game",
+      "rating": 6.27
+    },
+    {
+      "rank": 18,
+      "anilistId": 1162,
+      "tmdbId": 9642,
+      "mediaType": "tv",
+      "title": "Maze☆Bakunetsu Jikuu",
+      "rating": 6.08
+    },
+    {
+      "rank": 19,
+      "anilistId": 3398,
+      "tmdbId": 8819,
+      "mediaType": "tv",
+      "title": "Shin Hurricane Polymar",
+      "rating": 5.98
+    },
+    {
+      "rank": 20,
+      "anilistId": 117933,
+      "tmdbId": 598110,
+      "mediaType": "movie",
+      "title": "Maya no Isshou",
+      "rating": 5.19
+    },
+    {
+      "rank": 21,
+      "anilistId": 10060,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Soratobu Ehon to Glass no Kutsu",
+      "rating": 5.15
+    },
+    {
+      "rank": 22,
+      "anilistId": 1560,
+      "tmdbId": 115869,
+      "mediaType": "tv",
+      "title": "Choujin Gakuen Gowcaizer: The Voltage Fighters",
+      "rating": 5.07
+    },
+    {
+      "rank": 23,
+      "anilistId": 1751,
+      "tmdbId": 143833,
+      "mediaType": "movie",
+      "title": "Jikuu Bouken Nuumamonjaa",
+      "rating": 4.92
+    },
+    {
+      "rank": 24,
+      "anilistId": 2592,
+      "tmdbId": 88799,
+      "mediaType": "movie",
+      "title": "Kimera",
+      "rating": 4.77
+    },
+    {
+      "rank": 25,
+      "anilistId": 145475,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Baikinman to 3-bai Punch",
+      "rating": 4.34
+    },
+    {
+      "rank": 26,
+      "anilistId": 1657,
+      "tmdbId": 88686,
+      "mediaType": "tv",
+      "title": "Byston Well Monogatari: Garzey no Tsubasa",
+      "rating": 3.88
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,107 @@
+{
+  "year": 1985,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1065,
+      "tmdbId": 22104,
+      "mediaType": "tv",
+      "title": "Touch",
+      "rating": 7.95
+    },
+    {
+      "rank": 2,
+      "anilistId": 85,
+      "tmdbId": 13674,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Zeta Gundam",
+      "rating": 7.71
+    },
+    {
+      "rank": 3,
+      "anilistId": 3807,
+      "tmdbId": 13685,
+      "mediaType": "tv",
+      "title": "Honoo no Alpenrose: Judy & Randy",
+      "rating": 6.99
+    },
+    {
+      "rank": 4,
+      "anilistId": 4062,
+      "tmdbId": 113056,
+      "mediaType": "tv",
+      "title": "Musashi no Ken",
+      "rating": 6.98
+    },
+    {
+      "rank": 5,
+      "anilistId": 16434,
+      "tmdbId": 416401,
+      "mediaType": "movie",
+      "title": "Penguin's Memory: Shiawase Monogatari",
+      "rating": 6.91
+    },
+    {
+      "rank": 6,
+      "anilistId": 2046,
+      "tmdbId": 35529,
+      "mediaType": "tv",
+      "title": "Mahou no Tenshi Creamy Mami: Long Goodbye",
+      "rating": 6.6
+    },
+    {
+      "rank": 7,
+      "anilistId": 2511,
+      "tmdbId": 9474,
+      "mediaType": "tv",
+      "title": "Sengoku Majin Goushougun: Toki no Etranger",
+      "rating": 6.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 3022,
+      "tmdbId": 66874,
+      "mediaType": "tv",
+      "title": "Haai Step Jun",
+      "rating": 6.45
+    },
+    {
+      "rank": 9,
+      "anilistId": 2255,
+      "tmdbId": 9478,
+      "mediaType": "tv",
+      "title": "Choujuu Kishin Dancougar",
+      "rating": 6.34
+    },
+    {
+      "rank": 10,
+      "anilistId": 12439,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms Vol.I: Stories of the \"A.T.Votoms\"",
+      "rating": 6.07
+    },
+    {
+      "rank": 11,
+      "anilistId": 14247,
+      "tmdbId": 400147,
+      "mediaType": "movie",
+      "title": "Lunn wa Kaze no Naka",
+      "rating": 5.97
+    },
+    {
+      "rank": 12,
+      "anilistId": 10313,
+      "tmdbId": 79328,
+      "mediaType": "tv",
+      "title": "Dallos Special",
+      "rating": 5.69
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,211 @@
+{
+  "year": 1998,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 339,
+      "tmdbId": 1087,
+      "mediaType": "tv",
+      "title": "Serial Experiments Lain",
+      "rating": 7.9
+    },
+    {
+      "rank": 2,
+      "anilistId": 2273,
+      "tmdbId": 21730,
+      "mediaType": "tv",
+      "title": "Shin Kidou Senki Gundam Wing: Endless Waltz Tokubetsu-hen",
+      "rating": 7.64
+    },
+    {
+      "rank": 3,
+      "anilistId": 978,
+      "tmdbId": 68736,
+      "mediaType": "tv",
+      "title": "Change!! Getter Robo: Sekai Saigo no Hi",
+      "rating": 7.52
+    },
+    {
+      "rank": 4,
+      "anilistId": 867,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Gorgeous",
+      "rating": 7.34
+    },
+    {
+      "rank": 5,
+      "anilistId": 10189,
+      "tmdbId": 45952,
+      "mediaType": "tv",
+      "title": "Hunter x Hunter Pilot",
+      "rating": 7.27
+    },
+    {
+      "rank": 6,
+      "anilistId": 1437,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Honoo no Kioku - Tokyo Crisis",
+      "rating": 7.24
+    },
+    {
+      "rank": 7,
+      "anilistId": 528,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 01: Mewtwo no Gyakushuu",
+      "rating": 7.16
+    },
+    {
+      "rank": 8,
+      "anilistId": 219,
+      "tmdbId": 35544,
+      "mediaType": "tv",
+      "title": "Kidou Senkan Nadesico: The Prince of Darkness",
+      "rating": 6.9
+    },
+    {
+      "rank": 9,
+      "anilistId": 678,
+      "tmdbId": 42673,
+      "mediaType": "tv",
+      "title": "Shadow Skill: Eigi",
+      "rating": 6.9
+    },
+    {
+      "rank": 10,
+      "anilistId": 420,
+      "tmdbId": 16767,
+      "mediaType": "movie",
+      "title": "Spriggan",
+      "rating": 6.74
+    },
+    {
+      "rank": 11,
+      "anilistId": 621,
+      "tmdbId": 21315,
+      "mediaType": "tv",
+      "title": "Night Walker: Mayonaka no Tantei",
+      "rating": 6.69
+    },
+    {
+      "rank": 12,
+      "anilistId": 83,
+      "tmdbId": 43887,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: Dai 08 MS Shoutai - Miller's Report",
+      "rating": 6.66
+    },
+    {
+      "rank": 13,
+      "anilistId": 466,
+      "tmdbId": 116315,
+      "mediaType": "movie",
+      "title": "One Piece: Taose! Kaizoku Ganzack",
+      "rating": 6.66
+    },
+    {
+      "rank": 14,
+      "anilistId": 5526,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Pikachu no Natsuyasumi",
+      "rating": 6.57
+    },
+    {
+      "rank": 15,
+      "anilistId": 2716,
+      "tmdbId": 113073,
+      "mediaType": "tv",
+      "title": "Urayasu Tekkin Kazoku",
+      "rating": 6.32
+    },
+    {
+      "rank": 16,
+      "anilistId": 374,
+      "tmdbId": 44134,
+      "mediaType": "tv",
+      "title": "Bannou Bunka Neko-Musume DASH!",
+      "rating": 6.12
+    },
+    {
+      "rank": 17,
+      "anilistId": 1188,
+      "tmdbId": 26572,
+      "mediaType": "tv",
+      "title": "Momoiro Sisters",
+      "rating": 5.89
+    },
+    {
+      "rank": 18,
+      "anilistId": 116045,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Tenohira wo Taiyou ni",
+      "rating": 5.67
+    },
+    {
+      "rank": 19,
+      "anilistId": 4540,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Gundam: Mission to the Rise",
+      "rating": 5.57
+    },
+    {
+      "rank": 20,
+      "anilistId": 1743,
+      "tmdbId": 34087,
+      "mediaType": "tv",
+      "title": "Super Milk-chan",
+      "rating": 5.49
+    },
+    {
+      "rank": 21,
+      "anilistId": 118245,
+      "tmdbId": 44605,
+      "mediaType": "tv",
+      "title": "Dennou Sentai Voogie's★Angel Gaiden: Susume! Super★Angels!",
+      "rating": 5.2
+    },
+    {
+      "rank": 22,
+      "anilistId": 2310,
+      "tmdbId": 115867,
+      "mediaType": "tv",
+      "title": "Chou Kidou Densetsu DinaGiga",
+      "rating": 5.07
+    },
+    {
+      "rank": 23,
+      "anilistId": 145479,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Anpanman to Okashina Nakama",
+      "rating": 4.84
+    },
+    {
+      "rank": 24,
+      "anilistId": 112035,
+      "tmdbId": 22900,
+      "mediaType": "tv",
+      "title": "AWOL Compression Re-MIX",
+      "rating": 4.45
+    },
+    {
+      "rank": 25,
+      "anilistId": 8993,
+      "tmdbId": 686108,
+      "mediaType": "movie",
+      "title": "Juliet",
+      "rating": 4.31
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

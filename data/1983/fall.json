@@ -1,0 +1,107 @@
+{
+  "year": 1983,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2762,
+      "tmdbId": 66016,
+      "mediaType": "tv",
+      "title": "Igano Kabamaru",
+      "rating": 7.41
+    },
+    {
+      "rank": 2,
+      "anilistId": 2987,
+      "tmdbId": 115170,
+      "mediaType": "tv",
+      "title": "Ginga Hyouryuu Vifam",
+      "rating": 7.18
+    },
+    {
+      "rank": 3,
+      "anilistId": 2116,
+      "tmdbId": 25707,
+      "mediaType": "tv",
+      "title": "Captain Tsubasa",
+      "rating": 7.13
+    },
+    {
+      "rank": 4,
+      "anilistId": 3670,
+      "tmdbId": 13511,
+      "mediaType": "tv",
+      "title": "Kikou Souseiki Mospeada",
+      "rating": 6.78
+    },
+    {
+      "rank": 5,
+      "anilistId": 2578,
+      "tmdbId": 20514,
+      "mediaType": "tv",
+      "title": "TaoTao Ehonkan Sekai Doubutsu Banashi",
+      "rating": 6.6
+    },
+    {
+      "rank": 6,
+      "anilistId": 6462,
+      "tmdbId": 400144,
+      "mediaType": "movie",
+      "title": "Amefuri Kozou",
+      "rating": 6.25
+    },
+    {
+      "rank": 7,
+      "anilistId": 3060,
+      "tmdbId": 79328,
+      "mediaType": "tv",
+      "title": "Dallos",
+      "rating": 6.09
+    },
+    {
+      "rank": 8,
+      "anilistId": 2572,
+      "tmdbId": 65305,
+      "mediaType": "tv",
+      "title": "Fushigi no Kuni no Alice",
+      "rating": 6.08
+    },
+    {
+      "rank": 9,
+      "anilistId": 2568,
+      "tmdbId": 23021,
+      "mediaType": "tv",
+      "title": "Kojika Monogatari",
+      "rating": 5.99
+    },
+    {
+      "rank": 10,
+      "anilistId": 9243,
+      "tmdbId": 701879,
+      "mediaType": "movie",
+      "title": "Nine 2: Koibito Sengen",
+      "rating": 5.95
+    },
+    {
+      "rank": 11,
+      "anilistId": 3180,
+      "tmdbId": 26938,
+      "mediaType": "tv",
+      "title": "Manga Aesop Monogatari (TV)",
+      "rating": 5.86
+    },
+    {
+      "rank": 12,
+      "anilistId": 11799,
+      "tmdbId": 400139,
+      "mediaType": "movie",
+      "title": "Midori no Neko",
+      "rating": 5.64
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

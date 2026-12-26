@@ -1,0 +1,563 @@
+{
+  "year": 2012,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 12355,
+      "tmdbId": 110420,
+      "mediaType": "movie",
+      "title": "Ookami Kodomo no Ame to Yuki",
+      "rating": 8.48
+    },
+    {
+      "rank": 2,
+      "anilistId": 20760,
+      "tmdbId": 57041,
+      "mediaType": "tv",
+      "title": "Gintama: Yorinuki Gintama-san on Theater 2D",
+      "rating": 8.16
+    },
+    {
+      "rank": 3,
+      "anilistId": 10153,
+      "tmdbId": 181522,
+      "mediaType": "movie",
+      "title": "Mahou Shoujo Lyrical Nanoha: The Movie 2nd A's",
+      "rating": 8.06
+    },
+    {
+      "rank": 4,
+      "anilistId": 11887,
+      "tmdbId": 45807,
+      "mediaType": "tv",
+      "title": "Kokoro Connect",
+      "rating": 7.8
+    },
+    {
+      "rank": 5,
+      "anilistId": 12403,
+      "tmdbId": 52891,
+      "mediaType": "tv",
+      "title": "Yuru Yuri♪♪",
+      "rating": 7.76
+    },
+    {
+      "rank": 6,
+      "anilistId": 12031,
+      "tmdbId": 46437,
+      "mediaType": "tv",
+      "title": "Kingdom",
+      "rating": 7.71
+    },
+    {
+      "rank": 7,
+      "anilistId": 13667,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden Movie 6 - Road to Ninja",
+      "rating": 7.67
+    },
+    {
+      "rank": 8,
+      "anilistId": 13535,
+      "tmdbId": 45968,
+      "mediaType": "tv",
+      "title": "Binbougami ga!",
+      "rating": 7.62
+    },
+    {
+      "rank": 9,
+      "anilistId": 13851,
+      "tmdbId": 34742,
+      "mediaType": "tv",
+      "title": "To LOVE-Ru Darkness OVA",
+      "rating": 7.61
+    },
+    {
+      "rank": 10,
+      "anilistId": 10357,
+      "tmdbId": 53356,
+      "mediaType": "tv",
+      "title": "Jinrui wa Suitai Shimashita",
+      "rating": 7.59
+    },
+    {
+      "rank": 11,
+      "anilistId": 11757,
+      "tmdbId": 45782,
+      "mediaType": "tv",
+      "title": "Sword Art Online",
+      "rating": 7.59
+    },
+    {
+      "rank": 12,
+      "anilistId": 13267,
+      "tmdbId": 35447,
+      "mediaType": "tv",
+      "title": "Shinryaku!! Ika Musume",
+      "rating": 7.53
+    },
+    {
+      "rank": 13,
+      "anilistId": 12015,
+      "tmdbId": 39659,
+      "mediaType": "tv",
+      "title": "Tiger & Bunny Movie 1: The Beginning",
+      "rating": 7.51
+    },
+    {
+      "rank": 14,
+      "anilistId": 12049,
+      "tmdbId": 135531,
+      "mediaType": "movie",
+      "title": "Fairy Tail Movie 1: Houou no Miko",
+      "rating": 7.44
+    },
+    {
+      "rank": 15,
+      "anilistId": 14753,
+      "tmdbId": 71376,
+      "mediaType": "tv",
+      "title": "Hori-san to Miyamura-kun",
+      "rating": 7.43
+    },
+    {
+      "rank": 16,
+      "anilistId": 13333,
+      "tmdbId": 45211,
+      "mediaType": "tv",
+      "title": "Tari Tari",
+      "rating": 7.42
+    },
+    {
+      "rank": 17,
+      "anilistId": 12487,
+      "tmdbId": 57528,
+      "mediaType": "tv",
+      "title": "Kyoukaisenjou no Horizon II",
+      "rating": 7.41
+    },
+    {
+      "rank": 18,
+      "anilistId": 11933,
+      "tmdbId": 45853,
+      "mediaType": "tv",
+      "title": "Oda Nobuna no Yabou",
+      "rating": 7.37
+    },
+    {
+      "rank": 19,
+      "anilistId": 12679,
+      "tmdbId": 79040,
+      "mediaType": "tv",
+      "title": "Joshiraku",
+      "rating": 7.37
+    },
+    {
+      "rank": 20,
+      "anilistId": 13469,
+      "tmdbId": 65329,
+      "mediaType": "tv",
+      "title": "Hyouka: Motsubeki Mono wa",
+      "rating": 7.34
+    },
+    {
+      "rank": 21,
+      "anilistId": 10928,
+      "tmdbId": 36067,
+      "mediaType": "tv",
+      "title": "Nogizaka Haruka no Himitsu Finale ♪",
+      "rating": 7.25
+    },
+    {
+      "rank": 22,
+      "anilistId": 13093,
+      "tmdbId": 42556,
+      "mediaType": "tv",
+      "title": "Nazo no Kanojo X: Nazo no Natsu Matsuri",
+      "rating": 7.25
+    },
+    {
+      "rank": 23,
+      "anilistId": 12729,
+      "tmdbId": 45950,
+      "mediaType": "tv",
+      "title": "High School DxD OVA",
+      "rating": 7.23
+    },
+    {
+      "rank": 24,
+      "anilistId": 13409,
+      "tmdbId": 27977,
+      "mediaType": "tv",
+      "title": "Moyashimon Returns",
+      "rating": 7.23
+    },
+    {
+      "rank": 25,
+      "anilistId": 13115,
+      "tmdbId": 44318,
+      "mediaType": "tv",
+      "title": "Hakuouki: Reimeiroku",
+      "rating": 7.18
+    },
+    {
+      "rank": 26,
+      "anilistId": 13585,
+      "tmdbId": 45278,
+      "mediaType": "tv",
+      "title": "Natsuyuki Rendezvous",
+      "rating": 7.15
+    },
+    {
+      "rank": 27,
+      "anilistId": 13349,
+      "tmdbId": 45192,
+      "mediaType": "tv",
+      "title": "Chouyaku Hyakuninisshu: Uta Koi.",
+      "rating": 7.13
+    },
+    {
+      "rank": 28,
+      "anilistId": 11783,
+      "tmdbId": 44314,
+      "mediaType": "tv",
+      "title": "Dog Days'",
+      "rating": 7.12
+    },
+    {
+      "rank": 29,
+      "anilistId": 9544,
+      "tmdbId": 133121,
+      "mediaType": "movie",
+      "title": "Biohazard: Damnation",
+      "rating": 7.1
+    },
+    {
+      "rank": 30,
+      "anilistId": 13939,
+      "tmdbId": 43167,
+      "mediaType": "tv",
+      "title": "Accel World EX",
+      "rating": 7.08
+    },
+    {
+      "rank": 31,
+      "anilistId": 12281,
+      "tmdbId": 42972,
+      "mediaType": "tv",
+      "title": "Rinne no Lagrange Season 2",
+      "rating": 7.06
+    },
+    {
+      "rank": 32,
+      "anilistId": 15359,
+      "tmdbId": 85065,
+      "mediaType": "tv",
+      "title": "Kyousou Giga (2012)",
+      "rating": 7.04
+    },
+    {
+      "rank": 33,
+      "anilistId": 14027,
+      "tmdbId": 60730,
+      "mediaType": "tv",
+      "title": "Boku wa Tomodachi ga Sukunai: Relay Shousetsu wa Ketsumatsu ga Hanpanai",
+      "rating": 7.03
+    },
+    {
+      "rank": 34,
+      "anilistId": 8475,
+      "tmdbId": 181656,
+      "mediaType": "movie",
+      "title": "Asura",
+      "rating": 7.01
+    },
+    {
+      "rank": 35,
+      "anilistId": 12879,
+      "tmdbId": 42506,
+      "mediaType": "tv",
+      "title": "Dantalian no Shoka: Ibarahime",
+      "rating": 7.0
+    },
+    {
+      "rank": 36,
+      "anilistId": 12293,
+      "tmdbId": 46184,
+      "mediaType": "tv",
+      "title": "Campione! Matsurowanu Kamigami to Kamigoroshi no Maou",
+      "rating": 6.99
+    },
+    {
+      "rank": 37,
+      "anilistId": 11021,
+      "tmdbId": 45241,
+      "mediaType": "tv",
+      "title": "Muv-Luv Alternative: Total Eclipse",
+      "rating": 6.97
+    },
+    {
+      "rank": 38,
+      "anilistId": 12175,
+      "tmdbId": 46093,
+      "mediaType": "tv",
+      "title": "Koi to Senkyo to Chocolate",
+      "rating": 6.97
+    },
+    {
+      "rank": 39,
+      "anilistId": 9988,
+      "tmdbId": 81426,
+      "mediaType": "tv",
+      "title": "Otome wa Boku ni Koishiteru: Futari no Elder The Animation",
+      "rating": 6.9
+    },
+    {
+      "rank": 40,
+      "anilistId": 14951,
+      "tmdbId": 53721,
+      "mediaType": "tv",
+      "title": "Wonderful Rush",
+      "rating": 6.85
+    },
+    {
+      "rank": 41,
+      "anilistId": 13161,
+      "tmdbId": 62171,
+      "mediaType": "tv",
+      "title": "Hagure Yuusha no Aesthetica",
+      "rating": 6.83
+    },
+    {
+      "rank": 42,
+      "anilistId": 13411,
+      "tmdbId": 43125,
+      "mediaType": "tv",
+      "title": "Guilty Crown: Lost Christmas - An Episode of Port Town",
+      "rating": 6.74
+    },
+    {
+      "rank": 43,
+      "anilistId": 14627,
+      "tmdbId": 52873,
+      "mediaType": "tv",
+      "title": "Recorder to Randoseru",
+      "rating": 6.67
+    },
+    {
+      "rank": 44,
+      "anilistId": 14093,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Best Wishes! Season 2",
+      "rating": 6.63
+    },
+    {
+      "rank": 45,
+      "anilistId": 14629,
+      "tmdbId": 114478,
+      "mediaType": "movie",
+      "title": "Starship Troopers: Invasion",
+      "rating": 6.59
+    },
+    {
+      "rank": 46,
+      "anilistId": 12549,
+      "tmdbId": 45234,
+      "mediaType": "tv",
+      "title": "Dakara Boku wa, H ga Dekinai.",
+      "rating": 6.56
+    },
+    {
+      "rank": 47,
+      "anilistId": 15005,
+      "tmdbId": 55589,
+      "mediaType": "tv",
+      "title": "Kyou no Asuka Show",
+      "rating": 6.55
+    },
+    {
+      "rank": 48,
+      "anilistId": 12671,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 15: Kyurem vs. Seikenshi",
+      "rating": 6.53
+    },
+    {
+      "rank": 49,
+      "anilistId": 13367,
+      "tmdbId": 45277,
+      "mediaType": "tv",
+      "title": "Kono Naka ni Hitori, Imouto ga Iru!",
+      "rating": 6.53
+    },
+    {
+      "rank": 50,
+      "anilistId": 17573,
+      "tmdbId": 45209,
+      "mediaType": "tv",
+      "title": "Uchuu Kyoudai: Itten no Hikari",
+      "rating": 6.5
+    },
+    {
+      "rank": 51,
+      "anilistId": 14381,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Yomigaere Bananajima",
+      "rating": 6.49
+    },
+    {
+      "rank": 52,
+      "anilistId": 14647,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Tantei Opera Milky Holmes: Alternative",
+      "rating": 6.49
+    },
+    {
+      "rank": 53,
+      "anilistId": 13799,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Meloetta no Kirakira Recital",
+      "rating": 6.46
+    },
+    {
+      "rank": 54,
+      "anilistId": 13283,
+      "tmdbId": 107328,
+      "mediaType": "tv",
+      "title": "One Off",
+      "rating": 6.45
+    },
+    {
+      "rank": 55,
+      "anilistId": 14875,
+      "tmdbId": 889,
+      "mediaType": "tv",
+      "title": "Eureka Seven AO: Jungfrau no Hanabana-tachi",
+      "rating": 6.38
+    },
+    {
+      "rank": 56,
+      "anilistId": 13215,
+      "tmdbId": 118408,
+      "mediaType": "movie",
+      "title": "Guskou Budori no Denki (2012)",
+      "rating": 6.26
+    },
+    {
+      "rank": 57,
+      "anilistId": 14333,
+      "tmdbId": 90356,
+      "mediaType": "tv",
+      "title": "Tanken Driland",
+      "rating": 6.24
+    },
+    {
+      "rank": 58,
+      "anilistId": 14693,
+      "tmdbId": 45306,
+      "mediaType": "tv",
+      "title": "Yurumates 3D Plus",
+      "rating": 6.24
+    },
+    {
+      "rank": 59,
+      "anilistId": 14073,
+      "tmdbId": 54928,
+      "mediaType": "tv",
+      "title": "Ebiten: Kouritsu Ebisugawa Koukou Tenmonbu",
+      "rating": 6.2
+    },
+    {
+      "rank": 60,
+      "anilistId": 12967,
+      "tmdbId": 45275,
+      "mediaType": "tv",
+      "title": "Arcana Famiglia",
+      "rating": 6.18
+    },
+    {
+      "rank": 61,
+      "anilistId": 12685,
+      "tmdbId": 31724,
+      "mediaType": "tv",
+      "title": "Code Geass: Hangyaku no Lelouch - Nunnally in Wonderland",
+      "rating": 6.17
+    },
+    {
+      "rank": 62,
+      "anilistId": 14935,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon: Utae Meloetta - Rinka no Mi wo Sagase!",
+      "rating": 6.08
+    },
+    {
+      "rank": 63,
+      "anilistId": 13935,
+      "tmdbId": 118931,
+      "mediaType": "movie",
+      "title": "Houkago Midnighters",
+      "rating": 6.03
+    },
+    {
+      "rank": 64,
+      "anilistId": 14277,
+      "tmdbId": 44508,
+      "mediaType": "tv",
+      "title": "Chitose Get You!!",
+      "rating": 6.02
+    },
+    {
+      "rank": 65,
+      "anilistId": 14949,
+      "tmdbId": 45306,
+      "mediaType": "tv",
+      "title": "Yurumates (2012)",
+      "rating": 5.85
+    },
+    {
+      "rank": 66,
+      "anilistId": 13807,
+      "tmdbId": 61178,
+      "mediaType": "tv",
+      "title": "Corpse Party: Missing Footage",
+      "rating": 5.81
+    },
+    {
+      "rank": 67,
+      "anilistId": 10258,
+      "tmdbId": 126583,
+      "mediaType": "tv",
+      "title": "Gokicha!!",
+      "rating": 5.64
+    },
+    {
+      "rank": 68,
+      "anilistId": 15127,
+      "tmdbId": 27885,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: Kanadegumi",
+      "rating": 5.62
+    },
+    {
+      "rank": 69,
+      "anilistId": 14563,
+      "tmdbId": 55453,
+      "mediaType": "tv",
+      "title": "Maji de Otaku na English! Ribbon-chan: Eigo de Tatakau Mahou Shoujo",
+      "rating": 4.97
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

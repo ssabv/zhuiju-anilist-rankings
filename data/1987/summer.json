@@ -1,0 +1,115 @@
+{
+  "year": 1987,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2182,
+      "tmdbId": 87055,
+      "mediaType": "tv",
+      "title": "Robot Carnival",
+      "rating": 7.11
+    },
+    {
+      "rank": 2,
+      "anilistId": 1951,
+      "tmdbId": 37433,
+      "mediaType": "movie",
+      "title": "Manie-Manie: Meikyuu Monogatari",
+      "rating": 6.92
+    },
+    {
+      "rank": 3,
+      "anilistId": 2999,
+      "tmdbId": 23674,
+      "mediaType": "tv",
+      "title": "Hi no Tori: Yamato-hen",
+      "rating": 6.81
+    },
+    {
+      "rank": 4,
+      "anilistId": 1256,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Jashin Eris",
+      "rating": 6.78
+    },
+    {
+      "rank": 5,
+      "anilistId": 891,
+      "tmdbId": 12609,
+      "mediaType": "tv",
+      "title": "Dragon Ball Movie 2: Majinjou no Nemurihime",
+      "rating": 6.59
+    },
+    {
+      "rank": 6,
+      "anilistId": 3475,
+      "tmdbId": 72702,
+      "mediaType": "movie",
+      "title": "Muramasa",
+      "rating": 6.24
+    },
+    {
+      "rank": 7,
+      "anilistId": 3474,
+      "tmdbId": 85799,
+      "mediaType": "movie",
+      "title": "Push",
+      "rating": 6.18
+    },
+    {
+      "rank": 8,
+      "anilistId": 925,
+      "tmdbId": 19237,
+      "mediaType": "tv",
+      "title": "Transformers: The☆Headmasters",
+      "rating": 6.16
+    },
+    {
+      "rank": 9,
+      "anilistId": 498,
+      "tmdbId": 83704,
+      "mediaType": "tv",
+      "title": "Haja Taisei Dangaiou",
+      "rating": 6.14
+    },
+    {
+      "rank": 10,
+      "anilistId": 3258,
+      "tmdbId": 67253,
+      "mediaType": "movie",
+      "title": "Lily C.A.T.",
+      "rating": 5.98
+    },
+    {
+      "rank": 11,
+      "anilistId": 2080,
+      "tmdbId": 83479,
+      "mediaType": "tv",
+      "title": "Majokko Club Yoningumi: A Kuukan kara no Alien X",
+      "rating": 5.89
+    },
+    {
+      "rank": 12,
+      "anilistId": 3183,
+      "tmdbId": 113380,
+      "mediaType": "tv",
+      "title": "MAPS: Densetsu no Samayoeru Seijin-tachi",
+      "rating": 5.65
+    },
+    {
+      "rank": 13,
+      "anilistId": 2972,
+      "tmdbId": 69840,
+      "mediaType": "movie",
+      "title": "Kindan no Mokushiroku: Crystal Triangle",
+      "rating": 4.69
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

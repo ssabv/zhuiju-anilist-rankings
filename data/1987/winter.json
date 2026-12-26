@@ -1,0 +1,171 @@
+{
+  "year": 1987,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1034,
+      "tmdbId": 20043,
+      "mediaType": "movie",
+      "title": "Ouritsu Uchuugun: Honneamise no Tsubasa",
+      "rating": 7.42
+    },
+    {
+      "rank": 2,
+      "anilistId": 1347,
+      "tmdbId": 42882,
+      "mediaType": "tv",
+      "title": "Bubblegum Crisis",
+      "rating": 7.23
+    },
+    {
+      "rank": 3,
+      "anilistId": 2548,
+      "tmdbId": 21618,
+      "mediaType": "tv",
+      "title": "Ai no Wakakusa Monogatari",
+      "rating": 7.23
+    },
+    {
+      "rank": 4,
+      "anilistId": 1803,
+      "tmdbId": 9161,
+      "mediaType": "tv",
+      "title": "Dirty Pair: Lovely Angels yori Ai wo Komete",
+      "rating": 7.13
+    },
+    {
+      "rank": 5,
+      "anilistId": 1796,
+      "tmdbId": 9161,
+      "mediaType": "tv",
+      "title": "Dirty Pair: The Movie",
+      "rating": 7.11
+    },
+    {
+      "rank": 6,
+      "anilistId": 2657,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 08: Nobita to Ryuu no Kishi",
+      "rating": 6.96
+    },
+    {
+      "rank": 7,
+      "anilistId": 3760,
+      "tmdbId": 466000,
+      "mediaType": "movie",
+      "title": "Grimm Douwa: Kin no Tori",
+      "rating": 6.65
+    },
+    {
+      "rank": 8,
+      "anilistId": 865,
+      "tmdbId": 9652,
+      "mediaType": "tv",
+      "title": "Kikou Senki Dragonar",
+      "rating": 6.61
+    },
+    {
+      "rank": 9,
+      "anilistId": 1981,
+      "tmdbId": 132018,
+      "mediaType": "tv",
+      "title": "Twilight Q",
+      "rating": 6.25
+    },
+    {
+      "rank": 10,
+      "anilistId": 2601,
+      "tmdbId": 9429,
+      "mediaType": "tv",
+      "title": "Juusenki L-Gaim III: Full Metal Soldier",
+      "rating": 6.23
+    },
+    {
+      "rank": 11,
+      "anilistId": 2095,
+      "tmdbId": 110909,
+      "mediaType": "tv",
+      "title": "Salamander",
+      "rating": 6.12
+    },
+    {
+      "rank": 12,
+      "anilistId": 2018,
+      "tmdbId": 172347,
+      "mediaType": "movie",
+      "title": "Warau Hyouteki",
+      "rating": 6.1
+    },
+    {
+      "rank": 13,
+      "anilistId": 104148,
+      "tmdbId": 35871,
+      "mediaType": "tv",
+      "title": "Mahou no Princess Minky Momo: Hitomi no Seiza - Minky Momo Song Special",
+      "rating": 5.97
+    },
+    {
+      "rank": 14,
+      "anilistId": 9324,
+      "tmdbId": 208488,
+      "mediaType": "movie",
+      "title": "Elf 17",
+      "rating": 5.93
+    },
+    {
+      "rank": 15,
+      "anilistId": 4688,
+      "tmdbId": 124511,
+      "mediaType": "movie",
+      "title": "Minna Agechau♡",
+      "rating": 5.82
+    },
+    {
+      "rank": 16,
+      "anilistId": 1927,
+      "tmdbId": 166697,
+      "mediaType": "movie",
+      "title": "Gakuen Tokusou Hikaruon",
+      "rating": 5.56
+    },
+    {
+      "rank": 17,
+      "anilistId": 2600,
+      "tmdbId": 9429,
+      "mediaType": "tv",
+      "title": "Juusenki L-Gaim II: Farewell My Lovely + Pentagona Dolls",
+      "rating": 5.52
+    },
+    {
+      "rank": 18,
+      "anilistId": 2983,
+      "tmdbId": 73792,
+      "mediaType": "movie",
+      "title": "Digital Devil Story: Megami Tensei",
+      "rating": 5.09
+    },
+    {
+      "rank": 19,
+      "anilistId": 11411,
+      "tmdbId": 73708,
+      "mediaType": "movie",
+      "title": "Hell Target",
+      "rating": 4.67
+    },
+    {
+      "rank": 20,
+      "anilistId": 9509,
+      "tmdbId": 400788,
+      "mediaType": "movie",
+      "title": "Yami no Purple Eye",
+      "rating": 4.58
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

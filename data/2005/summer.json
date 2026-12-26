@@ -1,0 +1,387 @@
+{
+  "year": 2005,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 73,
+      "tmdbId": 39379,
+      "mediaType": "tv",
+      "title": "Full Metal Panic! The Second Raid",
+      "rating": 8.11
+    },
+    {
+      "rank": 2,
+      "anilistId": 2449,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai: Stand Alone Complex - The Laughing Man",
+      "rating": 7.99
+    },
+    {
+      "rank": 3,
+      "anilistId": 793,
+      "tmdbId": 36250,
+      "mediaType": "tv",
+      "title": "xxxHOLiC Movie: Manatsu no Yoru no Yume",
+      "rating": 7.78
+    },
+    {
+      "rank": 4,
+      "anilistId": 398,
+      "tmdbId": 26209,
+      "mediaType": "tv",
+      "title": "Seikai no Senki III",
+      "rating": 7.77
+    },
+    {
+      "rank": 5,
+      "anilistId": 317,
+      "tmdbId": 647,
+      "mediaType": "movie",
+      "title": "Final Fantasy VII: Advent Children",
+      "rating": 7.7
+    },
+    {
+      "rank": 6,
+      "anilistId": 488,
+      "tmdbId": 35730,
+      "mediaType": "tv",
+      "title": "Ichigo Mashimaro",
+      "rating": 7.7
+    },
+    {
+      "rank": 7,
+      "anilistId": 430,
+      "tmdbId": 37863,
+      "mediaType": "tv",
+      "title": "Fullmetal Alchemist: The Conqueror of Shamballa",
+      "rating": 7.65
+    },
+    {
+      "rank": 8,
+      "anilistId": 489,
+      "tmdbId": 1096,
+      "mediaType": "tv",
+      "title": "Kamichu!",
+      "rating": 7.43
+    },
+    {
+      "rank": 9,
+      "anilistId": 9785,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan: Conan vs. Kid - Shark & Jewel",
+      "rating": 7.4
+    },
+    {
+      "rank": 10,
+      "anilistId": 1642,
+      "tmdbId": 54241,
+      "mediaType": "tv",
+      "title": "Sugar Sugar Rune",
+      "rating": 7.39
+    },
+    {
+      "rank": 11,
+      "anilistId": 390,
+      "tmdbId": 36451,
+      "mediaType": "tv",
+      "title": "Suzuka",
+      "rating": 7.33
+    },
+    {
+      "rank": 12,
+      "anilistId": 490,
+      "tmdbId": 89086,
+      "mediaType": "tv",
+      "title": "Paniponi Dash!",
+      "rating": 7.33
+    },
+    {
+      "rank": 13,
+      "anilistId": 807,
+      "tmdbId": 37565,
+      "mediaType": "tv",
+      "title": "Tsubasa Chronicle: Torikago no Kuni no Himegimi",
+      "rating": 7.31
+    },
+    {
+      "rank": 14,
+      "anilistId": 411,
+      "tmdbId": 31706,
+      "mediaType": "tv",
+      "title": "Gun x Sword",
+      "rating": 7.28
+    },
+    {
+      "rank": 15,
+      "anilistId": 408,
+      "tmdbId": 13274,
+      "mediaType": "movie",
+      "title": "Final Fantasy VII: Last Order",
+      "rating": 7.24
+    },
+    {
+      "rank": 16,
+      "anilistId": 79,
+      "tmdbId": 36877,
+      "mediaType": "tv",
+      "title": "Shuffle!",
+      "rating": 7.22
+    },
+    {
+      "rank": 17,
+      "anilistId": 1526,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 08: Mew to Hadou no Yuusha Lucario",
+      "rating": 7.1
+    },
+    {
+      "rank": 18,
+      "anilistId": 1374,
+      "tmdbId": 35583,
+      "mediaType": "tv",
+      "title": "Kyoushoku Soukou Guyver (2005)",
+      "rating": 7.08
+    },
+    {
+      "rank": 19,
+      "anilistId": 291,
+      "tmdbId": 26444,
+      "mediaType": "tv",
+      "title": "D.C.S.S: Da Capo Second Season",
+      "rating": 7.02
+    },
+    {
+      "rank": 20,
+      "anilistId": 1414,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Tenshi no Tactics - Yume no Kakera wa Koroshi no Kaori",
+      "rating": 7.02
+    },
+    {
+      "rank": 21,
+      "anilistId": 609,
+      "tmdbId": 34771,
+      "mediaType": "tv",
+      "title": "Saishuu Heiki Kanojo: Another Love Song",
+      "rating": 7.01
+    },
+    {
+      "rank": 22,
+      "anilistId": 911,
+      "tmdbId": 35894,
+      "mediaType": "tv",
+      "title": "Konjiki no Gash Bell!!: Mecha Vulkan no Raishuu",
+      "rating": 6.96
+    },
+    {
+      "rank": 23,
+      "anilistId": 475,
+      "tmdbId": 73724,
+      "mediaType": "movie",
+      "title": "Hotori: Tada Saiwai wo Koinegau",
+      "rating": 6.89
+    },
+    {
+      "rank": 24,
+      "anilistId": 936,
+      "tmdbId": 46260,
+      "mediaType": "tv",
+      "title": "Naruto Movie 2: Dai Gekitotsu! Maboroshi no Chiteiiseki Dattebayo!",
+      "rating": 6.78
+    },
+    {
+      "rank": 25,
+      "anilistId": 473,
+      "tmdbId": 34084,
+      "mediaType": "tv",
+      "title": "Tide-Line Blue",
+      "rating": 6.67
+    },
+    {
+      "rank": 26,
+      "anilistId": 2457,
+      "tmdbId": 45464,
+      "mediaType": "tv",
+      "title": "Majokko Tsukune-chan",
+      "rating": 6.66
+    },
+    {
+      "rank": 27,
+      "anilistId": 3646,
+      "tmdbId": 201521,
+      "mediaType": "movie",
+      "title": "Glass no Usagi",
+      "rating": 6.65
+    },
+    {
+      "rank": 28,
+      "anilistId": 612,
+      "tmdbId": 34737,
+      "mediaType": "tv",
+      "title": "PetoPeto-san",
+      "rating": 6.48
+    },
+    {
+      "rank": 29,
+      "anilistId": 591,
+      "tmdbId": 42786,
+      "mediaType": "tv",
+      "title": "Amaenaide yo!!",
+      "rating": 6.47
+    },
+    {
+      "rank": 30,
+      "anilistId": 470,
+      "tmdbId": 27245,
+      "mediaType": "tv",
+      "title": "Okusama wa Joshikousei (TV)",
+      "rating": 6.4
+    },
+    {
+      "rank": 31,
+      "anilistId": 614,
+      "tmdbId": 37577,
+      "mediaType": "tv",
+      "title": "Okusama wa Mahou Shoujo",
+      "rating": 6.38
+    },
+    {
+      "rank": 32,
+      "anilistId": 1035,
+      "tmdbId": 27347,
+      "mediaType": "tv",
+      "title": "Patalliro Saiyuuki!",
+      "rating": 6.29
+    },
+    {
+      "rank": 33,
+      "anilistId": 3465,
+      "tmdbId": 491360,
+      "mediaType": "movie",
+      "title": "Nagasaki 1945: Angelus no Kane",
+      "rating": 6.29
+    },
+    {
+      "rank": 34,
+      "anilistId": 7510,
+      "tmdbId": 25780,
+      "mediaType": "movie",
+      "title": "Shisha no Sho",
+      "rating": 6.25
+    },
+    {
+      "rank": 35,
+      "anilistId": 511,
+      "tmdbId": 43290,
+      "mediaType": "tv",
+      "title": "Kidou Shinsengumi Moeyo Ken TV",
+      "rating": 6.04
+    },
+    {
+      "rank": 36,
+      "anilistId": 491,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Akahori Gedou Hour Rabuge: Sore Yuke! Gedou Otometai",
+      "rating": 6.01
+    },
+    {
+      "rank": 37,
+      "anilistId": 5844,
+      "tmdbId": 665578,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu no Obake Carnival",
+      "rating": 6.0
+    },
+    {
+      "rank": 38,
+      "anilistId": 3818,
+      "tmdbId": 465586,
+      "mediaType": "movie",
+      "title": "Soratobu Toshi Keikaku",
+      "rating": 5.9
+    },
+    {
+      "rank": 39,
+      "anilistId": 102643,
+      "tmdbId": 452907,
+      "mediaType": "movie",
+      "title": "Hong Haier: Juezhan Huoyanshan",
+      "rating": 5.89
+    },
+    {
+      "rank": 40,
+      "anilistId": 1926,
+      "tmdbId": 25091,
+      "mediaType": "tv",
+      "title": "Jishu Seisaku Movie Binchou-tan",
+      "rating": 5.88
+    },
+    {
+      "rank": 41,
+      "anilistId": 20207,
+      "tmdbId": 813958,
+      "mediaType": "movie",
+      "title": "Boku no Boukuugou",
+      "rating": 5.77
+    },
+    {
+      "rank": 42,
+      "anilistId": 4314,
+      "tmdbId": 37514,
+      "mediaType": "tv",
+      "title": "Nanami-chan 2nd Series",
+      "rating": 5.62
+    },
+    {
+      "rank": 43,
+      "anilistId": 7420,
+      "tmdbId": 73783,
+      "mediaType": "movie",
+      "title": "Byulbyul Iyagi",
+      "rating": 5.42
+    },
+    {
+      "rank": 44,
+      "anilistId": 2455,
+      "tmdbId": 44245,
+      "mediaType": "tv",
+      "title": "Prayers",
+      "rating": 5.26
+    },
+    {
+      "rank": 45,
+      "anilistId": 17215,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Happy no Daibouken",
+      "rating": 5.18
+    },
+    {
+      "rank": 46,
+      "anilistId": 140307,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Kuroyuki-hime to Mote Mote Baikinman",
+      "rating": 5.15
+    },
+    {
+      "rank": 47,
+      "anilistId": 413,
+      "tmdbId": 155661,
+      "mediaType": "movie",
+      "title": "Hametsu no Mars",
+      "rating": 2.66
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

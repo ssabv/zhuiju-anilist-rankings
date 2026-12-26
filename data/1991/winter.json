@@ -1,0 +1,163 @@
+{
+  "year": 1991,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2753,
+      "tmdbId": 80398,
+      "mediaType": "movie",
+      "title": "Ushiro no Shoumen Daare",
+      "rating": 7.4
+    },
+    {
+      "rank": 2,
+      "anilistId": 2670,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 12: Nobita no Dorabian Nights",
+      "rating": 7.26
+    },
+    {
+      "rank": 3,
+      "anilistId": 2557,
+      "tmdbId": 43938,
+      "mediaType": "tv",
+      "title": "Trapp Ikka Monogatari",
+      "rating": 7.18
+    },
+    {
+      "rank": 4,
+      "anilistId": 727,
+      "tmdbId": 113381,
+      "mediaType": "tv",
+      "title": "Kingyo Chuuihou!",
+      "rating": 6.96
+    },
+    {
+      "rank": 5,
+      "anilistId": 4532,
+      "tmdbId": 114936,
+      "mediaType": "tv",
+      "title": "Taiyou no Yuusha Fighbird",
+      "rating": 6.81
+    },
+    {
+      "rank": 6,
+      "anilistId": 88,
+      "tmdbId": 21731,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam F91",
+      "rating": 6.64
+    },
+    {
+      "rank": 7,
+      "anilistId": 2692,
+      "tmdbId": 44547,
+      "mediaType": "tv",
+      "title": "CB Chara Go Nagai World",
+      "rating": 6.62
+    },
+    {
+      "rank": 8,
+      "anilistId": 2570,
+      "tmdbId": 91950,
+      "mediaType": "tv",
+      "title": "Ochame na Futago: Claire Gakuin Monogatari",
+      "rating": 6.55
+    },
+    {
+      "rank": 9,
+      "anilistId": 897,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 04: Super Saiyajin da Son Gokuu",
+      "rating": 6.44
+    },
+    {
+      "rank": 10,
+      "anilistId": 1580,
+      "tmdbId": 104352,
+      "mediaType": "tv",
+      "title": "Mouryou Senki Madara",
+      "rating": 6.17
+    },
+    {
+      "rank": 11,
+      "anilistId": 4095,
+      "tmdbId": 136601,
+      "mediaType": "movie",
+      "title": "Chuumon no Ooi Ryouriten (1991)",
+      "rating": 6.16
+    },
+    {
+      "rank": 12,
+      "anilistId": 2079,
+      "tmdbId": 138680,
+      "mediaType": "tv",
+      "title": "Majuu Senshi Luna Varga",
+      "rating": 6.15
+    },
+    {
+      "rank": 13,
+      "anilistId": 767,
+      "tmdbId": 43417,
+      "mediaType": "tv",
+      "title": "Burn Up!",
+      "rating": 6.1
+    },
+    {
+      "rank": 14,
+      "anilistId": 1267,
+      "tmdbId": 35993,
+      "mediaType": "tv",
+      "title": "Yoroiden Samurai Troopers Message",
+      "rating": 5.85
+    },
+    {
+      "rank": 15,
+      "anilistId": 1076,
+      "tmdbId": 360192,
+      "mediaType": "movie",
+      "title": "Wizardry",
+      "rating": 5.83
+    },
+    {
+      "rank": 16,
+      "anilistId": 105193,
+      "tmdbId": 44303,
+      "mediaType": "tv",
+      "title": "Magical★Taruruuto-kun Movie",
+      "rating": 5.67
+    },
+    {
+      "rank": 17,
+      "anilistId": 9087,
+      "tmdbId": 9157,
+      "mediaType": "tv",
+      "title": "Musha Knight Commando: SD Gundam Scramble",
+      "rating": 5.47
+    },
+    {
+      "rank": 18,
+      "anilistId": 10466,
+      "tmdbId": 443269,
+      "mediaType": "movie",
+      "title": "Phantom Yuusha Densetsu",
+      "rating": 5.05
+    },
+    {
+      "rank": 19,
+      "anilistId": 1345,
+      "tmdbId": 27250,
+      "mediaType": "movie",
+      "title": "Soujuu Senshi Psychic Wars",
+      "rating": 3.35
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

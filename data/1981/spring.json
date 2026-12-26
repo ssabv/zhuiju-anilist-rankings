@@ -1,0 +1,83 @@
+{
+  "year": 1981,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1548,
+      "tmdbId": 34839,
+      "mediaType": "tv",
+      "title": "Shin Taketori Monogatari: 1000-nen Joou",
+      "rating": 7.22
+    },
+    {
+      "rank": 2,
+      "anilistId": 3946,
+      "tmdbId": 70927,
+      "mediaType": "movie",
+      "title": "Jarinko Chie",
+      "rating": 7.02
+    },
+    {
+      "rank": 3,
+      "anilistId": 2222,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump: Arale-chan",
+      "rating": 6.99
+    },
+    {
+      "rank": 4,
+      "anilistId": 5832,
+      "tmdbId": 25114,
+      "mediaType": "tv",
+      "title": "Tiger Mask Nisei",
+      "rating": 6.92
+    },
+    {
+      "rank": 5,
+      "anilistId": 2799,
+      "tmdbId": 9723,
+      "mediaType": "tv",
+      "title": "Hello! Sandybell",
+      "rating": 6.85
+    },
+    {
+      "rank": 6,
+      "anilistId": 1448,
+      "tmdbId": 13784,
+      "mediaType": "tv",
+      "title": "Hyakujuu-Ou GoLion",
+      "rating": 6.43
+    },
+    {
+      "rank": 7,
+      "anilistId": 3836,
+      "tmdbId": 10108,
+      "mediaType": "tv",
+      "title": "Meiken Jolie",
+      "rating": 6.43
+    },
+    {
+      "rank": 8,
+      "anilistId": 3835,
+      "tmdbId": 20895,
+      "mediaType": "tv",
+      "title": "Ai no Gakkou Cuore Monogatari",
+      "rating": 6.35
+    },
+    {
+      "rank": 9,
+      "anilistId": 4440,
+      "tmdbId": 928691,
+      "mediaType": "movie",
+      "title": "Sugata Sanshirou",
+      "rating": 6.07
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,115 @@
+{
+  "year": 1988,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 47,
+      "tmdbId": 149,
+      "mediaType": "movie",
+      "title": "Akira",
+      "rating": 7.96
+    },
+    {
+      "rank": 2,
+      "anilistId": 314,
+      "tmdbId": 46419,
+      "mediaType": "tv",
+      "title": "Ace wo Nerae! 2",
+      "rating": 7.24
+    },
+    {
+      "rank": 3,
+      "anilistId": 1255,
+      "tmdbId": 42444,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Shinku no Shounen Densetsu",
+      "rating": 7.15
+    },
+    {
+      "rank": 4,
+      "anilistId": 4663,
+      "tmdbId": 114799,
+      "mediaType": "tv",
+      "title": "Tekken Chinmi",
+      "rating": 7.06
+    },
+    {
+      "rank": 5,
+      "anilistId": 1384,
+      "tmdbId": 42460,
+      "mediaType": "tv",
+      "title": "Kyuuketsuhime Miyu",
+      "rating": 6.9
+    },
+    {
+      "rank": 6,
+      "anilistId": 5929,
+      "tmdbId": 598099,
+      "mediaType": "movie",
+      "title": "Hi no Ame ga Furu",
+      "rating": 6.71
+    },
+    {
+      "rank": 7,
+      "anilistId": 892,
+      "tmdbId": 12609,
+      "mediaType": "tv",
+      "title": "Dragon Ball Movie 3: Makafushigi Daibouken",
+      "rating": 6.69
+    },
+    {
+      "rank": 8,
+      "anilistId": 4031,
+      "tmdbId": 88796,
+      "mediaType": "tv",
+      "title": "Sakigake!! Otokojuku Movie",
+      "rating": 6.6
+    },
+    {
+      "rank": 9,
+      "anilistId": 8896,
+      "tmdbId": 343009,
+      "mediaType": "movie",
+      "title": "Natsufuku no Shoujo-tachi",
+      "rating": 6.16
+    },
+    {
+      "rank": 10,
+      "anilistId": 3214,
+      "tmdbId": 111273,
+      "mediaType": "movie",
+      "title": "Kosuke-sama Rikimaru-sama: Konpeitou no Ryuu",
+      "rating": 6.09
+    },
+    {
+      "rank": 11,
+      "anilistId": 5918,
+      "tmdbId": 172124,
+      "mediaType": "movie",
+      "title": "Deimos no Hanayome: Ran no Kumikyoku",
+      "rating": 5.66
+    },
+    {
+      "rank": 12,
+      "anilistId": 107618,
+      "tmdbId": 9644,
+      "mediaType": "tv",
+      "title": "Hare Tokidoki Buta",
+      "rating": 5.65
+    },
+    {
+      "rank": 13,
+      "anilistId": 12399,
+      "tmdbId": 742427,
+      "mediaType": "movie",
+      "title": "Touyama Sakura Uchuu Chou: Yatsu no Na wa Gold",
+      "rating": 5.0
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

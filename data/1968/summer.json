@@ -1,0 +1,27 @@
+{
+  "year": 1968,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1044,
+      "tmdbId": 52686,
+      "mediaType": "movie",
+      "title": "Taiyou no Ouji: Horus no Daibouken",
+      "rating": 6.45
+    },
+    {
+      "rank": 2,
+      "anilistId": 8149,
+      "tmdbId": 314225,
+      "mediaType": "movie",
+      "title": "GeGeGe no Kitarou (1968)",
+      "rating": 6.21
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

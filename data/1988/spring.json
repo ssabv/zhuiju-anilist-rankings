@@ -1,0 +1,171 @@
+{
+  "year": 1988,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 578,
+      "tmdbId": 12477,
+      "mediaType": "movie",
+      "title": "Hotaru no Haka",
+      "rating": 8.41
+    },
+    {
+      "rank": 2,
+      "anilistId": 523,
+      "tmdbId": 8392,
+      "mediaType": "movie",
+      "title": "Tonari no Totoro",
+      "rating": 8.3
+    },
+    {
+      "rank": 3,
+      "anilistId": 1471,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter 2",
+      "rating": 7.96
+    },
+    {
+      "rank": 4,
+      "anilistId": 2405,
+      "tmdbId": 44666,
+      "mediaType": "tv",
+      "title": "Hello! Lady Lynn",
+      "rating": 7.55
+    },
+    {
+      "rank": 5,
+      "anilistId": 1288,
+      "tmdbId": 21738,
+      "mediaType": "tv",
+      "title": "Kidou Keisatsu Patlabor",
+      "rating": 7.31
+    },
+    {
+      "rank": 6,
+      "anilistId": 1151,
+      "tmdbId": 45137,
+      "mediaType": "tv",
+      "title": "Dominion",
+      "rating": 6.73
+    },
+    {
+      "rank": 7,
+      "anilistId": 1264,
+      "tmdbId": 35993,
+      "mediaType": "tv",
+      "title": "Yoroiden Samurai Troopers",
+      "rating": 6.69
+    },
+    {
+      "rank": 8,
+      "anilistId": 3837,
+      "tmdbId": 19612,
+      "mediaType": "tv",
+      "title": "Mashin Eiyuuden Wataru",
+      "rating": 6.53
+    },
+    {
+      "rank": 9,
+      "anilistId": 924,
+      "tmdbId": 11841,
+      "mediaType": "tv",
+      "title": "Transformers: Choujin Master Force",
+      "rating": 6.5
+    },
+    {
+      "rank": 10,
+      "anilistId": 937,
+      "tmdbId": 45348,
+      "mediaType": "tv",
+      "title": "Appleseed",
+      "rating": 6.5
+    },
+    {
+      "rank": 11,
+      "anilistId": 1297,
+      "tmdbId": 87054,
+      "mediaType": "tv",
+      "title": "Project A-Ko 3: Cinderella Rhapsody",
+      "rating": 6.43
+    },
+    {
+      "rank": 12,
+      "anilistId": 3035,
+      "tmdbId": 42823,
+      "mediaType": "tv",
+      "title": "Chouon Senshi Borgman",
+      "rating": 6.24
+    },
+    {
+      "rank": 13,
+      "anilistId": 2814,
+      "tmdbId": 8676,
+      "mediaType": "tv",
+      "title": "Dondon Dommel to Ron",
+      "rating": 6.19
+    },
+    {
+      "rank": 14,
+      "anilistId": 6067,
+      "tmdbId": 108970,
+      "mediaType": "tv",
+      "title": "Moeru! Oniisan",
+      "rating": 6.02
+    },
+    {
+      "rank": 15,
+      "anilistId": 2689,
+      "tmdbId": 34100,
+      "mediaType": "tv",
+      "title": "Akai Koudan Zillion: Utahime Yakyoku",
+      "rating": 5.99
+    },
+    {
+      "rank": 16,
+      "anilistId": 3595,
+      "tmdbId": 138688,
+      "mediaType": "tv",
+      "title": "Kujakuou",
+      "rating": 5.95
+    },
+    {
+      "rank": 17,
+      "anilistId": 5151,
+      "tmdbId": 220735,
+      "mediaType": "tv",
+      "title": "Mahjong Hishouden: Naki no Ryuu",
+      "rating": 5.75
+    },
+    {
+      "rank": 18,
+      "anilistId": 2906,
+      "tmdbId": 22310,
+      "mediaType": "tv",
+      "title": "Rokushin Gattai GodMars: Juunana-sai no Densetsu",
+      "rating": 5.67
+    },
+    {
+      "rank": 19,
+      "anilistId": 2003,
+      "tmdbId": 193336,
+      "mediaType": "movie",
+      "title": "Tokyo Vice",
+      "rating": 5.33
+    },
+    {
+      "rank": 20,
+      "anilistId": 17501,
+      "tmdbId": 219534,
+      "mediaType": "tv",
+      "title": "Abe George Kattobi Seishun Ki: Shibuya Honky Tonk",
+      "rating": 5.11
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

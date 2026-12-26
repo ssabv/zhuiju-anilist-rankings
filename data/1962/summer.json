@@ -1,0 +1,19 @@
+{
+  "year": 1962,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 17675,
+      "tmdbId": 558703,
+      "mediaType": "movie",
+      "title": "Otogi no Sekai Ryokou",
+      "rating": 5.49
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

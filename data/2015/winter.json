@@ -1,0 +1,435 @@
+{
+  "year": 2015,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20799,
+      "tmdbId": 45790,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken Part 3: Stardust Crusaders - Egypt-hen",
+      "rating": 8.38
+    },
+    {
+      "rank": 2,
+      "anilistId": 10937,
+      "tmdbId": 88865,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Gundam: The Origin",
+      "rating": 8.15
+    },
+    {
+      "rank": 3,
+      "anilistId": 20725,
+      "tmdbId": 45783,
+      "mediaType": "tv",
+      "title": "Kuroko no Basket 3rd Season",
+      "rating": 8.15
+    },
+    {
+      "rank": 4,
+      "anilistId": 20801,
+      "tmdbId": 62741,
+      "mediaType": "tv",
+      "title": "Kamisama Hajimemashita◎",
+      "rating": 8.14
+    },
+    {
+      "rank": 5,
+      "anilistId": 20755,
+      "tmdbId": 62110,
+      "mediaType": "tv",
+      "title": "Ansatsu Kyoushitsu",
+      "rating": 8.11
+    },
+    {
+      "rank": 6,
+      "anilistId": 20931,
+      "tmdbId": 61901,
+      "mediaType": "tv",
+      "title": "Death Parade",
+      "rating": 8.11
+    },
+    {
+      "rank": 7,
+      "anilistId": 20670,
+      "tmdbId": 50712,
+      "mediaType": "tv",
+      "title": "Kuroshitsuji: Book of Murder",
+      "rating": 8.02
+    },
+    {
+      "rank": 8,
+      "anilistId": 20652,
+      "tmdbId": 42410,
+      "mediaType": "tv",
+      "title": "Durarara!!x2 Shou",
+      "rating": 7.91
+    },
+    {
+      "rank": 9,
+      "anilistId": 20514,
+      "tmdbId": 43865,
+      "mediaType": "tv",
+      "title": "Psycho-Pass Movie 1",
+      "rating": 7.76
+    },
+    {
+      "rank": 10,
+      "anilistId": 20625,
+      "tmdbId": 52891,
+      "mediaType": "tv",
+      "title": "Yuru Yuri Nachuyachumi!",
+      "rating": 7.76
+    },
+    {
+      "rank": 11,
+      "anilistId": 21001,
+      "tmdbId": 62569,
+      "mediaType": "tv",
+      "title": "Go! Princess Precure",
+      "rating": 7.76
+    },
+    {
+      "rank": 12,
+      "anilistId": 20970,
+      "tmdbId": 66862,
+      "mediaType": "tv",
+      "title": "Shouwa Genroku Rakugo Shinjuu: Yotarou Hourou-hen",
+      "rating": 7.61
+    },
+    {
+      "rank": 13,
+      "anilistId": 20657,
+      "tmdbId": 69367,
+      "mediaType": "tv",
+      "title": "Saenai Heroine no Sodatekata",
+      "rating": 7.46
+    },
+    {
+      "rank": 14,
+      "anilistId": 17080,
+      "tmdbId": 42836,
+      "mediaType": "tv",
+      "title": "Soukyuu no Fafner: Dead Aggressor - Exodus",
+      "rating": 7.39
+    },
+    {
+      "rank": 15,
+      "anilistId": 20908,
+      "tmdbId": 311054,
+      "mediaType": "movie",
+      "title": "Hana to Alice: Satsujin Jiken",
+      "rating": 7.34
+    },
+    {
+      "rank": 16,
+      "anilistId": 21064,
+      "tmdbId": 61460,
+      "mediaType": "tv",
+      "title": "Trinity Seven: Nanatsu no Taizai to Nana Madoushi",
+      "rating": 7.31
+    },
+    {
+      "rank": 17,
+      "anilistId": 21154,
+      "tmdbId": 60831,
+      "mediaType": "tv",
+      "title": "Sidonia no Kishi Movie",
+      "rating": 7.27
+    },
+    {
+      "rank": 18,
+      "anilistId": 21103,
+      "tmdbId": 45950,
+      "mediaType": "tv",
+      "title": "High School DxD New: Oppai, Tsutsumimasu!",
+      "rating": 7.22
+    },
+    {
+      "rank": 19,
+      "anilistId": 20840,
+      "tmdbId": 62157,
+      "mediaType": "tv",
+      "title": "Junketsu no Maria",
+      "rating": 7.2
+    },
+    {
+      "rank": 20,
+      "anilistId": 20850,
+      "tmdbId": 61374,
+      "mediaType": "tv",
+      "title": "Tokyo Ghoul √A",
+      "rating": 7.15
+    },
+    {
+      "rank": 21,
+      "anilistId": 20693,
+      "tmdbId": 63406,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Cinderella Girls",
+      "rating": 7.13
+    },
+    {
+      "rank": 22,
+      "anilistId": 21069,
+      "tmdbId": 334493,
+      "mediaType": "movie",
+      "title": "Aki no Kanade",
+      "rating": 7.05
+    },
+    {
+      "rank": 23,
+      "anilistId": 20853,
+      "tmdbId": 61259,
+      "mediaType": "tv",
+      "title": "Aldnoah.Zero Part 2",
+      "rating": 7.04
+    },
+    {
+      "rank": 24,
+      "anilistId": 16385,
+      "tmdbId": 44314,
+      "mediaType": "tv",
+      "title": "Dog Days''",
+      "rating": 7.03
+    },
+    {
+      "rank": 25,
+      "anilistId": 20786,
+      "tmdbId": 45348,
+      "mediaType": "tv",
+      "title": "Appleseed Alpha",
+      "rating": 7.03
+    },
+    {
+      "rank": 26,
+      "anilistId": 20724,
+      "tmdbId": 60825,
+      "mediaType": "tv",
+      "title": "Hitsugi no Chaika: Nerawareta Hitsugi/Yomigaeru Iseki",
+      "rating": 6.96
+    },
+    {
+      "rank": 27,
+      "anilistId": 20827,
+      "tmdbId": 68642,
+      "mediaType": "tv",
+      "title": "Yuri Kuma Arashi",
+      "rating": 6.84
+    },
+    {
+      "rank": 28,
+      "anilistId": 20601,
+      "tmdbId": 65614,
+      "mediaType": "tv",
+      "title": "Witch Craft Works: Takamiya-kun to Imouto no Warudakumi",
+      "rating": 6.83
+    },
+    {
+      "rank": 29,
+      "anilistId": 20627,
+      "tmdbId": 66919,
+      "mediaType": "tv",
+      "title": "Seiken Tsukai no World Break",
+      "rating": 6.83
+    },
+    {
+      "rank": 30,
+      "anilistId": 20678,
+      "tmdbId": 64163,
+      "mediaType": "tv",
+      "title": "Shinmai Maou no Testament",
+      "rating": 6.83
+    },
+    {
+      "rank": 31,
+      "anilistId": 20744,
+      "tmdbId": 72921,
+      "mediaType": "tv",
+      "title": "Koufuku Graffiti",
+      "rating": 6.77
+    },
+    {
+      "rank": 32,
+      "anilistId": 20553,
+      "tmdbId": 65711,
+      "mediaType": "tv",
+      "title": "Kantai Collection: KanColle",
+      "rating": 6.74
+    },
+    {
+      "rank": 33,
+      "anilistId": 20823,
+      "tmdbId": 46440,
+      "mediaType": "tv",
+      "title": "Hyakka Ryouran: Samurai After",
+      "rating": 6.65
+    },
+    {
+      "rank": 34,
+      "anilistId": 20815,
+      "tmdbId": 70634,
+      "mediaType": "tv",
+      "title": "Rolling☆Girls",
+      "rating": 6.62
+    },
+    {
+      "rank": 35,
+      "anilistId": 20877,
+      "tmdbId": 61930,
+      "mediaType": "tv",
+      "title": "Binan Koukou Chikyuu Bouei-bu Love!",
+      "rating": 6.59
+    },
+    {
+      "rank": 36,
+      "anilistId": 21137,
+      "tmdbId": 315022,
+      "mediaType": "movie",
+      "title": "Precure All Stars Movie: Haru no Carnival♪",
+      "rating": 6.58
+    },
+    {
+      "rank": 37,
+      "anilistId": 20785,
+      "tmdbId": 65764,
+      "mediaType": "tv",
+      "title": "Absolute Duo",
+      "rating": 6.53
+    },
+    {
+      "rank": 38,
+      "anilistId": 20901,
+      "tmdbId": 74251,
+      "mediaType": "tv",
+      "title": "Anime de Wakaru Shinryounaika",
+      "rating": 6.53
+    },
+    {
+      "rank": 39,
+      "anilistId": 20922,
+      "tmdbId": 61919,
+      "mediaType": "tv",
+      "title": "Yoru no Yatterman",
+      "rating": 6.48
+    },
+    {
+      "rank": 40,
+      "anilistId": 20848,
+      "tmdbId": 51492,
+      "mediaType": "tv",
+      "title": "Tantei Kageki Milky Holmes TD",
+      "rating": 6.42
+    },
+    {
+      "rank": 41,
+      "anilistId": 21129,
+      "tmdbId": 46065,
+      "mediaType": "tv",
+      "title": "Senran Kagura Estival Versus: Mizugi-darake no Zenyasai",
+      "rating": 6.42
+    },
+    {
+      "rank": 42,
+      "anilistId": 21071,
+      "tmdbId": 336481,
+      "mediaType": "movie",
+      "title": "Ongaku Shoujo",
+      "rating": 6.39
+    },
+    {
+      "rank": 43,
+      "anilistId": 20868,
+      "tmdbId": 90391,
+      "mediaType": "tv",
+      "title": "Shounen Hollywood: Holly Stage for 50",
+      "rating": 6.32
+    },
+    {
+      "rank": 44,
+      "anilistId": 20944,
+      "tmdbId": 80474,
+      "mediaType": "tv",
+      "title": "Sengoku Musou",
+      "rating": 6.32
+    },
+    {
+      "rank": 45,
+      "anilistId": 20758,
+      "tmdbId": 66863,
+      "mediaType": "tv",
+      "title": "Juuou Mujin no Fafnir",
+      "rating": 6.23
+    },
+    {
+      "rank": 46,
+      "anilistId": 20746,
+      "tmdbId": 64831,
+      "mediaType": "tv",
+      "title": "Isuca",
+      "rating": 5.97
+    },
+    {
+      "rank": 47,
+      "anilistId": 20929,
+      "tmdbId": 49248,
+      "mediaType": "tv",
+      "title": "Ketsuekigata-kun! 2",
+      "rating": 5.95
+    },
+    {
+      "rank": 48,
+      "anilistId": 20822,
+      "tmdbId": 108944,
+      "mediaType": "tv",
+      "title": "Minna Atsumare! Falcom Gakuen SC",
+      "rating": 5.84
+    },
+    {
+      "rank": 49,
+      "anilistId": 20844,
+      "tmdbId": 61512,
+      "mediaType": "tv",
+      "title": "Diabolik Lovers OVA",
+      "rating": 5.77
+    },
+    {
+      "rank": 50,
+      "anilistId": 20793,
+      "tmdbId": 72823,
+      "mediaType": "tv",
+      "title": "Military!",
+      "rating": 5.63
+    },
+    {
+      "rank": 51,
+      "anilistId": 102934,
+      "tmdbId": 206298,
+      "mediaType": "tv",
+      "title": "BeyWarriors: Cyborg",
+      "rating": 5.55
+    },
+    {
+      "rank": 52,
+      "anilistId": 131642,
+      "tmdbId": 506762,
+      "mediaType": "movie",
+      "title": "Shimajirou no Wow! Movie 3: Shimajirou to Ookinaki",
+      "rating": 5.4
+    },
+    {
+      "rank": 53,
+      "anilistId": 20974,
+      "tmdbId": 255029,
+      "mediaType": "tv",
+      "title": "Q Transformers: Kaette Kita Convoy no Nazo",
+      "rating": 4.88
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

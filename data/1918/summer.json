@@ -1,0 +1,19 @@
+{
+  "year": 1918,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 177180,
+      "tmdbId": 381336,
+      "mediaType": "movie",
+      "title": "Tarou no Banpei Senkoutei no Maki",
+      "rating": 5.18
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

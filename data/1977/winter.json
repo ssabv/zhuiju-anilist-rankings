@@ -1,0 +1,59 @@
+{
+  "year": 1977,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2576,
+      "tmdbId": 44416,
+      "mediaType": "tv",
+      "title": "Araiguma Rascal",
+      "rating": 6.57
+    },
+    {
+      "rank": 2,
+      "anilistId": 3847,
+      "tmdbId": 46938,
+      "mediaType": "movie",
+      "title": "Sekai Meisaku Douwa: Hakuchou no Ouji",
+      "rating": 6.43
+    },
+    {
+      "rank": 3,
+      "anilistId": 3008,
+      "tmdbId": 53298,
+      "mediaType": "tv",
+      "title": "Time Bokan Series: Yatterman",
+      "rating": 6.42
+    },
+    {
+      "rank": 4,
+      "anilistId": 11561,
+      "tmdbId": 101640,
+      "mediaType": "movie",
+      "title": "Sougen no Ko Tenguri",
+      "rating": 6.18
+    },
+    {
+      "rank": 5,
+      "anilistId": 6087,
+      "tmdbId": 45448,
+      "mediaType": "tv",
+      "title": "Jetter Mars",
+      "rating": 6.16
+    },
+    {
+      "rank": 6,
+      "anilistId": 9279,
+      "tmdbId": 328363,
+      "mediaType": "movie",
+      "title": "Bara no Hana to Joe",
+      "rating": 5.75
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

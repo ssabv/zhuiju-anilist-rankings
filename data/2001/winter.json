@@ -1,0 +1,195 @@
+{
+  "year": 2001,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 187,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D Third Stage",
+      "rating": 7.93
+    },
+    {
+      "rank": 2,
+      "anilistId": 1608,
+      "tmdbId": 55377,
+      "mediaType": "tv",
+      "title": "Salaryman Kintarou",
+      "rating": 7.44
+    },
+    {
+      "rank": 3,
+      "anilistId": 352,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Motto! Ojamajo Doremi",
+      "rating": 7.3
+    },
+    {
+      "rank": 4,
+      "anilistId": 287,
+      "tmdbId": 56425,
+      "mediaType": "tv",
+      "title": "Grappler Baki (TV)",
+      "rating": 7.24
+    },
+    {
+      "rank": 5,
+      "anilistId": 822,
+      "tmdbId": 40424,
+      "mediaType": "tv",
+      "title": "Initial D Extra Stage",
+      "rating": 7.23
+    },
+    {
+      "rank": 6,
+      "anilistId": 460,
+      "tmdbId": 23446,
+      "mediaType": "movie",
+      "title": "One Piece Movie 02: Nejimaki-jima no Daibouken",
+      "rating": 7.13
+    },
+    {
+      "rank": 7,
+      "anilistId": 601,
+      "tmdbId": 25078,
+      "mediaType": "movie",
+      "title": "Nekojiru-sou",
+      "rating": 7.13
+    },
+    {
+      "rank": 8,
+      "anilistId": 2654,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 22: Nobita to Tsubasa no Yuusha-tachi",
+      "rating": 7.09
+    },
+    {
+      "rank": 9,
+      "anilistId": 764,
+      "tmdbId": 29540,
+      "mediaType": "tv",
+      "title": "Zoids Shinseiki/Zero",
+      "rating": 7.04
+    },
+    {
+      "rank": 10,
+      "anilistId": 2398,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure 02: Diablomon no Gyakushuu",
+      "rating": 7.02
+    },
+    {
+      "rank": 11,
+      "anilistId": 1539,
+      "tmdbId": 22104,
+      "mediaType": "tv",
+      "title": "Touch: Cross Road - Kaze no Yukue",
+      "rating": 6.97
+    },
+    {
+      "rank": 12,
+      "anilistId": 1248,
+      "tmdbId": 31026,
+      "mediaType": "tv",
+      "title": "Z.O.E. 2167 Idolo",
+      "rating": 6.78
+    },
+    {
+      "rank": 13,
+      "anilistId": 1962,
+      "tmdbId": 16708,
+      "mediaType": "tv",
+      "title": "Chikyuu Bouei Kazoku",
+      "rating": 6.77
+    },
+    {
+      "rank": 14,
+      "anilistId": 1465,
+      "tmdbId": 34111,
+      "mediaType": "tv",
+      "title": "Hakaima Sadamitsu",
+      "rating": 6.75
+    },
+    {
+      "rank": 15,
+      "anilistId": 812,
+      "tmdbId": 42698,
+      "mediaType": "tv",
+      "title": "Chikyuu Shoujo Arjuna",
+      "rating": 6.7
+    },
+    {
+      "rank": 16,
+      "anilistId": 12591,
+      "tmdbId": 20353,
+      "mediaType": "tv",
+      "title": "Ojamajo Doremi OVA",
+      "rating": 6.67
+    },
+    {
+      "rank": 17,
+      "anilistId": 2420,
+      "tmdbId": 44907,
+      "mediaType": "tv",
+      "title": "Spirit of Wonder: Shounen Kagaku Club",
+      "rating": 6.59
+    },
+    {
+      "rank": 18,
+      "anilistId": 564,
+      "tmdbId": 34688,
+      "mediaType": "tv",
+      "title": "Puni Puni☆Poemii",
+      "rating": 6.58
+    },
+    {
+      "rank": 19,
+      "anilistId": 1112,
+      "tmdbId": 8863,
+      "mediaType": "tv",
+      "title": "Vandread: Taidou-hen",
+      "rating": 6.56
+    },
+    {
+      "rank": 20,
+      "anilistId": 2645,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Dorami & Doraemons: Space Land Kiki Ippatsu!",
+      "rating": 6.43
+    },
+    {
+      "rank": 21,
+      "anilistId": 288,
+      "tmdbId": 54728,
+      "mediaType": "tv",
+      "title": "Bakuten Shoot Beyblade",
+      "rating": 6.35
+    },
+    {
+      "rank": 22,
+      "anilistId": 445,
+      "tmdbId": 30501,
+      "mediaType": "tv",
+      "title": "Tales of Eternia The Animation",
+      "rating": 6.17
+    },
+    {
+      "rank": 23,
+      "anilistId": 2535,
+      "tmdbId": 35153,
+      "mediaType": "tv",
+      "title": "Angelique: Seichi yori Ai wo Komete",
+      "rating": 5.99
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

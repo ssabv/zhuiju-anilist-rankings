@@ -1,0 +1,555 @@
+{
+  "year": 2007,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2001,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann",
+      "rating": 8.51
+    },
+    {
+      "rank": 2,
+      "anilistId": 1827,
+      "tmdbId": 42830,
+      "mediaType": "tv",
+      "title": "Seirei no Moribito",
+      "rating": 8.17
+    },
+    {
+      "rank": 3,
+      "anilistId": 2025,
+      "tmdbId": 31718,
+      "mediaType": "tv",
+      "title": "Darker than Black: Kuro no Keiyakusha",
+      "rating": 8.08
+    },
+    {
+      "rank": 4,
+      "anilistId": 2034,
+      "tmdbId": 27167,
+      "mediaType": "tv",
+      "title": "Lovely★Complex",
+      "rating": 8.02
+    },
+    {
+      "rank": 5,
+      "anilistId": 1914,
+      "tmdbId": 42980,
+      "mediaType": "tv",
+      "title": "Saiunkoku Monogatari 2nd Season",
+      "rating": 7.99
+    },
+    {
+      "rank": 6,
+      "anilistId": 2164,
+      "tmdbId": 13265,
+      "mediaType": "tv",
+      "title": "Dennou Coil",
+      "rating": 7.98
+    },
+    {
+      "rank": 7,
+      "anilistId": 2035,
+      "tmdbId": 29310,
+      "mediaType": "tv",
+      "title": "Eikoku Koi Monogatari Emma: Molders-hen",
+      "rating": 7.88
+    },
+    {
+      "rank": 8,
+      "anilistId": 1818,
+      "tmdbId": 34791,
+      "mediaType": "tv",
+      "title": "Claymore",
+      "rating": 7.87
+    },
+    {
+      "rank": 9,
+      "anilistId": 2159,
+      "tmdbId": 45532,
+      "mediaType": "tv",
+      "title": "Ookiku Furikabutte",
+      "rating": 7.86
+    },
+    {
+      "rank": 10,
+      "anilistId": 1887,
+      "tmdbId": 42500,
+      "mediaType": "tv",
+      "title": "Lucky☆Star",
+      "rating": 7.82
+    },
+    {
+      "rank": 11,
+      "anilistId": 2158,
+      "tmdbId": 30237,
+      "mediaType": "tv",
+      "title": "Terra e... (TV)",
+      "rating": 7.78
+    },
+    {
+      "rank": 12,
+      "anilistId": 1699,
+      "tmdbId": 35973,
+      "mediaType": "tv",
+      "title": "Romeo x Juliet",
+      "rating": 7.68
+    },
+    {
+      "rank": 13,
+      "anilistId": 2752,
+      "tmdbId": 27845,
+      "mediaType": "tv",
+      "title": "Tennis no Oujisama: Zenkoku Taikai-hen - Semifinal",
+      "rating": 7.66
+    },
+    {
+      "rank": 14,
+      "anilistId": 2104,
+      "tmdbId": 56834,
+      "mediaType": "tv",
+      "title": "Seto no Hanayome",
+      "rating": 7.63
+    },
+    {
+      "rank": 15,
+      "anilistId": 1915,
+      "tmdbId": 19836,
+      "mediaType": "tv",
+      "title": "Mahou Shoujo Lyrical Nanoha StrikerS",
+      "rating": 7.61
+    },
+    {
+      "rank": 16,
+      "anilistId": 2175,
+      "tmdbId": 34166,
+      "mediaType": "tv",
+      "title": "Kino no Tabi: The Beautiful World - Byouki no Kuni - For You",
+      "rating": 7.6
+    },
+    {
+      "rank": 17,
+      "anilistId": 2002,
+      "tmdbId": 29358,
+      "mediaType": "tv",
+      "title": "Heroic Age",
+      "rating": 7.59
+    },
+    {
+      "rank": 18,
+      "anilistId": 1690,
+      "tmdbId": 34765,
+      "mediaType": "tv",
+      "title": "Bokura no",
+      "rating": 7.55
+    },
+    {
+      "rank": 19,
+      "anilistId": 2112,
+      "tmdbId": 23713,
+      "mediaType": "tv",
+      "title": "Over Drive",
+      "rating": 7.53
+    },
+    {
+      "rank": 20,
+      "anilistId": 2026,
+      "tmdbId": 56355,
+      "mediaType": "tv",
+      "title": "Hayate no Gotoku!",
+      "rating": 7.52
+    },
+    {
+      "rank": 21,
+      "anilistId": 2171,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 11: Konpeki no Jolly Roger",
+      "rating": 7.42
+    },
+    {
+      "rank": 22,
+      "anilistId": 3931,
+      "tmdbId": 19263,
+      "mediaType": "movie",
+      "title": "Initial D Battle Stage 2",
+      "rating": 7.42
+    },
+    {
+      "rank": 23,
+      "anilistId": 1815,
+      "tmdbId": 22634,
+      "mediaType": "tv",
+      "title": "Shakugan no Shana Movie",
+      "rating": 7.38
+    },
+    {
+      "rank": 24,
+      "anilistId": 2174,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken: Raoh Gaiden Gekitou-hen",
+      "rating": 7.37
+    },
+    {
+      "rank": 25,
+      "anilistId": 1691,
+      "tmdbId": 61333,
+      "mediaType": "tv",
+      "title": "Kaze no Stigma",
+      "rating": 7.34
+    },
+    {
+      "rank": 26,
+      "anilistId": 2143,
+      "tmdbId": 34660,
+      "mediaType": "tv",
+      "title": "Saiyuuki Reload: Burial",
+      "rating": 7.34
+    },
+    {
+      "rank": 27,
+      "anilistId": 1878,
+      "tmdbId": 22553,
+      "mediaType": "tv",
+      "title": "Kaze no Shoujo Emily",
+      "rating": 7.32
+    },
+    {
+      "rank": 28,
+      "anilistId": 1965,
+      "tmdbId": 34214,
+      "mediaType": "tv",
+      "title": "Sola",
+      "rating": 7.32
+    },
+    {
+      "rank": 29,
+      "anilistId": 1722,
+      "tmdbId": 34717,
+      "mediaType": "tv",
+      "title": "Nagasarete Airantou",
+      "rating": 7.3
+    },
+    {
+      "rank": 30,
+      "anilistId": 2152,
+      "tmdbId": 34180,
+      "mediaType": "tv",
+      "title": "Oh! Edo Rocket",
+      "rating": 7.25
+    },
+    {
+      "rank": 31,
+      "anilistId": 1292,
+      "tmdbId": 19544,
+      "mediaType": "tv",
+      "title": "Afro Samurai",
+      "rating": 7.19
+    },
+    {
+      "rank": 32,
+      "anilistId": 2030,
+      "tmdbId": 31682,
+      "mediaType": "tv",
+      "title": "El Cazador de la Bruja",
+      "rating": 7.16
+    },
+    {
+      "rank": 33,
+      "anilistId": 1731,
+      "tmdbId": 68007,
+      "mediaType": "tv",
+      "title": "Tales of Symphonia The Animation: Sylvarant-hen",
+      "rating": 7.1
+    },
+    {
+      "rank": 34,
+      "anilistId": 1941,
+      "tmdbId": 26792,
+      "mediaType": "tv",
+      "title": "Moonlight Mile 1st Season: Lift Off",
+      "rating": 7.09
+    },
+    {
+      "rank": 35,
+      "anilistId": 1808,
+      "tmdbId": 34213,
+      "mediaType": "tv",
+      "title": "Kamichama Karin",
+      "rating": 7.08
+    },
+    {
+      "rank": 36,
+      "anilistId": 2170,
+      "tmdbId": 8872,
+      "mediaType": "tv",
+      "title": "Sousei no Aquarion OVA",
+      "rating": 7.05
+    },
+    {
+      "rank": 37,
+      "anilistId": 2130,
+      "tmdbId": 34836,
+      "mediaType": "tv",
+      "title": "Kaibutsu Oujo",
+      "rating": 6.93
+    },
+    {
+      "rank": 38,
+      "anilistId": 3367,
+      "tmdbId": 55555,
+      "mediaType": "movie",
+      "title": "Furusato Japan",
+      "rating": 6.88
+    },
+    {
+      "rank": 39,
+      "anilistId": 2176,
+      "tmdbId": 9319,
+      "mediaType": "tv",
+      "title": "Kiddy Grade: Ignition",
+      "rating": 6.81
+    },
+    {
+      "rank": 40,
+      "anilistId": 3222,
+      "tmdbId": 55880,
+      "mediaType": "movie",
+      "title": "Kiddy Grade: Maelstrom",
+      "rating": 6.81
+    },
+    {
+      "rank": 41,
+      "anilistId": 2132,
+      "tmdbId": 34808,
+      "mediaType": "tv",
+      "title": "Inukami! The Movie: Tokumei Reiteki Sousakan Karina Shirou!",
+      "rating": 6.78
+    },
+    {
+      "rank": 42,
+      "anilistId": 1727,
+      "tmdbId": 34069,
+      "mediaType": "tv",
+      "title": "Shinkyoku Soukai Polyphonica",
+      "rating": 6.75
+    },
+    {
+      "rank": 43,
+      "anilistId": 9200,
+      "tmdbId": 96223,
+      "mediaType": "tv",
+      "title": "Dae Jang Geum: Jang Geum's Dream 2",
+      "rating": 6.74
+    },
+    {
+      "rank": 44,
+      "anilistId": 2157,
+      "tmdbId": 17772,
+      "mediaType": "tv",
+      "title": "Koutetsushin Jeeg",
+      "rating": 6.73
+    },
+    {
+      "rank": 45,
+      "anilistId": 2620,
+      "tmdbId": 79712,
+      "mediaType": "tv",
+      "title": "Spider Riders: Yomigaeru Taiyou",
+      "rating": 6.72
+    },
+    {
+      "rank": 46,
+      "anilistId": 2832,
+      "tmdbId": 44587,
+      "mediaType": "tv",
+      "title": "Ani*Kuri15",
+      "rating": 6.72
+    },
+    {
+      "rank": 47,
+      "anilistId": 1721,
+      "tmdbId": 34095,
+      "mediaType": "tv",
+      "title": "Hitohira",
+      "rating": 6.71
+    },
+    {
+      "rank": 48,
+      "anilistId": 2172,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 15: Arashi wo Yobu Utau Ketsu dake Bakudan!",
+      "rating": 6.65
+    },
+    {
+      "rank": 49,
+      "anilistId": 2215,
+      "tmdbId": 36359,
+      "mediaType": "tv",
+      "title": "Kishin Taisen Gigantic Formula",
+      "rating": 6.63
+    },
+    {
+      "rank": 50,
+      "anilistId": 1694,
+      "tmdbId": 34215,
+      "mediaType": "tv",
+      "title": "iDOLM@STER Xenoglossia",
+      "rating": 6.55
+    },
+    {
+      "rank": 51,
+      "anilistId": 2032,
+      "tmdbId": 37538,
+      "mediaType": "tv",
+      "title": "Wellber no Monogatari: Sisters of Wellber",
+      "rating": 6.52
+    },
+    {
+      "rank": 52,
+      "anilistId": 7522,
+      "tmdbId": 40294,
+      "mediaType": "tv",
+      "title": "Taichi Senjimon",
+      "rating": 6.51
+    },
+    {
+      "rank": 53,
+      "anilistId": 2106,
+      "tmdbId": 34844,
+      "mediaType": "tv",
+      "title": "Kiss Dum: Engage Planet",
+      "rating": 6.5
+    },
+    {
+      "rank": 54,
+      "anilistId": 2031,
+      "tmdbId": 34128,
+      "mediaType": "tv",
+      "title": "Shining Tears X Wind",
+      "rating": 6.47
+    },
+    {
+      "rank": 55,
+      "anilistId": 2165,
+      "tmdbId": 37144,
+      "mediaType": "tv",
+      "title": "Gegege no Kitarou (2007)",
+      "rating": 6.46
+    },
+    {
+      "rank": 56,
+      "anilistId": 2161,
+      "tmdbId": 29663,
+      "mediaType": "tv",
+      "title": "Skull Man",
+      "rating": 6.44
+    },
+    {
+      "rank": 57,
+      "anilistId": 2142,
+      "tmdbId": 36210,
+      "mediaType": "tv",
+      "title": "Blue Dragon",
+      "rating": 6.22
+    },
+    {
+      "rank": 58,
+      "anilistId": 2168,
+      "tmdbId": 74944,
+      "mediaType": "tv",
+      "title": "Sakura Taisen: New York",
+      "rating": 6.17
+    },
+    {
+      "rank": 59,
+      "anilistId": 2163,
+      "tmdbId": 43249,
+      "mediaType": "tv",
+      "title": "AIKa R-16: Virgin Mission",
+      "rating": 6.15
+    },
+    {
+      "rank": 60,
+      "anilistId": 2105,
+      "tmdbId": 46315,
+      "mediaType": "tv",
+      "title": "Touka Gettan",
+      "rating": 6.13
+    },
+    {
+      "rank": 61,
+      "anilistId": 2153,
+      "tmdbId": 117595,
+      "mediaType": "tv",
+      "title": "Saint Beast: Kouin Jojishi Tenshi Tan",
+      "rating": 6.1
+    },
+    {
+      "rank": 62,
+      "anilistId": 2156,
+      "tmdbId": 34109,
+      "mediaType": "tv",
+      "title": "Bakugan Battle Brawlers",
+      "rating": 6.08
+    },
+    {
+      "rank": 63,
+      "anilistId": 6268,
+      "tmdbId": 171336,
+      "mediaType": "movie",
+      "title": "Sekishoku Elegy",
+      "rating": 6.01
+    },
+    {
+      "rank": 64,
+      "anilistId": 2155,
+      "tmdbId": 45205,
+      "mediaType": "tv",
+      "title": "Kono Aozora ni Yakusoku wo: Youkoso Tsugumi Ryou e",
+      "rating": 5.99
+    },
+    {
+      "rank": 65,
+      "anilistId": 2162,
+      "tmdbId": 34706,
+      "mediaType": "tv",
+      "title": "Koutetsu Sangokushi",
+      "rating": 5.96
+    },
+    {
+      "rank": 66,
+      "anilistId": 4471,
+      "tmdbId": 25662,
+      "mediaType": "movie",
+      "title": "Shin SOS Dai Tokyo Tankentai",
+      "rating": 5.79
+    },
+    {
+      "rank": 67,
+      "anilistId": 4444,
+      "tmdbId": 46392,
+      "mediaType": "tv",
+      "title": "Zero Duel Masters",
+      "rating": 5.3
+    },
+    {
+      "rank": 68,
+      "anilistId": 2169,
+      "tmdbId": 44451,
+      "mediaType": "tv",
+      "title": "Ice",
+      "rating": 5.16
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

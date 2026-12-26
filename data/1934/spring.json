@@ -1,0 +1,35 @@
+{
+  "year": 1934,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6837,
+      "tmdbId": 319174,
+      "mediaType": "movie",
+      "title": "Tengu Taiji",
+      "rating": 5.0
+    },
+    {
+      "rank": 2,
+      "anilistId": 102405,
+      "tmdbId": 1692263,
+      "mediaType": "movie",
+      "title": "Genroku Koi Moyou: Sankichi to Osayo",
+      "rating": 4.91
+    },
+    {
+      "rank": 3,
+      "anilistId": 6823,
+      "tmdbId": 312506,
+      "mediaType": "movie",
+      "title": "Omocha Bako Series Dai 3-wa: Ehon 1936-nen",
+      "rating": 4.76
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

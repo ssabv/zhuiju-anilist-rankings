@@ -1,0 +1,67 @@
+{
+  "year": 1978,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2549,
+      "tmdbId": 43951,
+      "mediaType": "tv",
+      "title": "Perrine Monogatari",
+      "rating": 7.17
+    },
+    {
+      "rank": 2,
+      "anilistId": 2199,
+      "tmdbId": 77859,
+      "mediaType": "movie",
+      "title": "Chirin no Suzu",
+      "rating": 7.14
+    },
+    {
+      "rank": 3,
+      "anilistId": 7117,
+      "tmdbId": 238273,
+      "mediaType": "movie",
+      "title": "Pika Don",
+      "rating": 6.28
+    },
+    {
+      "rank": 4,
+      "anilistId": 2801,
+      "tmdbId": 9160,
+      "mediaType": "tv",
+      "title": "Candy Candy: Haru no Yobigoe",
+      "rating": 6.21
+    },
+    {
+      "rank": 5,
+      "anilistId": 3755,
+      "tmdbId": 86646,
+      "mediaType": "movie",
+      "title": "Sekai Meisaku Douwa: Oyayubi Hime",
+      "rating": 5.97
+    },
+    {
+      "rank": 6,
+      "anilistId": 5515,
+      "tmdbId": 9619,
+      "mediaType": "tv",
+      "title": "Wakusei Robo Danguard Ace: Uchuu Daikaisen",
+      "rating": 4.71
+    },
+    {
+      "rank": 7,
+      "anilistId": 16560,
+      "tmdbId": 529083,
+      "mediaType": "movie",
+      "title": "Hwanggeum Nalgae 1.2.3.",
+      "rating": 4.47
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

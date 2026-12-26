@@ -1,0 +1,91 @@
+{
+  "year": 1980,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 2921,
+      "tmdbId": 25117,
+      "mediaType": "tv",
+      "title": "Ashita no Joe 2",
+      "rating": 8.41
+    },
+    {
+      "rank": 2,
+      "anilistId": 1652,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato III",
+      "rating": 6.94
+    },
+    {
+      "rank": 3,
+      "anilistId": 3044,
+      "tmdbId": 23022,
+      "mediaType": "tv",
+      "title": "Tetsuwan Atom (1980)",
+      "rating": 6.83
+    },
+    {
+      "rank": 4,
+      "anilistId": 4208,
+      "tmdbId": 44461,
+      "mediaType": "tv",
+      "title": "Tetsujin 28-gou (1980)",
+      "rating": 6.75
+    },
+    {
+      "rank": 5,
+      "anilistId": 6735,
+      "tmdbId": 31709,
+      "mediaType": "tv",
+      "title": "Ginga Tetsudou 999: Kimi wa Haha no You ni Aiseru ka!!",
+      "rating": 6.46
+    },
+    {
+      "rank": 6,
+      "anilistId": 12091,
+      "tmdbId": 1295,
+      "mediaType": "tv",
+      "title": "Star Fleet",
+      "rating": 6.41
+    },
+    {
+      "rank": 7,
+      "anilistId": 7336,
+      "tmdbId": 131647,
+      "mediaType": "tv",
+      "title": "Cyborg 009: Chou Ginga Densetsu",
+      "rating": 6.39
+    },
+    {
+      "rank": 8,
+      "anilistId": 3130,
+      "tmdbId": 66251,
+      "mediaType": "tv",
+      "title": "Kaibutsu-kun (1980)",
+      "rating": 6.16
+    },
+    {
+      "rank": 9,
+      "anilistId": 5833,
+      "tmdbId": 76212,
+      "mediaType": "tv",
+      "title": "Tondemo Senshi Muteking",
+      "rating": 5.15
+    },
+    {
+      "rank": 10,
+      "anilistId": 19917,
+      "tmdbId": 602724,
+      "mediaType": "movie",
+      "title": "Nijuushi no Hitomi",
+      "rating": 4.98
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

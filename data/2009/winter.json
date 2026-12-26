@@ -1,0 +1,347 @@
+{
+  "year": 2009,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 5258,
+      "tmdbId": 42705,
+      "mediaType": "tv",
+      "title": "Hajime no Ippo: New Challenger",
+      "rating": 8.59
+    },
+    {
+      "rank": 2,
+      "anilistId": 5300,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Zoku Natsume Yuujinchou",
+      "rating": 8.4
+    },
+    {
+      "rank": 3,
+      "anilistId": 5028,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major S5",
+      "rating": 8.34
+    },
+    {
+      "rank": 4,
+      "anilistId": 5420,
+      "tmdbId": 54923,
+      "mediaType": "tv",
+      "title": "Kemono no Souja Erin",
+      "rating": 8.17
+    },
+    {
+      "rank": 5,
+      "anilistId": 4938,
+      "tmdbId": 37565,
+      "mediaType": "tv",
+      "title": "Tsubasa: Shunraiki",
+      "rating": 7.98
+    },
+    {
+      "rank": 6,
+      "anilistId": 3750,
+      "tmdbId": 42468,
+      "mediaType": "tv",
+      "title": "Maria-sama ga Miteru 4th",
+      "rating": 7.92
+    },
+    {
+      "rank": 7,
+      "anilistId": 4918,
+      "tmdbId": 36250,
+      "mediaType": "tv",
+      "title": "xxxHOLiC Shunmuki",
+      "rating": 7.92
+    },
+    {
+      "rank": 8,
+      "anilistId": 5074,
+      "tmdbId": 37264,
+      "mediaType": "tv",
+      "title": "Tetsuwan Birdy Decode:02",
+      "rating": 7.8
+    },
+    {
+      "rank": 9,
+      "anilistId": 6115,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Lupin III vs. Meitantei Conan",
+      "rating": 7.7
+    },
+    {
+      "rank": 10,
+      "anilistId": 4811,
+      "tmdbId": 35730,
+      "mediaType": "tv",
+      "title": "Ichigo Mashimaro Encore",
+      "rating": 7.69
+    },
+    {
+      "rank": 11,
+      "anilistId": 5177,
+      "tmdbId": 57036,
+      "mediaType": "tv",
+      "title": "Denpa-teki na Kanojo",
+      "rating": 7.59
+    },
+    {
+      "rank": 12,
+      "anilistId": 5162,
+      "tmdbId": 56354,
+      "mediaType": "tv",
+      "title": "Minami-ke Okaeri",
+      "rating": 7.56
+    },
+    {
+      "rank": 13,
+      "anilistId": 5233,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Evolution-R",
+      "rating": 7.43
+    },
+    {
+      "rank": 14,
+      "anilistId": 5034,
+      "tmdbId": 31721,
+      "mediaType": "tv",
+      "title": "Shikabane Hime: Kuro",
+      "rating": 7.4
+    },
+    {
+      "rank": 15,
+      "anilistId": 3652,
+      "tmdbId": 25760,
+      "mediaType": "tv",
+      "title": "Higurashi no Naku Koro ni Rei",
+      "rating": 7.38
+    },
+    {
+      "rank": 16,
+      "anilistId": 4186,
+      "tmdbId": 43318,
+      "mediaType": "tv",
+      "title": "Koukaku no Regios",
+      "rating": 7.38
+    },
+    {
+      "rank": 17,
+      "anilistId": 4618,
+      "tmdbId": 30987,
+      "mediaType": "tv",
+      "title": "RideBack",
+      "rating": 7.36
+    },
+    {
+      "rank": 18,
+      "anilistId": 5684,
+      "tmdbId": 46128,
+      "mediaType": "tv",
+      "title": "Fresh Precure!",
+      "rating": 7.34
+    },
+    {
+      "rank": 19,
+      "anilistId": 5521,
+      "tmdbId": 56355,
+      "mediaType": "tv",
+      "title": "Hayate no Gotoku!!: Atsu ga Natsuize - Mizugi-hen!",
+      "rating": 7.3
+    },
+    {
+      "rank": 20,
+      "anilistId": 4726,
+      "tmdbId": 37517,
+      "mediaType": "tv",
+      "title": "Druaga no Tou: The Sword of Uruk",
+      "rating": 7.25
+    },
+    {
+      "rank": 21,
+      "anilistId": 5079,
+      "tmdbId": 42902,
+      "mediaType": "tv",
+      "title": "Kurokami The Animation",
+      "rating": 7.25
+    },
+    {
+      "rank": 22,
+      "anilistId": 5118,
+      "tmdbId": 95710,
+      "mediaType": "tv",
+      "title": "Suzumiya Haruhi-chan no Yuuutsu",
+      "rating": 7.25
+    },
+    {
+      "rank": 23,
+      "anilistId": 4970,
+      "tmdbId": 19544,
+      "mediaType": "tv",
+      "title": "Afro Samurai: Resurrection",
+      "rating": 7.23
+    },
+    {
+      "rank": 24,
+      "anilistId": 6930,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 29: Shin Nobita no Uchuu Kaitakushi",
+      "rating": 7.16
+    },
+    {
+      "rank": 25,
+      "anilistId": 4195,
+      "tmdbId": 46179,
+      "mediaType": "tv",
+      "title": "Kodomo no Jikan Ni Gakki",
+      "rating": 7.15
+    },
+    {
+      "rank": 26,
+      "anilistId": 5060,
+      "tmdbId": 35138,
+      "mediaType": "tv",
+      "title": "Hetalia Axis Powers",
+      "rating": 7.1
+    },
+    {
+      "rank": 27,
+      "anilistId": 5710,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Keroro Gunsou Movie 4: Gekishin Dragon Warriors de Arimasu!",
+      "rating": 7.09
+    },
+    {
+      "rank": 28,
+      "anilistId": 5753,
+      "tmdbId": 34075,
+      "mediaType": "tv",
+      "title": "Precure All Stars Movie DX: Minna Tomodachi☆Kiseki no Zenin Daishuugou!",
+      "rating": 7.06
+    },
+    {
+      "rank": 29,
+      "anilistId": 5702,
+      "tmdbId": 109291,
+      "mediaType": "tv",
+      "title": "Sora wo Miageru Shoujo no Hitomi ni Utsuru Sekai",
+      "rating": 7.02
+    },
+    {
+      "rank": 30,
+      "anilistId": 5717,
+      "tmdbId": 42952,
+      "mediaType": "tv",
+      "title": "Kiniro no Corda: Secondo Passo",
+      "rating": 7.02
+    },
+    {
+      "rank": 31,
+      "anilistId": 5030,
+      "tmdbId": 34667,
+      "mediaType": "tv",
+      "title": "Maria†Holic",
+      "rating": 6.95
+    },
+    {
+      "rank": 32,
+      "anilistId": 5307,
+      "tmdbId": 42903,
+      "mediaType": "tv",
+      "title": "Sora wo Kakeru Shoujo",
+      "rating": 6.95
+    },
+    {
+      "rank": 33,
+      "anilistId": 7536,
+      "tmdbId": 32377,
+      "mediaType": "tv",
+      "title": "Soukou Kihei Votoms: Pailsen Files Movie",
+      "rating": 6.84
+    },
+    {
+      "rank": 34,
+      "anilistId": 4999,
+      "tmdbId": 46033,
+      "mediaType": "tv",
+      "title": "Asu no Yoichi!",
+      "rating": 6.81
+    },
+    {
+      "rank": 35,
+      "anilistId": 5155,
+      "tmdbId": 34116,
+      "mediaType": "tv",
+      "title": "Genji Monogatari Sennenki",
+      "rating": 6.68
+    },
+    {
+      "rank": 36,
+      "anilistId": 4720,
+      "tmdbId": 28502,
+      "mediaType": "tv",
+      "title": "White Album",
+      "rating": 6.58
+    },
+    {
+      "rank": 37,
+      "anilistId": 5505,
+      "tmdbId": 34103,
+      "mediaType": "tv",
+      "title": "Viper's Creed",
+      "rating": 6.48
+    },
+    {
+      "rank": 38,
+      "anilistId": 5957,
+      "tmdbId": 53297,
+      "mediaType": "tv",
+      "title": "Nyoro-n Churuya-san",
+      "rating": 6.25
+    },
+    {
+      "rank": 39,
+      "anilistId": 5112,
+      "tmdbId": 43634,
+      "mediaType": "tv",
+      "title": "Akikan!",
+      "rating": 6.13
+    },
+    {
+      "rank": 40,
+      "anilistId": 5369,
+      "tmdbId": 16257,
+      "mediaType": "movie",
+      "title": "Street Fighter IV: Aratanaru Kizuna",
+      "rating": 5.96
+    },
+    {
+      "rank": 41,
+      "anilistId": 5240,
+      "tmdbId": 981727,
+      "mediaType": "movie",
+      "title": "Pyuu to Fuku! Jaguar: Ima, Fuki ni Yukimasu",
+      "rating": 5.1
+    },
+    {
+      "rank": 42,
+      "anilistId": 6156,
+      "tmdbId": 52026,
+      "mediaType": "movie",
+      "title": "Xi Yangyang Yu Hui Tailang: Niu Qi Chong Tian",
+      "rating": 5.01
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

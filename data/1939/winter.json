@@ -1,0 +1,27 @@
+{
+  "year": 1939,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6842,
+      "tmdbId": 358533,
+      "mediaType": "movie",
+      "title": "Oyoge ya Oyoge",
+      "rating": 5.0
+    },
+    {
+      "rank": 2,
+      "anilistId": 102627,
+      "tmdbId": 490953,
+      "mediaType": "movie",
+      "title": "Shin Saru Kani Gassen",
+      "rating": 4.93
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,355 @@
+{
+  "year": 2005,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 237,
+      "tmdbId": 889,
+      "mediaType": "tv",
+      "title": "Koukyoushihen Eureka Seven",
+      "rating": 8.08
+    },
+    {
+      "rank": 2,
+      "anilistId": 16,
+      "tmdbId": 35415,
+      "mediaType": "tv",
+      "title": "Hachimitsu to Clover",
+      "rating": 7.93
+    },
+    {
+      "rank": 3,
+      "anilistId": 1974,
+      "tmdbId": 35175,
+      "mediaType": "tv",
+      "title": "Glass no Kamen (2005)",
+      "rating": 7.89
+    },
+    {
+      "rank": 4,
+      "anilistId": 15,
+      "tmdbId": 31736,
+      "mediaType": "tv",
+      "title": "Eyeshield 21",
+      "rating": 7.79
+    },
+    {
+      "rank": 5,
+      "anilistId": 1505,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 09: Suihei Senjou no Strategy",
+      "rating": 7.76
+    },
+    {
+      "rank": 6,
+      "anilistId": 345,
+      "tmdbId": 29310,
+      "mediaType": "tv",
+      "title": "Eikoku Koi Monogatari Emma",
+      "rating": 7.69
+    },
+    {
+      "rank": 7,
+      "anilistId": 177,
+      "tmdbId": 37565,
+      "mediaType": "tv",
+      "title": "Tsubasa Chronicle",
+      "rating": 7.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 67,
+      "tmdbId": 9410,
+      "mediaType": "tv",
+      "title": "Basilisk: Kouga Ninpou Chou",
+      "rating": 7.51
+    },
+    {
+      "rank": 9,
+      "anilistId": 479,
+      "tmdbId": 34852,
+      "mediaType": "tv",
+      "title": "Ueki no Housoku",
+      "rating": 7.51
+    },
+    {
+      "rank": 10,
+      "anilistId": 8687,
+      "tmdbId": 65733,
+      "mediaType": "tv",
+      "title": "Doraemon (2005)",
+      "rating": 7.51
+    },
+    {
+      "rank": 11,
+      "anilistId": 198,
+      "tmdbId": 20432,
+      "mediaType": "tv",
+      "title": "Speed Grapher",
+      "rating": 7.36
+    },
+    {
+      "rank": 12,
+      "anilistId": 1250,
+      "tmdbId": 34711,
+      "mediaType": "tv",
+      "title": "Erementar Gerad",
+      "rating": 7.31
+    },
+    {
+      "rank": 13,
+      "anilistId": 27,
+      "tmdbId": 23406,
+      "mediaType": "tv",
+      "title": "Trinity Blood",
+      "rating": 7.26
+    },
+    {
+      "rank": 14,
+      "anilistId": 505,
+      "tmdbId": 21236,
+      "mediaType": "tv",
+      "title": "Fushigiboshi no☆Futagohime",
+      "rating": 7.14
+    },
+    {
+      "rank": 15,
+      "anilistId": 754,
+      "tmdbId": 34858,
+      "mediaType": "tv",
+      "title": "Yuki no Joou (TV)",
+      "rating": 7.11
+    },
+    {
+      "rank": 16,
+      "anilistId": 4416,
+      "tmdbId": 45116,
+      "mediaType": "tv",
+      "title": "Yuusha-Ou GaoGaiGar Final Grand Glorious Gathering",
+      "rating": 7.11
+    },
+    {
+      "rank": 17,
+      "anilistId": 478,
+      "tmdbId": 8872,
+      "mediaType": "tv",
+      "title": "Sousei no Aquarion",
+      "rating": 7.09
+    },
+    {
+      "rank": 18,
+      "anilistId": 738,
+      "tmdbId": 84980,
+      "mediaType": "tv",
+      "title": "MÄR",
+      "rating": 7.06
+    },
+    {
+      "rank": 19,
+      "anilistId": 1967,
+      "tmdbId": 13674,
+      "mediaType": "tv",
+      "title": "Kidou Senshi Z Gundam I: Hoshi wo Tsugu Mono",
+      "rating": 7.01
+    },
+    {
+      "rank": 20,
+      "anilistId": 126,
+      "tmdbId": 34787,
+      "mediaType": "tv",
+      "title": "Futakoi Alternative",
+      "rating": 6.96
+    },
+    {
+      "rank": 21,
+      "anilistId": 712,
+      "tmdbId": 45143,
+      "mediaType": "tv",
+      "title": "Zoids Genesis",
+      "rating": 6.93
+    },
+    {
+      "rank": 22,
+      "anilistId": 308,
+      "tmdbId": 42914,
+      "mediaType": "tv",
+      "title": "Zettai Shounen",
+      "rating": 6.92
+    },
+    {
+      "rank": 23,
+      "anilistId": 2489,
+      "tmdbId": 23589,
+      "mediaType": "tv",
+      "title": "Onegai My Melody",
+      "rating": 6.92
+    },
+    {
+      "rank": 24,
+      "anilistId": 1514,
+      "tmdbId": 34149,
+      "mediaType": "tv",
+      "title": "UFO Princess Valkyrie 3: Seiresetsu no Hanayome",
+      "rating": 6.87
+    },
+    {
+      "rank": 25,
+      "anilistId": 981,
+      "tmdbId": 42873,
+      "mediaType": "tv",
+      "title": "Ichigo 100% OVA",
+      "rating": 6.85
+    },
+    {
+      "rank": 26,
+      "anilistId": 1135,
+      "tmdbId": 109291,
+      "mediaType": "tv",
+      "title": "Munto: Toki no Kabe wo Koete",
+      "rating": 6.85
+    },
+    {
+      "rank": 27,
+      "anilistId": 456,
+      "tmdbId": 28934,
+      "mediaType": "tv",
+      "title": "Gokujou Seitokai",
+      "rating": 6.84
+    },
+    {
+      "rank": 28,
+      "anilistId": 248,
+      "tmdbId": 42873,
+      "mediaType": "tv",
+      "title": "Ichigo 100%",
+      "rating": 6.74
+    },
+    {
+      "rank": 29,
+      "anilistId": 149,
+      "tmdbId": 21998,
+      "mediaType": "tv",
+      "title": "Loveless",
+      "rating": 6.73
+    },
+    {
+      "rank": 30,
+      "anilistId": 412,
+      "tmdbId": 24411,
+      "mediaType": "tv",
+      "title": "Kore ga Watashi no Goshujinsama",
+      "rating": 6.58
+    },
+    {
+      "rank": 31,
+      "anilistId": 1930,
+      "tmdbId": 37508,
+      "mediaType": "tv",
+      "title": "Futari wa Precure: Max Heart Movie 1",
+      "rating": 6.54
+    },
+    {
+      "rank": 32,
+      "anilistId": 4050,
+      "tmdbId": 29153,
+      "mediaType": "tv",
+      "title": "Kouchuu Ouja Mushiking: Mori no Tami no Densetsu",
+      "rating": 6.47
+    },
+    {
+      "rank": 33,
+      "anilistId": 8365,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 13: Densetsu wo Yobu Buriburi 3-pun Dai Shingeki",
+      "rating": 6.47
+    },
+    {
+      "rank": 34,
+      "anilistId": 706,
+      "tmdbId": 25099,
+      "mediaType": "tv",
+      "title": "Comic Party Revolution",
+      "rating": 6.43
+    },
+    {
+      "rank": 35,
+      "anilistId": 1544,
+      "tmdbId": 35446,
+      "mediaType": "tv",
+      "title": "Super Robot Taisen OG The Animation",
+      "rating": 6.38
+    },
+    {
+      "rank": 36,
+      "anilistId": 819,
+      "tmdbId": 470639,
+      "mediaType": "movie",
+      "title": "Boku wa Imouto ni Koi wo Suru",
+      "rating": 6.35
+    },
+    {
+      "rank": 37,
+      "anilistId": 2260,
+      "tmdbId": 54316,
+      "mediaType": "tv",
+      "title": "Kirameki☆Project",
+      "rating": 6.35
+    },
+    {
+      "rank": 38,
+      "anilistId": 17493,
+      "tmdbId": 734687,
+      "mediaType": "movie",
+      "title": "Ashita Genki ni Nare!: Hanbun no Satsumaimo",
+      "rating": 6.22
+    },
+    {
+      "rank": 39,
+      "anilistId": 2523,
+      "tmdbId": 19669,
+      "mediaType": "tv",
+      "title": "Izumo: Takeki Tsurugi no Senki",
+      "rating": 6.0
+    },
+    {
+      "rank": 40,
+      "anilistId": 3820,
+      "tmdbId": 441687,
+      "mediaType": "movie",
+      "title": "Space Station No.9",
+      "rating": 5.58
+    },
+    {
+      "rank": 41,
+      "anilistId": 668,
+      "tmdbId": 44567,
+      "mediaType": "tv",
+      "title": "Koi Koi 7",
+      "rating": 5.51
+    },
+    {
+      "rank": 42,
+      "anilistId": 503,
+      "tmdbId": 53153,
+      "mediaType": "tv",
+      "title": "Eien no Aselia",
+      "rating": 5.49
+    },
+    {
+      "rank": 43,
+      "anilistId": 3336,
+      "tmdbId": 226790,
+      "mediaType": "movie",
+      "title": "Mezame no Hakobune",
+      "rating": 5.39
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

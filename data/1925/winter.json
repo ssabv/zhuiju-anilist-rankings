@@ -1,0 +1,19 @@
+{
+  "year": 1925,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 103179,
+      "tmdbId": 381339,
+      "mediaType": "movie",
+      "title": "Kinken Chochiku Shiobara Tasuke",
+      "rating": 5.02
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

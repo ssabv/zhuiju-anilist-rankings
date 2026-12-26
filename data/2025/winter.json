@@ -1,0 +1,539 @@
+{
+  "year": 2025,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 176301,
+      "tmdbId": 220542,
+      "mediaType": "tv",
+      "title": "Kusuriya no Hitorigoto 2nd Season",
+      "rating": 8.89
+    },
+    {
+      "rank": 2,
+      "anilistId": 176496,
+      "tmdbId": 127532,
+      "mediaType": "tv",
+      "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow",
+      "rating": 8.67
+    },
+    {
+      "rank": 3,
+      "anilistId": 165171,
+      "tmdbId": 237529,
+      "mediaType": "tv",
+      "title": "Medalist",
+      "rating": 8.26
+    },
+    {
+      "rank": 4,
+      "anilistId": 172019,
+      "tmdbId": 86031,
+      "mediaType": "tv",
+      "title": "Dr. Stone: Science Future",
+      "rating": 8.18
+    },
+    {
+      "rank": 5,
+      "anilistId": 185880,
+      "tmdbId": 38464,
+      "mediaType": "tv",
+      "title": "Ao no Exorcist: Yosuga-hen",
+      "rating": 7.97
+    },
+    {
+      "rank": 6,
+      "anilistId": 169295,
+      "tmdbId": 274580,
+      "mediaType": "tv",
+      "title": "BanG Dream! Ave Mujica",
+      "rating": 7.86
+    },
+    {
+      "rank": 7,
+      "anilistId": 170892,
+      "tmdbId": 95269,
+      "mediaType": "tv",
+      "title": "Jibaku Shounen Hanako-kun 2",
+      "rating": 7.85
+    },
+    {
+      "rank": 8,
+      "anilistId": 172258,
+      "tmdbId": 223564,
+      "mediaType": "tv",
+      "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season",
+      "rating": 7.85
+    },
+    {
+      "rank": 9,
+      "anilistId": 177709,
+      "tmdbId": 207332,
+      "mediaType": "tv",
+      "title": "Sakamoto Days",
+      "rating": 7.62
+    },
+    {
+      "rank": 10,
+      "anilistId": 179878,
+      "tmdbId": 1322752,
+      "mediaType": "movie",
+      "title": "Project Sekai Movie: Kowareta Sekai to Utaenai Miku",
+      "rating": 7.62
+    },
+    {
+      "rank": 11,
+      "anilistId": 182333,
+      "tmdbId": 1372489,
+      "mediaType": "movie",
+      "title": "Doraemon Movie 44: Nobita no E Sekai Monogatari",
+      "rating": 7.58
+    },
+    {
+      "rank": 12,
+      "anilistId": 169441,
+      "tmdbId": 196944,
+      "mediaType": "tv",
+      "title": "Watashi no Shiawase na Kekkon 2nd Season",
+      "rating": 7.53
+    },
+    {
+      "rank": 13,
+      "anilistId": 176273,
+      "tmdbId": 249882,
+      "mediaType": "tv",
+      "title": "Zenshuu.",
+      "rating": 7.45
+    },
+    {
+      "rank": 14,
+      "anilistId": 172453,
+      "tmdbId": 260822,
+      "mediaType": "tv",
+      "title": "Akuyaku Reijou Tensei Ojisan",
+      "rating": 7.39
+    },
+    {
+      "rank": 15,
+      "anilistId": 179696,
+      "tmdbId": 262141,
+      "mediaType": "tv",
+      "title": "Kono Kaisha ni Suki na Hito ga Imasu",
+      "rating": 7.37
+    },
+    {
+      "rank": 16,
+      "anilistId": 172439,
+      "tmdbId": 249031,
+      "mediaType": "tv",
+      "title": "Nihon e Youkoso Elf-san.",
+      "rating": 7.31
+    },
+    {
+      "rank": 17,
+      "anilistId": 179998,
+      "tmdbId": 1326106,
+      "mediaType": "movie",
+      "title": "Kaijuu 8-gou Movie",
+      "rating": 7.3
+    },
+    {
+      "rank": 18,
+      "anilistId": 186559,
+      "tmdbId": 1430394,
+      "mediaType": "movie",
+      "title": "Kairyuu to Yuubinyasan",
+      "rating": 7.28
+    },
+    {
+      "rank": 19,
+      "anilistId": 182158,
+      "tmdbId": 1362429,
+      "mediaType": "movie",
+      "title": "Senpai wa Otokonoko Movie: Ame Nochi Hare",
+      "rating": 7.24
+    },
+    {
+      "rank": 20,
+      "anilistId": 162722,
+      "tmdbId": 102774,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Precure!! Mirai Days",
+      "rating": 7.21
+    },
+    {
+      "rank": 21,
+      "anilistId": 178550,
+      "tmdbId": 216272,
+      "mediaType": "tv",
+      "title": "Unnamed Memory Act.2",
+      "rating": 7.18
+    },
+    {
+      "rank": 22,
+      "anilistId": 176234,
+      "tmdbId": 220286,
+      "mediaType": "tv",
+      "title": "Ishura 2nd Season",
+      "rating": 7.16
+    },
+    {
+      "rank": 23,
+      "anilistId": 174596,
+      "tmdbId": 245876,
+      "mediaType": "tv",
+      "title": "Sorairo Utility (TV)",
+      "rating": 7.15
+    },
+    {
+      "rank": 24,
+      "anilistId": 175443,
+      "tmdbId": 247859,
+      "mediaType": "tv",
+      "title": "Honey Lemon Soda",
+      "rating": 7.14
+    },
+    {
+      "rank": 25,
+      "anilistId": 176642,
+      "tmdbId": 250994,
+      "mediaType": "tv",
+      "title": "Ameku Takao no Suiri Karte",
+      "rating": 7.1
+    },
+    {
+      "rank": 26,
+      "anilistId": 166699,
+      "tmdbId": 245561,
+      "mediaType": "tv",
+      "title": "Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru",
+      "rating": 7.06
+    },
+    {
+      "rank": 27,
+      "anilistId": 182920,
+      "tmdbId": 35442,
+      "mediaType": "tv",
+      "title": "Cardfight!! Vanguard: Divinez Deluxe-hen",
+      "rating": 7.06
+    },
+    {
+      "rank": 28,
+      "anilistId": 178022,
+      "tmdbId": 256744,
+      "mediaType": "tv",
+      "title": "Hana wa Saku, Shura no Gotoku",
+      "rating": 7.03
+    },
+    {
+      "rank": 29,
+      "anilistId": 177778,
+      "tmdbId": 1297763,
+      "mediaType": "movie",
+      "title": "Ninja Batman tai Yakuza League",
+      "rating": 7.01
+    },
+    {
+      "rank": 30,
+      "anilistId": 178495,
+      "tmdbId": 258229,
+      "mediaType": "tv",
+      "title": "Tasokare Hotel",
+      "rating": 7.01
+    },
+    {
+      "rank": 31,
+      "anilistId": 185073,
+      "tmdbId": 278378,
+      "mediaType": "tv",
+      "title": "Kimi to Idol Precure♪",
+      "rating": 6.92
+    },
+    {
+      "rank": 32,
+      "anilistId": 178462,
+      "tmdbId": 257790,
+      "mediaType": "tv",
+      "title": "Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.",
+      "rating": 6.87
+    },
+    {
+      "rank": 33,
+      "anilistId": 177506,
+      "tmdbId": 261298,
+      "mediaType": "tv",
+      "title": "Izure Saikyou no Renkinjutsushi?",
+      "rating": 6.84
+    },
+    {
+      "rank": 34,
+      "anilistId": 179297,
+      "tmdbId": 258912,
+      "mediaType": "tv",
+      "title": "Magic Maker: Isekai Mahou no Tsukurikata",
+      "rating": 6.8
+    },
+    {
+      "rank": 35,
+      "anilistId": 167143,
+      "tmdbId": 249964,
+      "mediaType": "tv",
+      "title": "Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",
+      "rating": 6.77
+    },
+    {
+      "rank": 36,
+      "anilistId": 180812,
+      "tmdbId": 270487,
+      "mediaType": "tv",
+      "title": "A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",
+      "rating": 6.73
+    },
+    {
+      "rank": 37,
+      "anilistId": 181886,
+      "tmdbId": 236000,
+      "mediaType": "tv",
+      "title": "Kinnikuman: Kanpeki Choujin Shiso-hen Season 2",
+      "rating": 6.7
+    },
+    {
+      "rank": 38,
+      "anilistId": 192928,
+      "tmdbId": 1455360,
+      "mediaType": "movie",
+      "title": "Nomo no Kuni",
+      "rating": 6.7
+    },
+    {
+      "rank": 39,
+      "anilistId": 154392,
+      "tmdbId": 1021679,
+      "mediaType": "movie",
+      "title": "Versailles no Bara (Movie)",
+      "rating": 6.66
+    },
+    {
+      "rank": 40,
+      "anilistId": 179689,
+      "tmdbId": 259559,
+      "mediaType": "tv",
+      "title": "Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi",
+      "rating": 6.64
+    },
+    {
+      "rank": 41,
+      "anilistId": 177552,
+      "tmdbId": 258994,
+      "mediaType": "tv",
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "rating": 6.6
+    },
+    {
+      "rank": 42,
+      "anilistId": 180292,
+      "tmdbId": 261745,
+      "mediaType": "tv",
+      "title": "Around 40 Otoko no Isekai Tsuuhan",
+      "rating": 6.59
+    },
+    {
+      "rank": 43,
+      "anilistId": 145740,
+      "tmdbId": 280906,
+      "mediaType": "tv",
+      "title": "Grisaia: Phantom Trigger",
+      "rating": 6.54
+    },
+    {
+      "rank": 44,
+      "anilistId": 180052,
+      "tmdbId": 261148,
+      "mediaType": "tv",
+      "title": "Sentai Red Isekai de Boukensha ni Naru",
+      "rating": 6.52
+    },
+    {
+      "rank": 45,
+      "anilistId": 178548,
+      "tmdbId": 270474,
+      "mediaType": "tv",
+      "title": "Fuguushoku \"Kanteishi\" ga Jitsu wa Saikyou Datta",
+      "rating": 6.42
+    },
+    {
+      "rank": 46,
+      "anilistId": 175422,
+      "tmdbId": 273051,
+      "mediaType": "tv",
+      "title": "Babanbabanban Vampire",
+      "rating": 6.31
+    },
+    {
+      "rank": 47,
+      "anilistId": 176063,
+      "tmdbId": 261301,
+      "mediaType": "tv",
+      "title": "Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",
+      "rating": 6.31
+    },
+    {
+      "rank": 48,
+      "anilistId": 167742,
+      "tmdbId": 210899,
+      "mediaType": "tv",
+      "title": "UniteUp! Uni:Birth",
+      "rating": 6.3
+    },
+    {
+      "rank": 49,
+      "anilistId": 175198,
+      "tmdbId": 247367,
+      "mediaType": "tv",
+      "title": "Übel Blatt",
+      "rating": 6.24
+    },
+    {
+      "rank": 50,
+      "anilistId": 185900,
+      "tmdbId": 1479395,
+      "mediaType": "movie",
+      "title": "Hoshi no Kodomo to Hajimari no Ki",
+      "rating": 6.21
+    },
+    {
+      "rank": 51,
+      "anilistId": 154064,
+      "tmdbId": 1179505,
+      "mediaType": "movie",
+      "title": "Make a Girl",
+      "rating": 6.19
+    },
+    {
+      "rank": 52,
+      "anilistId": 176158,
+      "tmdbId": 249545,
+      "mediaType": "tv",
+      "title": "S-Rank Monster no \"Behemoth\" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",
+      "rating": 6.05
+    },
+    {
+      "rank": 53,
+      "anilistId": 175409,
+      "tmdbId": 258680,
+      "mediaType": "tv",
+      "title": "Douse, Koishite Shimaunda.",
+      "rating": 6.04
+    },
+    {
+      "rank": 54,
+      "anilistId": 178100,
+      "tmdbId": 276204,
+      "mediaType": "tv",
+      "title": "Hazure Skill \"Kinomi Master\": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",
+      "rating": 6.04
+    },
+    {
+      "rank": 55,
+      "anilistId": 174654,
+      "tmdbId": 273048,
+      "mediaType": "tv",
+      "title": "NEET Kunoichi to Nazeka Dousei Hajimemashita",
+      "rating": 5.97
+    },
+    {
+      "rank": 56,
+      "anilistId": 177159,
+      "tmdbId": 258228,
+      "mediaType": "tv",
+      "title": "Momentary Lily",
+      "rating": 5.86
+    },
+    {
+      "rank": 57,
+      "anilistId": 185901,
+      "tmdbId": 1479404,
+      "mediaType": "movie",
+      "title": "Trust (Movie)",
+      "rating": 5.84
+    },
+    {
+      "rank": 58,
+      "anilistId": 185898,
+      "tmdbId": 1479388,
+      "mediaType": "movie",
+      "title": "Galaxy Apartment☆Cosmo Hills",
+      "rating": 5.81
+    },
+    {
+      "rank": 59,
+      "anilistId": 173333,
+      "tmdbId": 271264,
+      "mediaType": "tv",
+      "title": "Mashin Souzouden Wataru",
+      "rating": 5.76
+    },
+    {
+      "rank": 60,
+      "anilistId": 185088,
+      "tmdbId": 56559,
+      "mediaType": "tv",
+      "title": "Yami Shibai 14",
+      "rating": 5.74
+    },
+    {
+      "rank": 61,
+      "anilistId": 170650,
+      "tmdbId": 261311,
+      "mediaType": "tv",
+      "title": "Kisaki Kyouiku kara Nigetai Watashi",
+      "rating": 5.65
+    },
+    {
+      "rank": 62,
+      "anilistId": 178312,
+      "tmdbId": 257609,
+      "mediaType": "tv",
+      "title": "Farmagia",
+      "rating": 5.48
+    },
+    {
+      "rank": 63,
+      "anilistId": 162921,
+      "tmdbId": 281545,
+      "mediaType": "tv",
+      "title": "Sousei no Aquarion: Myth of Emotions",
+      "rating": 5.32
+    },
+    {
+      "rank": 64,
+      "anilistId": 170916,
+      "tmdbId": 258578,
+      "mediaType": "tv",
+      "title": "Mahoutsukai no Yakusoku",
+      "rating": 5.27
+    },
+    {
+      "rank": 65,
+      "anilistId": 188239,
+      "tmdbId": 287048,
+      "mediaType": "tv",
+      "title": "Transformers: Wild King",
+      "rating": 5.27
+    },
+    {
+      "rank": 66,
+      "anilistId": 185643,
+      "tmdbId": 1406240,
+      "mediaType": "movie",
+      "title": "Oshiri Tantei Movie 6: Star and Moon",
+      "rating": 5.0
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

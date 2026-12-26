@@ -1,0 +1,283 @@
+{
+  "year": 1999,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 781,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan Movie 03: Seikimatsu no Majutsushi",
+      "rating": 8.0
+    },
+    {
+      "rank": 2,
+      "anilistId": 95,
+      "tmdbId": 37546,
+      "mediaType": "tv",
+      "title": "Turn A Gundam",
+      "rating": 7.58
+    },
+    {
+      "rank": 3,
+      "anilistId": 552,
+      "tmdbId": 31654,
+      "mediaType": "tv",
+      "title": "Digimon Adventure",
+      "rating": 7.43
+    },
+    {
+      "rank": 4,
+      "anilistId": 2013,
+      "tmdbId": 43032,
+      "mediaType": "tv",
+      "title": "Taiho Shichau zo The Movie",
+      "rating": 7.43
+    },
+    {
+      "rank": 5,
+      "anilistId": 1479,
+      "tmdbId": 36046,
+      "mediaType": "tv",
+      "title": "City Hunter: Kinkyuu Namachuukei!? Kyouakuhan Saeba Ryou no Saigo",
+      "rating": 7.35
+    },
+    {
+      "rank": 6,
+      "anilistId": 2409,
+      "tmdbId": 34701,
+      "mediaType": "tv",
+      "title": "Gokudou-kun Manyuuki",
+      "rating": 7.29
+    },
+    {
+      "rank": 7,
+      "anilistId": 1021,
+      "tmdbId": 44664,
+      "mediaType": "tv",
+      "title": "Kaikan Phrase",
+      "rating": 7.22
+    },
+    {
+      "rank": 8,
+      "anilistId": 1144,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! in Love 2: Harukanaru Omoi",
+      "rating": 7.2
+    },
+    {
+      "rank": 9,
+      "anilistId": 992,
+      "tmdbId": 37537,
+      "mediaType": "tv",
+      "title": "Dual! Parallel Lun-Lun Monogatari",
+      "rating": 7.15
+    },
+    {
+      "rank": 10,
+      "anilistId": 1004,
+      "tmdbId": 67534,
+      "mediaType": "tv",
+      "title": "Kanojo to Kanojo no Neko",
+      "rating": 7.14
+    },
+    {
+      "rank": 11,
+      "anilistId": 2011,
+      "tmdbId": 43032,
+      "mediaType": "tv",
+      "title": "Taiho Shichau zo Special",
+      "rating": 7.08
+    },
+    {
+      "rank": 12,
+      "anilistId": 4926,
+      "tmdbId": 19888,
+      "mediaType": "movie",
+      "title": "Marco: Haha wo Tazunete Sanzenri",
+      "rating": 6.79
+    },
+    {
+      "rank": 13,
+      "anilistId": 8361,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 07: Bakuhatsu! Onsen Wakuwaku Daikessen",
+      "rating": 6.65
+    },
+    {
+      "rank": 14,
+      "anilistId": 111,
+      "tmdbId": 34159,
+      "mediaType": "tv",
+      "title": "Corrector Yui",
+      "rating": 6.64
+    },
+    {
+      "rank": 15,
+      "anilistId": 1469,
+      "tmdbId": 15130,
+      "mediaType": "tv",
+      "title": "Monster Farm: Enbanseki no Himitsu",
+      "rating": 6.64
+    },
+    {
+      "rank": 16,
+      "anilistId": 635,
+      "tmdbId": 34723,
+      "mediaType": "tv",
+      "title": "Juubee-chan: Lovely Gantai no Himitsu",
+      "rating": 6.63
+    },
+    {
+      "rank": 17,
+      "anilistId": 472,
+      "tmdbId": 27346,
+      "mediaType": "tv",
+      "title": "To Heart",
+      "rating": 6.59
+    },
+    {
+      "rank": 18,
+      "anilistId": 605,
+      "tmdbId": 37829,
+      "mediaType": "tv",
+      "title": "Tenshi ni Narumon!",
+      "rating": 6.58
+    },
+    {
+      "rank": 19,
+      "anilistId": 1823,
+      "tmdbId": 45150,
+      "mediaType": "tv",
+      "title": "Shin Hakkenden",
+      "rating": 6.48
+    },
+    {
+      "rank": 20,
+      "anilistId": 1136,
+      "tmdbId": 34833,
+      "mediaType": "tv",
+      "title": "Betterman",
+      "rating": 6.42
+    },
+    {
+      "rank": 21,
+      "anilistId": 1618,
+      "tmdbId": 121320,
+      "mediaType": "tv",
+      "title": "Soreyuke! Uchuu Senkan Yamamoto Youko (1999)",
+      "rating": 6.39
+    },
+    {
+      "rank": 22,
+      "anilistId": 1189,
+      "tmdbId": 34201,
+      "mediaType": "tv",
+      "title": "Eden's Bowy",
+      "rating": 6.37
+    },
+    {
+      "rank": 23,
+      "anilistId": 55,
+      "tmdbId": 15124,
+      "mediaType": "tv",
+      "title": "Arc the Lad",
+      "rating": 6.33
+    },
+    {
+      "rank": 24,
+      "anilistId": 773,
+      "tmdbId": 105645,
+      "mediaType": "tv",
+      "title": "Tenamonya Voyagers",
+      "rating": 6.27
+    },
+    {
+      "rank": 25,
+      "anilistId": 3914,
+      "tmdbId": 42067,
+      "mediaType": "movie",
+      "title": "1001 Nights",
+      "rating": 6.21
+    },
+    {
+      "rank": 26,
+      "anilistId": 1226,
+      "tmdbId": 34813,
+      "mediaType": "tv",
+      "title": "Seihou Tenshi Angel Links",
+      "rating": 5.97
+    },
+    {
+      "rank": 27,
+      "anilistId": 2179,
+      "tmdbId": 42872,
+      "mediaType": "tv",
+      "title": "Tokimeki Memorial: Forever With You",
+      "rating": 5.96
+    },
+    {
+      "rank": 28,
+      "anilistId": 163,
+      "tmdbId": 22474,
+      "mediaType": "tv",
+      "title": "Power Stone",
+      "rating": 5.92
+    },
+    {
+      "rank": 29,
+      "anilistId": 839,
+      "tmdbId": 120564,
+      "mediaType": "tv",
+      "title": "Samurai Spirits 2: Asura Zanmaden",
+      "rating": 5.91
+    },
+    {
+      "rank": 30,
+      "anilistId": 1155,
+      "tmdbId": 77365,
+      "mediaType": "tv",
+      "title": "Melty Lancer",
+      "rating": 5.88
+    },
+    {
+      "rank": 31,
+      "anilistId": 1349,
+      "tmdbId": 31091,
+      "mediaType": "tv",
+      "title": "A.D. Police (TV)",
+      "rating": 5.83
+    },
+    {
+      "rank": 32,
+      "anilistId": 2723,
+      "tmdbId": 44764,
+      "mediaType": "tv",
+      "title": "D4 Princess",
+      "rating": 5.83
+    },
+    {
+      "rank": 33,
+      "anilistId": 1899,
+      "tmdbId": 45076,
+      "mediaType": "tv",
+      "title": "Masou Kishin Cybuster",
+      "rating": 5.8
+    },
+    {
+      "rank": 34,
+      "anilistId": 188040,
+      "tmdbId": 112625,
+      "mediaType": "tv",
+      "title": "Shin Gakkou no Yuurei",
+      "rating": 5.21
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

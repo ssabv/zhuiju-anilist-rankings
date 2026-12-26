@@ -1,0 +1,107 @@
+{
+  "year": 1983,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1824,
+      "tmdbId": 14087,
+      "mediaType": "movie",
+      "title": "Hadashi no Gen",
+      "rating": 7.75
+    },
+    {
+      "rank": 2,
+      "anilistId": 1873,
+      "tmdbId": 44638,
+      "mediaType": "tv",
+      "title": "Plawres Sanshirou",
+      "rating": 7.21
+    },
+    {
+      "rank": 3,
+      "anilistId": 2043,
+      "tmdbId": 34114,
+      "mediaType": "tv",
+      "title": "Cat's♥Eye",
+      "rating": 7.16
+    },
+    {
+      "rank": 4,
+      "anilistId": 2429,
+      "tmdbId": 38565,
+      "mediaType": "movie",
+      "title": "Unico: Mahou no Shima e",
+      "rating": 7.02
+    },
+    {
+      "rank": 5,
+      "anilistId": 2044,
+      "tmdbId": 35529,
+      "mediaType": "tv",
+      "title": "Mahou no Tenshi Creamy Mami",
+      "rating": 6.93
+    },
+    {
+      "rank": 6,
+      "anilistId": 2089,
+      "tmdbId": 43209,
+      "mediaType": "tv",
+      "title": "Choujikuu Seiki Orguss",
+      "rating": 6.51
+    },
+    {
+      "rank": 7,
+      "anilistId": 12663,
+      "tmdbId": 391590,
+      "mediaType": "movie",
+      "title": "Patalliro! Stardust Keikaku",
+      "rating": 6.3
+    },
+    {
+      "rank": 8,
+      "anilistId": 5303,
+      "tmdbId": 19524,
+      "mediaType": "tv",
+      "title": "Xabungle Graffiti",
+      "rating": 6.17
+    },
+    {
+      "rank": 9,
+      "anilistId": 9242,
+      "tmdbId": 701874,
+      "mediaType": "movie",
+      "title": "Nine: Original-ban",
+      "rating": 5.94
+    },
+    {
+      "rank": 10,
+      "anilistId": 9972,
+      "tmdbId": 8909,
+      "mediaType": "tv",
+      "title": "Document Taiyou no Kiba Dougram",
+      "rating": 5.69
+    },
+    {
+      "rank": 11,
+      "anilistId": 2258,
+      "tmdbId": 8909,
+      "mediaType": "tv",
+      "title": "Choro Q Dougram",
+      "rating": 5.26
+    },
+    {
+      "rank": 12,
+      "anilistId": 3252,
+      "tmdbId": 74438,
+      "mediaType": "movie",
+      "title": "Super Teukgeup Mazinger 7",
+      "rating": 4.9
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

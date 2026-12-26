@@ -1,0 +1,579 @@
+{
+  "year": 2014,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 20526,
+      "tmdbId": 26867,
+      "mediaType": "tv",
+      "title": "Mushishi: Hihamukage",
+      "rating": 8.46
+    },
+    {
+      "rank": 2,
+      "anilistId": 19363,
+      "tmdbId": 58237,
+      "mediaType": "tv",
+      "title": "Gin no Saji 2nd Season",
+      "rating": 8.17
+    },
+    {
+      "rank": 3,
+      "anilistId": 20478,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Natsume Yuujinchou: Itsuka Yuki no Hi ni",
+      "rating": 8.12
+    },
+    {
+      "rank": 4,
+      "anilistId": 20447,
+      "tmdbId": 64710,
+      "mediaType": "tv",
+      "title": "Noragami",
+      "rating": 7.94
+    },
+    {
+      "rank": 5,
+      "anilistId": 20371,
+      "tmdbId": 42554,
+      "mediaType": "tv",
+      "title": "Sekaiichi Hatsukoi Movie: Yokozawa Takafumi no Baai",
+      "rating": 7.84
+    },
+    {
+      "rank": 6,
+      "anilistId": 20448,
+      "tmdbId": 36697,
+      "mediaType": "tv",
+      "title": "Seitokai Yakuindomo*",
+      "rating": 7.67
+    },
+    {
+      "rank": 7,
+      "anilistId": 19115,
+      "tmdbId": 239367,
+      "mediaType": "movie",
+      "title": "Giovanni no Shima",
+      "rating": 7.66
+    },
+    {
+      "rank": 8,
+      "anilistId": 20494,
+      "tmdbId": 64710,
+      "mediaType": "tv",
+      "title": "Noragami OVA",
+      "rating": 7.65
+    },
+    {
+      "rank": 9,
+      "anilistId": 20057,
+      "tmdbId": 60874,
+      "mediaType": "tv",
+      "title": "Space☆Dandy",
+      "rating": 7.63
+    },
+    {
+      "rank": 10,
+      "anilistId": 18897,
+      "tmdbId": 62640,
+      "mediaType": "tv",
+      "title": "Nisekoi",
+      "rating": 7.6
+    },
+    {
+      "rank": 11,
+      "anilistId": 18671,
+      "tmdbId": 45501,
+      "mediaType": "tv",
+      "title": "Chuunibyou demo Koi ga Shitai! Ren",
+      "rating": 7.59
+    },
+    {
+      "rank": 12,
+      "anilistId": 20031,
+      "tmdbId": 68634,
+      "mediaType": "tv",
+      "title": "D-Frag!",
+      "rating": 7.51
+    },
+    {
+      "rank": 13,
+      "anilistId": 17437,
+      "tmdbId": 63463,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Movie: Kagayaki no Mukougawa e!",
+      "rating": 7.49
+    },
+    {
+      "rank": 14,
+      "anilistId": 18139,
+      "tmdbId": 70036,
+      "mediaType": "tv",
+      "title": "Tonari no Seki-kun",
+      "rating": 7.49
+    },
+    {
+      "rank": 15,
+      "anilistId": 20431,
+      "tmdbId": 61529,
+      "mediaType": "tv",
+      "title": "Hoozuki no Reitetsu",
+      "rating": 7.49
+    },
+    {
+      "rank": 16,
+      "anilistId": 20483,
+      "tmdbId": 75992,
+      "mediaType": "tv",
+      "title": "Mikakunin de Shinkoukei",
+      "rating": 7.46
+    },
+    {
+      "rank": 17,
+      "anilistId": 20600,
+      "tmdbId": 70036,
+      "mediaType": "tv",
+      "title": "Tonari no Seki-kun OVA",
+      "rating": 7.37
+    },
+    {
+      "rank": 18,
+      "anilistId": 16123,
+      "tmdbId": 29884,
+      "mediaType": "tv",
+      "title": "Saki: Zenkoku-hen",
+      "rating": 7.32
+    },
+    {
+      "rank": 19,
+      "anilistId": 19645,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 34: Shin Nobita no Daimakyou - Peko to 5-nin no Tankentai",
+      "rating": 7.32
+    },
+    {
+      "rank": 20,
+      "anilistId": 20488,
+      "tmdbId": 67143,
+      "mediaType": "tv",
+      "title": "Inari, Konkon, Koi Iroha.",
+      "rating": 7.27
+    },
+    {
+      "rank": 21,
+      "anilistId": 14817,
+      "tmdbId": 42501,
+      "mediaType": "tv",
+      "title": "Mouretsu Pirates: Abyss of Hyperspace",
+      "rating": 7.26
+    },
+    {
+      "rank": 22,
+      "anilistId": 20549,
+      "tmdbId": 285650,
+      "mediaType": "movie",
+      "title": "Precure All Stars Movie New Stage 3: Eien no Tomodachi",
+      "rating": 7.26
+    },
+    {
+      "rank": 23,
+      "anilistId": 20501,
+      "tmdbId": 256765,
+      "mediaType": "movie",
+      "title": "Harmonie",
+      "rating": 7.25
+    },
+    {
+      "rank": 24,
+      "anilistId": 20512,
+      "tmdbId": 74191,
+      "mediaType": "tv",
+      "title": "Wake Up, Girls! Shichinin no Idol",
+      "rating": 7.19
+    },
+    {
+      "rank": 25,
+      "anilistId": 209018,
+      "tmdbId": 277095,
+      "mediaType": "movie",
+      "title": "Cross Road",
+      "rating": 7.19
+    },
+    {
+      "rank": 26,
+      "anilistId": 20521,
+      "tmdbId": 61791,
+      "mediaType": "tv",
+      "title": "Hamatora The Animation",
+      "rating": 7.15
+    },
+    {
+      "rank": 27,
+      "anilistId": 20687,
+      "tmdbId": 75992,
+      "mediaType": "tv",
+      "title": "Mikakunin de Shinkoukei: Kamoniku tte Midori-ppoi Aji ga Suru no ne.",
+      "rating": 7.14
+    },
+    {
+      "rank": 28,
+      "anilistId": 19117,
+      "tmdbId": 77437,
+      "mediaType": "tv",
+      "title": "Toaru Hikuushi e no Koiuta",
+      "rating": 7.13
+    },
+    {
+      "rank": 29,
+      "anilistId": 20533,
+      "tmdbId": 60663,
+      "mediaType": "tv",
+      "title": "Buddy Complex",
+      "rating": 7.11
+    },
+    {
+      "rank": 30,
+      "anilistId": 20503,
+      "tmdbId": 65614,
+      "mediaType": "tv",
+      "title": "Witch Craft Works",
+      "rating": 7.1
+    },
+    {
+      "rank": 31,
+      "anilistId": 19023,
+      "tmdbId": 74191,
+      "mediaType": "tv",
+      "title": "Wake Up, Girls!",
+      "rating": 7.03
+    },
+    {
+      "rank": 32,
+      "anilistId": 20047,
+      "tmdbId": 61462,
+      "mediaType": "tv",
+      "title": "Sakura Trick",
+      "rating": 7.02
+    },
+    {
+      "rank": 33,
+      "anilistId": 20496,
+      "tmdbId": 70545,
+      "mediaType": "tv",
+      "title": "Sekai Seifuku: Bouryaku no Zvezda",
+      "rating": 7.0
+    },
+    {
+      "rank": 34,
+      "anilistId": 20581,
+      "tmdbId": 108906,
+      "mediaType": "tv",
+      "title": "Pretty Rhythm Movie: All Star Selection - Prism Show☆Best Ten",
+      "rating": 6.97
+    },
+    {
+      "rank": 35,
+      "anilistId": 20505,
+      "tmdbId": 256768,
+      "mediaType": "movie",
+      "title": "Kuro no Su: Chronus",
+      "rating": 6.96
+    },
+    {
+      "rank": 36,
+      "anilistId": 20715,
+      "tmdbId": 70228,
+      "mediaType": "tv",
+      "title": "Kimi no Iru Machi OVA",
+      "rating": 6.92
+    },
+    {
+      "rank": 37,
+      "anilistId": 19157,
+      "tmdbId": 66562,
+      "mediaType": "tv",
+      "title": "Youkai Watch",
+      "rating": 6.79
+    },
+    {
+      "rank": 38,
+      "anilistId": 20525,
+      "tmdbId": 108912,
+      "mediaType": "tv",
+      "title": "Pupipo!",
+      "rating": 6.79
+    },
+    {
+      "rank": 39,
+      "anilistId": 20551,
+      "tmdbId": 71441,
+      "mediaType": "tv",
+      "title": "Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita. OVA",
+      "rating": 6.79
+    },
+    {
+      "rank": 40,
+      "anilistId": 20636,
+      "tmdbId": 57407,
+      "mediaType": "tv",
+      "title": "Tesagure! Bukatsumono Encore",
+      "rating": 6.79
+    },
+    {
+      "rank": 41,
+      "anilistId": 18095,
+      "tmdbId": 60733,
+      "mediaType": "tv",
+      "title": "Nourin",
+      "rating": 6.78
+    },
+    {
+      "rank": 42,
+      "anilistId": 19855,
+      "tmdbId": 65615,
+      "mediaType": "tv",
+      "title": "Nobunagun",
+      "rating": 6.78
+    },
+    {
+      "rank": 43,
+      "anilistId": 20577,
+      "tmdbId": 105468,
+      "mediaType": "tv",
+      "title": "Happiness Charge Precure!",
+      "rating": 6.77
+    },
+    {
+      "rank": 44,
+      "anilistId": 20686,
+      "tmdbId": 30977,
+      "mediaType": "tv",
+      "title": "Toaru Kagaku no Railgun S: Daiji na Koto wa Zenbu Sentou ni Osowatta",
+      "rating": 6.77
+    },
+    {
+      "rank": 45,
+      "anilistId": 18851,
+      "tmdbId": 63576,
+      "mediaType": "tv",
+      "title": "Fate/kaleid liner Prisma☆Illya: Undoukai de Dance!",
+      "rating": 6.72
+    },
+    {
+      "rank": 46,
+      "anilistId": 20509,
+      "tmdbId": 65616,
+      "mediaType": "tv",
+      "title": "Nobunaga the Fool",
+      "rating": 6.46
+    },
+    {
+      "rank": 47,
+      "anilistId": 102582,
+      "tmdbId": 53138,
+      "mediaType": "tv",
+      "title": "Puchimas!!: Petit Petit iDOLM@STER - Fuyu→Kotatsu←Haru",
+      "rating": 6.42
+    },
+    {
+      "rank": 48,
+      "anilistId": 20504,
+      "tmdbId": 257473,
+      "mediaType": "movie",
+      "title": "Ookii 1-nensei to Chiisana 2-nensei",
+      "rating": 6.41
+    },
+    {
+      "rank": 49,
+      "anilistId": 19799,
+      "tmdbId": 71465,
+      "mediaType": "tv",
+      "title": "Robot Girls Z",
+      "rating": 6.38
+    },
+    {
+      "rank": 50,
+      "anilistId": 20473,
+      "tmdbId": 72452,
+      "mediaType": "tv",
+      "title": "Oneechan ga Kita",
+      "rating": 6.38
+    },
+    {
+      "rank": 51,
+      "anilistId": 20486,
+      "tmdbId": 66229,
+      "mediaType": "tv",
+      "title": "Z/X: Ignition",
+      "rating": 6.38
+    },
+    {
+      "rank": 52,
+      "anilistId": 19953,
+      "tmdbId": 94927,
+      "mediaType": "tv",
+      "title": "Zetsumetsu Kigu Shoujo: Amazing Twins",
+      "rating": 6.37
+    },
+    {
+      "rank": 53,
+      "anilistId": 20053,
+      "tmdbId": 61680,
+      "mediaType": "tv",
+      "title": "Wizard Barristers: Benmashi Cecil",
+      "rating": 6.27
+    },
+    {
+      "rank": 54,
+      "anilistId": 102557,
+      "tmdbId": 252509,
+      "mediaType": "movie",
+      "title": "Ulibyeol Ilhowa Eollugso",
+      "rating": 6.23
+    },
+    {
+      "rank": 55,
+      "anilistId": 108815,
+      "tmdbId": 257346,
+      "mediaType": "movie",
+      "title": "Avengers Confidential: Black Widow to Punisher",
+      "rating": 6.23
+    },
+    {
+      "rank": 56,
+      "anilistId": 15565,
+      "tmdbId": 60732,
+      "mediaType": "tv",
+      "title": "Maken-Ki! Two",
+      "rating": 6.22
+    },
+    {
+      "rank": 57,
+      "anilistId": 103020,
+      "tmdbId": 389411,
+      "mediaType": "movie",
+      "title": "Way back to the Sea",
+      "rating": 6.22
+    },
+    {
+      "rank": 58,
+      "anilistId": 17777,
+      "tmdbId": 60672,
+      "mediaType": "tv",
+      "title": "Saikin, Imouto no Yousu ga Chotto Okashiinda ga.",
+      "rating": 6.21
+    },
+    {
+      "rank": 59,
+      "anilistId": 20267,
+      "tmdbId": 52889,
+      "mediaType": "tv",
+      "title": "Wooser no Sono Higurashi: Kakusei-hen",
+      "rating": 6.16
+    },
+    {
+      "rank": 60,
+      "anilistId": 20455,
+      "tmdbId": 77175,
+      "mediaType": "tv",
+      "title": "SoniAni: Super Sonico The Animation",
+      "rating": 6.09
+    },
+    {
+      "rank": 61,
+      "anilistId": 20576,
+      "tmdbId": 294122,
+      "mediaType": "movie",
+      "title": "Mitsuwano",
+      "rating": 6.01
+    },
+    {
+      "rank": 62,
+      "anilistId": 20502,
+      "tmdbId": 257474,
+      "mediaType": "movie",
+      "title": "Parol no Miraijima",
+      "rating": 5.93
+    },
+    {
+      "rank": 63,
+      "anilistId": 19769,
+      "tmdbId": 72091,
+      "mediaType": "tv",
+      "title": "Mahou Sensou",
+      "rating": 5.91
+    },
+    {
+      "rank": 64,
+      "anilistId": 20516,
+      "tmdbId": 73394,
+      "mediaType": "tv",
+      "title": "Go! Go! 575",
+      "rating": 5.83
+    },
+    {
+      "rank": 65,
+      "anilistId": 20490,
+      "tmdbId": 72806,
+      "mediaType": "tv",
+      "title": "Strange+",
+      "rating": 5.75
+    },
+    {
+      "rank": 66,
+      "anilistId": 20538,
+      "tmdbId": 108944,
+      "mediaType": "tv",
+      "title": "Minna Atsumare! Falcom Gakuen",
+      "rating": 5.73
+    },
+    {
+      "rank": 67,
+      "anilistId": 21047,
+      "tmdbId": 210064,
+      "mediaType": "tv",
+      "title": "Washimo",
+      "rating": 5.64
+    },
+    {
+      "rank": 68,
+      "anilistId": 20653,
+      "tmdbId": 73492,
+      "mediaType": "tv",
+      "title": "Nandaka Velonica",
+      "rating": 5.52
+    },
+    {
+      "rank": 69,
+      "anilistId": 20550,
+      "tmdbId": 405461,
+      "mediaType": "movie",
+      "title": "Shimajirou no Wow! Movie 2: Shimajirou to Kujira no Uta",
+      "rating": 4.99
+    },
+    {
+      "rank": 70,
+      "anilistId": 20616,
+      "tmdbId": 61538,
+      "mediaType": "tv",
+      "title": "Wonder Momo",
+      "rating": 4.18
+    },
+    {
+      "rank": 71,
+      "anilistId": 19315,
+      "tmdbId": 71307,
+      "mediaType": "tv",
+      "title": "Pupa",
+      "rating": 3.7
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

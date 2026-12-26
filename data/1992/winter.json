@@ -1,0 +1,147 @@
+{
+  "year": 1992,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 333,
+      "tmdbId": 28568,
+      "mediaType": "tv",
+      "title": "Mama wa Shougaku 4-nensei",
+      "rating": 7.3
+    },
+    {
+      "rank": 2,
+      "anilistId": 201,
+      "tmdbId": 22432,
+      "mediaType": "tv",
+      "title": "Video Girl Ai",
+      "rating": 7.24
+    },
+    {
+      "rank": 3,
+      "anilistId": 2661,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 13: Nobita to Kumo no Oukoku",
+      "rating": 7.17
+    },
+    {
+      "rank": 4,
+      "anilistId": 1459,
+      "tmdbId": 9155,
+      "mediaType": "tv",
+      "title": "Uchuu no Kishi Tekkaman Blade",
+      "rating": 7.16
+    },
+    {
+      "rank": 5,
+      "anilistId": 2913,
+      "tmdbId": 35553,
+      "mediaType": "tv",
+      "title": "Daisougen no Chiisana Tenshi: Bush Baby",
+      "rating": 6.84
+    },
+    {
+      "rank": 6,
+      "anilistId": 899,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z Movie 06: Gekitotsu!! 100-oku Power no Senshi-tachi",
+      "rating": 6.71
+    },
+    {
+      "rank": 7,
+      "anilistId": 7436,
+      "tmdbId": 38324,
+      "mediaType": "tv",
+      "title": "Dragon Quest: Dai no Daibouken Tachiagare!! Aban no Shito",
+      "rating": 6.54
+    },
+    {
+      "rank": 8,
+      "anilistId": 2804,
+      "tmdbId": 16107,
+      "mediaType": "tv",
+      "title": "Hana no Mahoutsukai Mary Bell",
+      "rating": 6.48
+    },
+    {
+      "rank": 9,
+      "anilistId": 7696,
+      "tmdbId": 473197,
+      "mediaType": "movie",
+      "title": "Sangokushi: Dai Ichi Bu - Eiyuu-tachi no Yoake",
+      "rating": 6.39
+    },
+    {
+      "rank": 10,
+      "anilistId": 6714,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball Z: Atsumare! Gokuu World",
+      "rating": 6.34
+    },
+    {
+      "rank": 11,
+      "anilistId": 1665,
+      "tmdbId": 111239,
+      "mediaType": "tv",
+      "title": "Babel Nisei (OVA)",
+      "rating": 5.97
+    },
+    {
+      "rank": 12,
+      "anilistId": 10059,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Tsumikijou no Himitsu",
+      "rating": 5.79
+    },
+    {
+      "rank": 13,
+      "anilistId": 10435,
+      "tmdbId": 557955,
+      "mediaType": "movie",
+      "title": "Boyfriend",
+      "rating": 5.73
+    },
+    {
+      "rank": 14,
+      "anilistId": 1115,
+      "tmdbId": 73722,
+      "mediaType": "movie",
+      "title": "Handsome Girl",
+      "rating": 5.59
+    },
+    {
+      "rank": 15,
+      "anilistId": 105195,
+      "tmdbId": 44303,
+      "mediaType": "tv",
+      "title": "Magical★Taruruuto-kun: Sukisuki Takoyaki!",
+      "rating": 5.5
+    },
+    {
+      "rank": 16,
+      "anilistId": 121832,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Anpanman to Yukai na Nakama-tachi",
+      "rating": 5.07
+    },
+    {
+      "rank": 17,
+      "anilistId": 13715,
+      "tmdbId": 328354,
+      "mediaType": "movie",
+      "title": "Kennel Tokorozawa",
+      "rating": 4.09
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

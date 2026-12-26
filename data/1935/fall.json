@@ -1,0 +1,19 @@
+{
+  "year": 1935,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 6833,
+      "tmdbId": 252795,
+      "mediaType": "movie",
+      "title": "Ninjutsu Hinotama Kozou: Edo no Maki",
+      "rating": 3.77
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,403 @@
+{
+  "year": 2008,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 4081,
+      "tmdbId": 69500,
+      "mediaType": "tv",
+      "title": "Natsume Yuujinchou",
+      "rating": 8.21
+    },
+    {
+      "rank": 2,
+      "anilistId": 3167,
+      "tmdbId": 60937,
+      "mediaType": "tv",
+      "title": "Eve no Jikan",
+      "rating": 8.09
+    },
+    {
+      "rank": 3,
+      "anilistId": 3702,
+      "tmdbId": 43066,
+      "mediaType": "tv",
+      "title": "Detroit Metal City",
+      "rating": 8.02
+    },
+    {
+      "rank": 4,
+      "anilistId": 4107,
+      "tmdbId": 21729,
+      "mediaType": "tv",
+      "title": "Tengen Toppa Gurren Lagann Movie 1: Gurren-hen",
+      "rating": 8.0
+    },
+    {
+      "rank": 5,
+      "anilistId": 2890,
+      "tmdbId": 12429,
+      "mediaType": "movie",
+      "title": "Gake no Ue no Ponyo",
+      "rating": 7.89
+    },
+    {
+      "rank": 6,
+      "anilistId": 4672,
+      "tmdbId": 1095,
+      "mediaType": "tv",
+      "title": "Koukaku Kidoutai 2.0",
+      "rating": 7.89
+    },
+    {
+      "rank": 7,
+      "anilistId": 3604,
+      "tmdbId": 45893,
+      "mediaType": "tv",
+      "title": "Hidamari Sketch x 365",
+      "rating": 7.83
+    },
+    {
+      "rank": 8,
+      "anilistId": 4472,
+      "tmdbId": 42500,
+      "mediaType": "tv",
+      "title": "Lucky☆Star: Original na Visual to Animation",
+      "rating": 7.83
+    },
+    {
+      "rank": 9,
+      "anilistId": 4177,
+      "tmdbId": 34750,
+      "mediaType": "tv",
+      "title": "Bounen no Xamdou",
+      "rating": 7.7
+    },
+    {
+      "rank": 10,
+      "anilistId": 4886,
+      "tmdbId": 35610,
+      "mediaType": "tv",
+      "title": "InuYasha: Kuroi Tessaiga",
+      "rating": 7.56
+    },
+    {
+      "rank": 11,
+      "anilistId": 3974,
+      "tmdbId": 37264,
+      "mediaType": "tv",
+      "title": "Tetsuwan Birdy Decode",
+      "rating": 7.48
+    },
+    {
+      "rank": 12,
+      "anilistId": 4188,
+      "tmdbId": 16950,
+      "mediaType": "tv",
+      "title": "Mahou Sensei Negima!: Shiroki Tsubasa Ala Alba",
+      "rating": 7.45
+    },
+    {
+      "rank": 13,
+      "anilistId": 5493,
+      "tmdbId": 57706,
+      "mediaType": "tv",
+      "title": "Ranma ½: Akumu! Shunmin Kou",
+      "rating": 7.43
+    },
+    {
+      "rank": 14,
+      "anilistId": 3712,
+      "tmdbId": 35753,
+      "mediaType": "tv",
+      "title": "Zero no Tsukaima: Princesses no Rondo",
+      "rating": 7.4
+    },
+    {
+      "rank": 15,
+      "anilistId": 4028,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Revolution",
+      "rating": 7.34
+    },
+    {
+      "rank": 16,
+      "anilistId": 4483,
+      "tmdbId": 34067,
+      "mediaType": "tv",
+      "title": "Mahoutsukai ni Taisetsu na Koto: Natsu no Sora",
+      "rating": 7.29
+    },
+    {
+      "rank": 17,
+      "anilistId": 3467,
+      "tmdbId": 36067,
+      "mediaType": "tv",
+      "title": "Nogizaka Haruka no Himitsu",
+      "rating": 7.27
+    },
+    {
+      "rank": 18,
+      "anilistId": 4015,
+      "tmdbId": 31665,
+      "mediaType": "tv",
+      "title": "School Rumble San Gakki",
+      "rating": 7.25
+    },
+    {
+      "rank": 19,
+      "anilistId": 4437,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden Movie 2 - Kizuna",
+      "rating": 7.21
+    },
+    {
+      "rank": 20,
+      "anilistId": 3089,
+      "tmdbId": 15877,
+      "mediaType": "movie",
+      "title": "The Sky Crawlers",
+      "rating": 7.18
+    },
+    {
+      "rank": 21,
+      "anilistId": 4063,
+      "tmdbId": 34805,
+      "mediaType": "tv",
+      "title": "Sekirei",
+      "rating": 7.15
+    },
+    {
+      "rank": 22,
+      "anilistId": 6567,
+      "tmdbId": 531732,
+      "mediaType": "movie",
+      "title": "Urusei Yatsura: The Shougaibutsu Suieitaikai",
+      "rating": 7.13
+    },
+    {
+      "rank": 23,
+      "anilistId": 3614,
+      "tmdbId": 26233,
+      "mediaType": "tv",
+      "title": "Yakushiji Ryouko no Kaiki Jikenbo",
+      "rating": 7.04
+    },
+    {
+      "rank": 24,
+      "anilistId": 3667,
+      "tmdbId": 35464,
+      "mediaType": "tv",
+      "title": "Strike Witches",
+      "rating": 7.04
+    },
+    {
+      "rank": 25,
+      "anilistId": 4021,
+      "tmdbId": 34741,
+      "mediaType": "tv",
+      "title": "Seiyou Kottou Yougashiten: Antique",
+      "rating": 6.96
+    },
+    {
+      "rank": 26,
+      "anilistId": 4662,
+      "tmdbId": 35154,
+      "mediaType": "tv",
+      "title": "Neo Angelique Abyss: Second Age",
+      "rating": 6.95
+    },
+    {
+      "rank": 27,
+      "anilistId": 4415,
+      "tmdbId": 42979,
+      "mediaType": "tv",
+      "title": "World Destruction: Sekai Bokumetsu no Rokunin",
+      "rating": 6.89
+    },
+    {
+      "rank": 28,
+      "anilistId": 5019,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Sweet Lost Night - Mahou no Lamp wa Akumu no Yokan",
+      "rating": 6.88
+    },
+    {
+      "rank": 29,
+      "anilistId": 4151,
+      "tmdbId": 34697,
+      "mediaType": "tv",
+      "title": "Mugen no Juunin",
+      "rating": 6.87
+    },
+    {
+      "rank": 30,
+      "anilistId": 5152,
+      "tmdbId": 12971,
+      "mediaType": "tv",
+      "title": "Dragon Ball: Ossu! Kaettekita Son Gokuu to Nakama-tachi!!",
+      "rating": 6.86
+    },
+    {
+      "rank": 31,
+      "anilistId": 4646,
+      "tmdbId": 35460,
+      "mediaType": "tv",
+      "title": "Cobra The Animation: The Psycho-Gun",
+      "rating": 6.83
+    },
+    {
+      "rank": 32,
+      "anilistId": 4026,
+      "tmdbId": 60572,
+      "mediaType": "tv",
+      "title": "Pokemon Movie 11: Giratina to Sora no Hanataba Sheimi",
+      "rating": 6.82
+    },
+    {
+      "rank": 33,
+      "anilistId": 4262,
+      "tmdbId": 42917,
+      "mediaType": "tv",
+      "title": "Koihime†Musou",
+      "rating": 6.75
+    },
+    {
+      "rank": 34,
+      "anilistId": 4196,
+      "tmdbId": 37584,
+      "mediaType": "tv",
+      "title": "Ikkitousen: Great Guardians",
+      "rating": 6.74
+    },
+    {
+      "rank": 35,
+      "anilistId": 6566,
+      "tmdbId": 656568,
+      "mediaType": "movie",
+      "title": "It's a Rumic World: 50th Anniversary Weekly★Shonen Sunday",
+      "rating": 6.67
+    },
+    {
+      "rank": 36,
+      "anilistId": 2178,
+      "tmdbId": 13194,
+      "mediaType": "movie",
+      "title": "Highlander: The Search for Vengeance",
+      "rating": 6.6
+    },
+    {
+      "rank": 37,
+      "anilistId": 4209,
+      "tmdbId": 43322,
+      "mediaType": "tv",
+      "title": "Mission-E",
+      "rating": 6.36
+    },
+    {
+      "rank": 38,
+      "anilistId": 3668,
+      "tmdbId": 35984,
+      "mediaType": "tv",
+      "title": "Telepathy Shoujo Ran",
+      "rating": 6.35
+    },
+    {
+      "rank": 39,
+      "anilistId": 4961,
+      "tmdbId": 21175,
+      "mediaType": "tv",
+      "title": "Mushrambo (2008)",
+      "rating": 6.26
+    },
+    {
+      "rank": 40,
+      "anilistId": 129045,
+      "tmdbId": 820879,
+      "mediaType": "movie",
+      "title": "Kiku-chan to Ookami",
+      "rating": 6.15
+    },
+    {
+      "rank": 41,
+      "anilistId": 5496,
+      "tmdbId": 22809,
+      "mediaType": "movie",
+      "title": "Feng Yun Jue",
+      "rating": 6.13
+    },
+    {
+      "rank": 42,
+      "anilistId": 8709,
+      "tmdbId": 665580,
+      "mediaType": "movie",
+      "title": "Pokemon: Pikachu Koori no Daibouken",
+      "rating": 6.02
+    },
+    {
+      "rank": 43,
+      "anilistId": 4685,
+      "tmdbId": 378989,
+      "mediaType": "movie",
+      "title": "Takane no Jitensha",
+      "rating": 5.83
+    },
+    {
+      "rank": 44,
+      "anilistId": 3805,
+      "tmdbId": 45305,
+      "mediaType": "tv",
+      "title": "Kaitou Tenshi Twin Angel",
+      "rating": 5.76
+    },
+    {
+      "rank": 45,
+      "anilistId": 6809,
+      "tmdbId": 108449,
+      "mediaType": "movie",
+      "title": "Toshi Densetsu Monogatari Hikiko",
+      "rating": 5.56
+    },
+    {
+      "rank": 46,
+      "anilistId": 4264,
+      "tmdbId": 36158,
+      "mediaType": "tv",
+      "title": "Ultraviolet: Code 044",
+      "rating": 5.5
+    },
+    {
+      "rank": 47,
+      "anilistId": 121840,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Hiya Hiya Hiyariko to Babu Babu Baikinman",
+      "rating": 5.39
+    },
+    {
+      "rank": 48,
+      "anilistId": 5304,
+      "tmdbId": 43593,
+      "mediaType": "tv",
+      "title": "Akiba-chan",
+      "rating": 5.26
+    },
+    {
+      "rank": 49,
+      "anilistId": 116039,
+      "tmdbId": 56389,
+      "mediaType": "tv",
+      "title": "Sore Ike! Anpanman: Yousei Rinrin no Himitsu",
+      "rating": 5.15
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

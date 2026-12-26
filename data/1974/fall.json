@@ -1,0 +1,59 @@
+{
+  "year": 1974,
+  "season": "fall",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1650,
+      "tmdbId": 13339,
+      "mediaType": "tv",
+      "title": "Uchuu Senkan Yamato",
+      "rating": 7.36
+    },
+    {
+      "rank": 2,
+      "anilistId": 5658,
+      "tmdbId": 9148,
+      "mediaType": "tv",
+      "title": "Great Mazinger",
+      "rating": 6.53
+    },
+    {
+      "rank": 3,
+      "anilistId": 4808,
+      "tmdbId": 8819,
+      "mediaType": "tv",
+      "title": "Hurricane Polymar",
+      "rating": 6.47
+    },
+    {
+      "rank": 4,
+      "anilistId": 6397,
+      "tmdbId": 81084,
+      "mediaType": "tv",
+      "title": "Tentoumushi no Uta",
+      "rating": 6.36
+    },
+    {
+      "rank": 5,
+      "anilistId": 2823,
+      "tmdbId": 65136,
+      "mediaType": "tv",
+      "title": "Barbapapa",
+      "rating": 5.85
+    },
+    {
+      "rank": 6,
+      "anilistId": 2827,
+      "tmdbId": 20959,
+      "mediaType": "tv",
+      "title": "Calimero",
+      "rating": 5.82
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

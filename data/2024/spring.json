@@ -1,0 +1,603 @@
+{
+  "year": 2024,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 109731,
+      "tmdbId": 62564,
+      "mediaType": "tv",
+      "title": "Hibike! Euphonium 3",
+      "rating": 8.46
+    },
+    {
+      "rank": 2,
+      "anilistId": 174788,
+      "tmdbId": 1244492,
+      "mediaType": "movie",
+      "title": "Look Back",
+      "rating": 8.42
+    },
+    {
+      "rank": 3,
+      "anilistId": 172420,
+      "tmdbId": 1223178,
+      "mediaType": "movie",
+      "title": "Uma Musume: Pretty Derby - Shin Jidai no Tobira",
+      "rating": 8.36
+    },
+    {
+      "rank": 4,
+      "anilistId": 166873,
+      "tmdbId": 94664,
+      "mediaType": "tv",
+      "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2",
+      "rating": 8.33
+    },
+    {
+      "rank": 5,
+      "anilistId": 153288,
+      "tmdbId": 207468,
+      "mediaType": "tv",
+      "title": "Kaijuu 8-gou",
+      "rating": 8.29
+    },
+    {
+      "rank": 6,
+      "anilistId": 136804,
+      "tmdbId": 65844,
+      "mediaType": "tv",
+      "title": "Kono Subarashii Sekai ni Shukufuku wo! 3",
+      "rating": 8.19
+    },
+    {
+      "rank": 7,
+      "anilistId": 164212,
+      "tmdbId": 241928,
+      "mediaType": "tv",
+      "title": "Girls Band Cry",
+      "rating": 8.16
+    },
+    {
+      "rank": 8,
+      "anilistId": 163139,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia 7th Season",
+      "rating": 8.15
+    },
+    {
+      "rank": 9,
+      "anilistId": 145728,
+      "tmdbId": 229676,
+      "mediaType": "tv",
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+      "rating": 8.13
+    },
+    {
+      "rank": 10,
+      "anilistId": 166240,
+      "tmdbId": 85937,
+      "mediaType": "tv",
+      "title": "Kimetsu no Yaiba: Hashira Geiko-hen",
+      "rating": 8.12
+    },
+    {
+      "rank": 11,
+      "anilistId": 165253,
+      "tmdbId": 1129610,
+      "mediaType": "movie",
+      "title": "Bocchi the Rock! Movie",
+      "rating": 8.06
+    },
+    {
+      "rank": 12,
+      "anilistId": 155908,
+      "tmdbId": 76075,
+      "mediaType": "tv",
+      "title": "Yuru Camp△ Season 3",
+      "rating": 8.02
+    },
+    {
+      "rank": 13,
+      "anilistId": 169584,
+      "tmdbId": 117992,
+      "mediaType": "tv",
+      "title": "Shinigami Bocchan to Kuro Maid 3rd Season",
+      "rating": 7.96
+    },
+    {
+      "rank": 14,
+      "anilistId": 170503,
+      "tmdbId": 243141,
+      "mediaType": "tv",
+      "title": "Karasu wa Aruji wo Erabanai",
+      "rating": 7.95
+    },
+    {
+      "rank": 15,
+      "anilistId": 166910,
+      "tmdbId": 238843,
+      "mediaType": "tv",
+      "title": "The Fable",
+      "rating": 7.94
+    },
+    {
+      "rank": 16,
+      "anilistId": 156822,
+      "tmdbId": 82684,
+      "mediaType": "tv",
+      "title": "Tensei shitara Slime Datta Ken 3rd Season",
+      "rating": 7.92
+    },
+    {
+      "rank": 17,
+      "anilistId": 169754,
+      "tmdbId": 1209217,
+      "mediaType": "movie",
+      "title": "Meitantei Conan Movie 27: 100-man Dollar no Michishirube",
+      "rating": 7.84
+    },
+    {
+      "rank": 18,
+      "anilistId": 177697,
+      "tmdbId": 254987,
+      "mediaType": "tv",
+      "title": "Dead Dead Demons Dededede Destruction (ONA)",
+      "rating": 7.8
+    },
+    {
+      "rank": 19,
+      "anilistId": 166715,
+      "tmdbId": 50712,
+      "mediaType": "tv",
+      "title": "Kuroshitsuji: Kishuku Gakkou-hen",
+      "rating": 7.74
+    },
+    {
+      "rank": 20,
+      "anilistId": 163270,
+      "tmdbId": 223500,
+      "mediaType": "tv",
+      "title": "Wind Breaker",
+      "rating": 7.68
+    },
+    {
+      "rank": 21,
+      "anilistId": 151380,
+      "tmdbId": 46004,
+      "mediaType": "tv",
+      "title": "Date A Live V",
+      "rating": 7.65
+    },
+    {
+      "rank": 22,
+      "anilistId": 163078,
+      "tmdbId": 222923,
+      "mediaType": "tv",
+      "title": "Yoru no Kurage wa Oyogenai",
+      "rating": 7.62
+    },
+    {
+      "rank": 23,
+      "anilistId": 171115,
+      "tmdbId": 241138,
+      "mediaType": "tv",
+      "title": "Rising Impact",
+      "rating": 7.48
+    },
+    {
+      "rank": 24,
+      "anilistId": 156415,
+      "tmdbId": 213830,
+      "mediaType": "tv",
+      "title": "Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",
+      "rating": 7.47
+    },
+    {
+      "rank": 25,
+      "anilistId": 137735,
+      "tmdbId": 71194,
+      "mediaType": "tv",
+      "title": "Quanzhi Gaoshou 3",
+      "rating": 7.42
+    },
+    {
+      "rank": 26,
+      "anilistId": 156023,
+      "tmdbId": 238848,
+      "mediaType": "tv",
+      "title": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",
+      "rating": 7.38
+    },
+    {
+      "rank": 27,
+      "anilistId": 155657,
+      "tmdbId": 212273,
+      "mediaType": "tv",
+      "title": "Shuumatsu Train Doko e Iku?",
+      "rating": 7.37
+    },
+    {
+      "rank": 28,
+      "anilistId": 155890,
+      "tmdbId": 225168,
+      "mediaType": "tv",
+      "title": "Bartender: Kami no Glass",
+      "rating": 7.37
+    },
+    {
+      "rank": 29,
+      "anilistId": 158898,
+      "tmdbId": 216467,
+      "mediaType": "tv",
+      "title": "Yozakura-san Chi no Daisakusen",
+      "rating": 7.35
+    },
+    {
+      "rank": 30,
+      "anilistId": 158417,
+      "tmdbId": 215799,
+      "mediaType": "tv",
+      "title": "Sentai Daishikkaku",
+      "rating": 7.33
+    },
+    {
+      "rank": 31,
+      "anilistId": 163147,
+      "tmdbId": 1104844,
+      "mediaType": "movie",
+      "title": "Blue Lock: Episode Nagi",
+      "rating": 7.32
+    },
+    {
+      "rank": 32,
+      "anilistId": 146867,
+      "tmdbId": 196287,
+      "mediaType": "tv",
+      "title": "Tonari no Youkai-san",
+      "rating": 7.31
+    },
+    {
+      "rank": 33,
+      "anilistId": 167927,
+      "tmdbId": 231873,
+      "mediaType": "tv",
+      "title": "Boukyaku Battery (TV)",
+      "rating": 7.3
+    },
+    {
+      "rank": 34,
+      "anilistId": 169698,
+      "tmdbId": 235978,
+      "mediaType": "tv",
+      "title": "Tadaima, Okaeri",
+      "rating": 7.27
+    },
+    {
+      "rank": 35,
+      "anilistId": 164702,
+      "tmdbId": 237150,
+      "mediaType": "tv",
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "rating": 7.24
+    },
+    {
+      "rank": 36,
+      "anilistId": 166828,
+      "tmdbId": 236392,
+      "mediaType": "tv",
+      "title": "Henjin no Salad Bowl",
+      "rating": 7.24
+    },
+    {
+      "rank": 37,
+      "anilistId": 168138,
+      "tmdbId": 239853,
+      "mediaType": "tv",
+      "title": "Jiisan Baasan Wakagaeru",
+      "rating": 7.23
+    },
+    {
+      "rank": 38,
+      "anilistId": 143271,
+      "tmdbId": 60833,
+      "mediaType": "tv",
+      "title": "Mahouka Koukou no Rettousei 3rd Season",
+      "rating": 7.22
+    },
+    {
+      "rank": 39,
+      "anilistId": 164440,
+      "tmdbId": 243140,
+      "mediaType": "tv",
+      "title": "Ooi! Tonbo",
+      "rating": 7.17
+    },
+    {
+      "rank": 40,
+      "anilistId": 159039,
+      "tmdbId": 216760,
+      "mediaType": "tv",
+      "title": "Seiyuu Radio no Uraomote",
+      "rating": 7.15
+    },
+    {
+      "rank": 41,
+      "anilistId": 174653,
+      "tmdbId": 246029,
+      "mediaType": "tv",
+      "title": "Kenka Dokugaku",
+      "rating": 7.13
+    },
+    {
+      "rank": 42,
+      "anilistId": 148080,
+      "tmdbId": 1231574,
+      "mediaType": "movie",
+      "title": "Suki demo Kirai na Amanojaku",
+      "rating": 7.1
+    },
+    {
+      "rank": 43,
+      "anilistId": 171291,
+      "tmdbId": 1216623,
+      "mediaType": "movie",
+      "title": "Trapezium",
+      "rating": 7.07
+    },
+    {
+      "rank": 44,
+      "anilistId": 170130,
+      "tmdbId": 237233,
+      "mediaType": "tv",
+      "title": "Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life",
+      "rating": 7.04
+    },
+    {
+      "rank": 45,
+      "anilistId": 169927,
+      "tmdbId": 236533,
+      "mediaType": "tv",
+      "title": "One Room, Hiatari Futsuu, Tenshi-tsuki.",
+      "rating": 6.98
+    },
+    {
+      "rank": 46,
+      "anilistId": 135643,
+      "tmdbId": 249812,
+      "mediaType": "tv",
+      "title": "Grimm Kumikyoku",
+      "rating": 6.95
+    },
+    {
+      "rank": 47,
+      "anilistId": 160181,
+      "tmdbId": 218291,
+      "mediaType": "tv",
+      "title": "Sasayaku You ni Koi wo Utau",
+      "rating": 6.95
+    },
+    {
+      "rank": 48,
+      "anilistId": 156727,
+      "tmdbId": 1045405,
+      "mediaType": "movie",
+      "title": "i☆Ris the Movie: Full Energy!!",
+      "rating": 6.93
+    },
+    {
+      "rank": 49,
+      "anilistId": 160090,
+      "tmdbId": 218146,
+      "mediaType": "tv",
+      "title": "Kaii to Otome to Kamikakushi",
+      "rating": 6.89
+    },
+    {
+      "rank": 50,
+      "anilistId": 169930,
+      "tmdbId": 236385,
+      "mediaType": "tv",
+      "title": "T.P BON",
+      "rating": 6.83
+    },
+    {
+      "rank": 51,
+      "anilistId": 158709,
+      "tmdbId": 216272,
+      "mediaType": "tv",
+      "title": "Unnamed Memory",
+      "rating": 6.81
+    },
+    {
+      "rank": 52,
+      "anilistId": 172242,
+      "tmdbId": 210511,
+      "mediaType": "tv",
+      "title": "Nijiyon Animation 2",
+      "rating": 6.81
+    },
+    {
+      "rank": 53,
+      "anilistId": 169417,
+      "tmdbId": 235389,
+      "mediaType": "tv",
+      "title": "Re:Monster",
+      "rating": 6.79
+    },
+    {
+      "rank": 54,
+      "anilistId": 126830,
+      "tmdbId": 255107,
+      "mediaType": "tv",
+      "title": "Code Geass: Dakkan no Rozé",
+      "rating": 6.76
+    },
+    {
+      "rank": 55,
+      "anilistId": 165855,
+      "tmdbId": 239214,
+      "mediaType": "tv",
+      "title": "Hananoi-kun to Koi no Yamai",
+      "rating": 6.73
+    },
+    {
+      "rank": 56,
+      "anilistId": 169778,
+      "tmdbId": 698835,
+      "mediaType": "movie",
+      "title": "Kurayukaba",
+      "rating": 6.72
+    },
+    {
+      "rank": 57,
+      "anilistId": 130590,
+      "tmdbId": 97617,
+      "mediaType": "tv",
+      "title": "Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",
+      "rating": 6.7
+    },
+    {
+      "rank": 58,
+      "anilistId": 160589,
+      "tmdbId": 218833,
+      "mediaType": "tv",
+      "title": "Blue Archive the Animation",
+      "rating": 6.68
+    },
+    {
+      "rank": 59,
+      "anilistId": 176287,
+      "tmdbId": 1263421,
+      "mediaType": "movie",
+      "title": "Hanma Baki vs. Kengan Ashura",
+      "rating": 6.65
+    },
+    {
+      "rank": 60,
+      "anilistId": 170890,
+      "tmdbId": 239161,
+      "mediaType": "tv",
+      "title": "The New Gate",
+      "rating": 6.64
+    },
+    {
+      "rank": 61,
+      "anilistId": 171040,
+      "tmdbId": 240682,
+      "mediaType": "tv",
+      "title": "Astro Note",
+      "rating": 6.5
+    },
+    {
+      "rank": 62,
+      "anilistId": 171080,
+      "tmdbId": 245204,
+      "mediaType": "tv",
+      "title": "Himitsu no AiPri",
+      "rating": 6.46
+    },
+    {
+      "rank": 63,
+      "anilistId": 171608,
+      "tmdbId": 1250784,
+      "mediaType": "movie",
+      "title": "Kuramerukagari",
+      "rating": 6.46
+    },
+    {
+      "rank": 64,
+      "anilistId": 162889,
+      "tmdbId": 248086,
+      "mediaType": "tv",
+      "title": "The iDOLM@STER Shiny Colors",
+      "rating": 6.39
+    },
+    {
+      "rank": 65,
+      "anilistId": 144176,
+      "tmdbId": 156057,
+      "mediaType": "tv",
+      "title": "Kami wa Game ni Ueteiru.",
+      "rating": 6.3
+    },
+    {
+      "rank": 66,
+      "anilistId": 158988,
+      "tmdbId": 90855,
+      "mediaType": "tv",
+      "title": "Saint Seiya: Knights of the Zodiac - Battle Sanctuary Part 2",
+      "rating": 6.22
+    },
+    {
+      "rank": 67,
+      "anilistId": 176577,
+      "tmdbId": 246676,
+      "mediaType": "tv",
+      "title": "Shibuya♡Hachi",
+      "rating": 6.21
+    },
+    {
+      "rank": 68,
+      "anilistId": 170604,
+      "tmdbId": 238903,
+      "mediaType": "tv",
+      "title": "Vampire Dormitory",
+      "rating": 6.2
+    },
+    {
+      "rank": 69,
+      "anilistId": 173313,
+      "tmdbId": 255083,
+      "mediaType": "tv",
+      "title": "Atashin'chi Next",
+      "rating": 6.07
+    },
+    {
+      "rank": 70,
+      "anilistId": 150085,
+      "tmdbId": 244435,
+      "mediaType": "tv",
+      "title": "Touken Ranbu Kai: Kyoden Moyuru Honnouji",
+      "rating": 5.93
+    },
+    {
+      "rank": 71,
+      "anilistId": 163141,
+      "tmdbId": 240399,
+      "mediaType": "tv",
+      "title": "Rinkai!",
+      "rating": 5.9
+    },
+    {
+      "rank": 72,
+      "anilistId": 152302,
+      "tmdbId": 206033,
+      "mediaType": "tv",
+      "title": "Highspeed Etoile",
+      "rating": 5.88
+    },
+    {
+      "rank": 73,
+      "anilistId": 172395,
+      "tmdbId": 245884,
+      "mediaType": "tv",
+      "title": "Shinkalion: Change the World",
+      "rating": 5.87
+    },
+    {
+      "rank": 74,
+      "anilistId": 166372,
+      "tmdbId": 229108,
+      "mediaType": "tv",
+      "title": "Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita",
+      "rating": 5.33
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,259 @@
+{
+  "year": 1996,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 535,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers Next",
+      "rating": 7.98
+    },
+    {
+      "rank": 2,
+      "anilistId": 1486,
+      "tmdbId": 25722,
+      "mediaType": "tv",
+      "title": "Kodomo no Omocha (TV)",
+      "rating": 7.9
+    },
+    {
+      "rank": 3,
+      "anilistId": 182,
+      "tmdbId": 8779,
+      "mediaType": "tv",
+      "title": "Tenkuu no Escaflowne",
+      "rating": 7.69
+    },
+    {
+      "rank": 4,
+      "anilistId": 996,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon: Sailor Stars",
+      "rating": 7.67
+    },
+    {
+      "rank": 5,
+      "anilistId": 1006,
+      "tmdbId": 43004,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou! in Love",
+      "rating": 7.39
+    },
+    {
+      "rank": 6,
+      "anilistId": 92,
+      "tmdbId": 25504,
+      "mediaType": "tv",
+      "title": "Kidou Shinseiki Gundam X",
+      "rating": 7.27
+    },
+    {
+      "rank": 7,
+      "anilistId": 8359,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 04: Henderland no Daibouken",
+      "rating": 7.2
+    },
+    {
+      "rank": 8,
+      "anilistId": 2012,
+      "tmdbId": 23787,
+      "mediaType": "tv",
+      "title": "Jigoku Sensei Nube",
+      "rating": 7.13
+    },
+    {
+      "rank": 9,
+      "anilistId": 1416,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Dead or Alive",
+      "rating": 7.12
+    },
+    {
+      "rank": 10,
+      "anilistId": 1040,
+      "tmdbId": 46373,
+      "mediaType": "tv",
+      "title": "Mizuiro Jidai",
+      "rating": 7.04
+    },
+    {
+      "rank": 11,
+      "anilistId": 3626,
+      "tmdbId": 21730,
+      "mediaType": "tv",
+      "title": "Shin Kidou Senki Gundam Wing: Operation Meteor",
+      "rating": 7.02
+    },
+    {
+      "rank": 12,
+      "anilistId": 3010,
+      "tmdbId": 17017,
+      "mediaType": "tv",
+      "title": "Kaiketsu Zorro",
+      "rating": 6.93
+    },
+    {
+      "rank": 13,
+      "anilistId": 629,
+      "tmdbId": 9598,
+      "mediaType": "tv",
+      "title": "Mahoutsukai Tai!",
+      "rating": 6.91
+    },
+    {
+      "rank": 14,
+      "anilistId": 493,
+      "tmdbId": 69980,
+      "mediaType": "tv",
+      "title": "Armitage III: Poly-Matrix",
+      "rating": 6.9
+    },
+    {
+      "rank": 15,
+      "anilistId": 286,
+      "tmdbId": 30386,
+      "mediaType": "tv",
+      "title": "B'T X",
+      "rating": 6.56
+    },
+    {
+      "rank": 16,
+      "anilistId": 1396,
+      "tmdbId": 9320,
+      "mediaType": "tv",
+      "title": "Future GPX Cyber Formula: Early Days Renewal",
+      "rating": 6.5
+    },
+    {
+      "rank": 17,
+      "anilistId": 796,
+      "tmdbId": 36247,
+      "mediaType": "tv",
+      "title": "Mahoujin Guruguru Movie",
+      "rating": 6.47
+    },
+    {
+      "rank": 18,
+      "anilistId": 1182,
+      "tmdbId": 42778,
+      "mediaType": "tv",
+      "title": "Shamanic Princess",
+      "rating": 6.39
+    },
+    {
+      "rank": 19,
+      "anilistId": 3952,
+      "tmdbId": 12634,
+      "mediaType": "tv",
+      "title": "Blue Seed 1.5",
+      "rating": 6.39
+    },
+    {
+      "rank": 20,
+      "anilistId": 2710,
+      "tmdbId": 34860,
+      "mediaType": "tv",
+      "title": "Nintama Rantarou Movie",
+      "rating": 6.34
+    },
+    {
+      "rank": 21,
+      "anilistId": 769,
+      "tmdbId": 43417,
+      "mediaType": "tv",
+      "title": "Burn Up! W",
+      "rating": 6.3
+    },
+    {
+      "rank": 22,
+      "anilistId": 2087,
+      "tmdbId": 80522,
+      "mediaType": "tv",
+      "title": "VS Knight Lamune & 40 Fire",
+      "rating": 6.27
+    },
+    {
+      "rank": 23,
+      "anilistId": 2698,
+      "tmdbId": 373522,
+      "mediaType": "movie",
+      "title": "Sanctuary",
+      "rating": 6.22
+    },
+    {
+      "rank": 24,
+      "anilistId": 2102,
+      "tmdbId": 106219,
+      "mediaType": "tv",
+      "title": "Tattoon Master",
+      "rating": 6.1
+    },
+    {
+      "rank": 25,
+      "anilistId": 7491,
+      "tmdbId": 38324,
+      "mediaType": "tv",
+      "title": "Dragon Quest Retsuden: Roto no Monshou",
+      "rating": 6.1
+    },
+    {
+      "rank": 26,
+      "anilistId": 2207,
+      "tmdbId": 77159,
+      "mediaType": "tv",
+      "title": "Hamelin no Violin Hiki: The Movie",
+      "rating": 6.09
+    },
+    {
+      "rank": 27,
+      "anilistId": 1851,
+      "tmdbId": 104283,
+      "mediaType": "tv",
+      "title": "Haou Taikei Ryuu Knight: Adeu Legend Final",
+      "rating": 5.75
+    },
+    {
+      "rank": 28,
+      "anilistId": 2078,
+      "tmdbId": 88423,
+      "mediaType": "tv",
+      "title": "Landlock",
+      "rating": 5.56
+    },
+    {
+      "rank": 29,
+      "anilistId": 1059,
+      "tmdbId": 160,
+      "mediaType": "tv",
+      "title": "Mutant Turtles: Choujin Densetsu-hen",
+      "rating": 5.24
+    },
+    {
+      "rank": 30,
+      "anilistId": 2462,
+      "tmdbId": 117012,
+      "mediaType": "tv",
+      "title": "Toushinden",
+      "rating": 5.05
+    },
+    {
+      "rank": 31,
+      "anilistId": 3816,
+      "tmdbId": 448817,
+      "mediaType": "movie",
+      "title": "Idol Fight Suchie-Pai 2",
+      "rating": 4.69
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "year": 1974,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 3720,
+      "tmdbId": 34052,
+      "mediaType": "movie",
+      "title": "Jack to Mame no Ki",
+      "rating": 6.24
+    },
+    {
+      "rank": 2,
+      "anilistId": 4406,
+      "tmdbId": 19253,
+      "mediaType": "tv",
+      "title": "Mazinger Z tai Ankoku Daishougun",
+      "rating": 6.22
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

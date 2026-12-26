@@ -1,0 +1,379 @@
+{
+  "year": 2007,
+  "season": "winter",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 1698,
+      "tmdbId": 45527,
+      "mediaType": "tv",
+      "title": "Nodame Cantabile",
+      "rating": 8.29
+    },
+    {
+      "rank": 2,
+      "anilistId": 1735,
+      "tmdbId": 31910,
+      "mediaType": "tv",
+      "title": "Naruto: Shippuuden",
+      "rating": 8.2
+    },
+    {
+      "rank": 3,
+      "anilistId": 1842,
+      "tmdbId": 29602,
+      "mediaType": "tv",
+      "title": "Major S3",
+      "rating": 8.16
+    },
+    {
+      "rank": 4,
+      "anilistId": 1689,
+      "tmdbId": 38142,
+      "mediaType": "movie",
+      "title": "Byousoku 5 Centimeter",
+      "rating": 7.77
+    },
+    {
+      "rank": 5,
+      "anilistId": 1695,
+      "tmdbId": 71892,
+      "mediaType": "tv",
+      "title": "Les Misérables: Shoujo Cosette",
+      "rating": 7.74
+    },
+    {
+      "rank": 6,
+      "anilistId": 3603,
+      "tmdbId": 60862,
+      "mediaType": "tv",
+      "title": "JoJo no Kimyou na Bouken: Phantom Blood",
+      "rating": 7.71
+    },
+    {
+      "rank": 7,
+      "anilistId": 1888,
+      "tmdbId": 35730,
+      "mediaType": "tv",
+      "title": "Ichigo Mashimaro OVA",
+      "rating": 7.69
+    },
+    {
+      "rank": 8,
+      "anilistId": 2673,
+      "tmdbId": 57911,
+      "mediaType": "tv",
+      "title": "Doraemon Movie 27: Nobita no Shin Makai Daibouken - 7-nin no Mahoutsukai",
+      "rating": 7.43
+    },
+    {
+      "rank": 9,
+      "anilistId": 1852,
+      "tmdbId": 45893,
+      "mediaType": "tv",
+      "title": "Hidamari Sketch",
+      "rating": 7.41
+    },
+    {
+      "rank": 10,
+      "anilistId": 1858,
+      "tmdbId": 73842,
+      "mediaType": "tv",
+      "title": "Gakuen Utopia Manabi Straight!",
+      "rating": 7.28
+    },
+    {
+      "rank": 11,
+      "anilistId": 2238,
+      "tmdbId": 285591,
+      "mediaType": "tv",
+      "title": "Fuyu no Semi",
+      "rating": 7.18
+    },
+    {
+      "rank": 12,
+      "anilistId": 1932,
+      "tmdbId": 34075,
+      "mediaType": "tv",
+      "title": "Yes! Precure 5",
+      "rating": 7.16
+    },
+    {
+      "rank": 13,
+      "anilistId": 2107,
+      "tmdbId": 25278,
+      "mediaType": "movie",
+      "title": "One Piece Movie 08: Episode of Alabasta - Sabaku no Oujo to Kaizoku-tachi",
+      "rating": 7.11
+    },
+    {
+      "rank": 14,
+      "anilistId": 1942,
+      "tmdbId": 112165,
+      "mediaType": "tv",
+      "title": "Rocket Girls",
+      "rating": 7.09
+    },
+    {
+      "rank": 15,
+      "anilistId": 2408,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Keroro Gunsou Movie 2: Shinkai no Princess de Arimasu!",
+      "rating": 7.09
+    },
+    {
+      "rank": 16,
+      "anilistId": 2597,
+      "tmdbId": 30983,
+      "mediaType": "tv",
+      "title": "Meitantei Conan OVA 07: Agasa kara no Chousenjou! Agasa vs Conan & Shounen Tanteidan",
+      "rating": 7.09
+    },
+    {
+      "rank": 17,
+      "anilistId": 1696,
+      "tmdbId": 95039,
+      "mediaType": "tv",
+      "title": "Murder Princess",
+      "rating": 7.03
+    },
+    {
+      "rank": 18,
+      "anilistId": 2756,
+      "tmdbId": 58700,
+      "mediaType": "movie",
+      "title": "Cheonnyeon-yeowoo Yeowoobi",
+      "rating": 7.0
+    },
+    {
+      "rank": 19,
+      "anilistId": 1860,
+      "tmdbId": 34726,
+      "mediaType": "tv",
+      "title": "Tokyo Majin Gakuen Kenpuuchou: Tou",
+      "rating": 6.98
+    },
+    {
+      "rank": 20,
+      "anilistId": 1826,
+      "tmdbId": 3240,
+      "mediaType": "tv",
+      "title": "Deltora Quest",
+      "rating": 6.86
+    },
+    {
+      "rank": 21,
+      "anilistId": 3027,
+      "tmdbId": 56387,
+      "mediaType": "tv",
+      "title": "Hokuto no Ken: Yuria-den",
+      "rating": 6.84
+    },
+    {
+      "rank": 22,
+      "anilistId": 1720,
+      "tmdbId": 27438,
+      "mediaType": "tv",
+      "title": "To Heart 2 OVA",
+      "rating": 6.78
+    },
+    {
+      "rank": 23,
+      "anilistId": 1864,
+      "tmdbId": 35152,
+      "mediaType": "tv",
+      "title": "Koisuru Tenshi Angelique: Kagayaki no Ashita",
+      "rating": 6.78
+    },
+    {
+      "rank": 24,
+      "anilistId": 10005,
+      "tmdbId": 6153,
+      "mediaType": "tv",
+      "title": "Tetsujin 28-gou: Hakuchuu no Zangetsu",
+      "rating": 6.78
+    },
+    {
+      "rank": 25,
+      "anilistId": 1956,
+      "tmdbId": 37584,
+      "mediaType": "tv",
+      "title": "Ikkitousen: Dragon Destiny",
+      "rating": 6.76
+    },
+    {
+      "rank": 26,
+      "anilistId": 2205,
+      "tmdbId": 45392,
+      "mediaType": "movie",
+      "title": "Bakuretsu Tenshi: Infinity",
+      "rating": 6.55
+    },
+    {
+      "rank": 27,
+      "anilistId": 1693,
+      "tmdbId": 34775,
+      "mediaType": "tv",
+      "title": "Reideen",
+      "rating": 6.54
+    },
+    {
+      "rank": 28,
+      "anilistId": 2928,
+      "tmdbId": 8864,
+      "mediaType": "tv",
+      "title": ".hack//G.U. Returner",
+      "rating": 6.54
+    },
+    {
+      "rank": 29,
+      "anilistId": 1988,
+      "tmdbId": 42987,
+      "mediaType": "tv",
+      "title": "Himawari!!",
+      "rating": 6.39
+    },
+    {
+      "rank": 30,
+      "anilistId": 1810,
+      "tmdbId": 34770,
+      "mediaType": "tv",
+      "title": "Kyoushirou to Towa no Sora",
+      "rating": 6.37
+    },
+    {
+      "rank": 31,
+      "anilistId": 1607,
+      "tmdbId": 68641,
+      "mediaType": "tv",
+      "title": "Venus Versus Virus",
+      "rating": 6.35
+    },
+    {
+      "rank": 32,
+      "anilistId": 1836,
+      "tmdbId": 93872,
+      "mediaType": "tv",
+      "title": "Shuffle! Memories",
+      "rating": 6.35
+    },
+    {
+      "rank": 33,
+      "anilistId": 1724,
+      "tmdbId": 132985,
+      "mediaType": "tv",
+      "title": "Saint October",
+      "rating": 6.27
+    },
+    {
+      "rank": 34,
+      "anilistId": 1902,
+      "tmdbId": 44519,
+      "mediaType": "tv",
+      "title": "Happiness!: Watarase Jun no Kareinaru Ichinichi",
+      "rating": 6.25
+    },
+    {
+      "rank": 35,
+      "anilistId": 5819,
+      "tmdbId": 62455,
+      "mediaType": "movie",
+      "title": "Tori no Uta (OVA)",
+      "rating": 6.21
+    },
+    {
+      "rank": 36,
+      "anilistId": 1862,
+      "tmdbId": 35464,
+      "mediaType": "tv",
+      "title": "Strike Witches OVA",
+      "rating": 6.18
+    },
+    {
+      "rank": 37,
+      "anilistId": 1865,
+      "tmdbId": 42966,
+      "mediaType": "tv",
+      "title": "Getsumen to Heiki Mina",
+      "rating": 6.16
+    },
+    {
+      "rank": 38,
+      "anilistId": 1991,
+      "tmdbId": 20592,
+      "mediaType": "tv",
+      "title": "Juusou Kikou Dancougar Nova",
+      "rating": 5.94
+    },
+    {
+      "rank": 39,
+      "anilistId": 8551,
+      "tmdbId": 37567,
+      "mediaType": "tv",
+      "title": "Dr. Slump Movie 11: Dr. Mashirito & Abale-chan",
+      "rating": 5.94
+    },
+    {
+      "rank": 40,
+      "anilistId": 5449,
+      "tmdbId": 63164,
+      "mediaType": "tv",
+      "title": "Chibi Kero: Kerobouru no Himitsu!?",
+      "rating": 5.91
+    },
+    {
+      "rank": 41,
+      "anilistId": 3576,
+      "tmdbId": 21409,
+      "mediaType": "tv",
+      "title": "Kodai Ouja Kyouryuu King",
+      "rating": 5.8
+    },
+    {
+      "rank": 42,
+      "anilistId": 11735,
+      "tmdbId": 416268,
+      "mediaType": "movie",
+      "title": "Coluboccoro",
+      "rating": 5.64
+    },
+    {
+      "rank": 43,
+      "anilistId": 1885,
+      "tmdbId": 211702,
+      "mediaType": "tv",
+      "title": "Master of Epic: The Animation Age",
+      "rating": 5.63
+    },
+    {
+      "rank": 44,
+      "anilistId": 4130,
+      "tmdbId": 99639,
+      "mediaType": "tv",
+      "title": "Petit Eva: Evangelion@School",
+      "rating": 5.33
+    },
+    {
+      "rank": 45,
+      "anilistId": 1725,
+      "tmdbId": 53321,
+      "mediaType": "tv",
+      "title": "Keitai Shoujo",
+      "rating": 5.09
+    },
+    {
+      "rank": 46,
+      "anilistId": 2173,
+      "tmdbId": 29153,
+      "mediaType": "tv",
+      "title": "Kouchuu Ouja Mushiking Super Battle Movie: Yami no Kaizou Kouchuu",
+      "rating": 5.07
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

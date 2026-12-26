@@ -1,0 +1,331 @@
+{
+  "year": 2020,
+  "season": "summer",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 103047,
+      "tmdbId": 533514,
+      "mediaType": "movie",
+      "title": "Violet Evergarden Movie",
+      "rating": 8.7
+    },
+    {
+      "rank": 2,
+      "anilistId": 108632,
+      "tmdbId": 65942,
+      "mediaType": "tv",
+      "title": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+      "rating": 8.28
+    },
+    {
+      "rank": 3,
+      "anilistId": 108489,
+      "tmdbId": 65676,
+      "mediaType": "tv",
+      "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan",
+      "rating": 8.22
+    },
+    {
+      "rank": 4,
+      "anilistId": 110349,
+      "tmdbId": 93816,
+      "mediaType": "tv",
+      "title": "Great Pretender",
+      "rating": 8.05
+    },
+    {
+      "rank": 5,
+      "anilistId": 111734,
+      "tmdbId": 632632,
+      "mediaType": "movie",
+      "title": "Given Movie 1",
+      "rating": 8.05
+    },
+    {
+      "rank": 6,
+      "anilistId": 102997,
+      "tmdbId": 71194,
+      "mediaType": "tv",
+      "title": "Quanzhi Gaoshou 2",
+      "rating": 7.91
+    },
+    {
+      "rank": 7,
+      "anilistId": 114236,
+      "tmdbId": 88046,
+      "mediaType": "tv",
+      "title": "Enen no Shouboutai: Ni no Shou",
+      "rating": 7.87
+    },
+    {
+      "rank": 8,
+      "anilistId": 120343,
+      "tmdbId": 106650,
+      "mediaType": "tv",
+      "title": "Mo Dao Zu Shi Q",
+      "rating": 7.86
+    },
+    {
+      "rank": 9,
+      "anilistId": 107069,
+      "tmdbId": 102788,
+      "mediaType": "tv",
+      "title": "Wu Shan Wu Xing (2020)",
+      "rating": 7.83
+    },
+    {
+      "rank": 10,
+      "anilistId": 110857,
+      "tmdbId": 78941,
+      "mediaType": "tv",
+      "title": "Aggressive Retsuko (ONA) 3rd Season",
+      "rating": 7.8
+    },
+    {
+      "rank": 11,
+      "anilistId": 120300,
+      "tmdbId": 91097,
+      "mediaType": "tv",
+      "title": "Ling Long: Incarnation Part 2",
+      "rating": 7.73
+    },
+    {
+      "rank": 12,
+      "anilistId": 112788,
+      "tmdbId": 642121,
+      "mediaType": "movie",
+      "title": "Umibe no Étranger",
+      "rating": 7.68
+    },
+    {
+      "rank": 13,
+      "anilistId": 114308,
+      "tmdbId": 45782,
+      "mediaType": "tv",
+      "title": "Sword Art Online: Alicization - War of Underworld 2nd Season",
+      "rating": 7.68
+    },
+    {
+      "rank": 14,
+      "anilistId": 119113,
+      "tmdbId": 714194,
+      "mediaType": "movie",
+      "title": "Shingeki no Kyojin: Chronicle",
+      "rating": 7.66
+    },
+    {
+      "rank": 15,
+      "anilistId": 108978,
+      "tmdbId": 109329,
+      "mediaType": "tv",
+      "title": "Chuan Shu Zijiu Zhinan",
+      "rating": 7.61
+    },
+    {
+      "rank": 16,
+      "anilistId": 114195,
+      "tmdbId": 93019,
+      "mediaType": "tv",
+      "title": "Ore wo Suki nano wa Omae dake ka yo: Oretachi no Game Set",
+      "rating": 7.58
+    },
+    {
+      "rank": 17,
+      "anilistId": 116182,
+      "tmdbId": 105644,
+      "mediaType": "tv",
+      "title": "Tianbao Fuyao Lu",
+      "rating": 7.53
+    },
+    {
+      "rank": 18,
+      "anilistId": 112301,
+      "tmdbId": 97617,
+      "mediaType": "tv",
+      "title": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
+      "rating": 7.51
+    },
+    {
+      "rank": 19,
+      "anilistId": 113023,
+      "tmdbId": 645439,
+      "mediaType": "movie",
+      "title": "Shoujo☆Kageki Revue Starlight: Rondo Rondo Rondo",
+      "rating": 7.51
+    },
+    {
+      "rank": 20,
+      "anilistId": 110353,
+      "tmdbId": 92588,
+      "mediaType": "tv",
+      "title": "Deca-Dence",
+      "rating": 7.42
+    },
+    {
+      "rank": 21,
+      "anilistId": 122349,
+      "tmdbId": 65930,
+      "mediaType": "tv",
+      "title": "Boku no Hero Academia: Ikinokore! Kesshi no Survival Kunren",
+      "rating": 7.32
+    },
+    {
+      "rank": 22,
+      "anilistId": 109125,
+      "tmdbId": 624812,
+      "mediaType": "movie",
+      "title": "Omoi, Omoware, Furi, Furare",
+      "rating": 7.23
+    },
+    {
+      "rank": 23,
+      "anilistId": 115113,
+      "tmdbId": 98986,
+      "mediaType": "tv",
+      "title": "Uzaki-chan wa Asobitai!",
+      "rating": 7.21
+    },
+    {
+      "rank": 24,
+      "anilistId": 112803,
+      "tmdbId": 91270,
+      "mediaType": "tv",
+      "title": "No Guns Life 2nd Season",
+      "rating": 7.2
+    },
+    {
+      "rank": 25,
+      "anilistId": 116006,
+      "tmdbId": 99778,
+      "mediaType": "tv",
+      "title": "The God of High School",
+      "rating": 7.17
+    },
+    {
+      "rank": 26,
+      "anilistId": 113813,
+      "tmdbId": 96316,
+      "mediaType": "tv",
+      "title": "Kanojo, Okarishimasu",
+      "rating": 7.09
+    },
+    {
+      "rank": 27,
+      "anilistId": 110028,
+      "tmdbId": 80853,
+      "mediaType": "tv",
+      "title": "Muhyo to Rouji no Mahouritsu Soudan Jimusho 2nd Season",
+      "rating": 7.0
+    },
+    {
+      "rank": 28,
+      "anilistId": 104937,
+      "tmdbId": 96556,
+      "mediaType": "tv",
+      "title": "Lapis Re:LiGHTs",
+      "rating": 6.82
+    },
+    {
+      "rank": 29,
+      "anilistId": 117532,
+      "tmdbId": 87447,
+      "mediaType": "tv",
+      "title": "Kabukichou Sherlock OVA",
+      "rating": 6.75
+    },
+    {
+      "rank": 30,
+      "anilistId": 113286,
+      "tmdbId": 98685,
+      "mediaType": "tv",
+      "title": "Monster Musume no Oishasan",
+      "rating": 6.73
+    },
+    {
+      "rank": 31,
+      "anilistId": 110699,
+      "tmdbId": 94199,
+      "mediaType": "tv",
+      "title": "Min Diao Ju Yi Wen Lu",
+      "rating": 6.72
+    },
+    {
+      "rank": 32,
+      "anilistId": 108941,
+      "tmdbId": 101668,
+      "mediaType": "tv",
+      "title": "Umayon",
+      "rating": 6.59
+    },
+    {
+      "rank": 33,
+      "anilistId": 112357,
+      "tmdbId": 94423,
+      "mediaType": "tv",
+      "title": "Nihon Chinbotsu 2020",
+      "rating": 6.58
+    },
+    {
+      "rank": 34,
+      "anilistId": 110371,
+      "tmdbId": 102285,
+      "mediaType": "tv",
+      "title": "Koi to Producer: EVOLxLOVE",
+      "rating": 6.24
+    },
+    {
+      "rank": 35,
+      "anilistId": 115082,
+      "tmdbId": 83454,
+      "mediaType": "tv",
+      "title": "Kouya no Kotobuki Hikoutai Kanzenban",
+      "rating": 6.07
+    },
+    {
+      "rank": 36,
+      "anilistId": 112818,
+      "tmdbId": 96120,
+      "mediaType": "tv",
+      "title": "Dokyuu Hentai HxEros",
+      "rating": 6.02
+    },
+    {
+      "rank": 37,
+      "anilistId": 108356,
+      "tmdbId": 99769,
+      "mediaType": "tv",
+      "title": "Dragon's Dogma",
+      "rating": 5.99
+    },
+    {
+      "rank": 38,
+      "anilistId": 111965,
+      "tmdbId": 99080,
+      "mediaType": "tv",
+      "title": "Peter Grill to Kenja no Jikan",
+      "rating": 5.81
+    },
+    {
+      "rank": 39,
+      "anilistId": 120180,
+      "tmdbId": 105045,
+      "mediaType": "tv",
+      "title": "Ninja Collection",
+      "rating": 4.32
+    },
+    {
+      "rank": 40,
+      "anilistId": 110446,
+      "tmdbId": 94388,
+      "mediaType": "tv",
+      "title": "Gibiate",
+      "rating": 4.18
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}

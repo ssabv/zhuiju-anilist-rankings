@@ -1,0 +1,227 @@
+{
+  "year": 1995,
+  "season": "spring",
+  "source": "manami-project/anime-offline-database",
+  "rankedBy": "aggregate community score",
+  "matchedBy": "Fribb/anime-lists",
+  "license": "ODbL-1.0",
+  "items": [
+    {
+      "rank": 1,
+      "anilistId": 534,
+      "tmdbId": 26318,
+      "mediaType": "tv",
+      "title": "Slayers",
+      "rating": 7.67
+    },
+    {
+      "rank": 2,
+      "anilistId": 90,
+      "tmdbId": 21730,
+      "mediaType": "tv",
+      "title": "Shin Kidou Senki Gundam Wing",
+      "rating": 7.53
+    },
+    {
+      "rank": 3,
+      "anilistId": 1047,
+      "tmdbId": 10840,
+      "mediaType": "movie",
+      "title": "On Your Mark",
+      "rating": 7.48
+    },
+    {
+      "rank": 4,
+      "anilistId": 123,
+      "tmdbId": 23374,
+      "mediaType": "tv",
+      "title": "Fushigi Yuugi",
+      "rating": 7.47
+    },
+    {
+      "rank": 5,
+      "anilistId": 696,
+      "tmdbId": 20451,
+      "mediaType": "tv",
+      "title": "Tenchi Muyou!",
+      "rating": 7.37
+    },
+    {
+      "rank": 6,
+      "anilistId": 1419,
+      "tmdbId": 31572,
+      "mediaType": "tv",
+      "title": "Lupin III: Kutabare! Nostradamus",
+      "rating": 7.33
+    },
+    {
+      "rank": 7,
+      "anilistId": 1239,
+      "tmdbId": 3570,
+      "mediaType": "tv",
+      "title": "Bishoujo Senshi Sailor Moon SuperS",
+      "rating": 7.3
+    },
+    {
+      "rank": 8,
+      "anilistId": 117,
+      "tmdbId": 138118,
+      "mediaType": "tv",
+      "title": "Shinpi no Sekai El-Hazard",
+      "rating": 7.25
+    },
+    {
+      "rank": 9,
+      "anilistId": 914,
+      "tmdbId": 34725,
+      "mediaType": "tv",
+      "title": "Ike! Ina-chuu Takkyuu-bu",
+      "rating": 7.15
+    },
+    {
+      "rank": 10,
+      "anilistId": 876,
+      "tmdbId": 31713,
+      "mediaType": "tv",
+      "title": "Street Fighter II V",
+      "rating": 6.98
+    },
+    {
+      "rank": 11,
+      "anilistId": 3036,
+      "tmdbId": 57025,
+      "mediaType": "tv",
+      "title": "Tobe! Isami",
+      "rating": 6.88
+    },
+    {
+      "rank": 12,
+      "anilistId": 2487,
+      "tmdbId": 45152,
+      "mediaType": "tv",
+      "title": "Kyouryuu Boukenki Jura Tripper",
+      "rating": 6.85
+    },
+    {
+      "rank": 13,
+      "anilistId": 1181,
+      "tmdbId": 80188,
+      "mediaType": "tv",
+      "title": "Hikyou Tanken Fam & Ihrlie",
+      "rating": 6.73
+    },
+    {
+      "rank": 14,
+      "anilistId": 2715,
+      "tmdbId": 98952,
+      "mediaType": "movie",
+      "title": "Totsuzen! Neko no Kuni Banipal Witt",
+      "rating": 6.72
+    },
+    {
+      "rank": 15,
+      "anilistId": 6217,
+      "tmdbId": 30623,
+      "mediaType": "tv",
+      "title": "Crayon Shin-chan Movie 03: Unkokusai no Yabou",
+      "rating": 6.68
+    },
+    {
+      "rank": 16,
+      "anilistId": 12343,
+      "tmdbId": 97421,
+      "mediaType": "tv",
+      "title": "Dirty Pair Flash 2",
+      "rating": 6.65
+    },
+    {
+      "rank": 17,
+      "anilistId": 1232,
+      "tmdbId": 28442,
+      "mediaType": "tv",
+      "title": "Saber Marionette R",
+      "rating": 6.43
+    },
+    {
+      "rank": 18,
+      "anilistId": 4286,
+      "tmdbId": 66569,
+      "mediaType": "tv",
+      "title": "Bonobono (TV)",
+      "rating": 6.43
+    },
+    {
+      "rank": 19,
+      "anilistId": 1533,
+      "tmdbId": 46275,
+      "mediaType": "tv",
+      "title": "Ai Tenshi Densetsu Wedding Peach",
+      "rating": 6.4
+    },
+    {
+      "rank": 20,
+      "anilistId": 3099,
+      "tmdbId": 57144,
+      "mediaType": "tv",
+      "title": "Juusenshi Gulkeeva",
+      "rating": 6.16
+    },
+    {
+      "rank": 21,
+      "anilistId": 1979,
+      "tmdbId": 402023,
+      "mediaType": "movie",
+      "title": "Tobira wo Akete (1995)",
+      "rating": 5.87
+    },
+    {
+      "rank": 22,
+      "anilistId": 1643,
+      "tmdbId": 105950,
+      "mediaType": "tv",
+      "title": "Sailor Victory",
+      "rating": 5.86
+    },
+    {
+      "rank": 23,
+      "anilistId": 1496,
+      "tmdbId": 67042,
+      "mediaType": "tv",
+      "title": "Fushigi no Kuni no Miyuki-chan",
+      "rating": 5.79
+    },
+    {
+      "rank": 24,
+      "anilistId": 2528,
+      "tmdbId": 45454,
+      "mediaType": "tv",
+      "title": "Megami Paradise",
+      "rating": 5.79
+    },
+    {
+      "rank": 25,
+      "anilistId": 2529,
+      "tmdbId": 191507,
+      "mediaType": "movie",
+      "title": "Princess Minerva",
+      "rating": 5.66
+    },
+    {
+      "rank": 26,
+      "anilistId": 1866,
+      "tmdbId": 409379,
+      "mediaType": "movie",
+      "title": "Seirei Tsukai",
+      "rating": 5.47
+    },
+    {
+      "rank": 27,
+      "anilistId": 1338,
+      "tmdbId": 92976,
+      "mediaType": "movie",
+      "title": "Shin Megami Tensei: Tokyo Mokushiroku",
+      "rating": 5.32
+    }
+  ],
+  "updatedAt": "2026-12-26T19:31:17+00:00"
+}
