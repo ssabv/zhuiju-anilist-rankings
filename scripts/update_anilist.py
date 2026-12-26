@@ -164,19 +164,29 @@ def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping)
 
 def build_upcoming(today: dt.date, mapping: Mapping) -> tuple[list[dict], dict]:
     index = (today.month - 1) // 3
-    year, season = today.year, SEASONS[index]
-    next_year, next_season = today.year + (index == 3), SEASONS[(index + 1) % 4]
-    current = upcoming_items(year, season, only_unaired=True, mapping=mapping)
-    following = upcoming_items(next_year, next_season, only_unaired=False, mapping=mapping)
-    ordered = sorted(current + following, key=lambda item: (-item["popularity"], item["anilistId"]))
+    season_windows = []
+    for offset in range(5):
+        absolute_index = index + offset
+        season_windows.append((
+            today.year + absolute_index // 4,
+            SEASONS[absolute_index % 4],
+            offset == 0,
+        ))
+
+    items = []
+    for year, season, only_unaired in season_windows:
+        items.extend(upcoming_items(year, season, only_unaired=only_unaired, mapping=mapping))
+
+    ordered = sorted(items, key=lambda item: (-item["popularity"], item["anilistId"]))
     unique = {}
     for item in ordered:
         # Fribb may map separate AniList seasons to the same TMDB series.
         unique.setdefault((item["mediaType"], item["tmdbId"]), item)
     return list(unique.values()), {
         "source": "AniList",
-        "currentSeason": f"{year}-{season}",
-        "nextSeason": f"{next_year}-{next_season}",
+        "seasons": [f"{year}-{season}" for year, season, _ in season_windows],
+        "currentSeason": f"{season_windows[0][0]}-{season_windows[0][1]}",
+        "nextSeason": f"{season_windows[1][0]}-{season_windows[1][1]}",
     }
 
 
@@ -238,7 +248,7 @@ def main() -> None:
     if not args.archive_only:
         items, metadata = build_upcoming(today, mapping)
         write_chart(args.output_dir / "anilist-upcoming.json", items, metadata)
-        print(f"Upcoming {metadata['currentSeason']} and {metadata['nextSeason']}: {len(items)} mapped entries")
+        print(f"Upcoming {', '.join(metadata['seasons'])}: {len(items)} mapped entries")
 
 
 if __name__ == "__main__":
