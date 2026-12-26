@@ -132,6 +132,7 @@ def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping)
             id
             format
             status
+            isAdult
             title { userPreferred native }
             startDate { year month day }
             popularity
@@ -149,6 +150,11 @@ def upcoming_items(year: int, season: str, only_unaired: bool, mapping: Mapping)
             raise ValueError(f"AniList GraphQL errors: {root['errors']}")
         page_data = root["data"]["Page"]
         for anime in page_data["media"]:
+            # Keep this guard even though the GraphQL filter excludes adult media.
+            # It prevents an adult entry from entering the public feed if the
+            # query is changed or AniList returns an inconsistent row.
+            if anime.get("isAdult") is True:
+                continue
             title = anime["title"].get("userPreferred") or anime["title"].get("native") or ""
             item = matched_item(anime["id"], title, anime.get("format"), mapping)
             if item is not None:

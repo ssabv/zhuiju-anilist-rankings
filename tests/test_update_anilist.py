@@ -7,6 +7,41 @@ from scripts import update_anilist
 
 
 class UpcomingRankingTest(unittest.TestCase):
+    def test_upcoming_items_drops_adult_rows_even_when_the_query_returns_one(self):
+        response = {
+            "data": {
+                "Page": {
+                    "pageInfo": {"hasNextPage": False},
+                    "media": [
+                        {
+                            "id": 1,
+                            "format": "TV",
+                            "status": "NOT_YET_RELEASED",
+                            "isAdult": True,
+                            "title": {"userPreferred": "Adult title", "native": ""},
+                            "startDate": {"year": 2027, "month": 1, "day": 1},
+                            "popularity": 999,
+                        },
+                        {
+                            "id": 2,
+                            "format": "TV",
+                            "status": "NOT_YET_RELEASED",
+                            "isAdult": False,
+                            "title": {"userPreferred": "Public title", "native": ""},
+                            "startDate": {"year": 2027, "month": 1, "day": 2},
+                            "popularity": 10,
+                        },
+                    ],
+                },
+            },
+        }
+        with patch.object(update_anilist, "request_json", return_value=response) as request:
+            rows = update_anilist.upcoming_items(2027, "winter", False, {2: {("tv", 20)}})
+
+        self.assertEqual([row["anilistId"] for row in rows], [2])
+        query = request.call_args.args[1]["query"]
+        self.assertIn("isAdult: false", query)
+
     def test_ranks_by_season_then_chinese_title_and_popularity(self):
         def item(anilist_id, tmdb_id, year, season, popularity, kind="tv"):
             return {

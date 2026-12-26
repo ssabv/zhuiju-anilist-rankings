@@ -3,7 +3,7 @@
 这里长期保存历年春、夏、秋、冬四季的番剧榜单，并提供追剧日历「近期上线 → 待播番剧」读取的榜单。所有条目都有 AniList ID 和 Fribb 提供的 TMDB 电影或剧集 ID。
 
 - `data/<年份>/winter.json`、`spring.json`、`summer.json` 和 `fall.json` 保存季度榜单。归档从能匹配到的最早年份开始，覆盖至至少下一年。缺少明确季度的条目无法归类，没有映射条目的季度保留空列表。
-- `data/anilist-upcoming.json` 汇总 AniList 上当季未开播及后续四季的番剧，按季度先后排列。每季先显示 TMDB 有中文标题的作品，再按 AniList 人气从高到低排列。同一 TMDB 作品只显示在匹配到的最早季度。
+- `data/anilist-upcoming.json` 汇总 AniList 上当季未开播及后续四季的番剧，自动排除 AniList 标记为 18+ 的内容，按季度先后排列。每季先显示 TMDB 有中文标题的作品，再按 AniList 人气从高到低排列。同一 TMDB 作品只显示在匹配到的最早季度。
 
 GitHub Actions 每天刷新待播榜，每周一刷新历史归档。工作流可手动触发，填写 `start_year` 和 `end_year` 可指定回填范围。文件有内容变动时才提交，已有年份目录保留，历次更新可在 Git 历史里查询。
 
