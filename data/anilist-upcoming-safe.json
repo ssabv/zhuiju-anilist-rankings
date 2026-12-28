@@ -444,7 +444,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1861,
+      "popularity": 1891,
       "hasChineseTitle": false
     },
     {
@@ -572,7 +572,21 @@
       "seasonYear": 2027,
       "popularity": 31557,
       "hasChineseTitle": true
+    },
+    {
+      "rank": 41,
+      "anilistId": 204738,
+      "tmdbId": 309381,
+      "mediaType": "tv",
+      "title": "Ruri Dragon",
+      "status": "NOT_YET_RELEASED",
+      "description": "Well, a half dragon. Her mom admits Ruri inherited her draconic traits from her father, who, yes, is actually a dragon. As if dealing with curious classmates wasn’t already challenging enough, Ruri and her dragon genes literally turn up the heat in the middle of a lecture. Her ordinary life is about to be anything but!\n\n(Source: VIZ Media)",
+      "firstAirDate": null,
+      "season": "fall",
+      "seasonYear": 2027,
+      "popularity": 13335,
+      "hasChineseTitle": false
     }
   ],
-  "updatedAt": "2026-12-27T10:24:43+00:00"
+  "updatedAt": "2026-12-28T11:48:44+00:00"
 }
