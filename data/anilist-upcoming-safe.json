@@ -24,7 +24,7 @@
       "firstAirDate": "2027-01-10",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 54160,
+      "popularity": 54559,
       "hasChineseTitle": true
     },
     {
@@ -38,7 +38,7 @@
       "firstAirDate": "2027-01-08",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 50007,
+      "popularity": 50571,
       "hasChineseTitle": true
     },
     {
@@ -52,7 +52,7 @@
       "firstAirDate": "2027-01-19",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 38433,
+      "popularity": 38738,
       "hasChineseTitle": true
     },
     {
@@ -66,7 +66,7 @@
       "firstAirDate": "2027-01-13",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 37734,
+      "popularity": 38095,
       "hasChineseTitle": true
     },
     {
@@ -80,7 +80,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 24005,
+      "popularity": 24251,
       "hasChineseTitle": true
     },
     {
@@ -94,7 +94,7 @@
       "firstAirDate": "2027-01-14",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 21637,
+      "popularity": 21806,
       "hasChineseTitle": true
     },
     {
@@ -108,7 +108,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 21152,
+      "popularity": 21416,
       "hasChineseTitle": true
     },
     {
@@ -122,7 +122,7 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 20149,
+      "popularity": 20353,
       "hasChineseTitle": true
     },
     {
@@ -136,7 +136,7 @@
       "firstAirDate": "2027-01-08",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 18907,
+      "popularity": 19220,
       "hasChineseTitle": true
     },
     {
@@ -150,7 +150,7 @@
       "firstAirDate": "2027-01-13",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 17811,
+      "popularity": 18048,
       "hasChineseTitle": true
     },
     {
@@ -164,7 +164,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 13368,
+      "popularity": 13572,
       "hasChineseTitle": true
     },
     {
@@ -178,11 +178,25 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 12492,
+      "popularity": 12620,
       "hasChineseTitle": true
     },
     {
       "rank": 13,
+      "anilistId": 202503,
+      "tmdbId": 306120,
+      "mediaType": "tv",
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "status": "RELEASING",
+      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
+      "firstAirDate": "2026-12-31",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 11131,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 14,
       "anilistId": 197619,
       "tmdbId": 298802,
       "mediaType": "tv",
@@ -192,11 +206,11 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 9914,
+      "popularity": 10112,
       "hasChineseTitle": true
     },
     {
-      "rank": 14,
+      "rank": 15,
       "anilistId": 213360,
       "tmdbId": 297438,
       "mediaType": "tv",
@@ -206,11 +220,11 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 9877,
+      "popularity": 9997,
       "hasChineseTitle": true
     },
     {
-      "rank": 15,
+      "rank": 16,
       "anilistId": 200578,
       "tmdbId": 314118,
       "mediaType": "tv",
@@ -220,21 +234,7 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 8831,
-      "hasChineseTitle": true
-    },
-    {
-      "rank": 16,
-      "anilistId": 202503,
-      "tmdbId": 306120,
-      "mediaType": "tv",
-      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "status": "NOT_YET_RELEASED",
-      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d-anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
-      "firstAirDate": "2026-12-31",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 7604,
+      "popularity": 8996,
       "hasChineseTitle": true
     },
     {
@@ -248,7 +248,7 @@
       "firstAirDate": "2026-12-31",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 6094,
+      "popularity": 6264,
       "hasChineseTitle": true
     },
     {
@@ -262,7 +262,7 @@
       "firstAirDate": "2027-01-12",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5401,
+      "popularity": 5492,
       "hasChineseTitle": true
     },
     {
@@ -276,7 +276,7 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5213,
+      "popularity": 5313,
       "hasChineseTitle": true
     },
     {
@@ -290,7 +290,7 @@
       "firstAirDate": "2027-01-10",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4967,
+      "popularity": 5054,
       "hasChineseTitle": true
     },
     {
@@ -304,7 +304,7 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4727,
+      "popularity": 4849,
       "hasChineseTitle": true
     },
     {
@@ -318,7 +318,7 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 29578,
+      "popularity": 29909,
       "hasChineseTitle": false
     },
     {
@@ -332,7 +332,7 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 15282,
+      "popularity": 15591,
       "hasChineseTitle": false
     },
     {
@@ -346,7 +346,7 @@
       "firstAirDate": "2027-01-03",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 13157,
+      "popularity": 13442,
       "hasChineseTitle": false
     },
     {
@@ -360,7 +360,7 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 8232,
+      "popularity": 8345,
       "hasChineseTitle": false
     },
     {
@@ -374,7 +374,7 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 7496,
+      "popularity": 7675,
       "hasChineseTitle": false
     },
     {
@@ -388,7 +388,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 7495,
+      "popularity": 7654,
       "hasChineseTitle": false
     },
     {
@@ -402,7 +402,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 6218,
+      "popularity": 6344,
       "hasChineseTitle": false
     },
     {
@@ -416,7 +416,7 @@
       "firstAirDate": "2027-01-01",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 6139,
+      "popularity": 6293,
       "hasChineseTitle": false
     },
     {
@@ -430,7 +430,7 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5597,
+      "popularity": 5768,
       "hasChineseTitle": false
     },
     {
@@ -444,7 +444,7 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4042,
+      "popularity": 4187,
       "hasChineseTitle": false
     },
     {
@@ -458,7 +458,7 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 3902,
+      "popularity": 4093,
       "hasChineseTitle": false
     },
     {
@@ -472,7 +472,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 3087,
+      "popularity": 3196,
       "hasChineseTitle": false
     },
     {
@@ -486,7 +486,7 @@
       "firstAirDate": "2027-04-03",
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 41676,
+      "popularity": 41936,
       "hasChineseTitle": true
     },
     {
@@ -500,7 +500,7 @@
       "firstAirDate": "2027-04-02",
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 22323,
+      "popularity": 22539,
       "hasChineseTitle": true
     },
     {
@@ -514,7 +514,7 @@
       "firstAirDate": "2027-04-10",
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 12490,
+      "popularity": 12551,
       "hasChineseTitle": true
     },
     {
@@ -528,7 +528,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 3243,
+      "popularity": 3257,
       "hasChineseTitle": true
     },
     {
@@ -542,7 +542,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 11328,
+      "popularity": 11433,
       "hasChineseTitle": false
     },
     {
@@ -556,7 +556,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 9692,
+      "popularity": 9747,
       "hasChineseTitle": false
     },
     {
@@ -570,7 +570,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 5928,
+      "popularity": 5962,
       "hasChineseTitle": false
     },
     {
@@ -584,7 +584,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 3029,
+      "popularity": 3053,
       "hasChineseTitle": false
     },
     {
@@ -598,7 +598,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1934,
+      "popularity": 1955,
       "hasChineseTitle": false
     },
     {
@@ -612,7 +612,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1813,
+      "popularity": 1819,
       "hasChineseTitle": false
     },
     {
@@ -626,7 +626,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1530,
+      "popularity": 1552,
       "hasChineseTitle": false
     },
     {
@@ -640,7 +640,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1240,
+      "popularity": 1255,
       "hasChineseTitle": false
     },
     {
@@ -654,7 +654,7 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 662,
+      "popularity": 669,
       "hasChineseTitle": false
     },
     {
@@ -668,7 +668,7 @@
       "firstAirDate": null,
       "season": "summer",
       "seasonYear": 2027,
-      "popularity": 563,
+      "popularity": 568,
       "hasChineseTitle": true
     },
     {
@@ -682,7 +682,7 @@
       "firstAirDate": null,
       "season": "summer",
       "seasonYear": 2027,
-      "popularity": 2659,
+      "popularity": 2674,
       "hasChineseTitle": false
     },
     {
@@ -696,7 +696,7 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 54127,
+      "popularity": 54282,
       "hasChineseTitle": true
     },
     {
@@ -710,7 +710,7 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 50344,
+      "popularity": 50423,
       "hasChineseTitle": true
     },
     {
@@ -724,7 +724,7 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 32097,
+      "popularity": 32248,
       "hasChineseTitle": true
     },
     {
@@ -738,9 +738,9 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 15042,
+      "popularity": 15288,
       "hasChineseTitle": false
     }
   ],
-  "updatedAt": "2026-12-30T10:52:21+00:00"
+  "updatedAt": "2026-12-31T11:08:18+00:00"
 }
