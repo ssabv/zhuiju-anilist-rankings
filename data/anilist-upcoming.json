@@ -1,14 +1,14 @@
 {
   "source": "AniList",
   "seasons": [
-    "2026-fall",
     "2027-winter",
     "2027-spring",
     "2027-summer",
-    "2027-fall"
+    "2027-fall",
+    "2028-winter"
   ],
-  "currentSeason": "2026-fall",
-  "nextSeason": "2027-winter",
+  "currentSeason": "2027-winter",
+  "nextSeason": "2027-spring",
   "matchedBy": "Fribb/anime-lists",
   "license": "ODbL-1.0",
   "items": [
@@ -23,7 +23,7 @@
       "firstAirDate": "2027-01-10",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 54559,
+      "popularity": 54937,
       "hasChineseTitle": true
     },
     {
@@ -37,7 +37,7 @@
       "firstAirDate": "2027-01-08",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 50571,
+      "popularity": 51098,
       "hasChineseTitle": true
     },
     {
@@ -51,7 +51,7 @@
       "firstAirDate": "2027-01-19",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 38738,
+      "popularity": 39069,
       "hasChineseTitle": true
     },
     {
@@ -65,7 +65,7 @@
       "firstAirDate": "2027-01-13",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 38095,
+      "popularity": 38486,
       "hasChineseTitle": true
     },
     {
@@ -79,7 +79,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 24251,
+      "popularity": 24480,
       "hasChineseTitle": true
     },
     {
@@ -93,7 +93,7 @@
       "firstAirDate": "2027-01-14",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 21806,
+      "popularity": 22000,
       "hasChineseTitle": true
     },
     {
@@ -107,7 +107,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 21416,
+      "popularity": 21738,
       "hasChineseTitle": true
     },
     {
@@ -121,7 +121,7 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 20353,
+      "popularity": 20558,
       "hasChineseTitle": true
     },
     {
@@ -135,7 +135,7 @@
       "firstAirDate": "2027-01-08",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 19220,
+      "popularity": 19542,
       "hasChineseTitle": true
     },
     {
@@ -149,7 +149,7 @@
       "firstAirDate": "2027-01-13",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 18048,
+      "popularity": 18336,
       "hasChineseTitle": true
     },
     {
@@ -163,7 +163,7 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 13572,
+      "popularity": 13800,
       "hasChineseTitle": true
     },
     {
@@ -177,25 +177,11 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 12620,
+      "popularity": 12740,
       "hasChineseTitle": true
     },
     {
       "rank": 13,
-      "anilistId": 202503,
-      "tmdbId": 306120,
-      "mediaType": "tv",
-      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "status": "RELEASING",
-      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.\n\n(Source: Crunchyroll)\n\nNote: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
-      "firstAirDate": "2026-12-31",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 11131,
-      "hasChineseTitle": true
-    },
-    {
-      "rank": 14,
       "anilistId": 197619,
       "tmdbId": 298802,
       "mediaType": "tv",
@@ -205,11 +191,11 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 10112,
+      "popularity": 10308,
       "hasChineseTitle": true
     },
     {
-      "rank": 15,
+      "rank": 14,
       "anilistId": 213360,
       "tmdbId": 297438,
       "mediaType": "tv",
@@ -219,11 +205,11 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 9997,
+      "popularity": 10095,
       "hasChineseTitle": true
     },
     {
-      "rank": 16,
+      "rank": 15,
       "anilistId": 200578,
       "tmdbId": 314118,
       "mediaType": "tv",
@@ -233,25 +219,25 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 8996,
+      "popularity": 9154,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 16,
+      "anilistId": 213877,
+      "tmdbId": 327489,
+      "mediaType": "tv",
+      "title": "MURCIÉLAGO",
+      "status": "NOT_YET_RELEASED",
+      "description": "Fight evil with evil!\n\n\nKuroko Koumori, a former death-row inmate chosen through extraordinary legal measures to serve as a state-sanctioned executioner. By her side is her watchdog and partner, Hinako Tozakura, whose extraordinary driving skills are second to none. As one heinous crime after another lands on their doorstep, the strongest duo takes on the darkness lurking within society.\n\n\nA wildly unconventional, addictively insane, and dangerously intoxicating buddy action series is set in motion..\n\n(Source: HIDIVE)",
+      "firstAirDate": "2027-01-09",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 7800,
       "hasChineseTitle": true
     },
     {
       "rank": 17,
-      "anilistId": 213497,
-      "tmdbId": 337733,
-      "mediaType": "tv",
-      "title": "Sudachi no Maoujou",
-      "status": "NOT_YET_RELEASED",
-      "description": "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!(Source: Crunchyroll)\nNote: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.",
-      "firstAirDate": "2026-12-31",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 6264,
-      "hasChineseTitle": true
-    },
-    {
-      "rank": 18,
       "anilistId": 187303,
       "tmdbId": 285623,
       "mediaType": "tv",
@@ -261,11 +247,11 @@
       "firstAirDate": "2027-01-12",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5492,
+      "popularity": 5585,
       "hasChineseTitle": true
     },
     {
-      "rank": 19,
+      "rank": 18,
       "anilistId": 194030,
       "tmdbId": 327596,
       "mediaType": "tv",
@@ -275,11 +261,11 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5313,
+      "popularity": 5418,
       "hasChineseTitle": true
     },
     {
-      "rank": 20,
+      "rank": 19,
       "anilistId": 198728,
       "tmdbId": 300700,
       "mediaType": "tv",
@@ -289,11 +275,11 @@
       "firstAirDate": "2027-01-10",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5054,
+      "popularity": 5129,
       "hasChineseTitle": true
     },
     {
-      "rank": 21,
+      "rank": 20,
       "anilistId": 199590,
       "tmdbId": 324599,
       "mediaType": "tv",
@@ -303,7 +289,21 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4849,
+      "popularity": 4951,
+      "hasChineseTitle": true
+    },
+    {
+      "rank": 21,
+      "anilistId": 207328,
+      "tmdbId": 313394,
+      "mediaType": "tv",
+      "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "status": "NOT_YET_RELEASED",
+      "description": "A couple thousand years of solitude would wear down any young man—that is, anyone except Asley, an eternally youthful and eternally foolish sorcerer. After all, he has man's best friend...er, familiar, to keep him company. When his Level 100 canine companion Pochi demands that he get some fresh air for the first time in two centuries, Asley sets out to reintegrate into society and test his magic mettle. His mission? Dropping several unglamorous titles from his repertoire and restoring his good (okay, decent) name.\n\nA brand-new world and fresh adventures await Asley after his many years of hermitage. Perhaps he'll lend Pochi a hand to place first in the mysterious Familiar Feud. Or maybe he'll lose all vestiges of dignity and turn tail. Whichever comes first! No matter what, Asley has great evil to fight, a big world to save, and even a little growing up to do...that is, if he can endure Pochi's “friendly advice” along the way!\n\n(Source: J-Novel Club)",
+      "firstAirDate": "2027-01-09",
+      "season": "winter",
+      "seasonYear": 2027,
+      "popularity": 3302,
       "hasChineseTitle": true
     },
     {
@@ -317,7 +317,7 @@
       "firstAirDate": "2027-01-06",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 29909,
+      "popularity": 30288,
       "hasChineseTitle": false
     },
     {
@@ -331,7 +331,7 @@
       "firstAirDate": "2027-01-07",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 15591,
+      "popularity": 15909,
       "hasChineseTitle": false
     },
     {
@@ -345,7 +345,7 @@
       "firstAirDate": "2027-01-03",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 13442,
+      "popularity": 13729,
       "hasChineseTitle": false
     },
     {
@@ -359,7 +359,7 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 8345,
+      "popularity": 8476,
       "hasChineseTitle": false
     },
     {
@@ -373,21 +373,21 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 7675,
+      "popularity": 7852,
       "hasChineseTitle": false
     },
     {
       "rank": 27,
-      "anilistId": 213877,
-      "tmdbId": 327489,
+      "anilistId": 207782,
+      "tmdbId": 336994,
       "mediaType": "tv",
-      "title": "MURCIÉLAGO",
+      "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
       "status": "NOT_YET_RELEASED",
-      "description": "Fight evil with evil!\n\n\nKuroko Koumori, a former death-row inmate chosen through extraordinary legal measures to serve as a state-sanctioned executioner. By her side is her watchdog and partner, Hinako Tozakura, whose extraordinary driving skills are second to none. As one heinous crime after another lands on their doorstep, the strongest duo takes on the darkness lurking within society.\n\n\nA wildly unconventional, addictively insane, and dangerously intoxicating buddy action series is set in motion..\n\n(Source: HIDIVE)",
-      "firstAirDate": "2027-01-09",
+      "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.\n\n(Source: Pocket Comics)",
+      "firstAirDate": "2027-01-01",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 7654,
+      "popularity": 6497,
       "hasChineseTitle": false
     },
     {
@@ -401,25 +401,11 @@
       "firstAirDate": "2027-01-09",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 6344,
+      "popularity": 6433,
       "hasChineseTitle": false
     },
     {
       "rank": 29,
-      "anilistId": 207782,
-      "tmdbId": 336994,
-      "mediaType": "tv",
-      "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-      "status": "NOT_YET_RELEASED",
-      "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.\n\n(Source: Pocket Comics)",
-      "firstAirDate": "2027-01-01",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 6293,
-      "hasChineseTitle": false
-    },
-    {
-      "rank": 30,
       "anilistId": 206798,
       "tmdbId": 312047,
       "mediaType": "tv",
@@ -429,11 +415,11 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 5768,
+      "popularity": 5935,
       "hasChineseTitle": false
     },
     {
-      "rank": 31,
+      "rank": 30,
       "anilistId": 205430,
       "tmdbId": 310112,
       "mediaType": "tv",
@@ -443,11 +429,11 @@
       "firstAirDate": "2027-01-05",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4187,
+      "popularity": 4321,
       "hasChineseTitle": false
     },
     {
-      "rank": 32,
+      "rank": 31,
       "anilistId": 211258,
       "tmdbId": 320589,
       "mediaType": "tv",
@@ -457,25 +443,11 @@
       "firstAirDate": "2027-01-04",
       "season": "winter",
       "seasonYear": 2027,
-      "popularity": 4093,
+      "popularity": 4295,
       "hasChineseTitle": false
     },
     {
-      "rank": 33,
-      "anilistId": 207328,
-      "tmdbId": 313394,
-      "mediaType": "tv",
-      "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-      "status": "NOT_YET_RELEASED",
-      "description": "A couple thousand years of solitude would wear down any young man—that is, anyone except Asley, an eternally youthful and eternally foolish sorcerer. After all, he has man's best friend...er, familiar, to keep him company. When his Level 100 canine companion Pochi demands that he get some fresh air for the first time in two centuries, Asley sets out to reintegrate into society and test his magic mettle. His mission? Dropping several unglamorous titles from his repertoire and restoring his good (okay, decent) name.\n\nA brand-new world and fresh adventures await Asley after his many years of hermitage. Perhaps he'll lend Pochi a hand to place first in the mysterious Familiar Feud. Or maybe he'll lose all vestiges of dignity and turn tail. Whichever comes first! No matter what, Asley has great evil to fight, a big world to save, and even a little growing up to do...that is, if he can endure Pochi's “friendly advice” along the way!\n\n(Source: J-Novel Club)",
-      "firstAirDate": "2027-01-09",
-      "season": "winter",
-      "seasonYear": 2027,
-      "popularity": 3196,
-      "hasChineseTitle": false
-    },
-    {
-      "rank": 34,
+      "rank": 32,
       "anilistId": 211496,
       "tmdbId": 320905,
       "mediaType": "tv",
@@ -485,11 +457,11 @@
       "firstAirDate": "2027-04-03",
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 41936,
+      "popularity": 42215,
       "hasChineseTitle": true
     },
     {
-      "rank": 35,
+      "rank": 33,
       "anilistId": 200927,
       "tmdbId": 220542,
       "mediaType": "tv",
@@ -499,11 +471,11 @@
       "firstAirDate": "2027-04-02",
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 22539,
+      "popularity": 22746,
       "hasChineseTitle": true
     },
     {
-      "rank": 36,
+      "rank": 34,
       "anilistId": 199597,
       "tmdbId": 308720,
       "mediaType": "tv",
@@ -513,11 +485,11 @@
       "firstAirDate": "2027-04-10",
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 12551,
+      "popularity": 12613,
       "hasChineseTitle": true
     },
     {
-      "rank": 37,
+      "rank": 35,
       "anilistId": 195787,
       "tmdbId": 295752,
       "mediaType": "tv",
@@ -527,11 +499,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 3257,
+      "popularity": 3271,
       "hasChineseTitle": true
     },
     {
-      "rank": 38,
+      "rank": 36,
       "anilistId": 213131,
       "tmdbId": 284391,
       "mediaType": "tv",
@@ -541,11 +513,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 11433,
+      "popularity": 11534,
       "hasChineseTitle": false
     },
     {
-      "rank": 39,
+      "rank": 37,
       "anilistId": 211304,
       "tmdbId": 321505,
       "mediaType": "tv",
@@ -555,11 +527,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 9747,
+      "popularity": 9811,
       "hasChineseTitle": false
     },
     {
-      "rank": 40,
+      "rank": 38,
       "anilistId": 210945,
       "tmdbId": 285994,
       "mediaType": "tv",
@@ -569,11 +541,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 5962,
+      "popularity": 6001,
       "hasChineseTitle": false
     },
     {
-      "rank": 41,
+      "rank": 39,
       "anilistId": 207692,
       "tmdbId": 313966,
       "mediaType": "tv",
@@ -583,11 +555,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 3053,
+      "popularity": 3077,
       "hasChineseTitle": false
     },
     {
-      "rank": 42,
+      "rank": 40,
       "anilistId": 218439,
       "tmdbId": 338827,
       "mediaType": "tv",
@@ -597,11 +569,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1955,
+      "popularity": 1974,
       "hasChineseTitle": false
     },
     {
-      "rank": 43,
+      "rank": 41,
       "anilistId": 193296,
       "tmdbId": 288794,
       "mediaType": "tv",
@@ -611,11 +583,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1819,
+      "popularity": 1827,
       "hasChineseTitle": false
     },
     {
-      "rank": 44,
+      "rank": 42,
       "anilistId": 188889,
       "tmdbId": 287242,
       "mediaType": "tv",
@@ -625,11 +597,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1552,
+      "popularity": 1569,
       "hasChineseTitle": false
     },
     {
-      "rank": 45,
+      "rank": 43,
       "anilistId": 213020,
       "tmdbId": 324862,
       "mediaType": "tv",
@@ -639,11 +611,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 1255,
+      "popularity": 1272,
       "hasChineseTitle": false
     },
     {
-      "rank": 46,
+      "rank": 44,
       "anilistId": 214246,
       "tmdbId": 329161,
       "mediaType": "tv",
@@ -653,11 +625,11 @@
       "firstAirDate": null,
       "season": "spring",
       "seasonYear": 2027,
-      "popularity": 669,
+      "popularity": 674,
       "hasChineseTitle": false
     },
     {
-      "rank": 47,
+      "rank": 45,
       "anilistId": 212456,
       "tmdbId": 323056,
       "mediaType": "tv",
@@ -667,11 +639,11 @@
       "firstAirDate": null,
       "season": "summer",
       "seasonYear": 2027,
-      "popularity": 568,
+      "popularity": 569,
       "hasChineseTitle": true
     },
     {
-      "rank": 48,
+      "rank": 46,
       "anilistId": 186057,
       "tmdbId": 283703,
       "mediaType": "tv",
@@ -681,11 +653,11 @@
       "firstAirDate": null,
       "season": "summer",
       "seasonYear": 2027,
-      "popularity": 2674,
+      "popularity": 2689,
       "hasChineseTitle": false
     },
     {
-      "rank": 49,
+      "rank": 47,
       "anilistId": 209939,
       "tmdbId": 209867,
       "mediaType": "tv",
@@ -695,11 +667,11 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 54282,
+      "popularity": 54430,
       "hasChineseTitle": true
     },
     {
-      "rank": 50,
+      "rank": 48,
       "anilistId": 178031,
       "tmdbId": 207784,
       "mediaType": "tv",
@@ -709,11 +681,11 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 50423,
+      "popularity": 50496,
       "hasChineseTitle": true
     },
     {
-      "rank": 51,
+      "rank": 49,
       "anilistId": 209895,
       "tmdbId": 95479,
       "mediaType": "tv",
@@ -723,11 +695,11 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 32248,
+      "popularity": 32387,
       "hasChineseTitle": true
     },
     {
-      "rank": 52,
+      "rank": 50,
       "anilistId": 204738,
       "tmdbId": 309381,
       "mediaType": "tv",
@@ -737,9 +709,9 @@
       "firstAirDate": null,
       "season": "fall",
       "seasonYear": 2027,
-      "popularity": 15288,
+      "popularity": 15514,
       "hasChineseTitle": false
     }
   ],
-  "updatedAt": "2026-12-31T11:08:17+00:00"
+  "updatedAt": "2027-01-01T11:14:37+00:00"
 }
